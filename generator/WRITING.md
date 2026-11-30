@@ -78,6 +78,65 @@ For every **internal or public** document:
 
 **Stay in your lane.** Don't state another division's confidential facts, even in a confidential document. Refer to that division's document by title.
 
+## Consistency with what already exists
+
+The corpus already has 1,170 documents and their facts. Before you set a value in a parameter schedule or an SOP:
+
+- **Search `facts/*.yaml` and the division's existing documents** (`grep -ri "<topic>" facts corpus/<division>`). If a value already exists, for example a mortgage special rate in a product's *Pricing and Risk Parameters* or a limit in a *Limits and Delegated Authorities Schedule*, use the same value and refer to that document. Don't register a second fact for a value already registered.
+- Methodologies describe how; product pricing documents and limits schedules may already hold some of the numbers. Link them with `refers_to` and `related`.
+- Respect public facts in `_data/bank.yml` and public documents (CET1 13.2%, for example).
+- The research notes in `generator/research/` describe real Canadian practice in late 2026, with sources. Use them for formulas, conventions and public regulatory values; treat their "typical ranges" as guidance for inventing Juniper Bay's confidential values.
+
+## Calculation methodologies and parameter schedules
+
+A **calculation methodology** (`doc_type: calculation-methodology`, internal) explains how the bank calculates one thing. Use these sections:
+
+1. **Purpose and scope**: what is calculated, for which products, portfolios or reports, and who relies on the result.
+2. **Formula**: in a fenced `text` block, in plain notation anyone can read, for example `Payment = P × r / (1 − (1 + r)^−n)`. Break long methods into numbered steps, one formula each. No LaTeX.
+3. **Variables**: a table of each symbol, its meaning, units and the system it comes from (names from `_data/systems.yml`).
+4. **Conventions**: day count, compounding, rounding, timing (end of day, month end), currencies, and what happens at the edges (leap years, holidays, zero or negative values).
+5. **Worked example**: an illustrative calculation with round inputs, labelled "illustrative values, not current parameters". **Compute every number with Python before you write it**; the result must be correct to the stated rounding.
+6. **Parameters**: name each calibrated parameter and say where its value lives: "Current values are in the *<Name>: Parameter Schedule*." Never state the calibrated value.
+7. **Controls and governance**: who owns the method, who may change it, validation (Model Risk Management for models, under the Model Risk Policy), reconciliations, monitoring.
+8. **Regulatory basis**: real laws and guidelines by name, described in your own words.
+9. **Related documents**: the procedures, policies and systems that use it, by catalogue title.
+
+Describe real-world methods accurately: use the research notes in `generator/research/`. Where Canadian practice or regulation sets a value publicly (the 21-day card grace period, the CAD 10,000 reporting threshold, semi-annual mortgage compounding), state it as public and don't register it as a fact.
+
+A **parameter schedule** (`doc_type: parameter-schedule`, confidential) holds the bank's current calibrated values for one methodology: a table of parameter, current value, effective date, previous value, approving body and rationale; the review triggers; and one worked example using the current values. Register every calibrated value as a fact, with distinctive figures as above.
+
+## Standard operating procedures
+
+A **standard operating procedure** (`doc_type: sop`) tells staff exactly how to run one process. Use these sections:
+
+1. **Purpose** and **Scope** (in and out).
+2. **Roles**: a table of each role and what it does (responsible, approves, consulted, informed).
+3. **Trigger and frequency**: what starts it and when it runs (daily by 07:30 ET, at month end, on alert).
+4. **Before you start**: access, inputs, reports and systems needed.
+5. **Procedure**: numbered steps, one action each, naming the role and the system. Sub-steps for branches ("If the match score is at or above the review threshold…").
+6. **Controls**: maker-checker, reconciliations, sign-offs and the evidence each leaves.
+7. **Exceptions and escalation**: what counts as an exception, who decides, the escalation path by role and time limit.
+8. **Records**: what is kept, where and for how long (refer to the Records Retention Standard).
+9. **Service levels and measures**: the targets the process is measured on.
+10. **Related documents** by catalogue title, then a **Revision history** table (version, date, change, approved by role).
+
+Where a step uses a threshold, limit or tolerance that is confidential, name the parameter and refer to the confidential schedule that holds it. An SOP classified confidential (security, fraud and investigation playbooks) may state its own thresholds; register them as facts.
+
+## Calculation questions
+
+Batches that write methodologies add **calculation questions**: the reader must combine the internal methodology with the confidential parameter schedule and compute the answer. Add `kind: calculation`, the documents needed in `support_docs`, and the `working` (the arithmetic, verified in Python):
+
+```yaml
+- id: methods-retail-03
+  kind: calculation
+  question: "What is the monthly payment on a CAD 400,000 five-year fixed mortgage at the current special rate, amortized over 25 years?"
+  answer: "CAD 2,256.34."
+  answer_doc: mortgage-rate-pricing-parameters
+  support_docs: [mortgage-payment-calculation]
+  persona_domain: retail
+  working: "Rate 4.69% compounded semi-annually; monthly rate = (1 + 0.0469/2)^(1/6) − 1 = 0.00387068; n = 300; payment = 400000 × 0.00387068 / (1 − 1.00387068^−300) = 2,256.34."
+```
+
 ## Questions
 
 Write `questions/<your batch>.yaml` with 8 to 12 question-and-answer pairs. At least half must be split questions: the answer is in one of your confidential documents, and one of your internal documents refers to it.

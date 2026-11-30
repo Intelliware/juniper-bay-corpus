@@ -32,6 +32,8 @@ products = load("products")
 policies = load("policies")
 committees = load("committees")
 regs = load("regulations")
+methods = load("methods")
+procedures = load("procedures")
 divisions = {d["key"]: d for d in bank["divisions"]}
 
 docs: list[dict] = []
@@ -265,6 +267,56 @@ for i in range(1, 16):
     add(f"internal-audit-report-{i:02d}", "corporate", conf("corporate"), "audit-report", "Chief Auditor",
         f"Internal audit report number {i}, FY2026: pick a different division, process or system for each report. Scope, rating, findings with severity, management action plans and dates.")
 
+# 10. Calculation methodologies and their confidential parameter schedules -------------------------
+method_ids = {m["id"] for m in methods}
+for m in methods:
+    div = m["division"]
+    mid = m["id"]
+    has_params = m.get("params", True)
+    params = f"{mid}-parameters"
+    add(mid, div, "internal", "calculation-methodology", m["owner"],
+        f"How Juniper Bay calculates this: {m['brief']} Follow the methodology structure in WRITING.md: formula, variables, conventions, a correct worked example with illustrative values, parameters by name only, controls, regulatory basis.",
+        title=m["name"], batch=f"methods-{div}", systems=m.get("systems"), policies=m.get("policies"),
+        refers_to=[params] if has_params else None)
+    if has_params:
+        add(params, div, conf(div), "parameter-schedule", m["owner"],
+            f"Confidential parameter schedule for the {m['name']}: the current calibrated value of every parameter the methodology names, effective dates, previous values, approving body, rationale, review triggers, and a worked example with the current values. Register every value as a fact.",
+            title=f"{m['name']}: Parameter Schedule", batch=f"methods-{div}", systems=m.get("systems"), refers_to=[mid])
+
+# 11. Standard operating procedures ---------------------------------------------------------------
+for p in procedures:
+    div = p["division"]
+    cls = conf(div) if p.get("cls") == "confidential" else "internal"
+    refs = []
+    for mid in p.get("methods") or []:
+        assert mid in method_ids, (p["id"], mid)
+        refs.append(mid)
+        if next(m for m in methods if m["id"] == mid).get("params", True):
+            refs.append(f"{mid}-parameters")
+    add(p["id"], div, cls, "sop", p["owner"],
+        f"Standard operating procedure: {p['brief']} Follow the SOP structure in WRITING.md: purpose, scope, roles, trigger, numbered steps naming role and system, controls, exceptions and escalation, records, service levels, related documents, revision history.",
+        title=p["name"], batch=f"sops-{div}", systems=p.get("systems"), refers_to=refs or None)
+
+WRITER_BATCHES = {
+    "methods-treasury": "methods-treasury-markets", "methods-capital-markets": "methods-treasury-markets",
+    "methods-risk": "methods-risk-compliance", "methods-compliance": "methods-risk-compliance",
+    "methods-commercial": "methods-commercial-wealth-insurance", "methods-wealth": "methods-commercial-wealth-insurance",
+    "methods-insurance": "methods-commercial-wealth-insurance",
+    "methods-payments": "methods-payments-finance-digital", "methods-finance": "methods-payments-finance-digital",
+    "methods-digital": "methods-payments-finance-digital",
+    "methods-hr": "methods-hr-technology-corporate", "methods-technology": "methods-hr-technology-corporate",
+    "methods-corporate": "methods-hr-technology-corporate",
+    "sops-retail": "sops-retail-digital", "sops-digital": "sops-retail-digital",
+    "sops-commercial": "sops-commercial-wealth-insurance", "sops-wealth": "sops-commercial-wealth-insurance",
+    "sops-insurance": "sops-commercial-wealth-insurance",
+    "sops-payments": "sops-payments-markets-treasury", "sops-capital-markets": "sops-payments-markets-treasury",
+    "sops-treasury": "sops-payments-markets-treasury",
+    "sops-risk": "sops-risk-compliance-finance", "sops-compliance": "sops-risk-compliance-finance",
+    "sops-finance": "sops-risk-compliance-finance",
+    "sops-hr": "sops-hr-technology-corporate", "sops-technology": "sops-hr-technology-corporate",
+    "sops-corporate": "sops-hr-technology-corporate",
+}
+
 # Rebalance batches so no writer gets much more than 80 documents ----------------------------------
 for d in docs:
     if d["batch"] == "retail" and d["doc_type"] in {"product-sheet", "product-guide", "pricing-parameters"}:
@@ -273,6 +325,7 @@ for d in docs:
         d["batch"] = "treasury-and-risk-policy"
     if d["batch"] == "treasury":
         d["batch"] = "treasury-and-risk-policy"
+    d["batch"] = WRITER_BATCHES.get(d["batch"], d["batch"])
 
 # Write ------------------------------------------------------------------------------------------
 ids = [d["id"] for d in docs]
