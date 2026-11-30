@@ -1,0 +1,58 @@
+- id: technology-systems-a-01
+  question: "What is the recovery time objective for Tidewater, the core deposit platform?"
+  answer: "95 minutes."
+  answer_doc: tidewater-recovery-plan
+  persona_domain: technology
+  reader_doc: tidewater-system-overview
+- id: technology-systems-a-02
+  question: "What recovery point objective has been set for Keelson, the consumer lending servicing platform?"
+  answer: "37 seconds."
+  answer_doc: keelson-recovery-plan
+  persona_domain: technology
+  reader_doc: keelson-system-overview
+- id: technology-systems-a-03
+  question: "Did Keelson meet its recovery time objective in its last recovery test, and how long did recovery take?"
+  answer: "No. Recovery took 121 minutes against a Keelson RTO of 113 minutes."
+  answer_doc: keelson-recovery-plan
+  persona_domain: technology
+  reader_doc: keelson-runbook
+- id: technology-systems-a-04
+  question: "What is the recovery time objective for the Cardinal credit card platform?"
+  answer: "101 minutes."
+  answer_doc: cardinal-recovery-plan
+  persona_domain: technology
+  reader_doc: cardinal-runbook
+- id: technology-systems-a-05
+  question: "What recovery time objective applies to the Chorus contact-centre platform?"
+  answer: "71 minutes."
+  answer_doc: chorus-recovery-plan
+  persona_domain: technology
+  reader_doc: chorus-system-overview
+- id: technology-systems-a-06
+  question: "How much data can Portside, the business online banking portal, lose in a recovery, according to its recovery point objective?"
+  answer: "73 seconds."
+  answer_doc: portside-recovery-plan
+  persona_domain: technology
+  reader_doc: portside-runbook
+- id: technology-systems-a-07
+  question: "How long did Quay take to recover in its last recovery test?"
+  answer: "69 minutes, inside the Quay RTO of 73 minutes."
+  answer_doc: quay-recovery-plan
+  persona_domain: technology
+  reader_doc: quay-system-overview
+- id: technology-systems-a-08
+  question: "What is the recovery point objective for Fathom, the commercial loan origination platform?"
+  answer: "41 seconds."
+  answer_doc: fathom-recovery-plan
+  persona_domain: technology
+  reader_doc: fathom-system-overview
+- id: technology-systems-a-09
+  question: "Which mainframe environment do Tidewater, Keelson and Mooring Servicing run on, and who operates it?"
+  answer: "Bedrock, operated by Infrastructure and Cloud in the two primary data centres."
+  answer_doc: keelson-system-overview
+  persona_domain: internal
+- id: technology-systems-a-10
+  question: "Where is the Quay direct investing platform hosted?"
+  answer: "On Skyward, the public-cloud landing zone, in two Canadian regions."
+  answer_doc: quay-system-overview
+  persona_domain: internal

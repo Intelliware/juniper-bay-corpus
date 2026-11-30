@@ -1,0 +1,69 @@
+- id: capital-markets-a-01
+  question: "What is the standard mark-up over the mid rate on corporate USD/CAD spot trades below USD 150,000?"
+  answer: "13.5 basis points."
+  answer_doc: fx-services-pricing-and-parameters
+  persona_domain: capital-markets
+  reader_doc: fx-services-operating-guide
+- id: capital-markets-a-02
+  question: "What is the maximum underwritten hold on a syndicated corporate loan before sell-down, and how soon should the sell-down be complete?"
+  answer: "CAD 410 million, with sell-down to the final hold within 94 days of closing."
+  answer_doc: corporate-lending-pricing-and-parameters
+  persona_domain: capital-markets
+  reader_doc: corporate-lending-operating-guide
+- id: capital-markets-a-03
+  question: "What minimum assets under management must a hedge fund have to become a new Prime Services client?"
+  answer: "USD 55 million."
+  answer_doc: prime-brokerage-pricing-and-parameters
+  persona_domain: capital-markets
+  reader_doc: prime-brokerage-operating-guide
+- id: capital-markets-a-04
+  question: "Above what order value does Spinnaker hard-block a single equity order?"
+  answer: "CAD 41 million."
+  answer_doc: equity-trading-pricing-and-parameters
+  persona_domain: capital-markets
+  reader_doc: equity-trading-operating-guide
+- id: capital-markets-a-05
+  question: "By how much may a trading desk head approve a temporary excess of a desk limit, and for how long?"
+  answer: "Up to 12 percent of the limit for up to 2 business days."
+  answer_doc: trading-limits-policy-limits-schedule
+  persona_domain: capital-markets
+  reader_doc: trading-limits-policy
+- id: capital-markets-a-06
+  question: "What is the approved budget and the forecast at completion of the FRTB Implementation programme?"
+  answer: "An approved budget of CAD 96.4 million and a forecast at completion of CAD 101.3 million."
+  answer_doc: frtb-implementation-status-report
+  persona_domain: capital-markets
+  reader_doc: frtb-implementation-charter
+- id: capital-markets-a-07
+  question: "What is the forecast at completion for the Trade Lifecycle Automation programme, and which workstream is rated Red?"
+  answer: "CAD 58.1 million; the collateral and margin workflow in Margin Call is Red."
+  answer_doc: trade-lifecycle-automation-status-report
+  persona_domain: capital-markets
+  reader_doc: trade-lifecycle-automation-charter
+- id: capital-markets-a-08
+  question: "What is the Capital Markets revenue target for FY2027?"
+  answer: "CAD 4,712 million."
+  answer_doc: capital-markets-strategy-fy2027
+  persona_domain: capital-markets
+  reader_doc: capital-markets-operating-model
+- id: capital-markets-a-09
+  question: "What is the maximum tenor for energy swaps in Commodity Hedging?"
+  answer: "39 months."
+  answer_doc: commodities-pricing-and-parameters
+  persona_domain: capital-markets
+  reader_doc: commodities-operating-guide
+- id: capital-markets-a-10
+  question: "What was Capital Markets revenue in fiscal Q3 2026 against plan?"
+  answer: "CAD 1,096 million against a plan of CAD 1,114 million, the only quarter below plan."
+  answer_doc: capital-markets-quarterly-review-fy2026-q3
+  persona_domain: capital-markets
+- id: capital-markets-a-11
+  question: "Which unit has the largest FY2027 revenue plan in Capital Markets, and what is it?"
+  answer: "Global Markets – Equities, at CAD 935 million."
+  answer_doc: capital-markets-business-plan-fy2027
+  persona_domain: capital-markets
+- id: capital-markets-a-12
+  question: "Which Juniper Bay entity is the US broker-dealer for Capital Markets, and who regulates it?"
+  answer: "Juniper Bay Securities USA LLC, registered with the SEC and FINRA."
+  answer_doc: capital-markets-overview
+  persona_domain: public

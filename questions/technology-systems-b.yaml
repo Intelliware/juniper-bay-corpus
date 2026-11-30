@@ -1,0 +1,65 @@
+- id: technology-systems-b-01
+  question: "What is the recovery time objective for Current, the payments hub?"
+  answer: "75 minutes."
+  answer_doc: current-recovery-plan
+  persona_domain: technology
+  reader_doc: current-system-overview
+- id: technology-systems-b-02
+  question: "What recovery point objective has been set for Lynx Gateway?"
+  answer: "10 seconds."
+  answer_doc: lynx-gateway-recovery-plan
+  persona_domain: technology
+  reader_doc: lynx-gateway-runbook
+- id: technology-systems-b-03
+  question: "Did Beacon, the fraud detection platform, meet its recovery time objective in its last recovery test, and how long did recovery take?"
+  answer: "No. Recovery took 72 minutes against a Beacon RTO of 65 minutes."
+  answer_doc: beacon-recovery-plan
+  persona_domain: technology
+  reader_doc: beacon-runbook
+- id: technology-systems-b-04
+  question: "What recovery time objective applies to Mooring, the client identity platform?"
+  answer: "45 minutes."
+  answer_doc: mooring-idp-recovery-plan
+  persona_domain: technology
+  reader_doc: mooring-idp-system-overview
+- id: technology-systems-b-05
+  question: "What is the recovery point objective for the Tributary data platform?"
+  answer: "3 hours 20 minutes."
+  answer_doc: tributary-recovery-plan
+  persona_domain: technology
+  reader_doc: tributary-runbook
+- id: technology-systems-b-06
+  question: "What recovery time objective is set for the Bedrock mainframe environment?"
+  answer: "64 minutes."
+  answer_doc: mainframe-recovery-plan
+  persona_domain: technology
+  reader_doc: mainframe-system-overview
+- id: technology-systems-b-07
+  question: "Did Anchor, the general ledger, meet its recovery time objective in its last recovery test?"
+  answer: "No. Recovery took 120 minutes against an Anchor RTO of 115 minutes."
+  answer_doc: anchor-recovery-plan
+  persona_domain: technology
+  reader_doc: anchor-runbook
+- id: technology-systems-b-08
+  question: "What is the recovery time objective for Drydock, the private cloud?"
+  answer: "35 minutes."
+  answer_doc: private-cloud-recovery-plan
+  persona_domain: technology
+  reader_doc: private-cloud-runbook
+- id: technology-systems-b-09
+  question: "What recovery point objective has been set for Slipway, the enterprise service bus?"
+  answer: "24 seconds."
+  answer_doc: esb-recovery-plan
+  persona_domain: technology
+  reader_doc: esb-system-overview
+- id: technology-systems-b-10
+  question: "What recovery time objective applies to Breakwater, the sanctions screening engine?"
+  answer: "81 minutes."
+  answer_doc: breakwater-recovery-plan
+  persona_domain: technology
+  reader_doc: breakwater-system-overview
+- id: technology-systems-b-11
+  question: "Who is the business owner of Mariner KYC, and what does the system hold?"
+  answer: "The Chief Anti-Money Laundering Officer is the business owner. Mariner KYC holds client due diligence records: identification, beneficial ownership, risk ratings and periodic review dates."
+  answer_doc: kyc-hub-system-overview
+  persona_domain: internal

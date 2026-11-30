@@ -1,0 +1,26 @@
+---
+layout: default
+---
+{%- assign division = site.data.bank.divisions | where: "key", page.division | first -%}
+{%- assign docs = site.pages | where: "division", page.division | where_exp: "d", "d.doc_type" -%}
+<h1>{{ division.name }}</h1>
+<p>{{ division.summary }}</p>
+<p><strong>Led by:</strong> {{ division.head }} · <strong>Legal entity:</strong> {% assign ent = site.data.bank.entities | where: "key", division.entity | first %}{{ ent.name }} · <strong>Confidential domain:</strong> <code>confidential:{{ division.key }}</code> · <strong>Documents:</strong> {{ docs.size }}</p>
+<p><strong>Units:</strong> {{ division.units | join: " · " }}</p>
+
+{% for cls in site.data.site.classifications %}
+{%- assign in_cls = docs | where_exp: "d", "d.classification contains cls.prefix" -%}
+{%- if in_cls.size > 0 %}
+<h2 id="{{ cls.key }}">{{ cls.label }} <span class="cls-badge cls-{{ cls.key }}">{{ in_cls.size }}</span></h2>
+{%- assign by_type = in_cls | group_by: "doc_type" | sort: "name" -%}
+{%- for group in by_type %}
+<h3>{{ group.name | replace: "-", " " | capitalize }}</h3>
+<ul>
+{%- assign sorted = group.items | sort: "title" -%}
+{%- for d in sorted %}
+  <li><a href="{{ d.url | relative_url }}">{{ d.title }}</a></li>
+{%- endfor %}
+</ul>
+{%- endfor %}
+{%- endif %}
+{% endfor %}

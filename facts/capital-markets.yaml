@@ -1,0 +1,775 @@
+facts:
+  - id: cm-fy2027-revenue-target
+    statement: "Capital Markets FY2027 revenue target is CAD 4,712 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 4,712 million"]
+    source: capital-markets-strategy-fy2027
+  - id: cm-fy2027-pretax-target
+    statement: "Capital Markets FY2027 pre-tax earnings target is CAD 1,538 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 1,538 million"]
+    source: capital-markets-strategy-fy2027
+  - id: cm-fy2027-cost-income-target
+    statement: "Capital Markets FY2027 cost-to-income target is 61.3 percent (FY2026 outcome 62.8 percent)."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["61.3 percent", "62.8 percent"]
+    source: capital-markets-strategy-fy2027
+  - id: cm-fy2027-return-on-capital
+    statement: "Capital Markets FY2027 return on allocated capital target is 14.7 percent."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["14.7 percent"]
+    source: capital-markets-strategy-fy2027
+  - id: cm-fy2027-prime-balances
+    statement: "Prime Services year-end FY2027 client balance target is CAD 61.4 billion."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 61.4 billion"]
+    source: capital-markets-strategy-fy2027
+  - id: cm-fy2027-efx-share-target
+    statement: "Target share of client FX flow executed electronically in FY2027 is 58 percent."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["58 percent of client FX flow"]
+    source: capital-markets-strategy-fy2027
+  - id: cm-fy2027-rwa-allocation
+    statement: "Capital Markets risk-weighted assets allocation for FY2027 is CAD 78.6 billion."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 78.6 billion"]
+    source: capital-markets-strategy-fy2027
+  - id: cm-fy2027-change-envelope
+    statement: "Capital Markets FY2027 technology and change investment envelope is CAD 214 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 214 million"]
+    source: capital-markets-strategy-fy2027
+  - id: cm-fy2026-revenue
+    statement: "Capital Markets FY2026 revenue was CAD 4,477 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 4,477 million"]
+    source: capital-markets-strategy-fy2027
+  - id: cm-fy2027-plan-revenue-rates
+    statement: "FY2027 revenue plan for rates is CAD 834 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 834 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-plan-revenue-fx
+    statement: "FY2027 revenue plan for fx is CAD 697 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 697 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-plan-revenue-credit
+    statement: "FY2027 revenue plan for credit is CAD 512 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 512 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-plan-revenue-equities
+    statement: "FY2027 revenue plan for equities is CAD 935 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 935 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-plan-revenue-commodities
+    statement: "FY2027 revenue plan for commodities is CAD 231 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 231 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-plan-revenue-investment-banking
+    statement: "FY2027 revenue plan for investment banking is CAD 818 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 818 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-plan-revenue-corporate-banking
+    statement: "FY2027 revenue plan for corporate banking is CAD 486 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 486 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-plan-revenue-prime-services
+    statement: "FY2027 revenue plan for prime services is CAD 199 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 199 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-expense
+    statement: "FY2027 Capital Markets non-interest expense budget is CAD 2,889 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 2,889 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-provisions
+    statement: "FY2027 provision for credit losses budget is CAD 285 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 285 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-headcount
+    statement: "FY2027 year-end headcount plan is 3,214 FTE, net +126."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["3,214 full-time"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2027-corp-rwa
+    statement: "CAD 29.4 billion of RWA attributed to Corporate Banking and Prime Services."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 29.4 billion"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-frtb-delay-cost
+    statement: "One month of FRTB delay adds CAD 3.1 million of run cost."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 3.1 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fx-volume-sensitivity
+    statement: "A 10 percent fall in client FX volumes reduces FX revenue by about CAD 52 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 52 million"]
+    source: capital-markets-business-plan-fy2027
+  - id: cm-fy2026-q1-revenue
+    statement: "Capital Markets FY2026 Q1 revenue was CAD 1,083 million against a plan of CAD 1,052 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 1,083 million", "CAD 1,052 million"]
+    source: capital-markets-quarterly-review-fy2026-q1
+  - id: cm-fy2026-q1-pretax
+    statement: "Capital Markets FY2026 Q1 pre-tax earnings were CAD 342 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 342 million"]
+    source: capital-markets-quarterly-review-fy2026-q1
+  - id: cm-fy2026-q1-efx
+    statement: "Electronic share of client FX flow in FY2026 Q1 was 47.2 percent."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["47.2 percent"]
+    source: capital-markets-quarterly-review-fy2026-q1
+  - id: cm-fy2026-q1-lossdays
+    statement: "Capital Markets had 3 trading loss days in FY2026 Q1."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["3 trading loss days"]
+    source: capital-markets-quarterly-review-fy2026-q1
+  - id: cm-fy2026-q1-control
+    statement: "FY2026 Q1 control issue: Fourteen trade capture breaks."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["Fourteen trade capture breaks"]
+    source: capital-markets-quarterly-review-fy2026-q1
+  - id: cm-fy2026-q2-revenue
+    statement: "Capital Markets FY2026 Q2 revenue was CAD 1,127 million against a plan of CAD 1,098 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 1,127 million", "CAD 1,098 million"]
+    source: capital-markets-quarterly-review-fy2026-q2
+  - id: cm-fy2026-q2-pretax
+    statement: "Capital Markets FY2026 Q2 pre-tax earnings were CAD 371 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 371 million"]
+    source: capital-markets-quarterly-review-fy2026-q2
+  - id: cm-fy2026-q2-efx
+    statement: "Electronic share of client FX flow in FY2026 Q2 was 50.6 percent."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["50.6 percent"]
+    source: capital-markets-quarterly-review-fy2026-q2
+  - id: cm-fy2026-q2-lossdays
+    statement: "Capital Markets had 4 trading loss days in FY2026 Q2."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["4 trading loss days"]
+    source: capital-markets-quarterly-review-fy2026-q2
+  - id: cm-fy2026-q2-control
+    statement: "FY2026 Q2 control issue: backlog of 212 unreviewed alerts."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["backlog of 212 unreviewed alerts"]
+    source: capital-markets-quarterly-review-fy2026-q2
+  - id: cm-fy2026-q3-revenue
+    statement: "Capital Markets FY2026 Q3 revenue was CAD 1,096 million against a plan of CAD 1,114 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 1,096 million", "CAD 1,114 million"]
+    source: capital-markets-quarterly-review-fy2026-q3
+  - id: cm-fy2026-q3-pretax
+    statement: "Capital Markets FY2026 Q3 pre-tax earnings were CAD 349 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 349 million"]
+    source: capital-markets-quarterly-review-fy2026-q3
+  - id: cm-fy2026-q3-efx
+    statement: "Electronic share of client FX flow in FY2026 Q3 was 53.1 percent."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["53.1 percent"]
+    source: capital-markets-quarterly-review-fy2026-q3
+  - id: cm-fy2026-q3-lossdays
+    statement: "Capital Markets had 6 trading loss days in FY2026 Q3."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["6 trading loss days"]
+    source: capital-markets-quarterly-review-fy2026-q3
+  - id: cm-fy2026-q3-control
+    statement: "FY2026 Q3 control issue: Two cases of a restricted-list name."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["Two cases of a restricted-list name"]
+    source: capital-markets-quarterly-review-fy2026-q3
+  - id: cm-fy2026-q4-revenue
+    statement: "Capital Markets FY2026 Q4 revenue was CAD 1,171 million against a plan of CAD 1,126 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 1,171 million", "CAD 1,126 million"]
+    source: capital-markets-quarterly-review-fy2026-q4
+  - id: cm-fy2026-q4-pretax
+    statement: "Capital Markets FY2026 Q4 pre-tax earnings were CAD 396 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 396 million"]
+    source: capital-markets-quarterly-review-fy2026-q4
+  - id: cm-fy2026-q4-efx
+    statement: "Electronic share of client FX flow in FY2026 Q4 was 55.4 percent."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["55.4 percent"]
+    source: capital-markets-quarterly-review-fy2026-q4
+  - id: cm-fy2026-q4-lossdays
+    statement: "Capital Markets had 2 trading loss days in FY2026 Q4."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["2 trading loss days"]
+    source: capital-markets-quarterly-review-fy2026-q4
+  - id: cm-fy2026-q4-control
+    statement: "FY2026 Q4 control issue: One FRTB data-quality finding."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["One FRTB data-quality finding"]
+    source: capital-markets-quarterly-review-fy2026-q4
+  - id: cm-fy2026-plan-revenue
+    statement: "FY2026 Capital Markets revenue plan was CAD 4,390 million; FY2026 pre-tax earnings were CAD 1,458 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 4,390 million", "CAD 1,458 million"]
+    source: capital-markets-quarterly-review-fy2026-q4
+  - id: tl-desk-limit-1
+    statement: "Rates DV01 limit is CAD 3.78 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 3.78 million"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-desk-limit-2
+    statement: "Rates monthly stop-loss is CAD 27.5 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 27.5 million"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-desk-limit-3
+    statement: "FX overnight net open position limit is CAD 236 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 236 million"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-desk-limit-4
+    statement: "FX intraday net open position limit is CAD 410 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 410 million"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-desk-limit-5
+    statement: "Credit CS01 limit is CAD 2.35 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 2.35 million"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-desk-limit-6
+    statement: "Credit single-name jump-to-default limit is CAD 38 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 38 million"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-desk-limit-7
+    statement: "Equities net delta limit is CAD 365 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 365 million"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-desk-limit-8
+    statement: "Equities single-stock position limit is CAD 74 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 74 million"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-desk-limit-9
+    statement: "Commodities value-at-risk sub-limit is CAD 11.8 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 11.8 million"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-usage-trigger
+    statement: "Usage at or above 85 percent of any desk limit is reported to the desk head and Market Risk the same day."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["85 percent of any limit"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-breach-report
+    statement: "Limit breaches are reported to Market Risk within 45 minutes of detection."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["within 45 minutes"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-delegation-desk-head
+    statement: "A desk head may approve a temporary limit excess of up to 12 percent for up to 2 business days."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["up to 12 percent of a limit"]
+    source: trading-limits-policy-limits-schedule
+  - id: tl-delegation-group-head
+    statement: "The Group Head, Capital Markets may approve a temporary excess of up to 25 percent for up to 5 business days."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["up to 25 percent for up to 5 business days"]
+    source: trading-limits-policy-limits-schedule
+  - id: fx-markup-usdcad
+    statement: "Standard corporate USD/CAD spot mark-up for tickets below USD 150,000 is 13.5 basis points."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["13.5 basis points", "USD 150,000"]
+    source: fx-services-pricing-and-parameters
+  - id: fx-markup-g10
+    statement: "Corporate spot mark-up on other G10 pairs is 17.5 basis points."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["17.5 basis points"]
+    source: fx-services-pricing-and-parameters
+  - id: fx-institutional-floor
+    statement: "Institutional G10 major spot floor is 0.6 pips."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["0.6 pips"]
+    source: fx-services-pricing-and-parameters
+  - id: fx-discretion-sales
+    statement: "Sales traders may reduce mark-up by up to 4 basis points; the Head of FX Sales up to 9 basis points."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["reduce a standard mark-up by up to 4 basis points", "reduce it by up to 9 basis points"]
+    source: fx-services-pricing-and-parameters
+  - id: fx-pse-forward
+    statement: "Pre-settlement exposure charge for forwards up to 12 months is 6.4 percent of notional; unsecured forwards are capped at 21 months."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["6.4 percent of notional", "21 months"]
+    source: fx-services-pricing-and-parameters
+  - id: fx-quote-stale
+    statement: "Flux rejects client quotes older than 340 milliseconds; last-look is 55 milliseconds."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["340 milliseconds", "55 milliseconds"]
+    source: fx-services-pricing-and-parameters
+  - id: rates-margin-short
+    statement: "Minimum margin on vanilla swaps up to 5 years is 2.75 basis points of notional."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["2.75 basis points"]
+    source: rates-derivatives-pricing-and-parameters
+  - id: rates-margin-long
+    statement: "Minimum margin on vanilla swaps over 5 years is 3.9 basis points of notional."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["3.9 basis points"]
+    source: rates-derivatives-pricing-and-parameters
+  - id: rates-capfloor-floor
+    statement: "Minimum margin on caps and floors is 0.45 volatility points over desk mid."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["0.45 volatility points"]
+    source: rates-derivatives-pricing-and-parameters
+  - id: rates-pfe-charge
+    statement: "Potential future exposure on unsecured swaps is charged at 1.9 percent of notional per year of tenor."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["1.9 percent of notional per year"]
+    source: rates-derivatives-pricing-and-parameters
+  - id: rates-dv01-approval
+    statement: "A swap with DV01 above CAD 85,000 per basis point needs Head of Rates approval."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 85,000"]
+    source: rates-derivatives-pricing-and-parameters
+  - id: rates-notional-approval
+    statement: "A trade or programme with notional above CAD 1.35 billion needs the Capital Markets Risk Committee chair."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 1.35 billion"]
+    source: rates-derivatives-pricing-and-parameters
+  - id: rates-hedge-cap
+    statement: "Hedge notional may not exceed 105 percent of the documented underlying exposure."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["105 percent of the underlying"]
+    source: rates-derivatives-pricing-and-parameters
+  - id: fi-markup-goc
+    statement: "Minimum mark-up on Government of Canada bonds is 1.5 cents per CAD 100 face value."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["1.5 cents"]
+    source: fixed-income-trading-pricing-and-parameters
+  - id: fi-markup-prov
+    statement: "Minimum mark-up on provincial and agency bonds is 4.5 cents per CAD 100."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["4.5 cents"]
+    source: fixed-income-trading-pricing-and-parameters
+  - id: fi-markup-ig
+    statement: "Minimum mark-up on investment-grade corporates is 11 cents per CAD 100."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["11 cents"]
+    source: fixed-income-trading-pricing-and-parameters
+  - id: fi-markup-hy
+    statement: "Minimum mark-up on high-yield corporates is 27 cents per CAD 100."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["27 cents"]
+    source: fixed-income-trading-pricing-and-parameters
+  - id: fi-inventory-ig
+    statement: "Investment-grade corporate bond inventory limit is CAD 1.62 billion."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 1.62 billion"]
+    source: fixed-income-trading-pricing-and-parameters
+  - id: fi-inventory-hy
+    statement: "High-yield corporate bond inventory limit is CAD 183 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 183 million"]
+    source: fixed-income-trading-pricing-and-parameters
+  - id: fi-aged-position
+    statement: "Positions older than 63 days are escalated."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["63 calendar days"]
+    source: fixed-income-trading-pricing-and-parameters
+  - id: fi-trade-approval
+    statement: "A client bond trade above CAD 95 million needs the desk head."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 95 million"]
+    source: fixed-income-trading-pricing-and-parameters
+  - id: fi-auction-floor
+    statement: "Primary dealer auction bid floor is 7.8 percent of each government auction."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["7.8 percent of each"]
+    source: fixed-income-trading-pricing-and-parameters
+  - id: eq-comm-high-touch
+    statement: "High-touch cash equity commission is 2.4 cents per share."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["2.4 cents per share"]
+    source: equity-trading-pricing-and-parameters
+  - id: eq-comm-low-touch
+    statement: "Low-touch and DMA commission is 0.9 cents per share."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["0.9 cents per share"]
+    source: equity-trading-pricing-and-parameters
+  - id: eq-comm-program
+    statement: "Program trading commission is 4.1 basis points of value."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["4.1 basis points"]
+    source: equity-trading-pricing-and-parameters
+  - id: eq-comm-floor
+    statement: "Negotiated commission floor is 75 percent of the standard rate."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["75 percent of the standard rate"]
+    source: equity-trading-pricing-and-parameters
+  - id: eq-order-block
+    statement: "Spinnaker hard-blocks any single order above CAD 41 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 41 million"]
+    source: equity-trading-pricing-and-parameters
+  - id: eq-price-collar
+    statement: "Orders priced more than 7.5 percent from the last price are rejected for review."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["7.5 percent from the last price"]
+    source: equity-trading-pricing-and-parameters
+  - id: eq-algo-participation
+    statement: "Default algorithm participation cap is 18 percent of volume."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["18 percent of volume"]
+    source: equity-trading-pricing-and-parameters
+  - id: eq-option-delta-approval
+    statement: "A single-name option position with delta above CAD 6.4 million needs Head of Equities approval."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 6.4 million"]
+    source: equity-trading-pricing-and-parameters
+  - id: cmd-min-size
+    statement: "Minimum commodity hedge programme size is USD 2.4 million notional."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["USD 2.4 million"]
+    source: commodities-pricing-and-parameters
+  - id: cmd-initial-margin
+    statement: "Initial margin for non-investment-grade commodity clients is 12.5 percent of notional."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["12.5 percent of notional"]
+    source: commodities-pricing-and-parameters
+  - id: cmd-tenor-energy
+    statement: "Maximum tenor for energy swaps is 39 months; precious metals 17 months; agricultural 14 months."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["39 months", "14 months"]
+    source: commodities-pricing-and-parameters
+  - id: cmd-position-oil
+    statement: "Net open delta limit is 1.35 million barrels of crude oil equivalent and 9.5 million MMBtu of natural gas."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["1.35 million barrels", "9.5 million MMBtu"]
+    source: commodities-pricing-and-parameters
+  - id: cmd-markup
+    statement: "Standard commodity mark-ups: energy 0.8 percent, base metals 0.95 percent, agricultural 1.15 percent of notional."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["0.95 percent of notional", "1.15 percent of notional"]
+    source: commodities-pricing-and-parameters
+  - id: cmd-discount
+    statement: "Salespeople may discount commodity mark-up by up to 0.2 percent."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["discount by up to 0.2 percent"]
+    source: commodities-pricing-and-parameters
+  - id: cl-margin-brr3
+    statement: "Minimum margin on a committed revolver for borrower risk rating 3 is 98 basis points."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["98 basis points"]
+    source: corporate-lending-pricing-and-parameters
+  - id: cl-margin-brr5
+    statement: "Minimum revolver margin for rating 5 is 187 basis points."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["187 basis points"]
+    source: corporate-lending-pricing-and-parameters
+  - id: cl-margin-brr7
+    statement: "Minimum revolver margin for rating 7 is 322 basis points."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["322 basis points"]
+    source: corporate-lending-pricing-and-parameters
+  - id: cl-term-add
+    statement: "Term loans add 15 basis points to the revolver floor."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["Term loans add 15 basis points"]
+    source: corporate-lending-pricing-and-parameters
+  - id: cl-standby-fee
+    statement: "Minimum standby fee is 22.5 basis points."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["22.5 basis points"]
+    source: corporate-lending-pricing-and-parameters
+  - id: cl-upfront-fee
+    statement: "Minimum upfront fee for bilateral facilities is 18 basis points of the commitment."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["18 basis points of the commitment"]
+    source: corporate-lending-pricing-and-parameters
+  - id: cl-return-hurdle
+    statement: "Facility return hurdle is 12.4 percent on allocated capital."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["12.4 percent"]
+    source: corporate-lending-pricing-and-parameters
+  - id: cl-hold
+    statement: "Maximum underwritten hold before sell-down is CAD 410 million, with sell-down within 94 days."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 410 million", "within 94 days of closing"]
+    source: corporate-lending-pricing-and-parameters
+  - id: ps-min-aum
+    statement: "Minimum assets under management for a new prime client is USD 55 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["USD 55 million"]
+    source: prime-brokerage-pricing-and-parameters
+  - id: ps-debit-spread
+    statement: "Debit balance financing is benchmark plus 68 basis points; credit balances benchmark minus 40 basis points."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["plus 68 basis points", "minus 40 basis points"]
+    source: prime-brokerage-pricing-and-parameters
+  - id: ps-htb
+    statement: "A stock is hard to borrow when its borrow cost exceeds 150 basis points."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["exceeds 150 basis points"]
+    source: prime-brokerage-pricing-and-parameters
+  - id: ps-margin-large
+    statement: "Initial margin on liquid large-capitalization equities is 15 percent; small-capitalization 36.5 percent."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["36.5 percent"]
+    source: prime-brokerage-pricing-and-parameters
+  - id: ps-margin-conc
+    statement: "A concentrated position above 15 percent of net asset value attracts 20 percentage points of extra margin on the excess."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["20 percentage points"]
+    source: prime-brokerage-pricing-and-parameters
+  - id: ps-margin-call-times
+    statement: "Margin calls are issued by 10:15 Eastern and must be met by 15:40 Eastern."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["10:15 Eastern", "15:40 Eastern"]
+    source: prime-brokerage-pricing-and-parameters
+  - id: ps-client-limit
+    statement: "Maximum financing exposure to a single prime client is CAD 1.05 billion."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 1.05 billion"]
+    source: prime-brokerage-pricing-and-parameters
+  - id: ps-borrower-limit
+    statement: "Maximum securities lending to one borrower is CAD 640 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 640 million"]
+    source: prime-brokerage-pricing-and-parameters
+  - id: frtb-implementation-status-report-budget
+    statement: "FRTB Implementation approved budget is CAD 96.4 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 96.4 million"]
+    source: frtb-implementation-status-report
+  - id: frtb-implementation-status-report-spend
+    statement: "FRTB Implementation spend to date at end of August 2026 is CAD 71.8 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 71.8 million"]
+    source: frtb-implementation-status-report
+  - id: frtb-implementation-status-report-forecast
+    statement: "FRTB Implementation forecast at completion is CAD 101.3 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 101.3 million"]
+    source: frtb-implementation-status-report
+  - id: frtb-overrun
+    statement: "The FRTB Implementation forecast overrun is CAD 4.9 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 4.9 million"]
+    source: frtb-implementation-status-report
+  - id: frtb-commodity-factors
+    statement: "Thirty-one commodity risk factors failed the FRTB modellability data tests in August 2026."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["Thirty-one commodity risk factors"]
+    source: frtb-implementation-status-report
+  - id: electronic-fx-expansion-status-report-budget
+    statement: "Electronic FX Expansion approved budget is CAD 38.2 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 38.2 million"]
+    source: electronic-fx-expansion-status-report
+  - id: electronic-fx-expansion-status-report-spend
+    statement: "Electronic FX Expansion spend to date at end of August 2026 is CAD 24.7 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 24.7 million"]
+    source: electronic-fx-expansion-status-report
+  - id: electronic-fx-expansion-status-report-forecast
+    statement: "Electronic FX Expansion forecast at completion is CAD 39.6 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 39.6 million"]
+    source: electronic-fx-expansion-status-report
+  - id: efx-contingency
+    statement: "Electronic FX Expansion contingency remaining is CAD 2.1 million; forecast exceeds budget by CAD 1.4 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 2.1 million", "CAD 1.4 million"]
+    source: electronic-fx-expansion-status-report
+  - id: efx-pairs
+    statement: "Flux prices 29 currency pairs on the client stream."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["29 currency pairs"]
+    source: electronic-fx-expansion-status-report
+  - id: trade-lifecycle-automation-status-report-budget
+    statement: "Trade Lifecycle Automation approved budget is CAD 52.7 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 52.7 million"]
+    source: trade-lifecycle-automation-status-report
+  - id: trade-lifecycle-automation-status-report-spend
+    statement: "Trade Lifecycle Automation spend to date at end of August 2026 is CAD 29.3 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 29.3 million"]
+    source: trade-lifecycle-automation-status-report
+  - id: trade-lifecycle-automation-status-report-forecast
+    statement: "Trade Lifecycle Automation forecast at completion is CAD 58.1 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 58.1 million"]
+    source: trade-lifecycle-automation-status-report
+  - id: tla-benefit-target
+    statement: "Trade Lifecycle Automation target is 94.5 percent of trades confirmed without manual touch (baseline 71.4 percent, current 86.3 percent) and 8 settlement fails per 10,000 trades."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["94.5 percent of trades", "71.4 percent", "86.3 percent"]
+    source: trade-lifecycle-automation-status-report
+  - id: tla-overrun
+    statement: "Trade Lifecycle Automation forecast overrun is CAD 5.4 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 5.4 million"]
+    source: trade-lifecycle-automation-status-report
+  - id: min01-equities-delta
+    statement: "January 2026 minutes: approved in principle an Equities net delta limit of CAD 395 million for FY2027."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 395 million"]
+    source: cm-risk-committee-minutes-2026-01
+  - id: min01-fx-intraday
+    statement: "January 2026 minutes: approved in principle an FX intraday net open position limit of CAD 455 million for FY2027."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 455 million"]
+    source: cm-risk-committee-minutes-2026-01
+  - id: min01-commodity-excess
+    statement: "January 2026 minutes: the commodities value-at-risk sub-limit was passively exceeded on two consecutive days."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["passive excess of the desk value-at-risk sub-limit on two consecutive days"]
+    source: cm-risk-committee-minutes-2026-01
+  - id: min05-rates-dv01-excess
+    statement: "May 2026 minutes: Rates DV01 was temporarily raised to CAD 4.19 million for 4 business days with Group Head approval."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 4.19 million"]
+    source: cm-risk-committee-minutes-2026-05
+  - id: min09-hy-inventory
+    statement: "September 2026 minutes: temporary high-yield inventory limit of CAD 205 million for 60 days approved by committee."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 205 million"]
+    source: cm-risk-committee-minutes-2026-09

@@ -1,0 +1,37 @@
+.cls-badge, .type-badge {
+  display: inline-block;
+  padding: 0.1em 0.55em;
+  border-radius: 999px;
+  font-size: 0.75em;
+  font-weight: 600;
+  vertical-align: middle;
+  white-space: nowrap;
+}
+.cls-public { background: #e3f4e8; color: #1d6b35; }
+.cls-internal { background: #e6eefc; color: #1f4fa3; }
+.cls-confidential { background: #fde8e6; color: #a32d1f; }
+.type-badge { background: #f1f1f4; color: #44434d; text-transform: capitalize; }
+
+.doc-meta {
+  border: 1px solid #e6e6ea;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  margin-bottom: 1.5rem;
+  background: #fafafc;
+}
+.doc-meta-badges { margin: 0 0 0.5rem; }
+.doc-meta-grid {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 0.2rem 1rem;
+  margin: 0;
+  font-size: 0.9em;
+}
+.doc-meta-grid dt { font-weight: 600; color: #5c5962; }
+.doc-meta-grid dd { margin: 0; }
+.doc-summary { margin: 0.5rem 0 0; font-style: italic; }
+.doc-links-title { margin-top: 2rem; }
+@media (max-width: 40rem) {
+  .doc-meta-grid { grid-template-columns: 1fr; }
+  .doc-meta-grid dt { margin-top: 0.4rem; }
+}

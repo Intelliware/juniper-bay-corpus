@@ -1,0 +1,28 @@
+# Board and management committees. Terms of reference are internal; minutes and papers are
+# confidential:<division>.
+
+- {id: board, name: Board of Directors, level: board, division: corporate, chair: "Chair of the Board", meets: quarterly and as needed}
+- {id: audit-committee, name: Audit Committee of the Board, level: board, division: corporate, chair: "Independent director", meets: quarterly}
+- {id: risk-committee, name: Risk Committee of the Board, level: board, division: risk, chair: "Independent director", meets: quarterly}
+- {id: hr-committee, name: Human Resources Committee of the Board, level: board, division: hr, chair: "Independent director", meets: quarterly}
+- {id: governance-committee, name: Corporate Governance Committee of the Board, level: board, division: corporate, chair: "Independent director", meets: quarterly}
+- {id: exec-committee, name: Executive Committee, level: management, division: corporate, chair: "President and Chief Executive Officer", meets: weekly}
+- {id: erc, name: Enterprise Risk Committee, level: management, division: risk, chair: "Chief Risk Officer", meets: monthly}
+- {id: alco, name: Asset-Liability Committee (ALCO), level: management, division: treasury, chair: "Chief Financial Officer", meets: monthly}
+- {id: credit-committee, name: Senior Credit Committee, level: management, division: risk, chair: "Chief Risk Officer", meets: weekly}
+- {id: orc, name: Operational Risk Committee, level: management, division: risk, chair: "Chief Risk Officer", meets: monthly}
+- {id: model-committee, name: Model Risk Committee, level: management, division: risk, chair: "Head of Model Risk Management", meets: monthly}
+- {id: tech-risk-committee, name: Technology and Cyber Risk Committee, level: management, division: technology, chair: "Chief Operating and Technology Officer", meets: monthly}
+- {id: npa-committee, name: New Product Approval Committee, level: management, division: risk, chair: "Chief Risk Officer", meets: monthly}
+- {id: disclosure-committee, name: Disclosure Committee, level: management, division: finance, chair: "Chief Financial Officer", meets: quarterly}
+- {id: aml-committee, name: AML/ATF Oversight Committee, level: management, division: compliance, chair: "Chief Anti-Money Laundering Officer", meets: monthly}
+- {id: data-council, name: Data and AI Governance Council, level: management, division: technology, chair: "Chief Data and Analytics Officer", meets: monthly}
+- {id: arb, name: Architecture Review Board, level: management, division: technology, chair: "Head of Enterprise Architecture", meets: weekly}
+- {id: cab, name: Change Advisory Board, level: management, division: technology, chair: "Head of IT Service Management", meets: weekly}
+- {id: wealth-investment-committee, name: Wealth Investment Committee, level: management, division: wealth, chair: "Chief Investment Officer, Juniper Bay Asset Management", meets: monthly}
+- {id: retail-pricing-committee, name: Retail Pricing Committee, level: management, division: retail, chair: "Group Head, Personal Banking", meets: monthly}
+- {id: commercial-credit-forum, name: Commercial Credit Forum, level: management, division: commercial, chair: "Chief Commercial Credit Officer", meets: weekly}
+- {id: cm-risk-committee, name: Capital Markets Risk Committee, level: management, division: capital-markets, chair: "Group Head, Capital Markets", meets: monthly}
+- {id: payments-risk-committee, name: Payments Risk Committee, level: management, division: payments, chair: "President, Juniper Bay Payments", meets: monthly}
+- {id: digital-council, name: Digital Product Council, level: management, division: digital, chair: "Chief Digital Officer", meets: monthly}
+- {id: insurance-risk-committee, name: Insurance Risk and Conduct Committee, level: management, division: insurance, chair: "President, Juniper Bay Insurance", meets: quarterly}

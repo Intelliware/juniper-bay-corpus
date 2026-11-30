@@ -1,0 +1,338 @@
+# Confidential facts for batch technology: strategy, plans, programmes, committee decisions and incident reviews.
+facts:
+  - id: strategy-availability-target
+    statement: "The FY2027 target for tier 1 channel availability is 99.964 percent."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["99.964 percent"]
+    source: technology-strategy-fy2027
+  - id: strategy-mainframe-reduction
+    statement: "The FY2027 target is a 22 percent reduction in mainframe processing consumption against the FY2026 exit baseline."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["22 percent reduction in mainframe"]
+    source: technology-strategy-fy2027
+  - id: strategy-cloud-target
+    statement: "The FY2027 target is 68 percent of eligible workloads on Skyward by 31 October 2027."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["68 percent of eligible workloads"]
+    source: technology-strategy-fy2027
+  - id: strategy-app-retirement
+    statement: "The FY2027 strategy targets retirement of 45 applications."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["45 applications"]
+    source: technology-strategy-fy2027
+  - id: tech-plan-total-budget
+    statement: "The FY2027 Technology and Operations expense budget is CAD 2.84 billion."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 2.84 billion"]
+    source: technology-business-plan-fy2027
+  - id: tech-plan-change-budget
+    statement: "FY2027 change-the-bank spending in Technology and Operations is CAD 1.07 billion."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 1.07 billion"]
+    source: technology-business-plan-fy2027
+  - id: tech-plan-headcount
+    statement: "Planned FY2027 Technology and Operations headcount is 11,420 FTE."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["11,420 FTE"]
+    source: technology-business-plan-fy2027
+  - id: tech-plan-skyward-capital
+    statement: "The FY2027 capital ask for the Skyward landing zone expansion is CAD 138 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 138 million"]
+    source: technology-business-plan-fy2027
+  - id: q1-fy26-availability
+    statement: "Tier 1 channel availability in FY2026 Q1 was 99.971 percent."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["99.971 percent"]
+    source: technology-quarterly-review-fy2026-q1
+  - id: q1-fy26-expense
+    statement: "Technology and Operations expense in FY2026 Q1 was CAD 683 million against a plan of CAD 691 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 683 million"]
+    source: technology-quarterly-review-fy2026-q1
+  - id: q2-fy26-availability
+    statement: "Tier 1 channel availability in FY2026 Q2 was 99.948 percent, below target."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["99.948 percent"]
+    source: technology-quarterly-review-fy2026-q2
+  - id: q2-fy26-expense
+    statement: "Technology and Operations expense in FY2026 Q2 was CAD 702 million against a plan of CAD 698 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 702 million"]
+    source: technology-quarterly-review-fy2026-q2
+  - id: q3-fy26-availability
+    statement: "Tier 1 channel availability in FY2026 Q3 was 99.982 percent."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["99.982 percent"]
+    source: technology-quarterly-review-fy2026-q3
+  - id: q3-fy26-expense
+    statement: "Technology and Operations expense in FY2026 Q3 was CAD 696 million against a plan of CAD 702 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 696 million"]
+    source: technology-quarterly-review-fy2026-q3
+  - id: q4-fy26-availability
+    statement: "Tier 1 channel availability in FY2026 Q4 was 99.953 percent."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["99.953 percent"]
+    source: technology-quarterly-review-fy2026-q4
+  - id: q4-fy26-fullyear
+    statement: "Preliminary FY2026 Technology and Operations expense was CAD 2,803 million against a plan of CAD 2,806 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 2,803 million"]
+    source: technology-quarterly-review-fy2026-q4
+  - id: q4-fy26-genai-users
+    statement: "The generative AI platform pilot reached 1,850 users by the end of FY2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1,850 pilot users"]
+    source: technology-quarterly-review-fy2026-q4
+  - id: mainframe-budget
+    statement: "The approved Mainframe Modernization five-year programme budget is CAD 412 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 412 million", "412 million"]
+    source: mainframe-modernization-status-report
+  - id: mainframe-spend
+    statement: "Mainframe Modernization spend to 30 September 2026 is CAD 126.5 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["126.5 million"]
+    source: mainframe-modernization-status-report
+  - id: mainframe-extra-funding
+    statement: "The steering committee is asked to approve CAD 17.3 million of additional parallel-run funding for Mainframe Modernization."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 17.3 million"]
+    source: mainframe-modernization-status-report
+  - id: wave3-budget
+    statement: "The approved Cloud Migration Wave 3 budget is CAD 187 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 187 million", "187 million"]
+    source: cloud-migration-wave-3-status-report
+  - id: wave3-spend
+    statement: "Cloud Migration Wave 3 spend to 30 September 2026 is CAD 98.2 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["98.2 million"]
+    source: cloud-migration-wave-3-status-report
+  - id: wave3-contingency-release
+    statement: "The steering committee is asked to release CAD 5.7 million of Wave 3 contingency for contract renegotiation support."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 5.7 million"]
+    source: cloud-migration-wave-3-status-report
+  - id: zt-budget
+    statement: "The approved Zero Trust Security programme budget for phases 1 and 2 is CAD 96 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 96 million"]
+    source: zero-trust-security-status-report
+  - id: zt-spend
+    statement: "Zero Trust Security spend to 30 September 2026 is CAD 61.7 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["61.7 million"]
+    source: zero-trust-security-status-report
+  - id: zt-phase2-release
+    statement: "The Technology and Cyber Risk Committee approved a CAD 15.2 million release for Zero Trust phase 2."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 15.2 million", "15.2 million"]
+    source: zero-trust-security-status-report
+  - id: zt-legacy-proxies
+    statement: "37 legacy applications need authentication proxies for Zero Trust."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["37 have been identified"]
+    source: zero-trust-security-status-report
+  - id: genai-budget
+    statement: "The approved Generative AI Platform programme budget is CAD 58.5 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 58.5 million", "58.5 million"]
+    source: generative-ai-platform-status-report
+  - id: genai-spend
+    statement: "Generative AI Platform spend to 30 September 2026 is CAD 21.3 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["21.3 million"]
+    source: generative-ai-platform-status-report
+  - id: genai-run-rate
+    statement: "The generative AI model usage run-rate is CAD 0.74 million per month."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["0.74 million"]
+    source: generative-ai-platform-status-report
+  - id: trc-01-mainframe-support
+    statement: "In January 2026 the Technology and Cyber Risk Committee accepted risk and funded extended Bedrock operating system support for 17 months at CAD 3.9 million."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 3.9 million", "17 months"]
+    source: tech-risk-committee-minutes-2026-01
+  - id: trc-05-region-limit
+    statement: "No single cloud region may host more than 41 percent of tier 1 workloads (by count of tier 1 systems)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["41 percent of tier 1"]
+    source: tech-risk-committee-minutes-2026-05
+  - id: trc-09-vuln-tolerance
+    statement: "The FY2027 tolerance is 8 critical vulnerabilities past their remediation date at any month end."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["8 critical vulnerabilities"]
+    source: tech-risk-committee-minutes-2026-09
+  - id: dc-01-cde-register
+    statement: "The Data and AI Governance Council approved a register of 412 critical data elements in January 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["412 critical data elements"]
+    source: data-council-minutes-2026-01
+  - id: dc-05-pilot-cap
+    statement: "The generative AI pilot was capped at 1,850 users in May 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1,850 users"]
+    source: data-council-minutes-2026-05
+  - id: dc-09-dq-target
+    statement: "The FY2027 data quality target for critical data elements is 96.4 percent of records passing all rules."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["96.4 percent"]
+    source: data-council-minutes-2026-09
+  - id: dc-09-lineage
+    statement: "Lineage coverage stood at 71 percent of critical data elements at 31 August 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["71 percent of critical data elements"]
+    source: data-council-minutes-2026-09
+  - id: dc-09-pilot-cap
+    statement: "The generative AI pilot cap was increased to 2,750 users in September 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["2,750 users"]
+    source: data-council-minutes-2026-09
+  - id: arb-01-exceptions
+    statement: "The Architecture Review Board reported 238 open architecture exceptions at year end FY2025 (January 2026 meeting)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["238 open architecture exceptions"]
+    source: arb-minutes-2026-01
+  - id: arb-05-retired
+    statement: "31 applications had been retired year to date by 12 May 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["31 applications"]
+    source: arb-minutes-2026-05
+  - id: arb-09-aged-exceptions
+    statement: "19 architecture exceptions older than two years remained open in September 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["19 exceptions older than two years"]
+    source: arb-minutes-2026-09
+  - id: cab-01-emergency-rate
+    statement: "Emergency changes were 6.8 percent of all changes in the quarter to January 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["6.8 percent of all changes"]
+    source: cab-minutes-2026-01
+  - id: cab-05-lead-time
+    statement: "Tier 1 configuration changes require independent technical review with a lead time of 6 business days except in an emergency."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["6 business days"]
+    source: cab-minutes-2026-05
+  - id: cab-09-freeze
+    statement: "The year-end change freeze runs from 14 December 2026 to 3 January 2027."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["14 December 2026", "3 January 2027"]
+    source: cab-minutes-2026-09
+  - id: ir-01-cert-margin
+    statement: "The client-facing certificate was renewed with 5 hours 40 minutes left before expiry on 9 January 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["5 hours 40 minutes"]
+    source: technology-incident-review-01
+  - id: ir-02-batch-overrun
+    statement: "The Tidewater nightly batch on 13 November 2025 finished 2 hours 38 minutes after its scheduled end."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["2 hours 38 minutes"]
+    source: technology-incident-review-02
+  - id: ir-03-atm-count
+    statement: "A January 2026 Shoreline ATM software release caused dispenser errors on 1,274 ATMs."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1,274 ATMs"]
+    source: technology-incident-review-03
+  - id: ir-04-api-failure
+    statement: "The March 2026 Causeway rate-limit misconfiguration rejected 17.6 percent of API calls for 52 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["17.6 percent of API calls"]
+    source: technology-incident-review-04
+  - id: ir-05-notifications
+    statement: "About 1.9 million Signal Flag notifications were delayed in the April 2026 Slipway queue backlog."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1.9 million notifications"]
+    source: technology-incident-review-05
+  - id: ir-06-quay-latency
+    statement: "Quay order entry ran slowly for 66 minutes after the market open on 8 June 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["66 minutes"]
+    source: technology-incident-review-06
+  - id: ir-07-phishing
+    statement: "63 employees entered credentials on the fake sign-in page in the May 2026 phishing campaign."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["63 employees"]
+    source: technology-incident-review-07
+  - id: ir-08-helm
+    statement: "The June 2026 Helm sign-in outage lasted 1 hour 26 minutes and affected about 6,100 employees."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1 hour 26 minutes", "6,100 employees"]
+    source: technology-incident-review-08
+  - id: ir-09-lookout-delay
+    statement: "Lookout detection alerts were delayed by up to 9 hours 20 minutes in July 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["9 hours 20 minutes"]
+    source: technology-incident-review-09
+  - id: ir-10-dns
+    statement: "The August 2026 DNS change cut connectivity at 212 branches for 92 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["212 branches", "92 minutes"]
+    source: technology-incident-review-10
+  - id: ir-11-data-misstatement
+    statement: "A Tributary pipeline defect understated a liquidity return input by CAD 611 million in September 2026."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["CAD 611 million"]
+    source: technology-incident-review-11
+  - id: ir-12-deckhand
+    statement: "The Deckhand vendor outage on 6 October 2026 lasted 5 hours 5 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["5 hours 5 minutes"]
+    source: technology-incident-review-12

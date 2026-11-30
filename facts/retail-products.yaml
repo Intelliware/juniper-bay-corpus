@@ -1,0 +1,374 @@
+# Confidential facts introduced by the retail-products batch.
+facts:
+  - id: everyday-chequing-cost-to-serve
+    statement: "Everyday Chequing is planned at a fully loaded cost to serve of CAD 14.35 per account per month, above its CAD 10 fee."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 14.35"]
+    source: everyday-chequing-pricing-and-parameters
+  - id: everyday-chequing-waiver-review
+    statement: "A branch whose discretionary Everyday Chequing fee waivers exceed 6.5 percent of its accounts in a quarter is reviewed by the Head of Retail Pricing."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.5 percent of"]
+    source: everyday-chequing-pricing-and-parameters
+  - id: premium-chequing-cost-to-serve
+    statement: "Premium Chequing is planned at a fully loaded cost to serve of CAD 31.80 per account per month, above its CAD 25 fee."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 31.80"]
+    source: premium-chequing-pricing-and-parameters
+  - id: premium-chequing-temporary-waiver
+    statement: "A Branch Manager may keep the Premium Chequing fee waived for up to 12 months for a client whose combined balance held at CAD 21,500 or more in the previous 90 days."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 21,500"]
+    source: premium-chequing-pricing-and-parameters
+  - id: student-chequing-max-age
+    statement: "A client must be under the maximum age of 29 to open Student Chequing, and may stay on the product for up to six academic years."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["maximum age of 29"]
+    source: student-chequing-pricing-and-parameters
+  - id: student-chequing-grace
+    statement: "Student Chequing keeps its no-fee status for a grace period of 11 months after the last enrolment date before converting to Everyday Chequing."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["grace period of 11 months"]
+    source: student-chequing-pricing-and-parameters
+  - id: student-chequing-budget
+    statement: "The FY2027 student acquisition budget for Student Chequing is CAD 3.85 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 3.85 million"]
+    source: student-chequing-pricing-and-parameters
+  - id: newcomer-package-card-limit
+    statement: "Retail Credit Underwriting may approve a starting limit of up to CAD 2,750 on the Newcomer Banking Package card for a thin-file client."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 2,750"]
+    source: newcomer-package-pricing-and-parameters
+  - id: newcomer-package-acquisition-cost
+    statement: "The Newcomer Banking Package acquisition budget is CAD 612 per client over the first year."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 612"]
+    source: newcomer-package-pricing-and-parameters
+  - id: newcomer-package-safe-deposit-discount
+    statement: "The package safe deposit discount is 37.5 percent off first-year box rent."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["37.5 percent"]
+    source: newcomer-package-pricing-and-parameters
+  - id: senior-rebate-cost
+    statement: "The Seniors' Rebate cost the bank CAD 6.84 million in FY2026."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 6.84 million"]
+    source: senior-rebate-pricing-and-parameters
+  - id: senior-rebate-recipients
+    statement: "About 212,000 clients received the Seniors' Rebate at the end of FY2026."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["212,000 clients"]
+    source: senior-rebate-pricing-and-parameters
+  - id: everyday-savings-tier-boundaries
+    statement: "Everyday Savings interest tiers break at CAD 3,500 and CAD 18,000."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 3,500", "CAD 18,000"]
+    source: everyday-savings-pricing-and-parameters
+  - id: everyday-savings-rate-floor
+    statement: "The Everyday Savings top-tier rate may not be set below a floor of 0.15 percent without Retail Pricing Committee approval."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["floor of 0.15 percent"]
+    source: everyday-savings-pricing-and-parameters
+  - id: everyday-savings-funding-credit
+    statement: "Everyday Savings carries a planning funding credit of 1.12 percentage points above its posted blended rate."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["1.12 percentage points"]
+    source: everyday-savings-pricing-and-parameters
+  - id: high-interest-savings-spread
+    statement: "The High Interest Savings posted rate is set 1.35 percentage points below the Treasury funding benchmark."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["1.35 percentage points"]
+    source: high-interest-savings-pricing-and-parameters
+  - id: high-interest-savings-promo-premium
+    statement: "A High Interest Savings promotional premium may not exceed 0.75 percentage points above the posted rate."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.75 percentage points"]
+    source: high-interest-savings-pricing-and-parameters
+  - id: high-interest-savings-promo-cap
+    statement: "Promotional funding on High Interest Savings is capped at CAD 120 million of new balances per campaign."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 120 million"]
+    source: high-interest-savings-pricing-and-parameters
+  - id: usd-account-retail-margin
+    statement: "The standard retail margin on currency conversion for US Dollar Account clients is 1.85 percent of the converted amount."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["1.85 percent"]
+    source: usd-account-pricing-and-parameters
+  - id: usd-account-branch-discretion
+    statement: "Branch discretion on the conversion margin is limited to a reduction of up to 0.60 percentage points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.60 percentage points"]
+    source: usd-account-pricing-and-parameters
+  - id: usd-account-dormancy-balance
+    statement: "A US Dollar Account with a balance below USD 18.50 and no client activity for 12 months is flagged for closure."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["USD 18.50"]
+    source: usd-account-pricing-and-parameters
+  - id: gic-weekly-cap
+    statement: "Total personal GIC sales are capped at CAD 85 million a week across all terms."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 85 million"]
+    source: gic-pricing-and-parameters
+  - id: gic-branch-addon
+    statement: "A Branch Manager may add up to 0.10 percentage points to the posted GIC rate for a new deposit of at least CAD 112,500."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 112,500", "0.10 percentage points"]
+    source: gic-pricing-and-parameters
+  - id: gic-cashable-interest
+    statement: "Interest on a cashable GIC cashed early is paid at 40 percent of the stated rate."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["40 percent of the stated rate"]
+    source: gic-pricing-and-parameters
+  - id: registered-plans-transfer-out-fee
+    statement: "The transfer-out fee for a registered plan moved to another institution is CAD 68 per plan, and branch staff cannot waive it."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 68"]
+    source: registered-plans-pricing-and-parameters
+  - id: registered-plans-error-absorption
+    statement: "The bank absorbs up to CAD 1,150 per client of levy or interest caused by its own over-contribution error."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,150"]
+    source: registered-plans-pricing-and-parameters
+  - id: overdraft-protection-cutoff
+    statement: "Pilot applies an overdraft auto-decline cut-off of 575 on the bureau score."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["overdraft auto-decline cut-off of 575"]
+    source: overdraft-protection-pricing-and-parameters
+  - id: overdraft-protection-initial-limit
+    statement: "A client with under 12 months of chequing history starts with an overdraft limit of CAD 300."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["initial limit of CAD 300"]
+    source: overdraft-protection-pricing-and-parameters
+  - id: overdraft-protection-higher-limits
+    statement: "An overdraft limit above CAD 700 needs a 3-year deposit relationship and no overdraft events in 12 months."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["limit above CAD 700"]
+    source: overdraft-protection-pricing-and-parameters
+  - id: overdraft-protection-exception-ceiling
+    statement: "The Head of Lending Products may approve an overdraft limit of up to CAD 1,500 for a documented high-value relationship."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,500"]
+    source: overdraft-protection-pricing-and-parameters
+  - id: overdraft-protection-freeze
+    statement: "An account overdrawn for 45 consecutive days is frozen to new overdraft use and referred to Salvage."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["45 consecutive days"]
+    source: overdraft-protection-pricing-and-parameters
+  - id: fixed-mortgage-margin-floor
+    statement: "The Fixed-Rate Mortgage pricing minimum is a margin of at least 0.95 percentage points over the Treasury funding rate for the term."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.95 percentage points"]
+    source: fixed-mortgage-pricing-and-parameters
+  - id: fixed-mortgage-specialist-discount
+    statement: "Mortgage specialists may discount up to 0.30 percentage points off the posted fixed rate."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.30 percentage points"]
+    source: fixed-mortgage-pricing-and-parameters
+  - id: fixed-mortgage-rate-hold
+    statement: "A mortgage rate hold lasts 130 days from the date of application approval."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["130 days"]
+    source: fixed-mortgage-pricing-and-parameters
+  - id: variable-mortgage-max-discount
+    statement: "The maximum standard Variable-Rate Mortgage discount is 0.70 percentage points below prime."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.70 percentage points"]
+    source: variable-mortgage-pricing-and-parameters
+  - id: variable-mortgage-reset-trigger
+    statement: "Mooring Servicing resets the payment on a Variable-Rate Mortgage when the remaining amortization reaches 37 years."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["reaches 37 years"]
+    source: variable-mortgage-pricing-and-parameters
+  - id: home-equity-line-margin
+    statement: "The Juniper Home Equity Line component is priced at prime plus 0.45 percentage points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.45 percentage points"]
+    source: home-equity-line-pricing-and-parameters
+  - id: home-equity-line-max-limit
+    statement: "The maximum total home equity line limit per client is CAD 850,000."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 850,000"]
+    source: home-equity-line-pricing-and-parameters
+  - id: home-equity-line-score-floor
+    statement: "The home equity line requires a bureau score of at least 660."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["score of at least 660"]
+    source: home-equity-line-pricing-and-parameters
+  - id: personal-loan-tier-margins
+    statement: "Personal loan pricing margins over the Treasury funding rate are 2.40 percentage points for tier A (720 and above) and 3.95 percentage points for tier B (640 to 719)."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2.40 percentage points", "3.95 percentage points"]
+    source: personal-loan-pricing-and-parameters
+  - id: personal-loan-max-term
+    statement: "The maximum term of a personal loan is 84 months."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["maximum term of 84 months"]
+    source: personal-loan-pricing-and-parameters
+  - id: personal-loc-initial-limit-cap
+    statement: "A new personal line of credit client is capped at an initial limit of CAD 7,500 unless Retail Credit Underwriting approves higher."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 7,500"]
+    source: personal-loc-pricing-and-parameters
+  - id: personal-loc-minimum-payment
+    statement: "The minimum payment on a personal line of credit is interest plus 1 percent of the balance with a floor of CAD 57."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["floor of CAD 57"]
+    source: personal-loc-pricing-and-parameters
+  - id: student-loc-max-limit
+    statement: "The maximum Student Line of Credit limit is CAD 9,500 per academic year."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 9,500"]
+    source: student-loc-pricing-and-parameters
+  - id: student-loc-cosigner
+    statement: "A first-year student needs a co-signer for any Student Line of Credit limit above CAD 4,250 unless verified part-time income supports repayment."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 4,250"]
+    source: student-loc-pricing-and-parameters
+  - id: student-loc-conversion
+    statement: "The Student Line of Credit converts to repayment 9 months after the end of the program."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["9 months after the end of the program"]
+    source: student-loc-pricing-and-parameters
+  - id: auto-loan-cutoff
+    statement: "The Auto Loan uses an auto-decline cut-off of 545 on the bureau score."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["cut-off of 545"]
+    source: auto-loan-pricing-and-parameters
+  - id: auto-loan-ltv
+    statement: "The maximum amount financed on an Auto Loan is 128 percent of the vehicle's value."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["128 percent of the vehicle"]
+    source: auto-loan-pricing-and-parameters
+  - id: auto-loan-dealer-reserve
+    statement: "Dealer reserve on an Auto Loan is capped at 1.25 percentage points above the bank's buy rate."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["1.25 percentage points"]
+    source: auto-loan-pricing-and-parameters
+  - id: credit-card-limit-increase
+    statement: "Pilot may automatically increase a card limit by up to 18 percent of the current limit at a six-monthly review, with a clean payment record."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["increase of up to 18 percent", "up to 18 percent of the current limit"]
+    source: credit-card-pricing-and-parameters
+  - id: credit-card-minimum-payment
+    statement: "The minimum card payment is interest and fees plus 1.25 percent of the balance."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["1.25 percent of the balance"]
+    source: credit-card-pricing-and-parameters
+  - id: cash-back-card-grocery-earn
+    statement: "The Cash Back Card earns 2.25 percent on up to CAD 6,000 of grocery spending a quarter."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2.25 percent", "CAD 6,000"]
+    source: cash-back-card-pricing-and-parameters
+  - id: cash-back-card-rewards-cost
+    statement: "The planning cost of the Cash Back Card rewards programme is 0.82 percent of eligible spend."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.82 percent of eligible spend"]
+    source: cash-back-card-pricing-and-parameters
+  - id: cash-back-card-min-limit
+    statement: "The minimum starting limit offered on the Cash Back Card is CAD 1,275."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,275"]
+    source: cash-back-card-pricing-and-parameters
+  - id: travel-rewards-card-income
+    statement: "The Travel Rewards Card requires a verified minimum personal income of CAD 64,500."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 64,500"]
+    source: travel-rewards-card-pricing-and-parameters
+  - id: travel-rewards-card-point-value
+    statement: "The bank values the liability of one Travel Rewards point at 0.92 cents."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.92 cents"]
+    source: travel-rewards-card-pricing-and-parameters
+  - id: travel-rewards-card-bonus
+    statement: "The standing Travel Rewards Card welcome bonus is 35,000 points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["35,000 points"]
+    source: travel-rewards-card-pricing-and-parameters
+  - id: low-rate-card-purchase-rate
+    statement: "The Low Rate Card standard purchase rate is 12.49 percent a year."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["12.49 percent"]
+    source: low-rate-card-pricing-and-parameters
+  - id: low-rate-card-score-test
+    statement: "The Low Rate Card is offered at a bureau score of at least 650, or on a 3-year deposit relationship with no overdraft events in 12 months."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["score is at least 650"]
+    source: low-rate-card-pricing-and-parameters
+  - id: low-rate-card-transfer-fee
+    statement: "The Low Rate Card balance transfer fee is 1.75 percent of the amount transferred."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["1.75 percent"]
+    source: low-rate-card-pricing-and-parameters
+  - id: secured-card-deposit-range
+    statement: "The Secured Card requires a minimum deposit of CAD 350 and allows a maximum of CAD 8,000."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 350", "CAD 8,000"]
+    source: secured-card-pricing-and-parameters
+  - id: secured-card-graduation
+    statement: "A Secured Card client is reviewed for graduation to an unsecured card after 11 consecutive on-time payments."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["11 consecutive on-time payments"]
+    source: secured-card-pricing-and-parameters

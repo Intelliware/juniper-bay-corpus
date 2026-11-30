@@ -1,0 +1,478 @@
+# Confidential facts for the Corporate Office batch (domain: corporate).
+facts:
+- id: corp-strategy-legacy-repositories
+  statement: Corporate Office plans to retire 38 legacy records repositories by the end of Q3 FY2027.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 38 legacy repositories
+  source: corporate-strategy-fy2027
+- id: corp-strategy-audit-coverage
+  statement: The FY2027 target is to complete 96 percent of the approved audit plan.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 96 percent of the approved audit plan
+  source: corporate-strategy-fy2027
+- id: corp-strategy-space-release
+  statement: Workplace Consolidation is to release 1.34 million square feet of leased and owned office space by FY2028.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 1.34 million square feet
+  source: corporate-strategy-fy2027
+- id: corp-strategy-emissions
+  statement: The FY2027 interim target is a 41.7 percent cut in operational emissions against the FY2019 baseline.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 41.7 percent cut in operational emissions
+  source: corporate-strategy-fy2027
+- id: corp-strategy-tuckin
+  statement: Board-approved capacity for tuck-in acquisitions in FY2027 is CAD 587 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 587 million
+  source: corporate-strategy-fy2027
+- id: corp-strategy-brand-awareness
+  statement: The FY2027 brand goal is 58.4 percent unaided awareness among Canadian adults.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 58.4 percent unaided awareness
+  source: corporate-strategy-fy2027
+- id: corp-strategy-matter-cycle
+  statement: Legal's FY2027 target is a median contract turnaround of 3.2 business days for standard agreements.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 3.2 business days
+  source: corporate-strategy-fy2027
+- id: corp-plan-total-expense
+  statement: Corporate Office's FY2027 operating expense budget is CAD 487.3 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 487.3 million
+  source: corporate-business-plan-fy2027
+- id: corp-plan-headcount
+  statement: Corporate Office's FY2027 approved headcount is 1,236 FTE.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 1,236 FTE
+  source: corporate-business-plan-fy2027
+- id: corp-plan-capital
+  statement: Corporate Office's FY2027 capital request is CAD 58.4 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 58.4 million
+  source: corporate-business-plan-fy2027
+- id: corp-plan-legal-budget
+  statement: The Legal unit's FY2027 operating budget is CAD 141.9 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 141.9 million
+  source: corporate-business-plan-fy2027
+- id: corp-plan-audit-budget
+  statement: Internal Audit's FY2027 operating budget is CAD 96.4 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 96.4 million
+  source: corporate-business-plan-fy2027
+- id: corp-plan-sustainability-budget
+  statement: Sustainability's FY2027 operating budget is CAD 11.3 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 11.3 million
+  source: corporate-business-plan-fy2027
+- id: corp-plan-records-capital
+  statement: Of the FY2027 capital request, CAD 21.7 million is for Enterprise Records Modernization.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 21.7 million
+  source: corporate-business-plan-fy2027
+- id: corp-plan-workplace-capital
+  statement: Of the FY2027 capital request, CAD 29.5 million is for Workplace Consolidation.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 29.5 million
+  source: corporate-business-plan-fy2027
+- id: corp-q1-opex
+  statement: Corporate Office operating expense in FY2026 Q1 was CAD 116.9 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 116.9 million
+  source: corporate-quarterly-review-fy2026-q1
+- id: corp-q1-audit-completion
+  statement: At the end of FY2026 Q1, 17 percent of the FY2026 audit plan was complete.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 17 percent of the FY2026 audit plan
+  source: corporate-quarterly-review-fy2026-q1
+- id: corp-q1-high-findings
+  statement: There were 31 open high-rated audit findings at the end of FY2026 Q1.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 31 open high-rated audit findings
+  source: corporate-quarterly-review-fy2026-q1
+- id: corp-q2-opex
+  statement: Corporate Office operating expense in FY2026 Q2 was CAD 119.2 million, CAD 236.1 million year to date.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 119.2 million
+  source: corporate-quarterly-review-fy2026-q2
+- id: corp-q2-audit-completion
+  statement: At the end of FY2026 Q2, 41 percent of the FY2026 audit plan was complete.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 41 percent of the FY2026 audit plan
+  source: corporate-quarterly-review-fy2026-q2
+- id: corp-q2-high-findings
+  statement: There were 28 open high-rated audit findings at the end of FY2026 Q2.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 28 open high-rated audit findings
+  source: corporate-quarterly-review-fy2026-q2
+- id: corp-q3-opex
+  statement: Corporate Office operating expense in FY2026 Q3 was CAD 119.3 million, CAD 355.4 million year to date.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 119.3 million
+  source: corporate-quarterly-review-fy2026-q3
+- id: corp-q3-audit-completion
+  statement: At the end of FY2026 Q3, 68 percent of the FY2026 audit plan was complete.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 68 percent of the FY2026 audit plan
+  source: corporate-quarterly-review-fy2026-q3
+- id: corp-q3-high-findings
+  statement: There were 26 open high-rated audit findings at the end of FY2026 Q3.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 26 open high-rated audit findings
+  source: corporate-quarterly-review-fy2026-q3
+- id: corp-q4-opex
+  statement: Corporate Office operating expense in FY2026 Q4 was CAD 112.8 million, CAD 468.2 million for the full year against a budget of CAD 471.8 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 468.2 million
+  source: corporate-quarterly-review-fy2026-q4
+- id: corp-q4-audit-completion
+  statement: At the end of FY2026, 93.5 percent of the FY2026 audit plan was complete.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 93.5 percent of the FY2026 audit plan
+  source: corporate-quarterly-review-fy2026-q4
+- id: corp-q4-high-findings
+  statement: There were 22 open high-rated audit findings at the end of FY2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 22 open high-rated audit findings
+  source: corporate-quarterly-review-fy2026-q4
+- id: workplace-budget
+  statement: The approved budget for Workplace Consolidation is CAD 63.4 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 63.4 million
+  source: workplace-consolidation-status-report
+- id: workplace-spend
+  statement: Workplace Consolidation had spent CAD 38.9 million by the end of August 2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 38.9 million
+  source: workplace-consolidation-status-report
+- id: workplace-forecast
+  statement: The forecast cost at completion for Workplace Consolidation is CAD 66.8 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 66.8 million
+  source: workplace-consolidation-status-report
+- id: workplace-sites
+  statement: Workplace Consolidation reduces the corporate office portfolio from 41 sites to 26 sites.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 41 sites to 26 sites
+  source: workplace-consolidation-status-report
+- id: workplace-released
+  statement: Workplace Consolidation had released 0.62 million square feet by the end of August 2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 0.62 million square feet
+  source: workplace-consolidation-status-report
+- id: records-budget
+  statement: The approved budget for Enterprise Records Modernization is CAD 52.8 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 52.8 million
+  source: enterprise-records-modernization-status-report
+- id: records-spend
+  statement: Enterprise Records Modernization had spent CAD 31.6 million by the end of August 2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 31.6 million
+  source: enterprise-records-modernization-status-report
+- id: records-forecast
+  statement: The forecast cost at completion for Enterprise Records Modernization is CAD 55.9 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 55.9 million
+  source: enterprise-records-modernization-status-report
+- id: records-retired
+  statement: Enterprise Records Modernization had retired 14 of 52 legacy repositories by the end of August 2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 14 of 52 legacy repositories
+  source: enterprise-records-modernization-status-report
+- id: records-wave3-date
+  statement: Wave 3 migration start is forecast for 2027-02-11, five weeks later than planned.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - '2027-02-11'
+  source: enterprise-records-modernization-status-report
+- id: integrity-budget
+  statement: The approved budget for the Integrity and Security Programme is CAD 47.5 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 47.5 million
+  source: integrity-and-security-programme-status-report
+- id: integrity-spend
+  statement: The Integrity and Security Programme had spent CAD 29.3 million by the end of August 2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 29.3 million
+  source: integrity-and-security-programme-status-report
+- id: integrity-sensitive-roles
+  statement: The sensitive role register in Crewlist contains 3,870 roles.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 3,870 roles
+  source: integrity-and-security-programme-status-report
+- id: integrity-workstreams
+  statement: 11 of 15 control workstream deliverables of the Integrity and Security Programme were complete in September 2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 11 of 15 control workstream deliverables
+  source: integrity-and-security-programme-status-report
+- id: board-jan-programme-envelope
+  statement: In January 2026 the Board approved a combined envelope of CAD 163.7 million for the Workplace Consolidation, Enterprise Records Modernization and Integrity and Security programmes.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 163.7 million
+  source: board-minutes-2026-01
+- id: board-may-workplace-tranche
+  statement: In May 2026 the Board approved release of the second Workplace Consolidation tranche of CAD 18.3 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 18.3 million
+  source: board-minutes-2026-05
+- id: exec-may-contractor-conversion
+  statement: In May 2026 the Executive Committee approved converting 46 contractor roles on Enterprise Records Modernization to permanent positions.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 46 contractor roles
+  source: exec-committee-minutes-2026-05
+- id: exec-sep-hub3-saving
+  statement: In September 2026 the Executive Committee endorsed a reduced hub 3 fit-out specification that saves CAD 2.7 million.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - CAD 2.7 million
+  source: exec-committee-minutes-2026-09
+- id: audit-jan-plan-engagements
+  statement: The Audit Committee approved an FY2026 internal audit plan of 142 engagements in January 2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 142 engagements
+  source: audit-committee-minutes-2026-01
+- id: audit-jan-overdue-high
+  statement: At the January 2026 meeting there were 12 overdue high-rated audit findings.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 12 overdue high-rated audit findings
+  source: audit-committee-minutes-2026-01
+- id: audit-may-overdue-high
+  statement: At the May 2026 meeting there were 9 overdue high-rated audit findings.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 9 overdue high-rated audit findings
+  source: audit-committee-minutes-2026-05
+- id: audit-sep-plan-engagements
+  statement: The Audit Committee approved the FY2027 internal audit plan of 151 engagements in September 2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 151 engagements
+  source: audit-committee-minutes-2026-09
+- id: audit-sep-overdue-high
+  statement: At the September 2026 meeting there were 6 overdue high-rated audit findings.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 6 overdue high-rated audit findings
+  source: audit-committee-minutes-2026-09
+- id: governance-may-effectiveness-score
+  statement: The 2026 Board effectiveness review produced an overall score of 4.3 out of 5.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 4.3 out of 5
+  source: governance-committee-minutes-2026-05
+- id: governance-may-candidates
+  statement: The Committee shortlisted three director candidates in May 2026.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - three director candidates
+  source: governance-committee-minutes-2026-05
+- id: ia01-sample
+  statement: In the mortgage underwriting exceptions audit, 7 of 62 files had an exception without the documented approval required.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 7 of 62 files
+  source: internal-audit-report-01
+- id: ia02-sample
+  statement: In the collections and hardship audit, 4 of 75 hardship eligibility decisions were inconsistent with the documented criteria.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 4 of 75 hardship
+  source: internal-audit-report-02
+- id: ia03-sample
+  statement: In the commercial credit adjudication audit, 11 of 48 files had a risk rating or collateral record that was out of date at approval.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 11 of 48 files
+  source: internal-audit-report-03
+- id: ia04-population
+  statement: In the wire controls audit, analytics tested 3,640 high-risk wires from the period and found 2 released without the required second approval.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 3,640 wires
+  source: internal-audit-report-04
+- id: ia05-alerts
+  statement: In the sanctions screening audit, 214 alerts were open longer than the internal handling target at the sampling date.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 214 alerts
+  source: internal-audit-report-05
+- id: ia06-contractors
+  statement: In the background screening audit, 38 of 120 sampled contractors in sensitive roles had no completed re-screening.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 38 of 120 sampled contractors
+  source: internal-audit-report-06
+- id: ia07-accounts
+  statement: In the privileged access audit, 93 privileged accounts had not been recertified within the required cycle.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 93 privileged accounts
+  source: internal-audit-report-07
+- id: ia08-disposition
+  statement: In the records retention audit, 5 of 17 sampled disposition runs were approved without a documented legal hold check.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 5 of 17 disposition runs
+  source: internal-audit-report-08
+- id: ia08-repositories
+  statement: The records retention audit found that 52 repositories held records with no retention schedule applied automatically.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 52 repositories
+  source: internal-audit-report-08
+- id: ia09-recon
+  statement: In the liquidity reporting audit, daily liquidity metrics reconciled to source data on 98.7 percent of tested days.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 98.7 percent of tested days
+  source: internal-audit-report-09
+- id: ia10-kyc
+  statement: In the wealth suitability audit, 1,284 client accounts had a know-your-client refresh overdue at the sampling date.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 1,284 client accounts
+  source: internal-audit-report-10
+- id: ia11-sample
+  statement: In the insurance claims audit, 1 of 80 sampled claims was paid above the adjudicator's authority.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 1 of 80 claims
+  source: internal-audit-report-11
+- id: ia12-gap
+  statement: In the communications surveillance audit, voice capture was missing for 9 trading days on one trading desk.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 9 trading days
+  source: internal-audit-report-12
+- id: ia13-overlays
+  statement: In the expected credit loss audit, 3 of 25 management overlays lacked documented approval before posting.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 3 of 25 overlays
+  source: internal-audit-report-13
+- id: ia14-exit
+  statement: In the third-party audit, 14 of 30 critical vendors had no tested exit plan.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 14 of 30 critical vendors
+  source: internal-audit-report-14
+- id: ia15-overrides
+  statement: In the digital onboarding audit, 6 of 90 sampled identity verification overrides lacked a documented reason.
+  classification: confidential:corporate
+  domain: corporate
+  terms:
+  - 6 of 90 identity verification overrides
+  source: internal-audit-report-15

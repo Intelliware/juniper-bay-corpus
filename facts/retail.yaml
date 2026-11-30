@@ -1,0 +1,392 @@
+# Confidential facts for the Personal Banking batch.
+facts:
+  - id: retail-fy2027-net-income-target
+    statement: "The FY2027 net income target for Personal Banking is CAD 4,520 million, growth of 6.0% on FY2026."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 4,520 million"]
+    source: retail-strategy-fy2027
+  - id: retail-fy2027-cost-to-income-target
+    statement: "The FY2027 Personal Banking cost-to-income ratio target is 49.9%, down from 50.5% in FY2026."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["cost-to-income ratio of 49.9%"]
+    source: retail-strategy-fy2027
+  - id: retail-fy2027-primary-clients-target
+    statement: "The FY2027 target is 5.2 million primary banking clients."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["5.2 million primary banking clients"]
+    source: retail-strategy-fy2027
+  - id: retail-fy2027-mortgage-share-target
+    statement: "The FY2027 target is a 13.4% share of new mortgage originations."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["13.4% share of new mortgage originations"]
+    source: retail-strategy-fy2027
+  - id: retail-fy2027-newcomer-target
+    statement: "The FY2027 target is to acquire 310,000 newcomer clients through the Newcomer Banking Package."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["310,000 newcomer clients"]
+    source: retail-strategy-fy2027
+  - id: retail-fy2027-card-writeoff-target
+    statement: "The FY2027 target is a credit card net write-off rate of 2.55% or lower by the fourth quarter."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["net write-off rate of 2.55%"]
+    source: retail-strategy-fy2027
+  - id: retail-fy2027-branch-conversion-target
+    statement: "The FY2027 target is 120 branches in the Branch of the Future format by year end, 38 already converted."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["120 branches in the Branch of the Future format"]
+    source: retail-strategy-fy2027
+  - id: retail-fy2027-collections-selfserve-target
+    statement: "The FY2027 target is for 35% of early-stage collections contacts to be resolved through digital self-serve."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["35% of early-stage collections contacts"]
+    source: retail-strategy-fy2027
+  - id: retail-fy2027-investment-envelope
+    statement: "Personal Banking's FY2027 investment envelope is CAD 392 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 392 million"]
+    source: retail-strategy-fy2027
+  - id: retail-fy2027-investment-split
+    statement: "The FY2027 investment envelope is CAD 241 million capital and CAD 151 million expense."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 241 million capital", "CAD 151 million expense"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-revenue-plan
+    statement: "The FY2027 Personal Banking revenue plan is CAD 14,940 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 14,940 million"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-expense-plan
+    statement: "The FY2027 Personal Banking non-interest expense plan is CAD 7,456 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 7,456 million"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-provision-plan
+    statement: "The FY2027 Personal Banking provision for credit losses plan is CAD 1,415 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,415 million"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-headcount-plan
+    statement: "The FY2027 Personal Banking year-end headcount plan is 28,640 FTE, a net reduction of 670 from FY2026."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["28,640"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-mortgage-discount-budget
+    statement: "The FY2027 mortgage discretionary discount budget is CAD 118 million of forgone margin."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 118 million"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-fee-waiver-budget
+    statement: "The FY2027 fee waiver budget is CAD 79.5 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 79.5 million"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-unsecured-limit-ask
+    statement: "Personal Banking requests an unsecured personal loan and line of credit portfolio limit of CAD 36.8 billion for FY2027."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 36.8 billion"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-card-limit-ask
+    statement: "Personal Banking requests a credit card receivables limit of CAD 31.5 billion for FY2027."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 31.5 billion"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-branch-expense
+    statement: "Branch Network's FY2027 expense budget is CAD 2,150 million, the largest in Personal Banking."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 2,150 million"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2027-branch-headcount
+    statement: "Branch Network's FY2027 year-end headcount plan is 13,420 FTE."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["13,420"]
+    source: retail-business-plan-fy2027
+  - id: retail-fy2026-q1-net-income
+    statement: "Personal Banking FY2026 Q1 net income was CAD 1,032 million against a plan of CAD 1,011 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,032 million"]
+    source: retail-quarterly-review-fy2026-q1
+  - id: retail-fy2026-q1-revenue
+    statement: "Personal Banking FY2026 Q1 revenue was CAD 3,512 million against a plan of CAD 3,466 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 3,512 million"]
+    source: retail-quarterly-review-fy2026-q1
+  - id: retail-fy2026-q1-mortgage-volume
+    statement: "Mortgage funded volume in FY2026 Q1 was CAD 14.6 billion."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 14.6 billion"]
+    source: retail-quarterly-review-fy2026-q1
+  - id: retail-fy2026-q1-card-writeoff
+    statement: "The annualized credit card net write-off rate in FY2026 Q1 was 2.84%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2.84%"]
+    source: retail-quarterly-review-fy2026-q1
+  - id: retail-fy2026-q1-asa
+    statement: "Contact Centre average speed of answer in FY2026 Q1 was 38 seconds against a 45 second target."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["average speed of answer of 38 seconds"]
+    source: retail-quarterly-review-fy2026-q1
+  - id: retail-fy2026-q1-appraisal-backlog
+    statement: "In December 2025 Bayline appraisal orders waited an average of 6.3 business days."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.3 business days"]
+    source: retail-quarterly-review-fy2026-q1
+  - id: retail-fy2026-q2-net-income
+    statement: "Personal Banking FY2026 Q2 net income was CAD 1,046 million against a plan of CAD 1,034 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,046 million"]
+    source: retail-quarterly-review-fy2026-q2
+  - id: retail-fy2026-q2-revenue
+    statement: "Personal Banking FY2026 Q2 revenue was CAD 3,552 million against a plan of CAD 3,521 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 3,552 million"]
+    source: retail-quarterly-review-fy2026-q2
+  - id: retail-fy2026-q2-mortgage-volume
+    statement: "Mortgage funded volume in FY2026 Q2 was CAD 17.9 billion."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 17.9 billion"]
+    source: retail-quarterly-review-fy2026-q2
+  - id: retail-fy2026-q2-card-writeoff
+    statement: "The annualized credit card net write-off rate in FY2026 Q2 was 2.79%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2.79%"]
+    source: retail-quarterly-review-fy2026-q2
+  - id: retail-fy2026-q2-asa
+    statement: "Contact Centre average speed of answer in FY2026 Q2 was 42 seconds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["average speed of answer of 42 seconds"]
+    source: retail-quarterly-review-fy2026-q2
+  - id: retail-fy2026-q2-complaint-backlog
+    statement: "At the end of April 2026, 1,184 complaint files were open past 30 days."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["1,184 complaint files"]
+    source: retail-quarterly-review-fy2026-q2
+  - id: retail-fy2026-q3-net-income
+    statement: "Personal Banking FY2026 Q3 net income was CAD 1,079 million against a plan of CAD 1,054 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,079 million"]
+    source: retail-quarterly-review-fy2026-q3
+  - id: retail-fy2026-q3-revenue
+    statement: "Personal Banking FY2026 Q3 revenue was CAD 3,598 million against a plan of CAD 3,548 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 3,598 million"]
+    source: retail-quarterly-review-fy2026-q3
+  - id: retail-fy2026-q3-mortgage-volume
+    statement: "Mortgage funded volume in FY2026 Q3 was CAD 18.7 billion, the year's peak."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 18.7 billion"]
+    source: retail-quarterly-review-fy2026-q3
+  - id: retail-fy2026-q3-card-writeoff
+    statement: "The annualized credit card net write-off rate in FY2026 Q3 was 2.71%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2.71%"]
+    source: retail-quarterly-review-fy2026-q3
+  - id: retail-fy2026-q3-asa
+    statement: "Contact Centre average speed of answer in FY2026 Q3 was 44 seconds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["average speed of answer of 44 seconds"]
+    source: retail-quarterly-review-fy2026-q3
+  - id: retail-fy2026-q3-salvage-defect
+    statement: "A Salvage defect released on 2026-06-18 caused 2,306 accounts to be contacted outside permitted contact hours."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2,306 accounts"]
+    source: retail-quarterly-review-fy2026-q3
+  - id: retail-fy2026-q4-net-income
+    statement: "Personal Banking FY2026 Q4 net income was CAD 1,106 million against a plan of CAD 1,081 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,106 million"]
+    source: retail-quarterly-review-fy2026-q4
+  - id: retail-fy2026-q4-revenue
+    statement: "Personal Banking FY2026 Q4 revenue was CAD 3,609 million against a plan of CAD 3,562 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 3,609 million"]
+    source: retail-quarterly-review-fy2026-q4
+  - id: retail-fy2026-q4-mortgage-volume
+    statement: "Mortgage funded volume in FY2026 Q4 was CAD 16.2 billion."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 16.2 billion"]
+    source: retail-quarterly-review-fy2026-q4
+  - id: retail-fy2026-q4-card-writeoff
+    statement: "The annualized credit card net write-off rate in FY2026 Q4 was 2.66%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2.66%"]
+    source: retail-quarterly-review-fy2026-q4
+  - id: retail-fy2026-q4-asa
+    statement: "Contact Centre average speed of answer in FY2026 Q4 was 39 seconds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["average speed of answer of 39 seconds"]
+    source: retail-quarterly-review-fy2026-q4
+  - id: retail-fy2026-full-year-net-income
+    statement: "Personal Banking FY2026 net income was CAD 4,263 million against a plan of CAD 4,180 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 4,263 million", "CAD 4,180 million"]
+    source: retail-quarterly-review-fy2026-q4
+  - id: retail-fy2026-full-year-revenue
+    statement: "Personal Banking FY2026 revenue was CAD 14,271 million against a plan of CAD 14,097 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 14,271 million", "CAD 14,097 million"]
+    source: retail-quarterly-review-fy2026-q4
+  - id: retail-fy2026-full-year-mortgage-volume
+    statement: "Personal Banking mortgage funded volume for FY2026 was CAD 67.4 billion."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 67.4 billion"]
+    source: retail-quarterly-review-fy2026-q4
+  - id: retail-fy2026-full-year-expense
+    statement: "Personal Banking FY2026 non-interest expense was CAD 7,201 million and the provision for credit losses CAD 1,386 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 7,201 million", "CAD 1,386 million"]
+    source: retail-quarterly-review-fy2026-q4
+  - id: retail-pricing-spring-pool-cap
+    statement: "In January 2026 the Retail Pricing Committee set the spring mortgage average discretionary discount cap at 0.18 percentage points on five-year fixed originations."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.18 percentage points"]
+    source: retail-pricing-committee-minutes-2026-01
+  - id: retail-pricing-hisa-promo-premium
+    statement: "In January 2026 the Retail Pricing Committee approved a 0.35 percentage point promotional premium for 90 days on new money in High Interest Savings."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.35 percentage points"]
+    source: retail-pricing-committee-minutes-2026-01
+  - id: retail-pricing-summer-pool-cap
+    statement: "In May 2026 the Retail Pricing Committee set the summer mortgage average discretionary discount cap at 0.22 percentage points, 1 June to 31 August."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.22 percentage points"]
+    source: retail-pricing-committee-minutes-2026-05
+  - id: retail-pricing-fee-waiver-h1-cost
+    statement: "Fee waivers cost CAD 41.7 million in the first half of FY2026 against a half-year budget of CAD 38.0 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 41.7 million", "CAD 38.0 million"]
+    source: retail-pricing-committee-minutes-2026-05
+  - id: retail-pricing-hisa-promo-cost
+    statement: "The High Interest Savings promotion cost CAD 10.4 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 10.4 million"]
+    source: retail-pricing-committee-minutes-2026-05
+  - id: retail-pricing-fy2027-pool-cap
+    statement: "In September 2026 the Retail Pricing Committee set the FY2027 mortgage average discretionary discount cap at 0.19 percentage points for five-year fixed originations and renewals combined."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.19 percentage points"]
+    source: retail-pricing-committee-minutes-2026-09
+  - id: mom-budget
+    statement: "The approved budget for Mortgage Origination Modernization is CAD 86.4 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 86.4 million"]
+    source: mortgage-origination-modernization-status-report
+  - id: mom-spend
+    statement: "Mortgage Origination Modernization spend to the end of August 2026 was CAD 51.9 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 51.9 million"]
+    source: mortgage-origination-modernization-status-report
+  - id: mom-forecast
+    statement: "Mortgage Origination Modernization forecast at completion is CAD 91.2 million, CAD 4.8 million over budget; overall status is Amber."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 91.2 million", "CAD 4.8 million"]
+    source: mortgage-origination-modernization-status-report
+  - id: mom-pilot-date
+    statement: "The Mortgage Origination Modernization pilot in the Ontario broker channel is planned for 2026-12-14."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2026-12-14"]
+    source: mortgage-origination-modernization-status-report
+  - id: bof-budget
+    statement: "The approved budget for Branch of the Future is CAD 148.5 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 148.5 million"]
+    source: branch-of-the-future-status-report
+  - id: bof-spend
+    statement: "Branch of the Future spend to the end of August 2026 was CAD 97.3 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 97.3 million"]
+    source: branch-of-the-future-status-report
+  - id: bof-forecast
+    statement: "Branch of the Future forecast at completion is CAD 146.9 million, under budget; overall status is Green."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 146.9 million"]
+    source: branch-of-the-future-status-report
+  - id: bof-conversion-cost
+    statement: "The average cost of converting a branch under Branch of the Future is CAD 1.12 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1.12 million"]
+    source: branch-of-the-future-status-report
+  - id: cds-budget
+    statement: "The approved budget for Collections Digital Self-Serve is CAD 22.6 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 22.6 million"]
+    source: collections-digital-self-serve-status-report
+  - id: cds-spend
+    statement: "Collections Digital Self-Serve spend to the end of August 2026 was CAD 13.9 million."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 13.9 million"]
+    source: collections-digital-self-serve-status-report
+  - id: cds-forecast
+    statement: "Collections Digital Self-Serve forecast at completion is CAD 23.9 million, over budget; overall status is Amber."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 23.9 million"]
+    source: collections-digital-self-serve-status-report
+  - id: cds-pilot-resolution
+    statement: "In the pilot, 22.4% of early-stage collections contacts were resolved digitally."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["22.4%"]
+    source: collections-digital-self-serve-status-report

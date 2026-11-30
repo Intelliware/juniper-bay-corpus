@@ -1,0 +1,212 @@
+# Confidential facts for the finance batch.
+facts:
+  # ---------------- Strategy and business plan ----------------
+  - id: finance-strategy-close-target
+    statement: "The FY2027 target is an average month-end close of 6.2 business days by the fourth quarter, on the path to 4.5 business days at programme end."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["6.2 business days", "4.5 business days"]
+    source: finance-strategy-fy2027
+  - id: finance-strategy-automation-targets
+    statement: "By FY2027 year end, 88.5% of balance sheet accounts are to be reconciled and certified automatically and manual journals held to 7.4% of postings."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["88.5% of balance sheet accounts", "manual journals held to 7.4%"]
+    source: finance-strategy-fy2027
+  - id: finance-strategy-sourcing-targets
+    statement: "FY2027 targets are CAD 118.5 million of annualized sourcing savings contracted and a touchless invoice rate of 71.5% by the fourth quarter."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 118.5 million", "touchless invoice rate of 71.5%"]
+    source: finance-strategy-fy2027
+  - id: finance-strategy-resubmission-target
+    statement: "No more than 3 regulatory returns may be resubmitted in FY2027; 5 were resubmitted in FY2026."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["No more than 3 resubmitted regulatory returns"]
+    source: finance-strategy-fy2027
+  - id: finance-plan-opex-headcount
+    statement: "Finance FY2027 operating budget is CAD 872.4 million (growth of 1.3% on FY2026 expense of CAD 861.3 million) with year-end headcount of 4,386 against 4,406 at FY2026 year end."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 872.4 million", "CAD 861.3 million", "4,386", "4,406"]
+    source: finance-business-plan-fy2027
+  - id: finance-plan-unit-budgets
+    statement: "FY2027 expense by unit (CAD million): Financial Reporting 214.6, Regulatory Reporting 131.8, Accounting Policy 27.3, Tax 118.9, FP&A 168.2, Procurement 93.7, Investor Relations 11.4, Office of the CFO 106.5."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["214.6", "131.8", "168.2", "106.5"]
+    source: finance-business-plan-fy2027
+  - id: finance-plan-capital-ask
+    statement: "Finance FY2027 capital requests total CAD 71.5 million: Finance Data Modernization 27.6, Faster Close 16.4, Procure-to-Pay Simplification 11.9, Provision refresh 9.1 and Tax Desk upgrade 6.5."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 71.5 million", "CAD 27.6 million", "CAD 9.1 million"]
+    source: finance-business-plan-fy2027
+  - id: finance-plan-recoveries
+    statement: "Finance recovers CAD 37.4 million of shared-service charges from the legal entities."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 37.4 million"]
+    source: finance-business-plan-fy2027
+  - id: finance-plan-enterprise-forecast
+    statement: "The internal FY2027 enterprise forecast is revenue CAD 33.26 billion, non-interest expense CAD 19.04 billion, provision for credit losses CAD 2.99 billion, net income CAD 8.47 billion and a planning tax rate of 24.6%."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 33.26 billion", "CAD 19.04 billion", "CAD 2.99 billion", "CAD 8.47 billion", "24.6%"]
+    source: finance-business-plan-fy2027
+  # ---------------- Quarterly reviews ----------------
+  - id: finance-q1-results
+    statement: "Finance Q1 FY2026 operating expense was CAD 212.4 million against plan of CAD 213.0 million, headcount 4,452, and the average close took 8.1 business days."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 212.4 million", "CAD 213.0 million", "4,452", "8.1 business days"]
+    source: finance-quarterly-review-fy2026-q1
+  - id: finance-q2-results
+    statement: "Finance Q2 FY2026 operating expense was CAD 214.7 million against plan of CAD 214.0 million, headcount 4,431, the close took 7.9 business days and 2 returns were resubmitted."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 214.7 million", "CAD 214.0 million", "4,431", "7.9 business days"]
+    source: finance-quarterly-review-fy2026-q2
+  - id: finance-q3-results
+    statement: "Finance Q3 FY2026 operating expense was CAD 217.9 million against plan of CAD 218.5 million, headcount 4,418 and the close took 7.7 business days."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 217.9 million", "CAD 218.5 million", "4,418", "7.7 business days"]
+    source: finance-quarterly-review-fy2026-q3
+  - id: finance-q4-results
+    statement: "Finance Q4 FY2026 operating expense was CAD 216.3 million against plan of CAD 222.5 million; FY2026 plan was CAD 868.0 million; capital spend for the year was CAD 66.4 million against CAD 68.4 million; Q4 close took 7.5 business days."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 216.3 million", "CAD 222.5 million", "CAD 868.0 million", "CAD 66.4 million", "7.5 business days"]
+    source: finance-quarterly-review-fy2026-q4
+  - id: finance-q-kpi-trend
+    statement: "Touchless invoice rate rose from 55.1% in Q1 to 64.0% in Q4 FY2026, and automatically certified balance sheet accounts from 71.0% to 79.8%."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["55.1%", "64.0%", "71.0%", "79.8%"]
+    source: finance-quarterly-review-fy2026-q4
+  # ---------------- Expense limits schedule ----------------
+  - id: expense-hotel-caps
+    statement: "Hotel caps are CAD 287 per night in standard Canadian cities, CAD 342 per night in Toronto, Vancouver, Montréal and Calgary and CAD 395 per night in the United States and internationally."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 287 per night", "CAD 342 per night", "CAD 395 per night"]
+    source: expense-policy-limits-schedule
+  - id: expense-meals-receipts
+    statement: "The meal allowance when travelling is CAD 96.50 per day and a receipt is required for any item above CAD 27.50."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 96.50 per day", "CAD 27.50"]
+    source: expense-policy-limits-schedule
+  - id: expense-business-class-mileage
+    statement: "Business class air travel is permitted for a single scheduled flight over 6.5 hours; personal vehicle mileage is reimbursed at CAD 0.73 per kilometre."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["over 6.5 hours", "CAD 0.73 per kilometre"]
+    source: expense-policy-limits-schedule
+  - id: expense-entertainment-gifts
+    statement: "Client entertainment is limited to CAD 187 per person and gifts to CAD 143 per recipient per calendar year."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 187 per person", "CAD 143 per recipient"]
+    source: expense-policy-limits-schedule
+  - id: expense-card-limit
+    statement: "The default monthly corporate card limit is CAD 8,400 and cash advances for approved overseas travel are capped at CAD 600 per trip."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 8,400", "CAD 600 per trip"]
+    source: expense-policy-limits-schedule
+  - id: expense-approval-ladder
+    statement: "A manager approves expense claims up to CAD 3,850, a Director up to CAD 12,400, a Senior Vice-President up to CAD 41,000, and above that a Group Head."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 3,850", "CAD 12,400", "CAD 41,000"]
+    source: expense-policy-limits-schedule
+  - id: expense-submission-deadline
+    statement: "Expense claims must be submitted within 63 days of the expense date; claims over 120 days old are not reimbursed without Chief Financial Officer approval."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["within 63 days"]
+    source: expense-policy-limits-schedule
+  # ---------------- Signing authorities schedule ----------------
+  - id: signing-commitment-limits
+    statement: "Single commitment limits: CEO CAD 150 million, CFO CAD 62.5 million, Group Heads CAD 18.4 million, Senior Vice-President CAD 4.65 million, Director CAD 925,000, Senior Manager CAD 118,000."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 150 million", "CAD 62.5 million", "CAD 18.4 million", "CAD 4.65 million", "CAD 925,000", "CAD 118,000"]
+    source: signing-authorities-limits-schedule
+  - id: signing-payment-release
+    statement: "Non-client payments above CAD 2.65 million need two approvers, and above CAD 31 million the second must be the Chief Financial Officer or a Board-named officer."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 2.65 million", "above CAD 31 million"]
+    source: signing-authorities-limits-schedule
+  - id: signing-sourcing-thresholds
+    statement: "Sourcing thresholds: one quotation up to CAD 78,000, three quotations to CAD 312,000, a competitive process above CAD 312,000 and a formal RFP above CAD 1.45 million."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 78,000", "CAD 312,000", "CAD 1.45 million"]
+    source: signing-authorities-limits-schedule
+  - id: signing-writeoff-auditor
+    statement: "Non-credit write-offs: Head of Financial Reporting up to CAD 410,000, Chief Financial Officer up to CAD 3.2 million; management may pre-approve non-audit auditor services up to CAD 185,000 per engagement; donations to one recipient up to CAD 480,000 per year are a CEO authority."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 410,000", "CAD 3.2 million", "CAD 185,000", "CAD 480,000"]
+    source: signing-authorities-limits-schedule
+  # ---------------- Disclosure Committee minutes ----------------
+  - id: disclosure-escalation-thresholds
+    statement: "Individual unadjusted misstatements of CAD 18.7 million pre-tax or aggregates of CAD 46.2 million pre-tax must be escalated to the Disclosure Committee before an earnings release; FY2025 unadjusted audit differences totalled CAD 7.9 million."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 18.7 million", "CAD 46.2 million", "CAD 7.9 million"]
+    source: disclosure-committee-minutes-2026-01
+  - id: ecl-overlay-q2
+    statement: "The post-model management overlay stood at CAD 436 million at the end of Q2 FY2026, with scenario weights of 54% baseline, 14% upside and 32% downside."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 436 million", "32% downside", "54% baseline"]
+    source: disclosure-committee-minutes-2026-05
+  - id: ecl-overlay-q3
+    statement: "The post-model management overlay was reduced to CAD 389 million at the end of Q3 FY2026."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 389 million"]
+    source: disclosure-committee-minutes-2026-09
+  - id: tax-reassessment-exposure
+    statement: "A reassessment of fiscal 2019 to 2021 cross-border financing carries CAD 227 million of tax and interest, with an uncertain tax position reserve of CAD 188 million."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 227 million", "CAD 188 million"]
+    source: disclosure-committee-minutes-2026-09
+  # ---------------- Programme status reports ----------------
+  - id: fdm-budget
+    statement: "Finance Data Modernization has a total approved budget of CAD 118.4 million, CAD 61.7 million spent to September 2026, a FY2026 forecast of CAD 34.9 million against CAD 33.2 million budget and a FY2027 request of CAD 27.6 million."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 118.4 million", "CAD 61.7 million", "CAD 34.9 million", "CAD 33.2 million"]
+    source: finance-data-modernization-status-report
+  - id: faster-close-budget
+    statement: "Faster Close has a total approved budget of CAD 64.2 million, CAD 28.1 million spent to September 2026, a FY2026 forecast of CAD 16.9 million against CAD 17.6 million and a FY2027 request of CAD 16.4 million."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 64.2 million", "CAD 28.1 million", "CAD 16.9 million", "CAD 17.6 million", "CAD 16.4 million"]
+    source: faster-close-status-report
+  - id: faster-close-measures
+    statement: "Faster Close has a baseline close of 8.4 business days, 7.7 business days latest and a programme-end target of 4.5 business days; the card sub-ledger cut-off change depends on a delayed vendor release."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["8.4 business days"]
+    source: faster-close-status-report
+  - id: p2p-budget
+    statement: "Procure-to-Pay Simplification has a total approved budget of CAD 47.3 million, CAD 20.5 million spent to September 2026, a FY2026 forecast of CAD 12.6 million against CAD 12.3 million and a FY2027 request of CAD 11.9 million."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["CAD 47.3 million", "CAD 20.5 million", "CAD 12.6 million", "CAD 11.9 million"]
+    source: procure-to-pay-simplification-status-report
+  - id: p2p-targets
+    statement: "Procure-to-Pay Simplification targets a touchless invoice rate of 83% and a reduction of active suppliers from 9,420 to 6,150 by programme end, from a touchless baseline of 52.4%."
+    classification: "confidential:finance"
+    domain: finance
+    terms: ["9,420", "6,150", "52.4%", "touchless rate of 83%"]
+    source: procure-to-pay-simplification-status-report

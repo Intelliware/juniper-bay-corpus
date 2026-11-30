@@ -1,0 +1,362 @@
+# Confidential facts for the Human Resources batch (domain: hr).
+facts:
+  - id: comp-band4-range
+    statement: "Band 4 (analyst or associate) base salary range is CAD 52,300 to CAD 68,900."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 52,300 to CAD 68,900"]
+    source: compensation-policy-limits-schedule
+  - id: comp-band6-range
+    statement: "Band 6 (manager) base salary range is CAD 98,700 to CAD 131,400."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 98,700 to CAD 131,400"]
+    source: compensation-policy-limits-schedule
+  - id: comp-band8-range
+    statement: "Band 8 (director) base salary range is CAD 156,200 to CAD 214,500."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 156,200 to CAD 214,500"]
+    source: compensation-policy-limits-schedule
+  - id: comp-fy26-incentive-pool
+    statement: "The FY2026 enterprise short-term incentive pool is CAD 1.31 billion."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 1.31 billion"]
+    source: compensation-policy-limits-schedule
+  - id: comp-fy27-merit-budget
+    statement: "The FY2027 merit budget is 3.35 percent of eligible base payroll."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["3.35 percent"]
+    source: compensation-policy-limits-schedule
+  - id: comp-fy27-promotion-budget
+    statement: "The FY2027 promotion budget is 0.85 percent of eligible base payroll."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["0.85 percent"]
+    source: compensation-policy-limits-schedule
+  - id: comp-mrt-deferral
+    statement: "58 percent of a Material Risk Taker's variable award is deferred over three years."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["58 percent"]
+    source: compensation-policy-limits-schedule
+  - id: comp-clawback-window
+    statement: "The malus and clawback window is 72 months from the award date."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["72 months"]
+    source: compensation-policy-limits-schedule
+  - id: comp-offcycle-limit
+    statement: "The Head of Total Rewards may approve off-cycle base salary adjustments up to 7.5 percent of base salary."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["7.5 percent of base salary"]
+    source: compensation-policy-limits-schedule
+  - id: comp-signon-chro-limit
+    statement: "The Chief Human Resources Officer may approve sign-on awards up to CAD 86,250; above that the Committee must approve."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 86,250"]
+    source: compensation-policy-limits-schedule
+  - id: comp-retention-committee-limit
+    statement: "Retention awards above CAD 240,000 per individual need Human Resources Committee approval."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 240,000"]
+    source: compensation-policy-limits-schedule
+  - id: comp-severance-formula
+    statement: "The non-union severance guideline is 2.5 weeks of base pay per year of service."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["2.5 weeks of base pay per year of service"]
+    source: compensation-policy-limits-schedule
+  - id: comp-severance-minimum
+    statement: "The severance guideline minimum is 14 weeks."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["minimum of 14 weeks"]
+    source: compensation-policy-limits-schedule
+  - id: comp-severance-maximum
+    statement: "The severance guideline maximum is 78 weeks."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["78 weeks"]
+    source: compensation-policy-limits-schedule
+  - id: comp-severance-chro-approval
+    statement: "The Chief Human Resources Officer must approve severance packages above 56 weeks."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["above 56 weeks"]
+    source: compensation-policy-limits-schedule
+  - id: hr-fy27-attrition-target
+    statement: "The FY2027 voluntary attrition target is 9.4 percent."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["9.4 percent"]
+    source: hr-strategy-fy2027
+  - id: hr-fy26-attrition-actual
+    statement: "FY2026 voluntary attrition was 11.8 percent."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["11.8 percent"]
+    source: hr-strategy-fy2027
+  - id: hr-fy27-time-to-fill-target
+    statement: "The FY2027 target for requisition to accepted offer is 38 calendar days."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["38 calendar days"]
+    source: hr-strategy-fy2027
+  - id: hr-fy26-time-to-fill-actual
+    statement: "FY2026 requisition to accepted offer averaged 47 calendar days."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["47 calendar days"]
+    source: hr-strategy-fy2027
+  - id: hr-fy27-engagement-target
+    statement: "The FY2027 engagement index target is 78 index points."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["78 index points"]
+    source: hr-strategy-fy2027
+  - id: hr-fy26-engagement-actual
+    statement: "The FY2026 engagement index was 74 index points."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["74 index points"]
+    source: hr-strategy-fy2027
+  - id: hr-fy27-women-leadership-target
+    statement: "The FY2027 target for women in VP-and-above roles is 41.5 percent."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["41.5 percent"]
+    source: hr-strategy-fy2027
+  - id: hr-fy26-women-leadership-actual
+    statement: "Women held 37.9 percent of VP-and-above roles at FY2026 close."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["37.9 percent"]
+    source: hr-strategy-fy2027
+  - id: hr-fy27-learning-hours-target
+    statement: "The FY2027 target is 36 learning hours per employee."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["36 learning hours"]
+    source: hr-strategy-fy2027
+  - id: hr-fy26-learning-hours-actual
+    statement: "Learning hours per employee in FY2026 were 33.1."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["33.1 learning hours"]
+    source: hr-strategy-fy2027
+  - id: hr-fy27-self-service-target
+    statement: "81 percent of employee HR enquiries are to be resolved through self-service by October 2027."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["81 percent"]
+    source: hr-strategy-fy2027
+  - id: hr-fy27-transformation-investment
+    statement: "The Executive Committee endorsed CAD 62.35 million of HR transformation investment for FY2027."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 62.35 million"]
+    source: hr-strategy-fy2027
+  - id: hr-fy27-expense-budget
+    statement: "The FY2027 Human Resources expense budget is CAD 418.45 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 418.45 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy26-expense-actual
+    statement: "FY2026 Human Resources expense was CAD 401.2 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 401.2 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy26-expense-plan
+    statement: "The FY2026 Human Resources expense plan was CAD 404.5 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 404.5 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-headcount
+    statement: "Human Resources FY2027 planned headcount is 2,430 FTE."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["2,430 FTE"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-external-hires
+    statement: "The FY2027 bank-wide external hiring plan is 9,150 hires."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["9,150 hires"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-campus-hires
+    statement: "1,720 of the FY2027 planned hires are campus hires."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["1,720 are campus hires"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-ta-budget
+    statement: "Talent Acquisition's FY2027 expense budget is CAD 71.45 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 71.45 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-total-rewards-budget
+    statement: "Total Rewards' FY2027 expense budget is CAD 96.85 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 96.85 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-learning-budget
+    statement: "Learning and Development's FY2027 expense budget is CAD 112.35 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 112.35 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-er-budget
+    statement: "Employee Relations' FY2027 expense budget is CAD 38.75 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 38.75 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-hrops-budget
+    statement: "HR Operations' FY2027 expense budget is CAD 64.15 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 64.15 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-inclusion-budget
+    statement: "Inclusion and Accessibility's FY2027 expense budget is CAD 14.65 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 14.65 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-workforce-planning-budget
+    statement: "Workforce Planning's FY2027 expense budget is CAD 20.25 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 20.25 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-fy27-reallocation-authority
+    statement: "The CHRO may reallocate up to CAD 3.15 million between HR units without returning to the Committee."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 3.15 million"]
+    source: hr-business-plan-fy2027
+  - id: hr-q1-time-to-fill
+    statement: "In FY2026 Q1 time to accepted offer was 51 calendar days."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["51 calendar days"]
+    source: hr-quarterly-review-fy2026-q1
+  - id: hr-q1-attrition
+    statement: "In FY2026 Q1 annualized voluntary attrition was 12.6 percent."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["12.6 percent"]
+    source: hr-quarterly-review-fy2026-q1
+  - id: hr-q1-offer-acceptance
+    statement: "In FY2026 Q1 the offer acceptance rate was 83.4 percent."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["83.4 percent"]
+    source: hr-quarterly-review-fy2026-q1
+  - id: hr-q2-attrition
+    statement: "In FY2026 Q2 annualized voluntary attrition was 12.2 percent."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["12.2 percent"]
+    source: hr-quarterly-review-fy2026-q2
+  - id: hr-q2-er-cases
+    statement: "Employee Relations opened 389 new cases in FY2026 Q2."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["389 new cases"]
+    source: hr-quarterly-review-fy2026-q2
+  - id: hr-q3-er-cases
+    statement: "Employee Relations opened 412 new cases in FY2026 Q3, the year's peak."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["412 new cases"]
+    source: hr-quarterly-review-fy2026-q3
+  - id: hr-q3-time-to-fill
+    statement: "In FY2026 Q3 time to accepted offer was 48 calendar days."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["48 calendar days"]
+    source: hr-quarterly-review-fy2026-q3
+  - id: hr-q4-payroll-accuracy
+    statement: "Payline payroll accuracy for FY2026 Q4 was 99.87 percent."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["99.87 percent"]
+    source: hr-quarterly-review-fy2026-q4
+  - id: hr-committee-jan-attrition
+    statement: "Trailing twelve-month voluntary attrition was 13.1 percent at the end of calendar 2025."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["13.1 percent"]
+    source: hr-committee-minutes-2026-01
+  - id: hr-committee-retention-pool
+    statement: "In May 2026 the Committee approved a retention pool of CAD 18.6 million for critical technology and risk roles."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 18.6 million"]
+    source: hr-committee-minutes-2026-05
+  - id: hr-committee-severance-previous-max
+    statement: "Before the May 2026 change the severance guideline maximum was 65 weeks."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["from 65 weeks"]
+    source: hr-committee-minutes-2026-05
+  - id: hr-committee-hrsdr-contingency
+    statement: "In September 2026 the Committee approved CAD 1.35 million additional contingency for HR Service Delivery Redesign."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 1.35 million"]
+    source: hr-committee-minutes-2026-09
+  - id: sbwp-budget
+    statement: "The Skills-Based Workforce Planning programme budget is CAD 9.85 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 9.85 million"]
+    source: skills-based-workforce-planning-status-report
+  - id: sbwp-spend
+    statement: "Skills-Based Workforce Planning had spent CAD 6.15 million by September 2026."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 6.15 million"]
+    source: skills-based-workforce-planning-status-report
+  - id: sbwp-forecast
+    statement: "Skills-Based Workforce Planning forecasts CAD 10.55 million at completion."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 10.55 million"]
+    source: skills-based-workforce-planning-status-report
+  - id: hrsdr-budget
+    statement: "The HR Service Delivery Redesign programme budget is CAD 14.55 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 14.55 million"]
+    source: hr-service-delivery-redesign-status-report
+  - id: hrsdr-spend
+    statement: "HR Service Delivery Redesign had spent CAD 8.7 million by September 2026."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 8.7 million"]
+    source: hr-service-delivery-redesign-status-report
+  - id: ih-budget
+    statement: "The Inclusive Hiring programme budget is CAD 3.72 million."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 3.72 million"]
+    source: inclusive-hiring-status-report
+  - id: ih-spend
+    statement: "Inclusive Hiring had spent CAD 2.41 million by September 2026."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 2.41 million"]
+    source: inclusive-hiring-status-report

@@ -1,0 +1,475 @@
+# Confidential facts for the treasury-and-risk-policy batch.
+# Hierarchy: Board appetite (risk-appetite-framework-limits-schedule) is looser than the management limits in each schedule,
+# which are looser than recovery-plan thresholds only for capital/liquidity floors (recovery is the lowest).
+facts:
+  # ---------------- Risk appetite (Board limits) ----------------
+  - id: raf-cet1-board-floor
+    statement: "The Board CET1 floor is 12.18% of risk-weighted assets and the Board leverage ratio floor is 3.65%."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Board floor of 12.18%", "Board floor of 3.65%"]
+    source: risk-appetite-framework-limits-schedule
+  - id: raf-liquidity-board-floors
+    statement: "Board liquidity floors: LCR 112%, NSFR 104% and a survival horizon of at least 87 days under the combined stress."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Board floor of 112%", "Board floor of 104%", "minimum 87 days"]
+    source: risk-appetite-framework-limits-schedule
+  - id: raf-irrbb-board-limits
+    statement: "Board IRRBB limits: economic value decline at most 11.5% of Tier 1 capital and 12-month net interest income at risk at most 4.1% of baseline."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["maximum 11.5% of Tier 1 capital", "maximum 4.1% of baseline net interest income"]
+    source: risk-appetite-framework-limits-schedule
+  - id: raf-credit-board-limits
+    statement: "Board credit limits: gross impaired loans ratio 0.78%, PCL ratio 0.52%, single non-sovereign borrower group 5.8% of Tier 1 capital, commercial real estate 7.4% of gross loans."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["maximum 0.78% of gross loans", "maximum 0.52% of average net loans", "maximum 5.8% of Tier 1 capital", "maximum 7.4% of gross loans"]
+    source: risk-appetite-framework-limits-schedule
+  - id: raf-market-board-limits
+    statement: "Board trading book limits: 1-day 99% VaR CAD 53.5 million and stressed VaR CAD 140 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Board limit of CAD 53.5 million", "Board limit of CAD 140 million"]
+    source: risk-appetite-framework-limits-schedule
+  - id: raf-oprisk-climate-board-limits
+    statement: "Board tolerance for annual net operational loss is CAD 310 million; Board limit for high-carbon sector exposure is 3.9% of gross loans."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Board tolerance of CAD 310 million", "maximum 3.9% of gross loans"]
+    source: risk-appetite-framework-limits-schedule
+  - id: raf-escalation
+    statement: "A Board limit breach is reported to the Risk Committee Chair within 48 hours and to the Executive Committee within 24 hours; the Chief Risk Officer may approve a management limit excess up to 10% for up to 30 days; amber begins at 85% utilization."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["within 48 hours", "Up to 10% above the management limit for up to 30 days", "below 85% of the limit"]
+    source: risk-appetite-framework-limits-schedule
+  # ---------------- Capital (treasury) ----------------
+  - id: capital-cet1-management-levels
+    statement: "The CET1 management operating target is 12.85% and the management action trigger is 12.45%; the management buffer is 1.4 percentage points."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["12.85% of risk-weighted assets", "CET1 management action trigger | 12.45%", "1.4 percentage points of CET1"]
+    source: capital-management-policy-limits-schedule
+  - id: capital-other-targets
+    statement: "Management targets: Tier 1 ratio 14.3%, total capital ratio 16.05% and leverage ratio 4.15%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Tier 1 ratio management target | 14.3%", "16.05%", "Leverage ratio management target | 4.15%"]
+    source: capital-management-policy-limits-schedule
+  - id: capital-tlac-levels
+    statement: "The TLAC ratio management target is 25.3% of risk-weighted assets, with escalation at 24.4%; the TLAC leverage target is 7.6%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["25.3% of risk-weighted assets", "escalation | 24.4%", "TLAC leverage ratio management target | 7.6%"]
+    source: capital-management-policy-limits-schedule
+  - id: capital-distribution-parameters
+    statement: "The dividend payout target is 46.5% of adjusted earnings; FY2027 share repurchase capacity is CAD 1.85 billion; the allocation hurdle rate is 14.5% return on allocated common equity."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["payout ratio of 46.5%", "CAD 1.85 billion", "14.5% return on allocated common equity"]
+    source: capital-management-policy-limits-schedule
+  - id: capital-rwa-authorities
+    statement: "The Group Treasurer may reallocate up to CAD 4.2 billion of risk-weighted assets per business line per quarter; ALCO up to CAD 9.5 billion; the Group Treasurer may issue Tier 2 or AT1 up to CAD 2.75 billion per issuance."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 4.2 billion of risk-weighted assets", "up to CAD 9.5 billion per quarter", "Up to CAD 2.75 billion per issuance"]
+    source: capital-management-policy-limits-schedule
+  # ---------------- Liquidity (treasury) ----------------
+  - id: liquidity-lcr-management-levels
+    statement: "Management LCR minimum is 118%, early warning 124%, contingency funding plan stage 1 trigger at 120%, target operating band 124% to 135%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Management LCR minimum of 118%", "Early-warning LCR of 124%", "stage 1 trigger at an LCR of 120%", "124% to 135%"]
+    source: liquidity-risk-policy-limits-schedule
+  - id: liquidity-nsfr-survival-management
+    statement: "Management NSFR minimum is 108% and the management survival horizon minimum is 96 days under the combined stress."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Management NSFR minimum of 108%", "minimum of 96 days"]
+    source: liquidity-risk-policy-limits-schedule
+  - id: liquidity-hqla-floor
+    statement: "The management HQLA floor is CAD 212 billion and the operating target CAD 236 billion."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["management floor of CAD 212 billion", "CAD 236 billion"]
+    source: liquidity-risk-policy-limits-schedule
+  - id: liquidity-funding-structure-limits
+    statement: "Wholesale funding is limited to 27.5% of total funding, the largest counterparty to 3.2% and the ten largest to 17.5%; minimum weighted-average term of wholesale term funding is 41 months."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["management limit of 27.5%", "maximum 3.2% of total funding", "maximum 17.5% of total funding", "minimum 41 months"]
+    source: liquidity-risk-policy-limits-schedule
+  - id: liquidity-intraday-limits
+    statement: "Peak intraday liquidity usage limit is CAD 38.5 billion with early warning at CAD 34 billion; minimum collateral pre-positioned with the central bank is CAD 52 billion."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["limit of CAD 38.5 billion", "early warning at CAD 34 billion", "minimum CAD 52 billion"]
+    source: liquidity-risk-policy-limits-schedule
+  - id: liquidity-issuance-authorities
+    statement: "The Group Treasurer may approve unsecured wholesale issuance up to CAD 3.5 billion per transaction; ALCO above that up to CAD 7.25 billion; the Chief Financial Officer may approve test central bank drawings up to CAD 1.2 billion."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Up to CAD 3.5 billion per transaction", "up to CAD 7.25 billion per transaction", "up to CAD 1.2 billion"]
+    source: liquidity-risk-policy-limits-schedule
+  # ---------------- IRRBB (treasury) ----------------
+  - id: irrbb-management-sensitivity-limits
+    statement: "Management IRRBB limits: EVE decline 9.2% of Tier 1 capital (early warning 8.0%); 12-month NII at risk 2.9% for a 100 basis point parallel shock; parallel DV01 CAD 40.5 million."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["9.2% of Tier 1 capital", "2.9% of baseline net interest income", "CAD 40.5 million"]
+    source: irrbb-policy-limits-schedule
+  - id: irrbb-assumption-caps
+    statement: "Behavioural assumption caps: non-maturity chequing average life 4.8 years and savings 3.1 years; fixed-rate mortgage prepayment floor 7.5%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["| 4.8 years", "| 3.1 years", "floor | 7.5%"]
+    source: irrbb-policy-limits-schedule
+  - id: irrbb-hedging-authorities
+    statement: "The Head of ALM may hedge up to CAD 6 billion notional per day; the Group Treasurer up to CAD 15 billion; ALCO may allow a temporary sensitivity excess up to 110% of a limit for 20 business days."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Up to CAD 6 billion notional per day", "Up to CAD 15 billion notional per day", "Up to 110% of the limit for 20 business days"]
+    source: irrbb-policy-limits-schedule
+  # ---------------- Recovery (treasury) ----------------
+  - id: recovery-capital-indicators
+    statement: "Recovery CET1 amber is 11.95% and red is 11.65%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CET1 ratio of 11.95%", "CET1 ratio of 11.65%"]
+    source: recovery-plan-limits-schedule
+  - id: recovery-liquidity-indicators
+    statement: "Recovery LCR amber is 109% and red is 102%; red wholesale outflow is CAD 47 billion over 10 business days."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["LCR of 109%", "LCR of 102%", "wholesale outflows of CAD 47 billion"]
+    source: recovery-plan-limits-schedule
+  - id: recovery-market-indicators
+    statement: "Recovery funding spread widening is 85 basis points amber and 140 basis points red; retail deposit outflow is 3.6% amber and 6.4% red in 5 business days."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Widening of 85 basis points", "Widening of 140 basis points", "3.6% of retail deposits", "6.4% of retail deposits"]
+    source: recovery-plan-limits-schedule
+  - id: recovery-option-capacity
+    statement: "Recovery options total an estimated 3.59 percentage points of CET1, including 0.85 from selling the insurance holding and 1.08 from raising common equity."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["3.59 percentage points", "Sell the Juniper Bay Insurance Company holding | 0.85 percentage points"]
+    source: recovery-plan-limits-schedule
+  - id: recovery-escalation-times
+    statement: "On an amber indicator the Group Treasurer notifies the CFO and CRO within 2 hours; for two ambers or a red the Executive Committee convenes within 6 hours and the Board Chair within 4 hours."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["within 2 hours", "within 6 hours", "within 4 hours"]
+    source: recovery-plan-limits-schedule
+  # ---------------- Credit (risk) ----------------
+  - id: credit-portfolio-quality-limits
+    statement: "Management credit limits: gross impaired loans 0.70% and PCL ratio 0.44%; wholesale exposure rated 9 or weaker limited to 3.8%; watch-list 5.6%."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["management limit of 0.70% of gross loans", "management limit of 0.44% of average net loans", "3.8% of wholesale exposure", "5.6% of wholesale exposure"]
+    source: credit-risk-policy-limits-schedule
+  - id: credit-concentration-limits
+    statement: "Concentration limits (share of gross loans): commercial real estate 6.9%, oil and gas 2.3%, agriculture 4.4%, retail trade 2.8%, any other single country 0.9%, unsecured retail 9.6%."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Commercial real estate, management limit 6.9%", "Oil and gas, management limit 2.3%", "Agriculture and agri-food | 4.4%", "Unsecured retail credit | 9.6%"]
+    source: credit-risk-policy-limits-schedule
+  - id: credit-delegated-authority
+    statement: "Credit authority per borrower group: adjudication officers up to CAD 3.7 million, Chief Commercial Credit Officer CAD 18 million, Senior Credit Committee CAD 92 million, Chief Risk Officer CAD 240 million; above that the Risk Committee of the Board."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Up to CAD 3.7 million", "Up to CAD 18 million", "Up to CAD 92 million", "Up to CAD 240 million"]
+    source: credit-risk-policy-limits-schedule
+  - id: credit-overlay-authority
+    statement: "The Chief Risk Officer may approve expected credit loss overlays up to 4.0% of total allowances; single borrower group exposure above 3.0% of Tier 1 capital goes to the Risk Committee of the Board."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["up to 4.0% of total allowances", "above 3.0% of Tier 1 capital"]
+    source: credit-risk-policy-limits-schedule
+  - id: wholesale-hold-limits
+    statement: "Hold limits per borrower group by rating: ratings 1 to 3 CAD 3.8 billion, 4 to 6 CAD 2.2 billion, 7 to 8 CAD 1.1 billion, 9 CAD 420 million, 10 CAD 150 million; ratings 11 and 12 are workout only."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 3.8 billion", "CAD 2.2 billion", "CAD 1.1 billion", "CAD 420 million"]
+    source: wholesale-credit-policy-limits-schedule
+  - id: wholesale-cre-standards
+    statement: "Commercial real estate maximum loan-to-value: multi-residential 72%, industrial 68%, retail 62%, office 58%, land 45%; construction loans limited to 70% of cost."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Multi-residential | 72%", "Office | 58%", "limited to 70% of cost"]
+    source: wholesale-credit-policy-limits-schedule
+  - id: wholesale-leverage-limits
+    statement: "Senior debt to EBITDA is capped at 4.25x and total debt to EBITDA at 5.5x for non-investment-grade corporate borrowers; covenant-lite structures are prohibited below a rating of 6."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["maximum 4.25x", "maximum 5.5x", "prohibited below a rating of 6"]
+    source: wholesale-credit-policy-limits-schedule
+  - id: wholesale-counterparty-pfe
+    statement: "Counterparty potential future exposure limits: ratings 1 to 3 CAD 2.1 billion, 4 to 6 CAD 880 million, 7 and weaker CAD 260 million collateralized only."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 2.1 billion", "CAD 880 million", "CAD 260 million"]
+    source: wholesale-credit-policy-limits-schedule
+  - id: retail-portfolio-loss-triggers
+    statement: "Retail net write-off rate red triggers: credit cards 4.35%, lines of credit 1.15%, personal loans 1.80%, auto loans 0.95%."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Credit cards | 3.85% | 4.35%", "Personal lines of credit | 0.95% | 1.15%", "Personal loans | 1.55% | 1.80%"]
+    source: retail-credit-policy-limits-schedule
+  - id: retail-delinquency-programme-limits
+    statement: "Credit card early delinquency red trigger is 2.9% of balances; hardship programme accounts limited to 1.8% of unsecured accounts; new-to-credit at most 11% of card approvals."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["2.9% of balances", "1.8% of unsecured retail accounts", "11% of monthly credit card approvals"]
+    source: retail-credit-policy-limits-schedule
+  - id: retail-strategy-change-authorities
+    statement: "Retail strategy changes: Head of Retail Credit Risk Strategy up to CAD 18 million annual loss impact and 1.5 percentage points approval-rate shift; Chief Retail Credit Officer up to CAD 45 million and 3.0 percentage points."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["up to CAD 18 million and approval-rate shift up to 1.5 percentage points", "up to CAD 45 million and 3.0 percentage points"]
+    source: retail-credit-policy-limits-schedule
+  - id: mortgage-underwriting-overlays
+    statement: "Mortgage overlays: GDS maximum 38%, TDS maximum 43%, internal stress overlay contract rate plus 2.4 percentage points, minimum bureau score 628 for uninsured mortgages, loan-to-income maximum 4.5x."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["maximum 38%", "maximum 43%", "Contract rate plus 2.4 percentage points", "uninsured mortgage, 628", "maximum loan-to-income multiple for a single borrower | 4.5x"]
+    source: residential-mortgage-underwriting-limits-schedule
+  - id: mortgage-ltv-and-portfolio-limits
+    statement: "Mortgage maximum loan-to-value is 72% for rental or investment and 78% for refinance; monthly uninsured cohort weighted-average LTV 66%; policy exceptions at most 6.5% of monthly funded volume."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["rental and investment property | 72%", "Refinance | 78%", "cohort | 66%", "6.5% of monthly funded volume"]
+    source: residential-mortgage-underwriting-limits-schedule
+  - id: mortgage-credit-authorities
+    statement: "Mortgage credit authority per borrower relationship: underwriter CAD 1.5 million, senior underwriter CAD 3.5 million, Head of Mortgage Credit CAD 7.5 million, above that the Chief Risk Officer; automated valuation up to CAD 1.35 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Up to CAD 1.5 million", "Up to CAD 3.5 million", "Up to CAD 7.5 million", "up to CAD 1.35 million with a loan-to-value"]
+    source: residential-mortgage-underwriting-limits-schedule
+  # ---------------- Market (risk) ----------------
+  - id: market-aggregate-limits
+    statement: "Management market risk limits: 1-day 99% VaR CAD 46 million, stressed VaR CAD 128 million, net open FX position CAD 186 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["management limit of CAD 46 million", "management limit of CAD 128 million", "CAD 186 million"]
+    source: market-risk-policy-limits-schedule
+  - id: market-desk-var-sublimits
+    statement: "Desk VaR sub-limits: Rates CAD 21 million, Credit CAD 14 million, Equities CAD 12 million, FX CAD 9.5 million, Commodities CAD 4.2 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Rates | CAD 21 million", "Credit | CAD 14 million", "Foreign Exchange | CAD 9.5 million", "Commodities | CAD 4.2 million"]
+    source: market-risk-policy-limits-schedule
+  - id: market-backtesting-excess-authorities
+    statement: "Three backtesting exceptions in 250 business days is amber and five is red; the Head of Market Risk may approve up to 5% above a limit for 2 business days."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Three backtesting exceptions in a rolling 250 business days", "Up to 5% above a limit for up to 2 business days"]
+    source: market-risk-policy-limits-schedule
+  # ---------------- Operational (risk) ----------------
+  - id: oprisk-loss-tolerances
+    statement: "Management operational loss tolerance is CAD 275 million a year with quarterly early warning at CAD 72 million; annual external fraud losses are limited to CAD 88 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["management tolerance of CAD 275 million", "early warning of CAD 72 million", "CAD 88 million"]
+    source: operational-risk-framework-limits-schedule
+  - id: oprisk-event-thresholds
+    statement: "Operational events of CAD 1.6 million or more go to the Operational Risk Committee, CAD 12 million or more to the Enterprise Risk Committee and CAD 45 million or more to the Risk Committee of the Board."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 1.6 million or more", "CAD 12 million or more", "CAD 45 million or more"]
+    source: operational-risk-framework-limits-schedule
+  - id: oprisk-control-triggers
+    statement: "Key control test failure rate triggers are 4.5% amber and 8.0% red; high-severity overdue issues 6 amber and 11 red."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["| 4.5% | 8.0%", "| 6 issues | 11 issues"]
+    source: operational-risk-framework-limits-schedule
+  # ---------------- Model (risk) ----------------
+  - id: model-tier-validation
+    statement: "Model tiers: Tier 1 impact above CAD 90 million, Tier 2 between CAD 15 million and CAD 90 million; Tier 1 validated every 12 months, Tier 2 every 24, Tier 3 every 36; 90 day grace after validation expires."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["above CAD 90 million a year", "between CAD 15 million and CAD 90 million", "up to 90 days after its validation expires"]
+    source: model-risk-policy-limits-schedule
+  - id: model-performance-thresholds
+    statement: "Model PSI amber 0.12 and red 0.22; PD model Gini amber below 0.62 and red below 0.55."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Population stability index | 0.12 | 0.22", "Below 0.62", "Below 0.55"]
+    source: model-risk-policy-limits-schedule
+  - id: model-remediation-overlay
+    statement: "High-severity model findings must be remediated in 120 days, medium in 240 and low in 365; Chief Risk Officer may approve model overlays up to 3.5% of modelled expected credit loss."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["120 days from issue", "240 days", "up to 3.5% of modelled expected credit loss"]
+    source: model-risk-policy-limits-schedule
+  # ---------------- Third party (risk) ----------------
+  - id: tprm-criticality-and-reviews
+    statement: "Tier 1 third parties have an inherent risk score of 78 or higher; Tier 2 55 to 77; Tier 1 exit plans are tested every 18 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["78 or higher", "55 to 77", "Every 18 months"]
+    source: third-party-risk-policy-limits-schedule
+  - id: tprm-concentration-incident
+    statement: "One provider may not exceed 21% of Tier 1 run-cost and one cloud provider 34% of Tier 1 services; Tier 1 providers must notify incidents within 90 minutes."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["run-cost of Tier 1 services | 21%", "34% of Tier 1 services by count", "within 90 minutes of detection"]
+    source: third-party-risk-policy-limits-schedule
+  - id: tprm-approval-authorities
+    statement: "Tier 1 engagement approval: Head of Third-Party Risk Management up to CAD 8.4 million annual value, Chief Risk Officer up to CAD 31 million, above that the Risk Committee of the Board."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Up to CAD 8.4 million", "up to CAD 31 million", "CAD 20 million annual value"]
+    source: third-party-risk-policy-limits-schedule
+  # ---------------- Climate (risk) ----------------
+  - id: climate-transition-limits
+    statement: "Management high-carbon sector limit is 3.4% of gross loans, oil and gas 2.3%, and the oil and gas financed emissions intensity target is a 31% reduction by 2030 against 2019."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["management limit of 3.4% of gross loans", "reduction of 31% by 2030"]
+    source: climate-risk-policy-limits-schedule
+  - id: climate-physical-limits
+    statement: "Residential mortgages in high flood-risk postal zones are limited to 4.7% of the mortgage book; disorderly transition credit losses above CAD 2.1 billion trigger a review."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["4.7% of the mortgage book", "above CAD 2.1 billion trigger a review"]
+    source: climate-risk-policy-limits-schedule
+  - id: climate-exception-authorities
+    statement: "Climate exceptions: Head of Climate and Environmental Risk up to CAD 110 million, Chief Risk Officer up to CAD 300 million, above that the Risk Committee of the Board."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["up to CAD 110 million", "up to CAD 300 million"]
+    source: climate-risk-policy-limits-schedule
+  # ---------------- Stress testing (risk) ----------------
+  - id: stress-severe-scenario
+    statement: "The severe scenario assumes GDP down 5.4%, peak unemployment 11.8%, house prices down 31%, commercial property down 33% and equities down 38%."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Peak unemployment rate | 11.8%", "House prices, fall from peak | 31%", "Real GDP contraction | 5.4%"]
+    source: stress-testing-policy-limits-schedule
+  - id: stress-capital-tolerances
+    statement: "CET1 depletion tolerance under the severe scenario is 3.4 percentage points, the post-stress CET1 floor is 8.65% and the post-stress leverage floor is 3.15%."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["tolerance of 3.4 percentage points", "floor of 8.65%", "leverage ratio floor | 3.15%"]
+    source: stress-testing-policy-limits-schedule
+  - id: stress-credit-loss-tolerance
+    statement: "Cumulative nine-quarter credit loss tolerance is CAD 22.5 billion; a moderate scenario is set at 55% of severe severity; no more than 40% of planned dividend may be assumed suspended."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 22.5 billion", "55% of the severity", "no more than 40% of the planned dividend"]
+    source: stress-testing-policy-limits-schedule
+  # ---------------- Treasury strategy, plan and reviews ----------------
+  - id: treasury-fy2027-funding-targets
+    statement: "FY2027 term wholesale funding plan is CAD 58.5 billion with wholesale funding at 25.8% of total funding by year end, from 26.9% at FY2026 year end."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 58.5 billion", "25.8% of total funding"]
+    source: treasury-strategy-fy2027
+  - id: treasury-fy2027-capital-targets
+    statement: "FY2027 targets: CAD 6.5 billion of risk-weighted asset relief, securitization volume CAD 9.8 billion, STP rate 99.1%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 6.5 billion", "CAD 9.8 billion", "rate of 99.1%"]
+    source: treasury-strategy-fy2027
+  - id: treasury-fy2027-investment-envelope
+    statement: "The FY2027 Treasury technology and change envelope is CAD 32.4 million: programmes CAD 13.7 million, Keystone upgrade CAD 10.7 million, Plimsoll and Sounding Line CAD 8.0 million."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 32.4 million", "CAD 13.7 million", "CAD 10.7 million"]
+    source: treasury-strategy-fy2027
+  - id: treasury-fy2027-budget
+    statement: "FY2027 Treasury expense budget is CAD 168.4 million with 412 headcount and a net treasury income target of CAD 940 million (FY2026 actual CAD 902 million)."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 168.4 million", "CAD 940 million", "412 headcount"]
+    source: treasury-business-plan-fy2027
+  - id: treasury-fy2027-unit-income
+    statement: "FY2027 net treasury income plan by unit: Asset-Liability Management CAD 509 million, Liquidity Management CAD 201 million, Wholesale Funding CAD 96 million, Securitization CAD 134 million."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 509 million", "CAD 201 million", "CAD 134 million"]
+    source: treasury-business-plan-fy2027
+  - id: treasury-fy2027-limit-requests
+    statement: "The FY2027 plan proposes raising the Head of ALM's daily hedge authority to CAD 8 billion notional and adding CAD 3.2 billion of covered bond capacity."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 8 billion notional", "CAD 3.2 billion of covered bond"]
+    source: treasury-business-plan-fy2027
+  - id: treasury-fy2026-q1-results
+    statement: "Q1 FY2026 net treasury income was CAD 218.4 million against plan CAD 222.0 million; wholesale funding share was 27.3% and minimum daily LCR 125.3%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 218.4 million", "minimum daily LCR in the quarter | 125.3%"]
+    source: treasury-quarterly-review-fy2026-q1
+  - id: treasury-fy2026-q2-results
+    statement: "Q2 FY2026 net treasury income was CAD 224.9 million; term issuance CAD 17.6 billion; a CAD 207 million settlement break was open for two days."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 224.9 million", "CAD 207 million unreconciled position"]
+    source: treasury-quarterly-review-fy2026-q2
+  - id: treasury-fy2026-q3-results
+    statement: "Q3 FY2026 net treasury income was CAD 227.6 million; peak intraday usage reached CAD 34.6 billion on July 14, above the early-warning level."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 227.6 million", "CAD 34.6 billion"]
+    source: treasury-quarterly-review-fy2026-q3
+  - id: treasury-fy2026-q4-results
+    statement: "FY2026 net treasury income was CAD 902.0 million against plan CAD 915.0 million (Q4 CAD 231.1 million); expense CAD 159.7 million against budget CAD 162.1 million."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 902.0 million", "CAD 231.1 million", "CAD 159.7 million"]
+    source: treasury-quarterly-review-fy2026-q4
+  # ---------------- ALCO minutes ----------------
+  - id: alco-2026-01-ftp-curve
+    statement: "In January 2026 ALCO approved the term liquidity premium curve: 1-year 38 basis points, 3-year 71 basis points, 5-year 94 basis points."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["1-year at 38 basis points", "3-year at 71 basis points", "5-year at 94 basis points"]
+    source: alco-minutes-2026-01
+  - id: alco-2026-01-funding-plan
+    statement: "In January 2026 ALCO approved the FY2026 term wholesale funding plan of CAD 62.0 billion and a Collateral Optimization budget of CAD 7.3 million."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 62.0 billion", "CAD 7.3 million"]
+    source: alco-minutes-2026-01
+  - id: alco-2026-05-decisions
+    statement: "In May 2026 ALCO approved a CAD 5.4 billion risk-weighted asset reallocation to Business and Commercial Banking, a CAD 3.0 billion covered bond and an 8.1% fixed-rate mortgage prepayment assumption."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 5.4 billion of risk-weighted assets", "covered bond transaction of CAD 3.0 billion", "prepayment assumption of 8.1%"]
+    source: alco-minutes-2026-05
+  - id: alco-2026-05-ftp-change
+    statement: "In May 2026 ALCO raised the 5-year term liquidity premium from 94 to 101 basis points."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["from 94 to 101 basis points"]
+    source: alco-minutes-2026-05
+  - id: alco-2026-09-decisions
+    statement: "In September 2026 ALCO approved a CAD 5.5 billion senior unsecured transaction and a temporary DV01 excess to CAD 44.1 million until 13 October."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["transaction of CAD 5.5 billion", "CAD 44.1 million"]
+    source: alco-minutes-2026-09
+  # ---------------- Programme status ----------------
+  - id: ilm-budget
+    statement: "Intraday Liquidity Monitoring has a budget of CAD 9.4 million, CAD 5.9 million spent to September 30 and a forecast at completion of CAD 10.9 million; status amber."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 9.4 million", "CAD 5.9 million", "CAD 10.9 million"]
+    source: intraday-liquidity-monitoring-status-report
+  - id: irrbb-replacement-budget
+    statement: "IRRBB Model Replacement has a budget of CAD 12.4 million, CAD 8.1 million spent to September 30, forecast at budget; the parallel run is within 0.4 percentage points of Tier 1 capital on economic value."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 12.4 million", "CAD 8.1 million", "0.4 percentage points of Tier 1 capital"]
+    source: irrbb-model-replacement-status-report
+  - id: collateral-optimization-budget-benefits
+    statement: "Collateral Optimization has a budget of CAD 7.3 million, CAD 2.9 million spent, forecast CAD 7.0 million, CAD 11 million a year of funding savings and a target of CAD 2.9 billion of risk-weighted asset relief."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 2.9 million", "CAD 7.0 million", "CAD 11 million a year", "CAD 2.9 billion"]
+    source: collateral-optimization-status-report
