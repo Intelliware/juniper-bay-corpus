@@ -1,0 +1,61 @@
+- id: sops-hr-tech-corp-01
+  question: "How quickly must Employee Relations acknowledge a notice of workplace harassment or violence in writing?"
+  answer: "Within 53 hours of receipt."
+  answer_doc: sop-workplace-investigation
+  persona_domain: hr
+  reader_doc: sop-accommodation-requests
+- id: sops-hr-tech-corp-02
+  question: "By when must an investigator be appointed if a workplace harassment notice is not resolved through negotiation?"
+  answer: "Within 38 calendar days of the notice, appointed by the Head of Employee Relations."
+  answer_doc: sop-workplace-investigation
+  persona_domain: hr
+  reader_doc: sop-premises-security-incident
+- id: sops-hr-tech-corp-03
+  question: "In which situations must an external investigator be used for a workplace harassment case?"
+  answer: "When the respondent is a vice-president or above, when the respondent is in Employee Relations, or when three notices name the same respondent within 18 months."
+  answer_doc: sop-workplace-investigation
+  persona_domain: hr
+  reader_doc: sop-accommodation-requests
+- id: sops-hr-tech-corp-04
+  question: "Within what time must the Chief Information Security Officer be paged after a Severity 1 cyber incident is declared?"
+  answer: "Within 6 minutes of the declaration, along with the cyber incident commander."
+  answer_doc: sop-cyber-incident-response
+  persona_domain: technology
+  reader_doc: sop-major-incident-management
+- id: sops-hr-tech-corp-05
+  question: "What is the bank's internal target for submitting the initial OSFI report on a reportable cyber incident?"
+  answer: "Within 18 hours of determining the incident is reportable, inside the 24 hours OSFI expects."
+  answer_doc: sop-cyber-incident-response
+  persona_domain: technology
+  reader_doc: sop-major-incident-management
+- id: sops-hr-tech-corp-06
+  question: "How long are cyber incident evidence and relevant logs retained?"
+  answer: "540 days, or longer if Legal places a hold."
+  answer_doc: sop-cyber-incident-response
+  persona_domain: technology
+  reader_doc: sop-vulnerability-remediation
+- id: sops-hr-tech-corp-07
+  question: "Who must approve a ransom payment in a cyber incident?"
+  answer: "The President and Chief Executive Officer and the Chair of the Risk Committee of the Board, after Legal completes sanctions screening."
+  answer_doc: sop-cyber-incident-response
+  persona_domain: technology
+- id: sops-hr-tech-corp-08
+  question: "Who can approve a first due-date extension for a medium or low-rated audit issue, and who is needed for a high-rated issue?"
+  answer: "The audit lead approves a first extension for medium and low-rated issues; high-rated issues and any second extension need the Chief Auditor, who informs the Audit Committee."
+  answer_doc: sop-audit-issue-validation
+  persona_domain: internal
+- id: sops-hr-tech-corp-09
+  question: "By when must a record of employment be submitted after an employee's earnings are interrupted?"
+  answer: "Within five calendar days of the interruption of earnings."
+  answer_doc: sop-employee-exit
+  persona_domain: internal
+- id: sops-hr-tech-corp-10
+  question: "What happens to a privileged entitlement that a certifier has not reviewed by the end of the quarterly recertification campaign?"
+  answer: "Helm removes it automatically at the deadline; the access owner can restore it with a new request."
+  answer_doc: sop-privileged-access-review
+  persona_domain: internal
+- id: sops-hr-tech-corp-11
+  question: "How soon must custodians acknowledge a litigation hold notice, and when is it escalated to their manager?"
+  answer: "Custodians acknowledge within three business days; missing acknowledgements are escalated to the custodian's manager after five business days."
+  answer_doc: sop-legal-hold
+  persona_domain: internal

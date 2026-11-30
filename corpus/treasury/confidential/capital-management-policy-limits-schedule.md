@@ -31,14 +31,14 @@ This schedule sets the management operating levels, triggers and delegated autho
 | Leverage ratio management target | 4.15% |
 | Management buffer over regulatory minimums and buffers | 1.4 percentage points of CET1 |
 | TLAC ratio management target | 25.3% of risk-weighted assets |
-| TLAC ratio trigger for Group Treasurer escalation | 24.4% |
+| TLAC ratio trigger for Group Treasurer escalation | 24.9% |
 | TLAC leverage ratio management target | 7.6% |
 
 The CET1 management buffer is sized from the severe-scenario depletion tolerance in the enterprise stress test. When the projected CET1 ratio falls below the action trigger for two consecutive month-ends, or is forecast to fall below it within 12 months, the Head of Capital Management brings a capital plan to ALCO.
 
 ## Capital allocation and distributions
 
-- Dividend payout target: a payout ratio of 46.5% of adjusted earnings, with a tolerance band of 2.5 percentage points either side.
+- Dividend payout target: a payout ratio of 66.5% of adjusted earnings, with a tolerance band of 2.5 percentage points either side.
 - Share repurchase capacity for FY2027: CAD 1.85 billion, subject to Board approval, regulatory non-objection and the CET1 trigger above.
 - Business-line capital is allocated on a risk-weighted asset basis; the internal hurdle rate for new capital allocation is a 14.5% return on allocated common equity.
 

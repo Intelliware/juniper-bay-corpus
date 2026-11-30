@@ -1,0 +1,270 @@
+# Confidential facts for the methods-treasury-markets batch (parameter schedules for Capital Markets and Corporate Treasury methodologies).
+# Values already registered elsewhere (LCR, NSFR combined survival, IRRBB limits, capital targets, TLAC levels, intraday limits,
+# the 5-year FTP premium) are restated in the schedules but not registered a second time.
+facts:
+  # ---------------- Capital Markets: FX forward and swap pricing ----------------
+  - id: fxfwd-corporate-forward-charge-grid
+    statement: "The corporate forward-point charge is 0.45 pips up to 1 month, 0.80 pips for 1 to 3 months, 1.35 pips for 3 to 6 months, 2.15 pips for 6 to 12 months and 3.60 pips over 12 months."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["0.45 pips", "0.80 pips", "1.35 pips", "2.15 pips", "3.60 pips"]
+    source: fx-forward-pricing-parameters
+  - id: fxfwd-institutional-forward-charge-grid
+    statement: "The institutional forward-point charge is 0.15 pips up to 1 month, 0.25 pips for 1 to 3 months, 0.40 pips for 3 to 6 months, 0.65 pips for 6 to 12 months and 1.10 pips over 12 months."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["0.15 pips", "0.25 pips", "0.40 pips", "0.65 pips", "1.10 pips"]
+    source: fx-forward-pricing-parameters
+  - id: fxfwd-size-factors
+    statement: "The forward-point charge size factor is 1.00 for tickets below USD 150,000, 0.85 from USD 150,000 to USD 5 million and 0.60 above USD 5 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["USD 150,000 to USD 5 million | 0.85", "above USD 5 million | 0.60"]
+    source: fx-forward-pricing-parameters
+  - id: fxfwd-credit-addon-rates
+    statement: "The unsecured forward credit add-on is 0.12 pips per 30 days for ratings 1 to 3, 0.31 pips per 30 days for ratings 4 to 6 and 0.62 pips per 30 days for ratings 7 and 8."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["0.12 pips per 30 days", "0.31 pips per 30 days", "0.62 pips per 30 days"]
+    source: fx-forward-pricing-parameters
+  - id: fxfwd-basis-alert
+    statement: "The FX forward basis alert, the gap between quoted and theoretical forward points, is 4.8 pips."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["Basis alert | 4.8 pips"]
+    source: fx-forward-pricing-parameters
+  # ---------------- Capital Markets: derivative valuation and IPV ----------------
+  - id: ipv-tolerances-bonds
+    statement: "IPV tolerances are 0.8 basis points of yield for Government of Canada bonds, 6 basis points for provincial and investment-grade corporate bonds and 35 basis points for high-yield bonds."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["0.8 basis points of yield", "bonds | 6 basis points of yield", "35 basis points of yield"]
+    source: derivative-valuation-and-ipv-parameters
+  - id: ipv-tolerances-derivatives-fx
+    statement: "IPV tolerances are 1.15 basis points of par rate for vanilla swaps, 3.2 pips for FX spot and forwards and 0.75 volatility points for swaptions."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["1.15 basis points", "3.2 pips", "0.75 volatility points"]
+    source: derivative-valuation-and-ipv-parameters
+  - id: ipv-escalation-thresholds
+    statement: "IPV escalation: aggregate breached variance per desk above CAD 268,500, a single position variance above CAD 95,000, and deferral of Level 3 day-one profit above CAD 0.45 million."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["CAD 268,500", "CAD 95,000", "CAD 0.45 million"]
+    source: derivative-valuation-and-ipv-parameters
+  # ---------------- Capital Markets: securities lending ----------------
+  - id: seclend-margin-percentages
+    statement: "Securities lending margin is 102% of loan value for cash or Level 1 sovereign collateral in the same currency and 105% for all other collateral or cross-currency loans."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["same currency as the loan | 102%", "different currency | 105%"]
+    source: securities-lending-collateral-parameters
+  - id: seclend-haircuts
+    statement: "Collateral haircuts: Level 1 sovereign bonds 1.5%, provincial bonds 3.75%, investment-grade corporate bonds 7.5%, large-capitalization listed equities 11.5%, other listed equities 16%; cash 0%."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["Level 1 sovereign bonds | 1.5%", "Provincial bonds | 3.75%", "Investment-grade corporate bonds | 7.5%", "Large-capitalization listed equities | 11.5%", "Other listed equities | 16%"]
+    source: securities-lending-collateral-parameters
+  - id: seclend-operating-parameters
+    statement: "Securities lending minimum transfer amount is CAD 275,000 with a 11:30 ET same-day call cut-off, a 77.5% fee split to custody clients, a 30.5% bank share of net cash reinvestment revenue and a 22.5% limit on one corporate issuer in a borrower's collateral."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["Minimum transfer amount | CAD 275,000", "same-day settlement | 11:30 ET", "custody clients | 77.5%", "net cash reinvestment revenue | 30.5%", "single corporate issuer | 22.5%"]
+    source: securities-lending-collateral-parameters
+  # ---------------- Capital Markets: underwriting ----------------
+  - id: underwriting-target-spreads-equity
+    statement: "Target gross spreads: IPO 5.35%, marketed follow-on 4.15%, bought deal 3.65% of the offering."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["5.35% of offering", "4.15% of offering", "3.65% of offering"]
+    source: underwriting-fee-allocation-parameters
+  - id: underwriting-target-spreads-debt
+    statement: "Target gross spreads: investment-grade bonds 0.375% up to 5 years and 0.525% over 5 years, high-yield 1.85% and convertibles 2.45% of the offering."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["0.375% of offering", "0.525% of offering", "1.85% of offering", "2.45% of offering"]
+    source: underwriting-fee-allocation-parameters
+  - id: underwriting-component-splits
+    statement: "Gross spread splits: equity 17.5% management, 22.5% underwriting and 60% selling concession; debt 12.5%, 32.5% and 55%."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["Management fee | 17.5% | 12.5%", "Underwriting fee | 22.5% | 32.5%"]
+    source: underwriting-fee-allocation-parameters
+  - id: underwriting-corporate-banking-sharing
+    statement: "Corporate Banking is credited 20.5% of net underwriting revenue on equity offerings and 31.5% on debt offerings where it owns the issuer relationship."
+    classification: "confidential:capital-markets"
+    domain: capital-markets
+    terms: ["equity offerings | 20.5%", "debt offerings | 31.5%"]
+    source: underwriting-fee-allocation-parameters
+  # ---------------- Treasury: LCR and NSFR ----------------
+  - id: lcr-management-overlay
+    statement: "The management LCR view adds 3.5 percentage points to the run-off of rate-sensitive retail deposits."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Add 3.5 percentage points"]
+    source: lcr-calculation-parameters
+  - id: lcr-level2-cap-and-fx-minimum
+    statement: "The internal cap on the Level 2 share of HQLA is 33.5% and the foreign currency LCR minimum for each significant currency is 105%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Level 2 share of HQLA | 33.5%", "each significant currency | Minimum 105%"]
+    source: lcr-calculation-parameters
+  - id: nsfr-trigger-and-forecast-floor
+    statement: "The NSFR planning trigger is 111.5% and the forecast floor at each quarter-end of the 12-month plan is 109.5%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["NSFR planning trigger | 111.5%", "12-month plan | 109.5%"]
+    source: nsfr-calculation-parameters
+  # ---------------- Treasury: survival horizon ----------------
+  - id: survival-scenario-minimums
+    statement: "Survival horizon minimums are 120 days for the idiosyncratic scenario, 108 days for the market-wide scenario and 34 days for each of Canadian and US dollars in the combined scenario."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Idiosyncratic | 120 days", "Market-wide | 108 days", "US dollars each | 34 days"]
+    source: liquidity-survival-horizon-parameters
+  - id: survival-retail-runoff-assumptions
+    statement: "30-day stress run-off of insured stable retail deposits is 3.5% idiosyncratic, 2.0% market-wide and 4.5% combined; uninsured and less stable retail deposits 12.5%, 8.0% and 15.5%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["retail deposits | 3.5% | 2.0% | 4.5%", "retail deposits | 12.5% | 8.0% | 15.5%"]
+    source: liquidity-survival-horizon-parameters
+  - id: survival-drawdown-haircut-assumptions
+    statement: "30-day stress drawdown of committed corporate credit facilities is 9.5%, 7.0% and 12.5% by scenario, with an additional haircut on non-Level 1 liquid assets of 6.5 percentage points (market-wide) and 8.0 percentage points (combined)."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["committed corporate credit facilities | 9.5% | 7.0% | 12.5%", "6.5 percentage points"]
+    source: liquidity-survival-horizon-parameters
+  # ---------------- Treasury: intraday ----------------
+  - id: intraday-operational-alert
+    statement: "The Treasury Operations intraday operational alert level is CAD 33 billion, standard from October 2026."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Operational alert level | CAD 33 billion"]
+    source: intraday-liquidity-monitoring-parameters
+  - id: intraday-throughput-targets
+    statement: "Payment throughput targets are at least 40.5% of value by 12:00 ET, 72.5% by 15:00 ET and 94.5% by 17:00 ET, with at least 99.7% of time-specific obligations settled on time."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["12:00 ET | At least 40.5%", "15:00 ET | At least 72.5%", "17:00 ET | At least 94.5%", "At least 99.7% of value due"]
+    source: intraday-liquidity-monitoring-parameters
+  # ---------------- Treasury: IRRBB ----------------
+  - id: irrbb-additional-parameters
+    statement: "The modelled tenor of equity capital is 3.5 years; 12-month NII at risk for the short-rates-down shock is limited to 3.1% of baseline NII; second-year NII at risk for a 100 basis point parallel shock has an early warning at 3.6%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["management view of earnings | 3.5 years", "short rates down shock | 3.1%", "100 basis point parallel | 3.6%"]
+    source: irrbb-eve-and-nii-parameters
+  # ---------------- Treasury: mortgage prepayment ----------------
+  - id: prepayment-base-cpr-by-product
+    statement: "Base conditional prepayment rates: 3-year fixed 9.3%, 1 to 2-year fixed 10.6%, variable-rate 12.4%, HELOC annual paydown 19.0%; the 5-year fixed base is 8.1%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Fixed rate, 3-year term | 9.3%", "1 to 2-year terms | 10.6%", "Variable-rate mortgages | 12.4%", "annual paydown | 19.0%"]
+    source: mortgage-prepayment-model-parameters
+  - id: prepayment-shape-parameters
+    statement: "Prepayment model coefficients: incentive gamma 0.38 per percentage point with cap 1.85, ramp 15 months, burnout 0.18 over 30 months, and 31.5% of maturing balances renew early."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["0.38 per percentage point", "incentive multiplier | 1.85", "Ramp for new loans | 15 months", "Burnout reduction phi | 0.18", "Burnout window | 30 months", "31.5% renew early"]
+    source: mortgage-prepayment-model-parameters
+  - id: prepayment-seasonal-extremes
+    statement: "The seasonal prepayment multiplier peaks at 1.14 in May and troughs at 0.70 in December."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["1.14 in May", "0.70 in December"]
+    source: mortgage-prepayment-model-parameters
+  # ---------------- Treasury: non-maturity deposits ----------------
+  - id: nmd-volatility-parameters
+    statement: "The non-maturity deposit core balance uses a confidence multiplier of 1.75 over a 4-month horizon."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Confidence multiplier k | 1.75", "Holding horizon h | 4 months"]
+    source: non-maturity-deposit-model-parameters
+  - id: nmd-core-share-caps
+    statement: "Core share caps are 76.5% for retail chequing, 58.0% for retail savings, 44.5% for high-interest savings and 62.5% for business operating accounts."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Core share cap, retail chequing | 76.5%", "Core share cap, retail savings | 58.0%", "high-interest savings | 44.5%", "business operating accounts | 62.5%"]
+    source: non-maturity-deposit-model-parameters
+  - id: nmd-betas
+    statement: "Rising and falling-rate deposit betas: chequing 0.07 and 0.05, savings 0.31 and 0.24, high-interest savings 0.64 and 0.58, business operating 0.12 and 0.09."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Retail chequing | 0.07 | 0.05", "Retail savings | 0.31 | 0.24", "High-interest savings | 0.64 | 0.58", "Business operating accounts | 0.12 | 0.09"]
+    source: non-maturity-deposit-model-parameters
+  - id: nmd-tranche-weights
+    statement: "Replicating tranche weights over 1, 12, 36 and 60 months: chequing 10%, 15%, 35%, 40%; savings 30%, 40%, 30%, 0%; high-interest savings 45%, 40%, 15%, 0%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Retail chequing | 10% | 15% | 35% | 40%", "Retail savings | 30% | 40% | 30% | 0%", "High-interest savings | 45% | 40% | 15% | 0%"]
+    source: non-maturity-deposit-model-parameters
+  # ---------------- Treasury: FTP ----------------
+  - id: ftp-curve-short-and-long-points
+    statement: "Term liquidity premium points: 3 months 14 basis points, 6 months 24, 2 years 54, 7 years 118 and 10 years 139."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["3 months | 14 |", "6 months | 24 |", "2 years | 54 |", "7 years | 118 |", "10 years | 139 |"]
+    source: funds-transfer-pricing-parameters
+  - id: ftp-hqla-carry-and-clc
+    statement: "The FTP HQLA carry cost is 62 basis points a year; contingent liquidity charges are 3.1 basis points for undrawn retail commitments, 6.2 for corporate credit facilities, 18.6 for corporate liquidity facilities and 24.8 for facilities to financial institutions."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["HQLA carry cost | 62 basis points", "3.1 basis points a year", "6.2 basis points a year", "18.6 basis points a year", "24.8 basis points a year"]
+    source: funds-transfer-pricing-parameters
+  - id: ftp-option-costs
+    statement: "FTP option costs: 5-year fixed mortgage 7.5 basis points, 3-year fixed 5.5, 1 to 2-year fixed 3.5, home equity line of credit 4.0."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["5-year fixed-rate mortgage | 7.5 basis points", "3-year fixed-rate mortgage | 5.5 basis points", "fixed-rate mortgage | 3.5 basis points", "home equity line of credit | 4.0 basis points"]
+    source: funds-transfer-pricing-parameters
+  - id: ftp-securitization-advantage
+    statement: "Insured mortgages funded through securitization have their liquidity premium reduced by 24 basis points."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["24 basis points off the premium"]
+    source: funds-transfer-pricing-parameters
+  # ---------------- Treasury: capital, leverage and TLAC ----------------
+  - id: capital-floor-monitoring-level
+    statement: "The output floor monitoring level is 71.5% of standardized RWA (internal-model RWA as a share of standardized RWA)."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["standardized RWA | 71.5%"]
+    source: capital-ratio-calculation-parameters
+  - id: capital-planning-allowance-and-rebasing
+    statement: "The capital plan adds a 2.0% planning allowance to RWA, and targets are reviewed within 20 business days of an OSFI Domestic Stability Buffer decision."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["model changes | 2.0% of RWA", "Domestic Stability Buffer decision | 20 business days"]
+    source: capital-ratio-calculation-parameters
+  - id: tlac-issuance-planning-parameters
+    statement: "TLAC issuance planning starts when the 12-month forecast TLAC ratio is below 25.0%; eligible debt falling below 365 days is limited to CAD 14.5 billion in any 12 months; leverage planning adds a 1.8% exposure contingency."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["forecast TLAC ratio within 12 months | 25.0%", "CAD 14.5 billion", "1.8% of the leverage exposure measure"]
+    source: leverage-and-tlac-ratios-parameters
+  # ---------------- Treasury: hedge accounting ----------------
+  - id: hedge-internal-bands
+    statement: "The internal hedge dollar-offset band is 90.5% to 110.5% and the internal regression R-squared threshold is at least 0.92."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["90.5% to 110.5%", "At least 0.92"]
+    source: hedge-effectiveness-testing-parameters
+  - id: hedge-reporting-and-designation-limits
+    statement: "Hedge ineffectiveness above CAD 3.45 million per portfolio per quarter is reported to ALCO; at most 88.5% of the expected remaining balance of a macro hedge bucket may be designated; documentation is due within 1 business day."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["CAD 3.45 million", "88.5% of the expected remaining balance", "1 business day after trade date"]
+    source: hedge-effectiveness-testing-parameters
+  # ---------------- Treasury: covered bonds ----------------
+  - id: covered-bond-asset-percentage
+    statement: "The covered bond asset percentage is 92.75% and the target over-collateralization is 9.6% (pool true balance over covered bonds outstanding, minus 1)."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["Asset percentage | 92.75%", "minus 1) | 9.6%"]
+    source: covered-bond-asset-coverage-parameters
+  - id: covered-bond-headroom-and-cash
+    statement: "Covered bond issuance planning headroom is 2.5% of bonds outstanding and the minimum cash in the programme accounts is CAD 35 million."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms: ["as a share of bonds outstanding | 2.5%", "programme accounts | CAD 35 million"]
+    source: covered-bond-asset-coverage-parameters

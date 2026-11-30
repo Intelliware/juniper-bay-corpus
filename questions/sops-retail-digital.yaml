@@ -1,0 +1,68 @@
+- id: sops-retail-digital-01
+  question: "A mortgage specialist is setting a rate hold in Bayline for an approved fixed-rate application. How long does the hold last from approval?"
+  answer: "130 days from the date of application approval."
+  answer_doc: fixed-mortgage-pricing-and-parameters
+  persona_domain: retail
+  reader_doc: sop-mortgage-rate-hold-and-commitment
+- id: sops-retail-digital-02
+  question: "What bureau score cut-off does Pilot use to auto-decline an overdraft request, which decides whether a returned item or an overdraft limit conversation reaches the pay/no-pay stage?"
+  answer: "An overdraft auto-decline cut-off of 575 on the bureau score."
+  answer_doc: overdraft-protection-pricing-and-parameters
+  persona_domain: retail
+  reader_doc: sop-nsf-and-overdraft-charges
+- id: sops-retail-digital-03
+  question: "When the credit limit increase procedure applies an automatic increase after a six-monthly review, what is the largest increase Pilot may apply?"
+  answer: "Up to 18 percent of the current limit, with a clean payment record. The client's express consent is still needed each time."
+  answer_doc: credit-card-pricing-and-parameters
+  persona_domain: retail
+  reader_doc: sop-card-limit-increase-consent
+- id: sops-retail-digital-04
+  question: "A client redeems a cashable GIC early. At what share of the stated rate is the interest paid?"
+  answer: "40 percent of the stated rate."
+  answer_doc: gic-pricing-and-parameters
+  persona_domain: retail
+  reader_doc: sop-gic-maturity-and-redemption
+- id: sops-retail-digital-05
+  question: "A newcomer with a thin bureau file is referred by Pilot for a card. Up to what starting limit may Retail Credit Underwriting approve on the Newcomer Banking Package card?"
+  answer: "CAD 2,750."
+  answer_doc: newcomer-package-pricing-and-parameters
+  persona_domain: retail
+  reader_doc: sop-newcomer-account-opening
+- id: sops-retail-digital-06
+  question: "The mobile app release procedure says that a rollback which cannot restore service quickly becomes a major incident. What recovery time objective does the Gull recovery plan set for the app?"
+  answer: "54 minutes."
+  answer_doc: gull-recovery-plan
+  persona_domain: digital
+  reader_doc: sop-app-release
+- id: sops-retail-digital-07
+  question: "When Verity is unavailable and the onboarding operations team uses the manual verification fallback, roughly how many applications a day can that fallback handle?"
+  answer: "About 400 applications a day."
+  answer_doc: verity-recovery-plan
+  persona_domain: digital
+  reader_doc: sop-digital-onboarding-exceptions
+- id: sops-retail-digital-08
+  question: "In the digital outage communication procedure, an outage that reaches the platform's recovery time objective is treated as a breach. What is that objective for Shorefront online banking?"
+  answer: "57 minutes."
+  answer_doc: webbank-recovery-plan
+  persona_domain: digital
+  reader_doc: sop-online-banking-outage-comms
+- id: sops-retail-digital-09
+  question: "In the mortgage funding procedure, who releases the advance in Mooring Servicing, and what is the cut-off for same-day release?"
+  answer: "The Mortgage Funding Officer releases the advance, after the Fulfilment Team Lead's second review. The same-day cut-off is 14:00 ET."
+  answer_doc: sop-mortgage-rate-hold-and-commitment
+  persona_domain: retail
+- id: sops-retail-digital-10
+  question: "In newcomer account opening, who reviews a card application that Pilot refers, and how quickly?"
+  answer: "The Retail Credit Underwriter reviews it within one business day."
+  answer_doc: sop-newcomer-account-opening
+  persona_domain: retail
+- id: sops-retail-digital-11
+  question: "Who must count the branch vault at close, and in which system do they record the counts?"
+  answer: "The Head Teller and the Branch Manager, never one person alone, record the counts in Vaultline and both sign electronically."
+  answer_doc: sop-teller-balancing
+  persona_domain: retail
+- id: sops-retail-digital-12
+  question: "During a declared online banking or mobile app outage, within how long must the status banner be published and the first social post made?"
+  answer: "The status banner within 20 minutes of declaration, and the first social post within 30 minutes."
+  answer_doc: sop-online-banking-outage-comms
+  persona_domain: digital

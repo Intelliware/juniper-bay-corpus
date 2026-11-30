@@ -1,0 +1,50 @@
+# Confidential facts for the SOPs batch: risk, compliance and finance (domain: compliance).
+facts:
+  - id: sop-uai-level1-review
+    statement: "A Level 1 analyst must review or escalate an alert in Undertow within 9 business days of alert generation."
+    classification: "confidential:compliance"
+    domain: compliance
+    terms: ["9 business days"]
+    source: sop-unusual-activity-investigation
+  - id: sop-uai-auto-close-qa
+    statement: "A second analyst samples 4.7 percent of auto-closed alerts each month for quality assurance."
+    classification: "confidential:compliance"
+    domain: compliance
+    terms: ["4.7 percent"]
+    source: sop-unusual-activity-investigation
+  - id: sop-uai-ageing-warning
+    statement: "Undertow warns the Head of the Financial Intelligence Unit when a case reaches 21 calendar days after opening."
+    classification: "confidential:compliance"
+    domain: compliance
+    terms: ["21 calendar days"]
+    source: sop-unusual-activity-investigation
+  - id: sop-uai-case-decision
+    statement: "The Chief Anti-Money Laundering Officer or delegate must decide on a case within 27 calendar days of the case being opened."
+    classification: "confidential:compliance"
+    domain: compliance
+    terms: ["27 calendar days"]
+    source: sop-unusual-activity-investigation
+  - id: sop-uai-str-submission
+    statement: "A suspicious transaction report must be submitted no later than the fourth business day after the decision to file."
+    classification: "confidential:compliance"
+    domain: compliance
+    terms: ["fourth business day after the decision"]
+    source: sop-unusual-activity-investigation
+  - id: sop-uai-priority-str
+    statement: "For a priority case, the STR must be submitted within 36 hours of the decision to file."
+    classification: "confidential:compliance"
+    domain: compliance
+    terms: ["36 hours"]
+    source: sop-unusual-activity-investigation
+  - id: sop-uai-info-request
+    statement: "The first line must answer a Financial Intelligence Unit information request within 66 hours."
+    classification: "confidential:compliance"
+    domain: compliance
+    terms: ["66 hours"]
+    source: sop-unusual-activity-investigation
+  - id: sop-uai-repeat-filing
+    statement: "A third STR on one client in any rolling 19 months triggers a review by the Chief Anti-Money Laundering Officer of whether to restrict or exit the relationship."
+    classification: "confidential:compliance"
+    domain: compliance
+    terms: ["rolling 19 months"]
+    source: sop-unusual-activity-investigation

@@ -42,7 +42,7 @@ If you are having difficulty paying a fee, ask any branch or call the Contact Ce
 
 ## Overdraft and returned items
 
-Overdraft Protection is optional. It costs CAD 5 only in months it is used, plus interest calculated daily on the overdrawn balance, and limits start from CAD 100 up to CAD 1,000 for most clients. If a payment is declined for insufficient funds, a non-sufficient-funds fee of CAD 45 may apply. An item paid beyond your overdraft limit costs CAD 20. Terms are in the *Overdraft Protection Terms*.
+Overdraft Protection is optional. It costs CAD 5 only in months it is used, plus interest calculated daily on the overdrawn balance, and limits start from CAD 100 up to CAD 1,000 for most clients. If a payment is declined for insufficient funds, a non-sufficient-funds fee of CAD 10 may apply. We charge it at most once in any two business days, and not when the shortfall is under CAD 10. An item paid beyond your overdraft limit costs CAD 20. Terms are in the *Overdraft Protection Terms*.
 
 ## Cards and other services
 

@@ -18,7 +18,7 @@ related: [everyday-chequing-operating-guide, premium-chequing-operating-guide, h
 
 # Overdraft Protection: Staff Operating Guide
 
-Overdraft Protection is an optional overdraft on personal chequing. Limits run from CAD 100 to CAD 1,000 in steps of CAD 100. It costs CAD 5 in months it is used, plus daily interest. A payment declined for non-sufficient funds costs CAD 45 and an item paid beyond the limit costs CAD 20. The public terms are in the *Juniper Bay Bank Overdraft Protection Terms*. The decision rules, limit assignment and freeze rules are in the confidential *Overdraft Protection: Pricing and Risk Parameters*.
+Overdraft Protection is an optional overdraft on personal chequing. Limits run from CAD 100 to CAD 1,000 in steps of CAD 100. It costs CAD 5 in months it is used, plus daily interest. A payment declined for non-sufficient funds costs CAD 10 (the legal maximum since March 2026, charged at most once in two business days and not when the shortfall is under CAD 10) and an item paid beyond the limit costs CAD 20. The public terms are in the *Juniper Bay Bank Overdraft Protection Terms*. The decision rules, limit assignment and freeze rules are in the confidential *Overdraft Protection: Pricing and Risk Parameters*.
 
 ## Offering it
 

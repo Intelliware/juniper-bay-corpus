@@ -17,7 +17,7 @@ related: [overdraft-protection-operating-guide, personal-loc-pricing-and-paramet
 
 # Overdraft Protection: Pricing and Risk Parameters
 
-Overdraft Protection is an optional overdraft on personal chequing, with limits from CAD 100 to CAD 1,000 in steps of CAD 100. It costs CAD 5 in months it is used, plus daily interest. The non-sufficient-funds fee is CAD 45 and an item paid beyond the limit costs CAD 20. This document sets the confidential limit, decision and suspension rules. Staff guidance is in the *Overdraft Protection: Staff Operating Guide*. All figures are fictional and illustrative.
+Overdraft Protection is an optional overdraft on personal chequing, with limits from CAD 100 to CAD 1,000 in steps of CAD 100. It costs CAD 5 in months it is used, plus daily interest. The non-sufficient-funds fee is CAD 10, the maximum allowed since March 2026 (charged at most once in two business days, and not when the shortfall is under CAD 10), and an item paid beyond the limit costs CAD 20. This document sets the confidential limit, decision and suspension rules. Staff guidance is in the *Overdraft Protection: Staff Operating Guide*. All figures are fictional and illustrative.
 
 ## How a decision is made
 

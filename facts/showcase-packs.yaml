@@ -869,7 +869,7 @@ facts:
     domain: retail
     source: demo/packs/retail/public/overdraft-protection-terms.md
   - id: retail-overdraft-costs
-    statement: "Overdraft protection costs CAD 5 only in months it is used, plus daily interest; the NSF fee is CAD 45 and an item paid beyond the limit costs CAD 20."
+    statement: "Overdraft protection costs CAD 5 only in months it is used, plus daily interest; the NSF fee is CAD 10 (the legal maximum since March 2026) and an item paid beyond the limit costs CAD 20."
     classification: public
     domain: retail
     source: demo/packs/retail/public/overdraft-protection-terms.md

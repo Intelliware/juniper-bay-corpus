@@ -59,16 +59,16 @@ facts:
     terms: ["Tier 1 ratio management target | 14.3%", "16.05%", "Leverage ratio management target | 4.15%"]
     source: capital-management-policy-limits-schedule
   - id: capital-tlac-levels
-    statement: "The TLAC ratio management target is 25.3% of risk-weighted assets, with escalation at 24.4%; the TLAC leverage target is 7.6%."
+    statement: "The TLAC ratio management target is 25.3% of risk-weighted assets, with escalation at 24.9%; the TLAC leverage target is 7.6%."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["25.3% of risk-weighted assets", "escalation | 24.4%", "TLAC leverage ratio management target | 7.6%"]
+    terms: ["25.3% of risk-weighted assets", "escalation | 24.9%", "TLAC leverage ratio management target | 7.6%"]
     source: capital-management-policy-limits-schedule
   - id: capital-distribution-parameters
-    statement: "The dividend payout target is 46.5% of adjusted earnings; FY2027 share repurchase capacity is CAD 1.85 billion; the allocation hurdle rate is 14.5% return on allocated common equity."
+    statement: "The dividend payout target is 66.5% of adjusted earnings; FY2027 share repurchase capacity is CAD 1.85 billion; the allocation hurdle rate is 14.5% return on allocated common equity."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["payout ratio of 46.5%", "CAD 1.85 billion", "14.5% return on allocated common equity"]
+    terms: ["payout ratio of 66.5%", "CAD 1.85 billion", "14.5% return on allocated common equity"]
     source: capital-management-policy-limits-schedule
   - id: capital-rwa-authorities
     statement: "The Group Treasurer may reallocate up to CAD 4.2 billion of risk-weighted assets per business line per quarter; ALCO up to CAD 9.5 billion; the Group Treasurer may issue Tier 2 or AT1 up to CAD 2.75 billion per issuance."

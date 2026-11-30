@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Using it with openCG
-nav_order: 8
+nav_order: 10
 permalink: /using-with-opencg/
 ---
 

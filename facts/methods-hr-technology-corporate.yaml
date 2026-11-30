@@ -1,0 +1,524 @@
+# Confidential facts for batch methods-hr-technology-corporate: calibrated parameters of HR, Technology and Operations, and Corporate Office methodologies.
+facts:
+  # ---- HR: incentive pool funding
+  - id: incentive-curve-threshold
+    statement: "The incentive funding curve starts at 87 percent of plan adjusted net income, at a multiplier of 0.40."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["87 percent of plan"]
+    source: incentive-pool-funding-parameters
+  - id: incentive-curve-stretch
+    statement: "The incentive funding curve reaches its stretch point at 112 percent of plan, with a multiplier cap of 1.35."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["112 percent of plan", "cap of 1.35"]
+    source: incentive-pool-funding-parameters
+  - id: incentive-risk-modifier-range
+    statement: "The Chief Risk Officer's incentive risk modifier ranges from 0.82 to 1.08."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["0.82 to 1.08"]
+    source: incentive-pool-funding-parameters
+  - id: incentive-rating-range
+    statement: "The individual performance rating multiplier ranges from 0.00 to 1.40."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["0.00 to 1.40"]
+    source: incentive-pool-funding-parameters
+  # ---- HR: deferred compensation
+  - id: deferral-threshold-other
+    statement: "Employees outside the material risk group are subject to deferral on awards above CAD 119,500."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 119,500"]
+    source: deferred-compensation-vesting-parameters
+  - id: deferral-percent-other
+    statement: "For employees outside the material risk group, 25 percent of the portion of the award above the threshold is deferred."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["25 percent of the portion above"]
+    source: deferred-compensation-vesting-parameters
+  - id: deferral-share-unit-proportion
+    statement: "55 percent of the deferred amount is delivered as share units and the rest as deferred cash."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["55 percent of the deferred amount"]
+    source: deferred-compensation-vesting-parameters
+  - id: deferral-performance-factor-range
+    statement: "The performance factor applied to share units at vesting ranges from 0.80 to 1.20."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["0.80 to 1.20"]
+    source: deferred-compensation-vesting-parameters
+  - id: deferral-price-window
+    statement: "The grant and settlement price is averaged over 15 trading days."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["15 trading days"]
+    source: deferred-compensation-vesting-parameters
+  # ---- HR: vacation
+  - id: vacation-enhanced-0-4
+    statement: "Enhanced vacation entitlement is 15 days from the first day of employment, up to four completed years."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["15 days from the first day"]
+    source: vacation-and-leave-accrual-parameters
+  - id: vacation-enhanced-5
+    statement: "Enhanced vacation entitlement is 20 days from 5 completed years of service."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["20 days from 5 completed years"]
+    source: vacation-and-leave-accrual-parameters
+  - id: vacation-enhanced-12
+    statement: "Enhanced vacation entitlement is 25 days from 12 completed years of service."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["25 days from 12 completed years"]
+    source: vacation-and-leave-accrual-parameters
+  - id: vacation-enhanced-20
+    statement: "Enhanced vacation entitlement is 30 days from 20 completed years of service."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["30 days from 20 completed years"]
+    source: vacation-and-leave-accrual-parameters
+  - id: vacation-carry-over-cap
+    statement: "The vacation carry-over cap is 6.5 days; days above it are paid out in the first pay of December."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["6.5 days"]
+    source: vacation-and-leave-accrual-parameters
+  # ---- HR: pension
+  - id: pension-accrual-below
+    statement: "The defined benefit accrual rate is 1.35 percent of best average earnings up to the average YMPE."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["1.35 percent of best average earnings"]
+    source: pension-benefit-calculation-parameters
+  - id: pension-accrual-above
+    statement: "The defined benefit accrual rate is 1.85 percent of best average earnings above the average YMPE."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["1.85 percent of best average earnings"]
+    source: pension-benefit-calculation-parameters
+  - id: pension-averaging-period
+    statement: "Best average earnings are measured over the best five consecutive years."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["best five consecutive years"]
+    source: pension-benefit-calculation-parameters
+  - id: pension-early-retirement
+    statement: "The defined benefit pension is unreduced from age 62 and is reduced by 4.2 percent per year before that age."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["4.2 percent per year", "unreduced from age 62"]
+    source: pension-benefit-calculation-parameters
+  - id: pension-dc-match
+    statement: "The defined contribution employer match is 80 percent of employee contributions, up to 6.5 percent of pensionable earnings."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["80 percent of employee contributions", "6.5 percent of pensionable earnings"]
+    source: pension-benefit-calculation-parameters
+  # ---- HR: pay equity
+  - id: pay-equity-factor-weights
+    statement: "Pay equity job value weights are skill 38 percent, effort 17 percent, responsibility 33 percent and working conditions 12 percent."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["Skill weight of 38 percent", "Effort weight of 17 percent", "Responsibility weight of 33 percent", "Working conditions weight of 12 percent"]
+    source: pay-equity-and-gap-analysis-parameters
+  - id: pay-equity-rounding-tolerance
+    statement: "A pay equity shortfall of up to CAD 375 a year is treated as nil."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["CAD 375 a year"]
+    source: pay-equity-and-gap-analysis-parameters
+  - id: pay-gap-review-threshold
+    statement: "An adjusted pay gap of 1.8 percent or more prompts review."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["1.8 percent or more"]
+    source: pay-equity-and-gap-analysis-parameters
+  - id: pay-equity-escalation-threshold
+    statement: "Total annual pay equity adjustments above 0.45 percent of base payroll go to the Human Resources Committee of the Board."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["0.45 percent of base payroll"]
+    source: pay-equity-and-gap-analysis-parameters
+  # ---- Technology: service availability
+  - id: slo-tier2
+    statement: "The tier 2 availability SLO is 99.91 percent over a 30-day window."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["99.91 percent"]
+    source: service-availability-and-slo-parameters
+  - id: slo-tier3
+    statement: "The tier 3 availability SLO is 99.65 percent over a 30-day window."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["99.65 percent"]
+    source: service-availability-and-slo-parameters
+  - id: slo-tier4
+    statement: "The tier 4 availability SLO is 98.9 percent over a 30-day window."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["98.9 percent"]
+    source: service-availability-and-slo-parameters
+  - id: slo-degraded-weight
+    statement: "A degraded-service period counts at a weight of 0.4 in weighted downtime."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Degraded-service weight of 0.4"]
+    source: service-availability-and-slo-parameters
+  - id: slo-review-threshold
+    statement: "The service owner reviews a service when 60 percent of its error budget is consumed."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["60 percent of the error budget"]
+    source: service-availability-and-slo-parameters
+  - id: slo-freeze-threshold
+    statement: "Non-urgent change is frozen when 85 percent of a service's error budget is consumed."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["85 percent of the error budget"]
+    source: service-availability-and-slo-parameters
+  # ---- Technology: vulnerability scoring
+  - id: vuln-exploit-factor
+    statement: "The exploit factor is 1.15 when exploit code is public."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Exploit code multiplier of 1.15"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-exposure-internet
+    statement: "The exposure factor for internet-facing assets is 1.20."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Internet-facing multiplier of 1.20"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-exposure-isolated
+    statement: "The exposure factor for assets in an isolated segment is 0.85."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Isolated segment multiplier of 0.85"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-criticality-tier1
+    statement: "The criticality factor for tier 1 systems is 1.10."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Tier 1 criticality multiplier of 1.10"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-criticality-tier34
+    statement: "The criticality factor for tier 3 and tier 4 systems is 0.90."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Tier 3 and 4 criticality multiplier of 0.90"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-control-factor
+    statement: "A verified compensating control lowers the adjusted score by a factor of 0.80."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Verified compensating control multiplier of 0.80"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-band-critical
+    statement: "An adjusted score of 8.6 or higher is rated critical."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["8.6 or higher"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-band-high
+    statement: "An adjusted score of 6.8 to 8.5 is rated high."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["6.8 to 8.5"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-band-medium
+    statement: "An adjusted score of 4.3 to 6.7 is rated medium; below 4.3 is low."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["4.3 to 6.7"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-exception-authority
+    statement: "Exceptions of 31 to 60 days beyond the due date are approved by the Head of Cyber Security; up to 30 days by the executive owning the system."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["31 to 60 days"]
+    source: vulnerability-risk-scoring-parameters
+  - id: vuln-exception-maximum
+    statement: "Vulnerability exceptions expire no later than 180 days after approval."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["no later than 180 days"]
+    source: vulnerability-risk-scoring-parameters
+  # ---- Technology: cloud chargeback
+  - id: chargeback-compute-rate
+    statement: "The FY2027 compute rate is CAD 38.40 per vCPU-month."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["CAD 38.40 per vCPU-month"]
+    source: cloud-cost-chargeback-parameters
+  - id: chargeback-memory-rate
+    statement: "The FY2027 memory rate is CAD 4.70 per GB-month."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["CAD 4.70 per GB-month"]
+    source: cloud-cost-chargeback-parameters
+  - id: chargeback-block-rate
+    statement: "The FY2027 block storage rate is CAD 0.186 per GB-month."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["CAD 0.186 per GB-month"]
+    source: cloud-cost-chargeback-parameters
+  - id: chargeback-object-rate
+    statement: "The FY2027 object storage rate is CAD 0.047 per GB-month."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["CAD 0.047 per GB-month"]
+    source: cloud-cost-chargeback-parameters
+  - id: chargeback-egress-rate
+    statement: "The FY2027 network egress rate is CAD 61.00 per TB."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["CAD 61.00 per TB"]
+    source: cloud-cost-chargeback-parameters
+  - id: chargeback-overhead-rate
+    statement: "The shared platform overhead rate is 6.5 percent of the direct charge."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["6.5 percent of the direct charge"]
+    source: cloud-cost-chargeback-parameters
+  - id: chargeback-untagged-surcharge
+    statement: "The surcharge on untagged cloud resources is 8 percent."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["8 percent on untagged resources"]
+    source: cloud-cost-chargeback-parameters
+  - id: chargeback-commitment-target
+    statement: "The commitment utilization target is 92 percent."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["| Commitment utilization target | 92 percent |"]
+    source: cloud-cost-chargeback-parameters
+  # ---- Technology: capacity planning
+  - id: capacity-mainframe-headroom
+    statement: "Mainframe headroom is amber below 18.5 percent and red below 11.5 percent."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["18.5 percent", "11.5 percent"]
+    source: capacity-planning-parameters
+  - id: capacity-private-cloud-headroom
+    statement: "Private cloud headroom is amber below 26.5 percent and red below 15.5 percent."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["26.5 percent", "15.5 percent"]
+    source: capacity-planning-parameters
+  - id: capacity-public-cloud-headroom
+    statement: "Public cloud headroom is amber below 13.5 percent and red below 7.5 percent."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["13.5 percent", "7.5 percent"]
+    source: capacity-planning-parameters
+  - id: capacity-payday-uplift
+    statement: "The payday uplift on the baseline peak is 1.12."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Payday uplift of 1.12"]
+    source: capacity-planning-parameters
+  - id: capacity-tax-uplift
+    statement: "The tax season uplift on the baseline peak is 1.18."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Tax season uplift of 1.18"]
+    source: capacity-planning-parameters
+  - id: capacity-yearend-uplift
+    statement: "The fiscal year-end uplift on the baseline peak is 1.15."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Year-end uplift of 1.15"]
+    source: capacity-planning-parameters
+  - id: capacity-horizon
+    statement: "The capacity planning horizon is 18 months."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["| 18 months |"]
+    source: capacity-planning-parameters
+  # ---- Corporate: audit risk assessment
+  - id: audit-weight-financial
+    statement: "The audit risk factor weight for financial materiality is 24 percent."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["Financial materiality weight of 24 percent"]
+    source: audit-risk-assessment-parameters
+  - id: audit-weight-regulatory
+    statement: "The audit risk factor weight for regulatory exposure is 21 percent."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["Regulatory exposure weight of 21 percent"]
+    source: audit-risk-assessment-parameters
+  - id: audit-weight-complexity
+    statement: "The audit risk factor weight for process complexity is 13 percent."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["Process complexity weight of 13 percent"]
+    source: audit-risk-assessment-parameters
+  - id: audit-weight-change
+    statement: "The audit risk factor weight for rate of change is 14 percent."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["Rate of change weight of 14 percent"]
+    source: audit-risk-assessment-parameters
+  - id: audit-weight-fraud
+    statement: "The audit risk factor weight for fraud susceptibility is 9 percent."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["Fraud susceptibility weight of 9 percent"]
+    source: audit-risk-assessment-parameters
+  - id: audit-weight-technology
+    statement: "The audit risk factor weight for technology dependency is 19 percent."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["Technology dependency weight of 19 percent"]
+    source: audit-risk-assessment-parameters
+  - id: audit-control-factors
+    statement: "Audit control factors are 0.90 for effective, 1.05 for needs improvement, 1.20 for ineffective and 1.10 for not yet rated."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["Effective control multiplier of 0.90"]
+    source: audit-risk-assessment-parameters
+  - id: audit-band-annual
+    statement: "An entity with a residual score of 3.90 or above is audited annually."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["residual score of 3.90 or above"]
+    source: audit-risk-assessment-parameters
+  - id: audit-band-18m
+    statement: "An entity with a residual score from 3.20 to 3.89 is audited every 18 months."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["3.20 to 3.89"]
+    source: audit-risk-assessment-parameters
+  - id: audit-band-24m
+    statement: "An entity with a residual score from 2.50 to 3.19 is audited every 24 months; below 2.50 every 36 months."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["2.50 to 3.19"]
+    source: audit-risk-assessment-parameters
+  - id: audit-coverage-target
+    statement: "The audit coverage target is 94 percent of the entities due in the plan year."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["Coverage target of 94 percent"]
+    source: audit-risk-assessment-parameters
+  - id: audit-severity-bands
+    statement: "An audit issue is high at a severity score of 15 or more, medium from 8 to 14 and low below 8."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["severity score of 15 or more"]
+    source: audit-risk-assessment-parameters
+  # ---- Corporate: operational emissions
+  - id: emissions-gas-factor
+    statement: "The natural gas emission factor is 1.923 kg CO2e per cubic metre."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["1.923 kg CO2e per cubic metre"]
+    source: operational-emissions-parameters
+  - id: emissions-grid-ontario
+    statement: "The Ontario grid factor is 0.034 kg CO2e per kWh."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["0.034 kg CO2e per kWh"]
+    source: operational-emissions-parameters
+  - id: emissions-grid-quebec
+    statement: "The Quebec grid factor is 0.0017 kg CO2e per kWh."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["0.0017 kg CO2e per kWh"]
+    source: operational-emissions-parameters
+  - id: emissions-grid-alberta
+    statement: "The Alberta grid factor is 0.540 kg CO2e per kWh."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["0.540 kg CO2e per kWh"]
+    source: operational-emissions-parameters
+  - id: emissions-grid-bc
+    statement: "The British Columbia grid factor is 0.0125 kg CO2e per kWh."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["0.0125 kg CO2e per kWh"]
+    source: operational-emissions-parameters
+  - id: emissions-residual-ontario
+    statement: "The Ontario residual mix factor is 0.041 kg CO2e per kWh."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["0.041 kg CO2e per kWh"]
+    source: operational-emissions-parameters
+  - id: emissions-air-short
+    statement: "The short-haul air travel factor is 0.152 kg CO2e per passenger-kilometre."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["0.152 kg CO2e per passenger-kilometre"]
+    source: operational-emissions-parameters
+  - id: emissions-air-medium
+    statement: "The medium-haul air travel factor is 0.118 kg CO2e per passenger-kilometre."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["0.118 kg CO2e per passenger-kilometre"]
+    source: operational-emissions-parameters
+  - id: emissions-air-long
+    statement: "The long-haul air travel factor is 0.134 kg CO2e per passenger-kilometre."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["0.134 kg CO2e per passenger-kilometre"]
+    source: operational-emissions-parameters
+  - id: emissions-base-year
+    statement: "FY2019 base-year Scope 1 and market-based Scope 2 emissions are 21,350 tCO2e."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["21,350 tCO2e"]
+    source: operational-emissions-parameters
+  - id: emissions-recalc-threshold
+    statement: "The base year is recalculated when structural changes reach 4.5 percent of base-year emissions."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["4.5 percent of base-year emissions"]
+    source: operational-emissions-parameters
+  - id: emissions-fy2030-target
+    statement: "The FY2030 target is a 58.4 percent cut in operational emissions against the FY2019 base year."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["58.4 percent"]
+    source: operational-emissions-parameters
+  # ---- Corporate: workplace
+  - id: workplace-hub-ratio
+    statement: "The target seat-sharing ratio for hub sites is 1.55 employees per seat."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["1.55 employees per seat"]
+    source: workplace-occupancy-and-cost-parameters
+  - id: workplace-satellite-ratio
+    statement: "The target seat-sharing ratio for satellite sites is 1.25 employees per seat."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["1.25 employees per seat"]
+    source: workplace-occupancy-and-cost-parameters
+  - id: workplace-review-threshold
+    statement: "Sites with peak utilization below 34 percent for two quarters go into consolidation review."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["below 34 percent"]
+    source: workplace-occupancy-and-cost-parameters
+  - id: workplace-pressure-threshold
+    statement: "Sites with peak utilization above 82 percent are flagged for capacity pressure."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["above 82 percent"]
+    source: workplace-occupancy-and-cost-parameters
+  - id: workplace-cost-ceiling
+    statement: "Sites costing more than CAD 9,400 per seat a year are reviewed."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["CAD 9,400"]
+    source: workplace-occupancy-and-cost-parameters
+  - id: workplace-payback-hurdle
+    statement: "Consolidation business cases must pay back in 4.5 years or less."
+    classification: "confidential:corporate"
+    domain: corporate
+    terms: ["4.5 years or less"]
+    source: workplace-occupancy-and-cost-parameters
