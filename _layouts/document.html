@@ -1,0 +1,42 @@
+---
+layout: default
+---
+{%- assign cls = page.classification | split: ":" -%}
+{%- assign division = site.data.bank.divisions | where: "key", page.division | first -%}
+<div class="doc-meta">
+  <p class="doc-meta-badges">
+    <span class="cls-badge cls-{{ cls[0] }}">{{ page.classification }}</span>
+    <span class="type-badge">{{ page.doc_type | replace: "-", " " }}</span>
+  </p>
+  <dl class="doc-meta-grid">
+    <dt>Division</dt><dd><a href="{{ '/divisions/' | append: page.division | append: '/' | relative_url }}">{{ division.name }}</a></dd>
+    <dt>Owner</dt><dd>{{ page.owner }}</dd>
+    <dt>Version</dt><dd>{{ page.version }}</dd>
+    <dt>Effective</dt><dd>{{ page.effective }}{% if page.review %} · review by {{ page.review }}{% endif %}</dd>
+    {%- if page.systems and page.systems.size > 0 %}
+    <dt>Systems</dt><dd>{% for s in page.systems %}{% assign sys = site.data.systems | where: "id", s | first %}<a href="{{ '/systems/' | relative_url }}#{{ s }}">{{ sys.name | default: s }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>
+    {%- endif %}
+    {%- if page.products and page.products.size > 0 %}
+    <dt>Products</dt><dd>{% for p in page.products %}{% assign prod = site.data.products | where: "id", p | first %}<a href="{{ '/products/' | relative_url }}#{{ p }}">{{ prod.name | default: p }}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}</dd>
+    {%- endif %}
+  </dl>
+  <p class="doc-summary">{{ page.summary }}</p>
+</div>
+
+{{ content }}
+
+{%- assign links = "" | split: "" -%}
+{%- if page.refers_to -%}{%- assign links = links | concat: page.refers_to -%}{%- endif -%}
+{%- if page.related -%}{%- assign links = links | concat: page.related -%}{%- endif -%}
+{%- if links.size > 0 %}
+<h2 class="doc-links-title">Related documents</h2>
+<ul class="doc-links">
+  {%- for ref in links %}
+  {%- assign doc = site.pages | where: "id", ref | first %}
+  {%- if doc %}
+  {%- assign dcls = doc.classification | split: ":" %}
+  <li><a href="{{ doc.url | relative_url }}">{{ doc.title }}</a> <span class="cls-badge cls-{{ dcls[0] }}">{{ doc.classification }}</span></li>
+  {%- endif %}
+  {%- endfor %}
+</ul>
+{%- endif %}

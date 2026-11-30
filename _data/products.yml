@@ -1,0 +1,98 @@
+# Juniper Bay products and services. Figures in `summary` are public terms.
+# Products marked `showcase: true` also appear in openCG's showcase packs (demo/packs/); their terms must
+# match facts/facts.yaml exactly.
+
+# Personal Banking
+- {id: everyday-chequing, name: Everyday Chequing, division: retail, category: Deposits, showcase: true, summary: "Personal chequing; CAD 10 a month with 20 debit transactions; fee waivable."}
+- {id: premium-chequing, name: Premium Chequing, division: retail, category: Deposits, showcase: true, summary: "Personal chequing; CAD 25 a month, unlimited transactions; waived with a CAD 25,000 combined balance."}
+- {id: student-chequing, name: Student Chequing, division: retail, category: Deposits, showcase: true, summary: "Chequing for eligible students; no monthly fee, unlimited transactions."}
+- {id: newcomer-package, name: Newcomer Banking Package, division: retail, category: Deposits, summary: "For newcomers to Canada in their first five years: a year of Premium Chequing at no monthly fee, a credit card without Canadian credit history and a safe deposit box discount."}
+- {id: senior-rebate, name: Seniors' Rebate, division: retail, category: Deposits, summary: "A 25% monthly fee rebate on personal chequing for clients aged 60 and over."}
+- {id: everyday-savings, name: Everyday Savings, division: retail, category: Deposits, showcase: true, summary: "Savings; no monthly fee, two free withdrawals, tiered interest posted monthly."}
+- {id: high-interest-savings, name: High Interest Savings, division: retail, category: Deposits, showcase: true, summary: "Savings; no monthly fee, two free withdrawals, a higher rate posted monthly."}
+- {id: usd-account, name: US Dollar Account, division: retail, category: Deposits, summary: "US-dollar chequing and savings for personal clients."}
+- {id: gic, name: Guaranteed Investment Certificates, division: retail, category: Deposits, summary: "Non-redeemable and cashable GICs from 30 days to 5 years, in registered and non-registered plans."}
+- {id: registered-plans, name: Registered plans (RRSP, TFSA, RESP, RRIF, FHSA), division: retail, category: Deposits, summary: "Registered savings plans holding deposits and GICs at the bank; investment versions are held at Juniper Bay Wealth."}
+- {id: overdraft-protection, name: Overdraft Protection, division: retail, category: Lending, showcase: true, summary: "Optional overdraft on personal chequing; limits from CAD 100 to CAD 1,000; CAD 5 in months it's used."}
+- {id: fixed-mortgage, name: Fixed-Rate Mortgage, division: retail, category: Mortgages, summary: "Closed fixed-rate mortgages with 1- to 10-year terms; annual prepayment of up to 15% of the original principal."}
+- {id: variable-mortgage, name: Variable-Rate Mortgage, division: retail, category: Mortgages, summary: "Closed variable-rate mortgages with 3- and 5-year terms; payments fixed, amortization adjusts."}
+- {id: home-equity-line, name: Juniper Home Equity Line, division: retail, category: Mortgages, summary: "Readvanceable mortgage combining a mortgage with a home equity line of credit, up to 65% of home value for the line."}
+- {id: personal-loan, name: Personal loan, division: retail, category: Lending, showcase: true, summary: "Unsecured personal loan decided by the retail credit decision engine."}
+- {id: personal-loc, name: Personal line of credit, division: retail, category: Lending, showcase: true, summary: "Unsecured personal line of credit decided by the retail credit decision engine."}
+- {id: student-loc, name: Student Line of Credit, division: retail, category: Lending, summary: "Line of credit for post-secondary students, interest-only payments while studying."}
+- {id: auto-loan, name: Auto Loan, division: retail, category: Lending, summary: "Vehicle financing arranged directly or through dealerships."}
+- {id: cash-back-card, name: Cash Back Card, division: retail, category: Cards, summary: "No-fee credit card earning cash back on purchases."}
+- {id: travel-rewards-card, name: Travel Rewards Card, division: retail, category: Cards, summary: "Premium travel credit card with points, travel insurance and lounge access; annual fee CAD 139."}
+- {id: low-rate-card, name: Low Rate Card, division: retail, category: Cards, summary: "Credit card with a lower purchase interest rate; annual fee CAD 29."}
+- {id: secured-card, name: Secured Card, division: retail, category: Cards, summary: "Credit card secured by a deposit, for building credit."}
+- {id: credit-card, name: Credit card (all personal cards), division: retail, category: Cards, showcase: true, summary: "Personal credit cards decided by the retail credit decision engine."}
+- {id: hardship-programme, name: Financial Hardship Programme, division: retail, category: Client assistance, showcase: true, summary: "Deferrals, reduced payments, term extensions, interest and fee pauses, or consolidation for customers in difficulty."}
+- {id: safe-deposit, name: Safe Deposit Boxes, division: retail, category: Services, summary: "Safe deposit boxes in selected branches."}
+
+# Business and Commercial Banking
+- {id: business-chequing, name: Business Chequing, division: commercial, category: Deposits, summary: "Business chequing plans from Starter to Unlimited for small businesses."}
+- {id: business-savings, name: Business Investment Account, division: commercial, category: Deposits, summary: "Interest-bearing savings for business surplus cash."}
+- {id: small-business-loan, name: Small Business Loan, division: commercial, category: Lending, summary: "Term loans and lines of credit for small businesses, including Canada Small Business Financing Program loans."}
+- {id: business-card, name: Business Credit Card, division: commercial, category: Cards, summary: "Business credit cards with employee cards and expense controls."}
+- {id: commercial-term-loan, name: Commercial Term Loan, division: commercial, category: Lending, summary: "Secured term lending for mid-market companies."}
+- {id: operating-line, name: Operating Line of Credit, division: commercial, category: Lending, summary: "Revolving operating facilities margined against receivables and inventory."}
+- {id: cre-lending, name: Commercial Real Estate Lending, division: commercial, category: Lending, summary: "Construction, term and bridge financing for income-producing real estate."}
+- {id: agri-lending, name: Agriculture Lending, division: commercial, category: Lending, summary: "Farm mortgages, equipment and operating credit for agriculture and agri-food clients."}
+- {id: equipment-finance, name: Equipment Finance and Leasing, division: commercial, category: Lending, summary: "Loans and leases for vehicles, machinery and technology equipment."}
+- {id: cash-management, name: Cash Management Services, division: commercial, category: Cash management, summary: "Business online banking, payables and receivables, payroll files, positive pay and account reconciliation."}
+- {id: merchant-services, name: Merchant Services, division: commercial, category: Payments, summary: "Card acceptance at point of sale and online, settled next business day; delivered by Juniper Bay Payments."}
+- {id: letters-of-credit, name: Letters of Credit and Guarantees, division: commercial, category: Trade finance, summary: "Import and export letters of credit, standby letters of credit and bank guarantees."}
+- {id: supply-chain-finance, name: Supply Chain Finance, division: commercial, category: Trade finance, summary: "Receivables purchase and payables finance programmes for corporate buyers and their suppliers."}
+
+# Wealth Management
+- {id: harbour-preservation, name: Harbour Preservation, division: wealth, category: Managed portfolios, showcase: true, summary: "Managed portfolio; low risk; 20% target equity; for clients who value stability and income."}
+- {id: harbour-income, name: Harbour Income, division: wealth, category: Managed portfolios, showcase: true, summary: "Managed portfolio; low to medium risk; 40% target equity."}
+- {id: harbour-balanced, name: Harbour Balanced, division: wealth, category: Managed portfolios, showcase: true, summary: "Managed portfolio; medium risk; 60% target equity."}
+- {id: harbour-growth, name: Harbour Growth, division: wealth, category: Managed portfolios, showcase: true, summary: "Managed portfolio; medium to high risk; 80% target equity."}
+- {id: harbour-equity, name: Harbour Equity, division: wealth, category: Managed portfolios, showcase: true, summary: "Managed portfolio; high risk; 100% target equity."}
+- {id: full-service-brokerage, name: Full-Service Brokerage Account, division: wealth, category: Advice, summary: "Advisor-led investment accounts with fee-based or commission pricing."}
+- {id: direct-investing, name: Juniper Direct Investing, division: wealth, category: Self-directed, summary: "Self-directed online trading; CAD 6.95 per stock or ETF trade, no commission on Juniper Bay ETFs."}
+- {id: private-banking, name: Private Banking, division: wealth, category: Private banking, summary: "Banking, credit and wealth planning for high-net-worth clients, with a dedicated private banker."}
+- {id: estate-services, name: Estate and Trust Services, division: wealth, category: Trust, summary: "Executor, trustee, power of attorney and estate settlement services from Juniper Bay Trust Company."}
+- {id: jb-mutual-funds, name: Juniper Bay Mutual Funds, division: wealth, category: Funds, summary: "Mutual funds managed by Juniper Bay Asset Management across money market, fixed income, balanced and equity mandates."}
+- {id: jb-etfs, name: Juniper Bay ETFs, division: wealth, category: Funds, summary: "Exchange-traded funds listed on the TSX, including index and factor strategies."}
+- {id: financial-planning, name: Financial Planning, division: wealth, category: Advice, summary: "Retirement, education, tax and estate planning by certified financial planners."}
+
+# Insurance
+- {id: creditor-mortgage, name: Mortgage Protection Insurance, division: insurance, category: Creditor insurance, summary: "Optional life and disability creditor insurance on Juniper Bay mortgages."}
+- {id: creditor-loc, name: Loan and Line Protection, division: insurance, category: Creditor insurance, summary: "Optional life, disability and job-loss creditor insurance on personal loans and lines of credit."}
+- {id: card-balance-protection, name: Card Balance Protection, division: insurance, category: Creditor insurance, summary: "Optional balance protection on personal credit cards."}
+- {id: term-life, name: Term Life Insurance, division: insurance, category: Life and health, summary: "10-, 20- and 30-year term life coverage from CAD 100,000."}
+- {id: health-dental, name: Health and Dental Insurance, division: insurance, category: Life and health, summary: "Individual health and dental plans for people without workplace coverage."}
+- {id: travel-medical, name: Travel Medical Insurance, division: insurance, category: Travel, summary: "Single-trip and annual travel medical and trip-cancellation insurance; also bundled with the Travel Rewards Card."}
+
+# Payments
+- {id: domestic-wire, name: Outgoing and incoming domestic wire, division: payments, category: Wires, showcase: true, summary: "Outgoing CAD 25, incoming CAD 10; same-day cut-off 4:00 p.m. ET."}
+- {id: international-wire, name: Outgoing and incoming international wire, division: payments, category: Wires, showcase: true, summary: "Outgoing CAD 45, incoming CAD 15; same-day cut-off 2:00 p.m. ET."}
+- {id: eft, name: Electronic funds transfer (EFT), division: payments, category: EFT, showcase: true, summary: "Pre-authorized debits, direct deposit credits and same-day EFT files for business clients."}
+- {id: rtr-payments, name: Real-time payments (Real-Time Rail), division: payments, category: Real-time, showcase: true, summary: "Instant, final ISO 20022 payments over Payments Canada's Real-Time Rail, 24/7; outgoing CAD 1.50."}
+- {id: request-for-payment, name: Request for payment, division: payments, category: Real-time, showcase: true, summary: "Real-time request-for-payment service; CAD 0.50."}
+- {id: lynx-payments, name: Lynx high-value payments, division: payments, category: Wires, showcase: true, summary: "High-value payments over Payments Canada's Lynx, native ISO 20022."}
+- {id: email-money-transfer, name: Email money transfer, division: payments, category: Person-to-person, summary: "Person-to-person transfers by email or mobile number, included in personal chequing plans."}
+- {id: bill-payments, name: Bill Payments, division: payments, category: Bill payments, summary: "Bill payments to 15,000 registered billers through digital channels and branches."}
+- {id: debit-card, name: Juniper Bay Debit Card, division: payments, category: Cards, summary: "Debit card for ATM, point-of-sale, contactless and online purchases."}
+
+# Capital Markets
+- {id: fx-services, name: Foreign Exchange Services, division: capital-markets, category: Global Markets, summary: "Spot, forward and swap FX for corporate and institutional clients, including electronic execution."}
+- {id: rates-derivatives, name: Interest Rate Derivatives, division: capital-markets, category: Global Markets, summary: "Interest rate swaps, caps and floors for corporate hedging."}
+- {id: fixed-income-trading, name: Fixed Income Sales and Trading, division: capital-markets, category: Global Markets, summary: "Government, provincial and corporate bond trading and primary dealer activity."}
+- {id: equity-trading, name: Institutional Equities, division: capital-markets, category: Global Markets, summary: "Cash equities, program trading and equity derivatives for institutions."}
+- {id: commodities, name: Commodity Hedging, division: capital-markets, category: Global Markets, summary: "Energy, metals and agricultural commodity hedging for corporate clients."}
+- {id: ma-advisory, name: Mergers and Acquisitions Advisory, division: capital-markets, category: Investment Banking, summary: "Sell-side, buy-side and fairness opinion advisory."}
+- {id: ecm, name: Equity Capital Markets, division: capital-markets, category: Investment Banking, summary: "IPOs, follow-on offerings and private placements."}
+- {id: dcm, name: Debt Capital Markets, division: capital-markets, category: Investment Banking, summary: "Investment-grade, high-yield and sustainable bond issuance."}
+- {id: corporate-lending, name: Corporate Lending, division: capital-markets, category: Corporate Banking, summary: "Bilateral and syndicated credit facilities for large corporates."}
+- {id: prime-brokerage, name: Prime Services, division: capital-markets, category: Prime Services, summary: "Prime brokerage, securities lending and financing for hedge funds and asset managers."}
+- {id: research, name: Equity and Fixed Income Research, division: capital-markets, category: Research, summary: "Published research on Canadian and global issuers, sectors and economics."}
+
+# Digital
+- {id: mobile-app, name: Juniper Bay mobile app, division: digital, category: Digital, summary: "Banking, investing, cards and payments on iOS and Android; 7.8 million active users."}
+- {id: online-banking, name: Online banking, division: digital, category: Digital, summary: "Personal online banking on the web."}
+- {id: digital-onboarding, name: Open an account online, division: digital, category: Digital, summary: "Open chequing, savings and cards online in about 10 minutes with digital ID verification."}
+- {id: spend-insights, name: Spend Insights, division: digital, category: Digital, summary: "In-app spending categorization, budgets and subscription alerts."}
+- {id: open-banking-connect, name: Connected Apps, division: digital, category: Open banking, summary: "Share account data with accredited apps under Canada's consumer-driven banking framework, with consent managed in the app."}

@@ -1,0 +1,58 @@
+# Real, public laws, regulators and guidance that Juniper Bay documents cite.
+# Documents may name these, but must not quote or paraphrase them as authoritative guidance.
+
+regulators:
+  - {id: osfi, name: "Office of the Superintendent of Financial Institutions (OSFI)"}
+  - {id: fcac, name: "Financial Consumer Agency of Canada (FCAC)"}
+  - {id: fintrac, name: "Financial Transactions and Reports Analysis Centre of Canada (FINTRAC)"}
+  - {id: cdic, name: "Canada Deposit Insurance Corporation (CDIC)"}
+  - {id: boc, name: "Bank of Canada"}
+  - {id: payments-canada, name: "Payments Canada"}
+  - {id: ciro, name: "Canadian Investment Regulatory Organization (CIRO)"}
+  - {id: csa, name: "Canadian Securities Administrators (CSA) and provincial securities commissions"}
+  - {id: opc, name: "Office of the Privacy Commissioner of Canada"}
+  - {id: sec-finra, name: "US Securities and Exchange Commission and FINRA"}
+  - {id: obsi, name: "Ombudsman for Banking Services and Investments (OBSI)"}
+
+regulations:
+  - {id: bank-act, name: "Bank Act"}
+  - {id: pcmltfa, name: "Proceeds of Crime (Money Laundering) and Terrorist Financing Act"}
+  - {id: sema, name: "Special Economic Measures Act and Canadian sanctions regulations"}
+  - {id: pipeda, name: "Personal Information Protection and Electronic Documents Act (PIPEDA)"}
+  - {id: quebec-law25, name: "Quebec Act respecting the protection of personal information in the private sector (Law 25)"}
+  - {id: cfpoa, name: "Corruption of Foreign Public Officials Act"}
+  - {id: rpaa, name: "Retail Payment Activities Act"}
+  - {id: payments-canada-rules, name: "Payments Canada by-laws and rules (Lynx, ACSS, Real-Time Rail)"}
+  - {id: fcac-cpf, name: "Financial Consumer Protection Framework (Bank Act)"}
+  - {id: osfi-corporate-governance, name: "OSFI Corporate Governance Guideline"}
+  - {id: osfi-e21, name: "OSFI Guideline E-21 Operational Risk and Resilience"}
+  - {id: osfi-b10, name: "OSFI Guideline B-10 Third-Party Risk Management"}
+  - {id: osfi-b13, name: "OSFI Guideline B-13 Technology and Cyber Risk Management"}
+  - {id: osfi-e23, name: "OSFI Guideline E-23 Model Risk Management"}
+  - {id: osfi-b20, name: "OSFI Guideline B-20 Residential Mortgage Underwriting Practices and Procedures"}
+  - {id: osfi-b12, name: "OSFI Guideline B-12 Interest Rate Risk Management"}
+  - {id: osfi-b15, name: "OSFI Guideline B-15 Climate Risk Management"}
+  - {id: osfi-e18, name: "OSFI Guideline E-18 Stress Testing"}
+  - {id: osfi-e19, name: "OSFI Guideline E-19 Internal Capital Adequacy Assessment Process (ICAAP)"}
+  - {id: osfi-e13, name: "OSFI Guideline E-13 Regulatory Compliance Management"}
+  - {id: osfi-car, name: "OSFI Capital Adequacy Requirements (CAR) Guideline"}
+  - {id: osfi-lar, name: "OSFI Liquidity Adequacy Requirements (LAR) Guideline"}
+  - {id: osfi-tlac, name: "OSFI Total Loss Absorbing Capacity (TLAC) Guideline"}
+  - {id: osfi-recovery, name: "OSFI recovery planning expectations for D-SIBs"}
+  - {id: osfi-incident-reporting, name: "OSFI Technology and Cyber Security Incident Reporting advisory"}
+  - {id: osfi-integrity-security, name: "OSFI Integrity and Security Guideline"}
+  - {id: osfi-accounting, name: "OSFI accounting guidelines"}
+  - {id: cdic-resolution, name: "CDIC resolution planning by-law"}
+  - {id: ciro-rules, name: "CIRO Investment Dealer and Partially Consolidated Rules"}
+  - {id: ni-31-103, name: "National Instrument 31-103 Registration Requirements (client focused reforms)"}
+  - {id: ni-51-102, name: "National Instrument 51-102 Continuous Disclosure Obligations"}
+  - {id: ni-52-109, name: "National Instrument 52-109 Certification of Disclosure in Issuers' Annual and Interim Filings"}
+  - {id: securities-act, name: "Provincial securities acts (insider trading and tipping)"}
+  - {id: ifrs, name: "International Financial Reporting Standards (IFRS 9, IFRS 17)"}
+  - {id: bcbs-239, name: "BCBS 239 Principles for effective risk data aggregation and risk reporting"}
+  - {id: pci-dss, name: "Payment Card Industry Data Security Standard (PCI DSS)"}
+  - {id: fatca-crs, name: "FATCA and the Common Reporting Standard (Part XVIII and XIX of the Income Tax Act)"}
+  - {id: fsb-compensation, name: "Financial Stability Board Principles for Sound Compensation Practices"}
+  - {id: canada-labour-code, name: "Canada Labour Code"}
+  - {id: accessible-canada-act, name: "Accessible Canada Act"}
+  - {id: ccir-guidance, name: "CCIR and CISRO Guidance on Conduct of Insurance Business and Fair Treatment of Customers"}

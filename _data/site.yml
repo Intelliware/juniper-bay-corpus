@@ -1,0 +1,5 @@
+# Site-only data used by the Jekyll layouts.
+classifications:
+  - {key: public, prefix: public, label: Public}
+  - {key: internal, prefix: internal, label: Internal}
+  - {key: confidential, prefix: "confidential:", label: Confidential}

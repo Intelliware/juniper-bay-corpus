@@ -1,0 +1,282 @@
+# Juniper Bay Financial Group: the institution, its legal entities and its divisions.
+# Every figure here is public (it would appear in the annual report) unless a field says otherwise.
+# Division keys are also the confidential domains: a division's confidential documents are
+# classified confidential:<key>.
+
+name: Juniper Bay Financial Group
+short_name: Juniper Bay
+country: Canada
+headquarters: Toronto, Ontario
+founded: 1871
+fiscal_year_end: October 31
+disclaimer: "Juniper Bay Financial Group is fictional. Its people, figures and documents are illustrative and are not legal or regulatory guidance."
+public_profile:
+  total_assets: "CAD 1.12 trillion"
+  clients: "17.4 million"
+  employees: "86,000"
+  branches: "1,140 branches in Canada"
+  atms: "3,900 ATMs"
+  countries: "operations in Canada, the United States and 11 other countries"
+  cet1_ratio_reported: "13.2%"
+  credit_rating_note: "Rated in the AA category by the major agencies"
+  dsib: "Designated a domestic systemically important bank (D-SIB) by OSFI"
+  listed: "Common shares listed on the Toronto Stock Exchange and the New York Stock Exchange"
+
+entities:
+  - key: jbfg
+    name: Juniper Bay Financial Group Inc.
+    role: Parent holding company
+  - key: bank
+    name: Juniper Bay Bank
+    role: Schedule I bank under the Bank Act; CDIC member; regulated by OSFI and FCAC
+  - key: wealth
+    name: Juniper Bay Wealth Inc.
+    role: Investment dealer and portfolio manager; CIRO member
+  - key: trust
+    name: Juniper Bay Trust Company
+    role: Federally regulated trust company; estates, trusts and custody
+  - key: am
+    name: Juniper Bay Asset Management Inc.
+    role: Investment fund manager for the Juniper Bay mutual funds and ETFs
+  - key: insurance
+    name: Juniper Bay Insurance Company
+    role: Federally regulated life insurer; creditor, life, health and travel insurance
+  - key: securities
+    name: Juniper Bay Securities Inc.
+    role: Investment dealer for Capital Markets; CIRO member
+  - key: us
+    name: Juniper Bay Securities USA LLC
+    role: US broker-dealer; registered with the SEC and FINRA
+  - key: payments
+    name: Juniper Bay Payments Inc.
+    role: Payments subsidiary for business clients; direct participant in Lynx and the Real-Time Rail through Juniper Bay Bank
+
+executives:
+  - {role: "President and Chief Executive Officer", division: corporate}
+  - {role: "Group Head, Personal Banking", division: retail}
+  - {role: "Group Head, Business and Commercial Banking", division: commercial}
+  - {role: "Group Head, Wealth Management", division: wealth}
+  - {role: "President, Juniper Bay Insurance", division: insurance}
+  - {role: "President, Juniper Bay Payments", division: payments}
+  - {role: "Group Head, Capital Markets", division: capital-markets}
+  - {role: "Group Treasurer", division: treasury}
+  - {role: "Chief Digital Officer", division: digital}
+  - {role: "Chief Operating and Technology Officer", division: technology}
+  - {role: "Chief Information Security Officer", division: technology}
+  - {role: "Chief Data and Analytics Officer", division: technology}
+  - {role: "Chief Risk Officer", division: risk}
+  - {role: "Chief Compliance Officer", division: compliance}
+  - {role: "Chief Anti-Money Laundering Officer", division: compliance}
+  - {role: "Chief Privacy Officer", division: compliance}
+  - {role: "Chief Financial Officer", division: finance}
+  - {role: "Chief Human Resources Officer", division: hr}
+  - {role: "General Counsel", division: corporate}
+  - {role: "Chief Auditor", division: corporate}
+
+divisions:
+  - key: retail
+    name: Personal Banking
+    entity: bank
+    head: Group Head, Personal Banking
+    summary: Everyday banking, savings, mortgages, personal lending and cards for individuals, through branches, the contact centre and digital channels.
+    units:
+      - Everyday Banking and Deposits
+      - Mortgages and Home Equity
+      - Personal Lending
+      - Card Services
+      - Branch Network
+      - Contact Centre
+      - Collections and Recoveries
+      - Newcomer and Student Banking
+      - Retail Credit Risk Strategy
+
+  - key: commercial
+    name: Business and Commercial Banking
+    entity: bank
+    head: Group Head, Business and Commercial Banking
+    summary: Banking, lending, cash management and trade finance for small businesses, mid-market companies, agriculture and commercial real estate.
+    units:
+      - Small Business Banking
+      - Commercial Banking (mid-market)
+      - Agriculture and Agri-Food
+      - Commercial Real Estate
+      - Cash Management Services
+      - Trade Finance
+      - Equipment Finance and Leasing
+      - Commercial Credit Adjudication
+      - Special Loans and Workout
+
+  - key: wealth
+    name: Wealth Management
+    entity: wealth
+    head: Group Head, Wealth Management
+    summary: Advice-based and self-directed investing, private banking, estates and trusts, and the Juniper Bay funds.
+    units:
+      - Full-Service Brokerage
+      - Direct Investing
+      - Private Banking
+      - Estates and Trusts (Juniper Bay Trust Company)
+      - Juniper Bay Asset Management
+      - Financial Planning
+      - Wealth Operations
+      - Wealth Compliance
+
+  - key: insurance
+    name: Insurance
+    entity: insurance
+    head: President, Juniper Bay Insurance
+    summary: Creditor insurance on loans, mortgages and cards; term life, health and travel insurance sold through the bank's channels.
+    units:
+      - Creditor Insurance
+      - Life and Health
+      - Travel Insurance
+      - Underwriting
+      - Claims
+      - Actuarial and Appointed Actuary
+      - Insurance Distribution Compliance
+
+  - key: payments
+    name: Payments
+    entity: payments
+    head: President, Juniper Bay Payments
+    summary: Wires, Lynx, EFT, the Real-Time Rail, card issuing processing and merchant acquiring, with fraud and sanctions operations.
+    units:
+      - Wires and High-Value Payments
+      - EFT and Clearing
+      - Real-Time Payments
+      - Card Issuing Processing
+      - Merchant Acquiring
+      - Fraud Operations
+      - Sanctions Screening Operations
+      - Payments Operations
+
+  - key: capital-markets
+    name: Capital Markets
+    entity: securities
+    head: Group Head, Capital Markets
+    summary: Sales and trading, investment banking, corporate lending, prime services and research for corporate, institutional and government clients.
+    units:
+      - Global Markets – Rates
+      - Global Markets – Foreign Exchange
+      - Global Markets – Credit
+      - Global Markets – Equities
+      - Global Markets – Commodities
+      - Investment Banking (M&A, ECM, DCM)
+      - Corporate Banking
+      - Prime Services and Securities Lending
+      - Equity and Fixed Income Research
+      - Capital Markets Middle Office
+
+  - key: treasury
+    name: Corporate Treasury
+    entity: bank
+    head: Group Treasurer
+    summary: "Balance-sheet management for the group: liquidity, funding, capital, interest-rate risk in the banking book, funds transfer pricing and securitization."
+    units:
+      - Asset-Liability Management
+      - Liquidity Management
+      - Wholesale Funding and Debt Investor Relations
+      - Capital Management
+      - Funds Transfer Pricing
+      - Treasury Operations
+      - Securitization
+
+  - key: digital
+    name: Digital Banking
+    entity: bank
+    head: Chief Digital Officer
+    summary: The mobile app, online banking, digital onboarding, open banking, personalization and the design system.
+    units:
+      - Mobile Banking
+      - Online Banking
+      - Digital Onboarding and Identity
+      - Open Banking (consumer-driven banking)
+      - Personalization and Digital Marketing
+      - Design System and Accessibility
+      - Digital Product Analytics
+
+  - key: technology
+    name: Technology and Operations
+    entity: bank
+    head: Chief Operating and Technology Officer
+    summary: Enterprise architecture, infrastructure and cloud, cyber security, data and AI, application engineering, IT service management and the operations centres.
+    units:
+      - Enterprise Architecture
+      - Infrastructure and Cloud
+      - Cyber Security
+      - Data and Analytics (including AI)
+      - Application Engineering
+      - IT Service Management
+      - Technology Resilience
+      - Operations Centres
+
+  - key: risk
+    name: Risk Management
+    entity: jbfg
+    head: Chief Risk Officer
+    summary: The second line of defence for credit, market, operational, liquidity, model, climate and third-party risk, and the risk appetite framework.
+    units:
+      - Enterprise Risk and Risk Appetite
+      - Retail Credit Risk
+      - Wholesale Credit Risk
+      - Market Risk
+      - Operational Risk
+      - Model Risk Management
+      - Liquidity and IRRBB Oversight
+      - Climate and Environmental Risk
+      - Third-Party Risk Management
+
+  - key: compliance
+    name: Compliance
+    entity: jbfg
+    head: Chief Compliance Officer
+    summary: Regulatory compliance management, AML/ATF, privacy, consumer protection and conduct.
+    units:
+      - Regulatory Compliance Management
+      - Anti-Money Laundering and Anti-Terrorist Financing
+      - Financial Intelligence Unit
+      - Privacy Office
+      - Consumer Protection and Complaints Oversight
+      - Conduct and Ethics
+
+  - key: finance
+    name: Finance
+    entity: jbfg
+    head: Chief Financial Officer
+    summary: Financial and regulatory reporting, accounting policy, tax, planning and analysis, procurement and investor relations.
+    units:
+      - Financial Reporting
+      - Regulatory Reporting
+      - Accounting Policy
+      - Tax
+      - Financial Planning and Analysis
+      - Procurement and Strategic Sourcing
+      - Investor Relations
+
+  - key: hr
+    name: Human Resources
+    entity: jbfg
+    head: Chief Human Resources Officer
+    summary: Talent acquisition, compensation and benefits, learning, employee relations, inclusion and workforce planning.
+    units:
+      - Talent Acquisition
+      - Total Rewards (Compensation and Benefits)
+      - Learning and Development
+      - Employee Relations
+      - HR Operations
+      - Inclusion and Accessibility
+      - Workforce Planning
+
+  - key: corporate
+    name: Corporate Office
+    entity: jbfg
+    head: President and Chief Executive Officer
+    summary: Legal, the corporate secretary and board, internal audit, strategy and corporate development, communications, real estate and sustainability.
+    units:
+      - Legal
+      - Corporate Secretary
+      - Internal Audit
+      - Strategy and Corporate Development
+      - Corporate Communications and Brand
+      - Real Estate and Facilities
+      - Sustainability

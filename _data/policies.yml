@@ -1,0 +1,71 @@
+# Juniper Bay enterprise policies, frameworks and standards.
+# `level`: framework (board-approved), policy (board committee or executive approval) or standard (owner approval).
+# `drivers` are regulation ids from regulations.yml. Policies are internal; their limits are often confidential.
+
+- {id: risk-appetite-framework, name: Risk Appetite Framework, division: risk, level: framework, approver: "Board of Directors", drivers: [osfi-corporate-governance, osfi-e21]}
+- {id: enterprise-risk-mgmt-framework, name: Enterprise Risk Management Framework, division: risk, level: framework, approver: "Risk Committee of the Board", drivers: [osfi-corporate-governance]}
+- {id: credit-risk-policy, name: Credit Risk Policy, division: risk, level: policy, approver: "Risk Committee of the Board", drivers: [osfi-car, osfi-b20]}
+- {id: retail-credit-policy, name: Retail Credit Policy, division: risk, level: policy, approver: "Chief Risk Officer", drivers: [osfi-b20, fcac-cpf]}
+- {id: residential-mortgage-underwriting, name: Residential Mortgage Underwriting Policy, division: risk, level: policy, approver: "Risk Committee of the Board", drivers: [osfi-b20]}
+- {id: wholesale-credit-policy, name: Wholesale Credit Policy, division: risk, level: policy, approver: "Chief Risk Officer", drivers: [osfi-car]}
+- {id: market-risk-policy, name: Market Risk Policy, division: risk, level: policy, approver: "Risk Committee of the Board", drivers: [osfi-car]}
+- {id: operational-risk-framework, name: Operational Risk Management Framework, division: risk, level: framework, approver: "Risk Committee of the Board", drivers: [osfi-e21]}
+- {id: model-risk-policy, name: Model Risk Management Policy, division: risk, level: policy, approver: "Chief Risk Officer", drivers: [osfi-e23]}
+- {id: ai-use-policy, name: Responsible AI Policy, division: risk, level: policy, approver: "Chief Risk Officer", drivers: [osfi-e23, pipeda]}
+- {id: third-party-risk-policy, name: Third-Party Risk Management Policy, division: risk, level: policy, approver: "Risk Committee of the Board", drivers: [osfi-b10]}
+- {id: climate-risk-policy, name: Climate Risk Management Policy, division: risk, level: policy, approver: "Risk Committee of the Board", drivers: [osfi-b15]}
+- {id: stress-testing-policy, name: Enterprise Stress Testing Policy, division: risk, level: policy, approver: "Chief Risk Officer", drivers: [osfi-e18]}
+- {id: liquidity-risk-policy, name: Liquidity and Funding Risk Policy, division: treasury, level: policy, approver: "Risk Committee of the Board", drivers: [osfi-lar]}
+- {id: irrbb-policy, name: Interest Rate Risk in the Banking Book Policy, division: treasury, level: policy, approver: "Risk Committee of the Board", drivers: [osfi-b12]}
+- {id: capital-management-policy, name: Capital Management Policy, division: treasury, level: policy, approver: "Board of Directors", drivers: [osfi-car, osfi-e19, osfi-tlac]}
+- {id: ftp-policy, name: Funds Transfer Pricing Policy, division: treasury, level: policy, approver: "Asset-Liability Committee", drivers: []}
+- {id: recovery-plan, name: Recovery Plan, division: treasury, level: framework, approver: "Board of Directors", drivers: [osfi-recovery, cdic-resolution]}
+- {id: aml-atf-policy, name: Enterprise AML/ATF and Sanctions Policy, division: compliance, level: policy, approver: "Board of Directors", drivers: [pcmltfa, sema]}
+- {id: kyc-standard, name: Know Your Client Standard, division: compliance, level: standard, approver: "Chief Anti-Money Laundering Officer", drivers: [pcmltfa, ciro-rules]}
+- {id: regulatory-compliance-mgmt, name: Regulatory Compliance Management Framework, division: compliance, level: framework, approver: "Audit Committee of the Board", drivers: [osfi-e13]}
+- {id: privacy-policy, name: Enterprise Privacy Policy, division: compliance, level: policy, approver: "Chief Privacy Officer", drivers: [pipeda, quebec-law25]}
+- {id: complaint-handling-policy, name: Complaint Handling Policy, division: compliance, level: policy, approver: "Chief Compliance Officer", drivers: [fcac-cpf, ciro-rules]}
+- {id: code-of-conduct, name: Code of Business Conduct and Ethics, division: compliance, level: framework, approver: "Board of Directors", drivers: [osfi-corporate-governance]}
+- {id: conflicts-of-interest, name: Conflicts of Interest Policy, division: compliance, level: policy, approver: "Chief Compliance Officer", drivers: [ciro-rules, ni-31-103]}
+- {id: information-barriers, name: Information Barriers and Control Room Policy, division: compliance, level: policy, approver: "Chief Compliance Officer", drivers: [ciro-rules, securities-act]}
+- {id: anti-bribery, name: Anti-Bribery and Anti-Corruption Policy, division: compliance, level: policy, approver: "Chief Compliance Officer", drivers: [cfpoa]}
+- {id: whistleblower, name: Whistleblower Policy, division: compliance, level: policy, approver: "Audit Committee of the Board", drivers: [osfi-corporate-governance]}
+- {id: fair-treatment, name: Fair Treatment of Customers and Vulnerable Clients Policy, division: compliance, level: policy, approver: "Chief Compliance Officer", drivers: [fcac-cpf]}
+- {id: info-security-policy, name: Information Security Policy, division: technology, level: policy, approver: "Chief Information Security Officer", drivers: [osfi-b13]}
+- {id: access-control-standard, name: Access Control Standard, division: technology, level: standard, approver: "Chief Information Security Officer", drivers: [osfi-b13]}
+- {id: cryptography-standard, name: Cryptography and Key Management Standard, division: technology, level: standard, approver: "Chief Information Security Officer", drivers: [osfi-b13, pci-dss]}
+- {id: vuln-mgmt-standard, name: Vulnerability Management Standard, division: technology, level: standard, approver: "Chief Information Security Officer", drivers: [osfi-b13]}
+- {id: cloud-standard, name: Cloud Security and Adoption Standard, division: technology, level: standard, approver: "Chief Operating and Technology Officer", drivers: [osfi-b13, osfi-b10]}
+- {id: change-mgmt-standard, name: Technology Change Management Standard, division: technology, level: standard, approver: "Chief Operating and Technology Officer", drivers: [osfi-b13]}
+- {id: incident-mgmt-standard, name: Technology and Cyber Incident Management Standard, division: technology, level: standard, approver: "Chief Operating and Technology Officer", drivers: [osfi-b13, osfi-incident-reporting]}
+- {id: operational-resilience-framework, name: Operational Resilience Framework, division: technology, level: framework, approver: "Risk Committee of the Board", drivers: [osfi-e21]}
+- {id: bcm-standard, name: Business Continuity and Disaster Recovery Standard, division: technology, level: standard, approver: "Chief Operating and Technology Officer", drivers: [osfi-e21, osfi-b13]}
+- {id: data-governance-policy, name: Data Governance Policy, division: technology, level: policy, approver: "Chief Data and Analytics Officer", drivers: [bcbs-239, pipeda]}
+- {id: data-classification, name: Data Classification and Handling Standard, division: technology, level: standard, approver: "Chief Data and Analytics Officer", drivers: [pipeda]}
+- {id: records-retention, name: Records Management and Retention Policy, division: corporate, level: policy, approver: "General Counsel", drivers: [pcmltfa, bank-act]}
+- {id: sdlc-standard, name: Secure Software Development Standard, division: technology, level: standard, approver: "Chief Information Security Officer", drivers: [osfi-b13]}
+- {id: pci-standard, name: Payment Card Data Security Standard, division: payments, level: standard, approver: "Chief Information Security Officer", drivers: [pci-dss]}
+- {id: payments-risk-policy, name: Payments Risk Policy, division: payments, level: policy, approver: "Chief Risk Officer", drivers: [rpaa, payments-canada-rules]}
+- {id: fraud-mgmt-policy, name: Fraud Risk Management Policy, division: payments, level: policy, approver: "Chief Risk Officer", drivers: [fcac-cpf]}
+- {id: accounting-policy-manual, name: Accounting Policy Manual, division: finance, level: policy, approver: "Chief Financial Officer", drivers: [ifrs, osfi-accounting]}
+- {id: disclosure-policy, name: Disclosure Policy, division: finance, level: policy, approver: "Board of Directors", drivers: [ni-51-102, ni-52-109]}
+- {id: expense-policy, name: Travel and Expense Policy, division: finance, level: policy, approver: "Chief Financial Officer", drivers: []}
+- {id: procurement-policy, name: Procurement Policy, division: finance, level: policy, approver: "Chief Financial Officer", drivers: [osfi-b10]}
+- {id: signing-authorities, name: Signing and Approval Authorities Policy, division: finance, level: policy, approver: "Board of Directors", drivers: [bank-act]}
+- {id: tax-risk-policy, name: Tax Risk Management Policy, division: finance, level: policy, approver: "Audit Committee of the Board", drivers: [fatca-crs]}
+- {id: compensation-policy, name: Compensation Policy, division: hr, level: policy, approver: "Human Resources Committee of the Board", drivers: [fsb-compensation]}
+- {id: respectful-workplace, name: Respectful Workplace Policy, division: hr, level: policy, approver: "Chief Human Resources Officer", drivers: [canada-labour-code]}
+- {id: accessibility-policy, name: Accessibility Policy, division: hr, level: policy, approver: "Chief Human Resources Officer", drivers: [accessible-canada-act]}
+- {id: hybrid-work, name: Hybrid Work Policy, division: hr, level: policy, approver: "Chief Human Resources Officer", drivers: []}
+- {id: background-screening, name: Background Screening Standard, division: hr, level: standard, approver: "Chief Human Resources Officer", drivers: [osfi-integrity-security]}
+- {id: board-mandate, name: Board Mandate and Corporate Governance Guidelines, division: corporate, level: framework, approver: "Board of Directors", drivers: [osfi-corporate-governance, bank-act]}
+- {id: integrity-security, name: Integrity and Security Policy, division: corporate, level: policy, approver: "Board of Directors", drivers: [osfi-integrity-security]}
+- {id: internal-audit-charter, name: Internal Audit Charter, division: corporate, level: framework, approver: "Audit Committee of the Board", drivers: [osfi-corporate-governance]}
+- {id: sustainability-policy, name: Sustainability and Climate Disclosure Policy, division: corporate, level: policy, approver: "Board of Directors", drivers: [osfi-b15]}
+- {id: physical-security, name: Physical Security Standard, division: corporate, level: standard, approver: "General Counsel", drivers: []}
+- {id: social-media, name: Social Media and External Communications Policy, division: corporate, level: policy, approver: "General Counsel", drivers: [ni-51-102]}
+- {id: new-product-approval, name: New Product and Initiative Approval Policy, division: risk, level: policy, approver: "Chief Risk Officer", drivers: [osfi-corporate-governance, fcac-cpf]}
+- {id: suitability-standard, name: Suitability and Best Interest Standard, division: wealth, level: standard, approver: "Group Head, Wealth Management", drivers: [ni-31-103, ciro-rules]}
+- {id: insurance-distribution, name: Insurance Distribution and Fair Treatment Policy, division: insurance, level: policy, approver: "President, Juniper Bay Insurance", drivers: [ccir-guidance, bank-act]}
+- {id: trading-limits-policy, name: Trading Book Limits and Delegation Policy, division: capital-markets, level: policy, approver: "Chief Risk Officer", drivers: [osfi-car]}
+- {id: digital-channel-standard, name: Digital Channel Security and Accessibility Standard, division: digital, level: standard, approver: "Chief Digital Officer", drivers: [osfi-b13, accessible-canada-act]}
