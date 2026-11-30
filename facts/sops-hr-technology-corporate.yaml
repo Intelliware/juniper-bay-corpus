@@ -1,0 +1,109 @@
+facts:
+  - id: workplace-investigation-acknowledgement
+    statement: "Employee Relations acknowledges a notice of workplace harassment or violence in writing within 53 hours of receipt."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["within 53 hours"]
+    source: sop-workplace-investigation
+  - id: workplace-investigation-immediate-risk
+    statement: "A notice describing violence, a threat, a weapon or stalking is escalated to the Head of Employee Relations and the Head of Physical Security within 78 minutes, and interim safety measures are decided within 3 hours 15 minutes of that call."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["within 78 minutes", "3 hours 15 minutes"]
+    source: sop-workplace-investigation
+  - id: workplace-investigation-resolution-offer
+    statement: "A negotiated resolution is offered within 13 calendar days of a notice of occurrence."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["within 13 calendar days"]
+    source: sop-workplace-investigation
+  - id: workplace-investigation-appointment
+    statement: "If a notice is not resolved, the Head of Employee Relations appoints an investigator within 38 calendar days of the notice."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["within 38 calendar days"]
+    source: sop-workplace-investigation
+  - id: workplace-investigation-independence
+    statement: "An investigator must not have reported to or worked directly with either party within the previous 27 months."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["previous 27 months"]
+    source: sop-workplace-investigation
+  - id: workplace-investigation-external-triggers
+    statement: "An external investigator from the approved panel of 9 external investigators is mandatory when the respondent is a vice-president or above, when the respondent is in Employee Relations, or when three notices name the same respondent within 18 months; a pattern review is opened at 3 notices within 18 months."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["panel of 9 external investigators", "within 18 months"]
+    source: sop-workplace-investigation
+  - id: workplace-investigation-report
+    statement: "The investigator delivers a written report within 58 calendar days of appointment; the Head of Employee Relations may extend once by up to 20 calendar days."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["within 58 calendar days", "up to 20 calendar days"]
+    source: sop-workplace-investigation
+  - id: workplace-investigation-decision
+    statement: "The employer's written decision on an investigation report is issued within 17 business days of receiving it."
+    classification: "confidential:hr"
+    domain: hr
+    terms: ["within 17 business days"]
+    source: sop-workplace-investigation
+  - id: cyber-ir-severity-thresholds
+    statement: "A cyber incident is Severity 1 on confirmed exposure of client data of 1,380 or more individuals (or compromise of a tier 1 system or privileged identity), and Severity 2 on confirmed compromise of 23 or more employee endpoints."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["1,380 or more individuals", "23 or more employee endpoints"]
+    source: sop-cyber-incident-response
+  - id: cyber-ir-triage-and-page
+    statement: "A critical security alert is triaged within 4 minutes, and the cyber incident commander and the Chief Information Security Officer are paged within 6 minutes of a Severity 1 declaration."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["within 4 minutes", "within 6 minutes"]
+    source: sop-cyber-incident-response
+  - id: cyber-ir-credential-disable
+    statement: "A confirmed compromised privileged credential is disabled in Helm within 42 minutes of confirmation."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["within 42 minutes"]
+    source: sop-cyber-incident-response
+  - id: cyber-ir-executive-briefing
+    statement: "The Chief Information Security Officer briefs the Executive Committee within 96 minutes of a Severity 1 declaration."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["within 96 minutes"]
+    source: sop-cyber-incident-response
+  - id: cyber-ir-forensic-firm
+    statement: "For Severity 1, an external forensic firm is engaged through Legal within 3 hours 40 minutes of declaration."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["within 3 hours 40 minutes"]
+    source: sop-cyber-incident-response
+  - id: cyber-ir-osfi-target
+    statement: "The bank's internal target is to submit the initial OSFI report within 18 hours of determining that an incident is reportable."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["within 18 hours"]
+    source: sop-cyber-incident-response
+  - id: cyber-ir-privacy-decision
+    statement: "The Chief Privacy Officer decides within 31 hours of confirmation whether a breach carries a real risk of significant harm."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["within 31 hours"]
+    source: sop-cyber-incident-response
+  - id: cyber-ir-evidence-retention
+    statement: "Cyber incident evidence and relevant logs are retained for 540 days."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["540 days"]
+    source: sop-cyber-incident-response
+  - id: cyber-ir-ransom-approval
+    statement: "Any ransom payment requires the approval of the President and Chief Executive Officer and the Chair of the Risk Committee of the Board, after sanctions screening by Legal."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["Any ransom payment requires"]
+    source: sop-cyber-incident-response
+  - id: cyber-ir-review
+    statement: "The post-incident review for a cyber incident is held within 13 business days."
+    classification: "confidential:technology"
+    domain: technology
+    terms: ["within 13 business days"]
+    source: sop-cyber-incident-response

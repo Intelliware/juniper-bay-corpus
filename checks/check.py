@@ -42,7 +42,7 @@ FRONT = re.compile(r"\A---\n(.*?)\n---\n(.*)\Z", re.S)
 
 def term_regex(term: str) -> re.Pattern:
     """Match a term case-insensitively as a whole token: 'CAD 350' must not match 'CAD 350,000'."""
-    return re.compile(r"(?<![\w])" + re.escape(term) + r"(?![\w]|[.,]\d)", re.I)
+    return re.compile(r"(?<![\w])(?<!\d[.,])" + re.escape(term) + r"(?![\w]|[.,]\d)", re.I)
 
 
 def load_yaml(path: Path):
@@ -152,6 +152,11 @@ def main() -> int:
             for k in ("answer_doc", "reader_doc"):
                 if q.get(k) and q[k] not in by_id:
                     errors.append(f"{where}: {k} {q[k]} is not a catalogue id")
+            for sd in q.get("support_docs") or []:
+                if sd not in by_id:
+                    errors.append(f"{where}: support_doc {sd} is not a catalogue id")
+            if q.get("kind") == "calculation" and not (q.get("working") and q.get("support_docs")):
+                errors.append(f"{where}: a calculation question needs working and support_docs")
             if q.get("reader_doc") in by_id and by_id[q["reader_doc"]]["classification"].startswith("confidential"):
                 errors.append(f"{where}: reader_doc must be public or internal")
 

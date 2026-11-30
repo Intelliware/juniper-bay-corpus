@@ -28,6 +28,8 @@ Juniper Bay Financial Group is fictional. Its people, figures and documents are 
 | Products | [{{ site.data.products.size }}]({{ '/products/' | relative_url }}) |
 | Policies | [{{ site.data.policies.size }}]({{ '/governance/' | append: '#policies' | relative_url }}) |
 | Committees | [{{ site.data.committees.size }}]({{ '/governance/' | append: '#committees' | relative_url }}) |
+| Calculation methodologies | [{{ site.data.methods.size }}]({{ '/calculations/' | relative_url }}) |
+| Standard operating procedures | [{{ site.data.procedures.size }}]({{ '/procedures/' | relative_url }}) |
 
 ## Who it's for
 
@@ -39,6 +41,7 @@ Juniper Bay Financial Group is fictional. Its people, figures and documents are 
 
 - **[Browse by division]({{ '/divisions/' | relative_url }})**, then by classification and document type.
 - **Look up a [system]({{ '/systems/' | relative_url }}), [product]({{ '/products/' | relative_url }}), [policy]({{ '/governance/' | append: '#policies' | relative_url }}) or [committee]({{ '/governance/' | append: '#committees' | relative_url }})** to see what Juniper Bay runs and how it's governed.
+- **See [how the bank calculates things]({{ '/calculations/' | relative_url }})**, from mortgage payments to the liquidity coverage ratio, and the [standard operating procedures]({{ '/procedures/' | relative_url }}) that apply them.
 - **Search** with the box at the top of every page.
 - Each document shows its classification, owner, version and the documents it refers to.
 

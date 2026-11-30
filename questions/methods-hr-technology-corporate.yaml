@@ -1,0 +1,117 @@
+- id: methods-hr-01
+  kind: calculation
+  question: "Aggregate target incentives are CAD 85,000,000, adjusted net income comes in at 106 percent of plan and the Chief Risk Officer sets a risk modifier of 1.02. What is the enterprise incentive pool at the current funding curve?"
+  answer: "CAD 101,872,500 (business performance multiplier 1.1750; 85,000,000 × 1.1750 × 1.02)."
+  answer_doc: incentive-pool-funding-parameters
+  support_docs: [incentive-pool-funding]
+  persona_domain: hr
+  reader_doc: incentive-pool-funding
+  working: "Current curve: target point 100 percent of plan = 1.00, stretch point 112 percent of plan = 1.35. BPM at 106 percent = 1.00 + (106 − 100) ÷ (112 − 100) × (1.35 − 1.00) = 1.1750. Pool = 85,000,000 × 1.1750 × 1.02 = 101,872,500."
+- id: methods-hr-02
+  kind: calculation
+  question: "A Material Risk Taker receives a CAD 420,000 variable award and the grant price is CAD 62.50. How many share units are granted, and how much of the award is paid now?"
+  answer: "2,143.68 share units are granted and CAD 176,400 is paid now."
+  answer_doc: deferred-compensation-vesting-parameters
+  support_docs: [deferred-compensation-vesting, compensation-policy-limits-schedule]
+  persona_domain: hr
+  reader_doc: deferred-compensation-vesting
+  working: "Material Risk Takers defer 58 percent (limits schedule): 420,000 × 0.58 = 243,600 deferred; paid now = 420,000 − 243,600 = 176,400. Share-unit proportion 55 percent of the deferred amount: 243,600 × 0.55 = 133,980. Units = 133,980 ÷ 62.50 = 2,143.68."
+- id: methods-hr-03
+  kind: calculation
+  question: "An employee with 12 completed years of service and a base salary of CAD 104,000 leaves with 11 unused vacation days. How many days accrue each pay period, and what is the payout?"
+  answer: "0.9615 days (7.21 hours) accrue per biweekly pay period, and the payout is CAD 4,400.00."
+  answer_doc: vacation-and-leave-accrual-parameters
+  support_docs: [vacation-and-leave-accrual]
+  persona_domain: hr
+  reader_doc: vacation-and-leave-accrual
+  working: "Enhanced entitlement at 12 completed years is 25 days (statutory 20). Accrual = 25 ÷ 26 = 0.9615 days; × 7.5 hours = 7.21 hours. Daily rate = 104,000 ÷ 260 = 400.00. Payout = 11 × 400.00 = 4,400.00."
+- id: methods-hr-04
+  kind: calculation
+  question: "A defined benefit plan member has 31 years of credited service, final average earnings of CAD 128,000 and an average YMPE of CAD 71,000, and retires at age 60. What is the annual pension?"
+  answer: "CAD 57,161.15 a year."
+  answer_doc: pension-benefit-calculation-parameters
+  support_docs: [pension-benefit-calculation]
+  persona_domain: hr
+  reader_doc: pension-benefit-calculation
+  working: "Accrual 1.35 percent up to the average YMPE and 1.85 percent above. Per year of service = 0.0135 × 71,000 + 0.0185 × (128,000 − 71,000) = 958.50 + 1,054.50 = 2,013.00. Unreduced pension = 2,013.00 × 31 = 62,403.00. Unreduced from age 62, so 2 years early at 4.2 percent per year = 8.4 percent. 62,403.00 × (1 − 0.084) = 57,161.148, or 57,161.15."
+- id: methods-hr-05
+  kind: calculation
+  question: "A job class is rated 620 for skill, 410 for effort, 540 for responsibility and 300 for working conditions, each out of 1,000. What are its job value points under the current factor weights?"
+  answer: "519.5 points."
+  answer_doc: pay-equity-and-gap-analysis-parameters
+  support_docs: [pay-equity-and-gap-analysis]
+  persona_domain: hr
+  reader_doc: pay-equity-and-gap-analysis
+  working: "Weights: skill 38 percent, effort 17, responsibility 33, working conditions 12. Points = 0.38 × 620 + 0.17 × 410 + 0.33 × 540 + 0.12 × 300 = 235.6 + 69.7 + 178.2 + 36.0 = 519.5."
+- id: methods-tech-06
+  kind: calculation
+  question: "In a 30-day window a tier 1 service has an 8-minute full outage and a 14-minute degraded period. What share of its error budget is consumed, and is non-urgent change frozen?"
+  answer: "87.4 percent of the error budget is consumed (13.6 weighted minutes against 15.552), which is above the 85 percent freeze threshold, so non-urgent change is frozen."
+  answer_doc: service-availability-and-slo-parameters
+  support_docs: [service-availability-and-slo]
+  persona_domain: technology
+  reader_doc: service-availability-and-slo
+  working: "Tier 1 SLO 99.964 percent; window 43,200 minutes; budget = 0.00036 × 43,200 = 15.552. Degraded weight 0.4: weighted downtime = 8 × 1.0 + 14 × 0.4 = 13.6. Consumed = 13.6 ÷ 15.552 = 0.8745. Freeze at 85 percent of the budget (13.22 minutes)."
+- id: methods-tech-07
+  kind: calculation
+  question: "A vulnerability on a tier 2, internet-facing system has a base score of 6.0, public exploit code and no compensating control, and is discovered on 2 November 2026. What is its rating and due date?"
+  answer: "Adjusted score 8.3, rated high, due 2 December 2026."
+  answer_doc: vulnerability-risk-scoring-parameters
+  support_docs: [vulnerability-risk-scoring, vuln-mgmt-standard]
+  persona_domain: technology
+  reader_doc: vulnerability-risk-scoring
+  working: "Adjusted = 6.0 × 1.15 (exploit code) × 1.20 (internet-facing) × 1.00 (tier 2) × 1.00 = 8.28, rounded 8.3. High band is 6.8 to 8.5. High findings are remediated within 30 days (Vulnerability Management Standard): 2 November + 30 days = 2 December 2026."
+- id: methods-tech-08
+  kind: calculation
+  question: "At FY2027 rates, what is the monthly charge for an application using 96 vCPU, 384 GB of memory, 8,000 GB of block storage, 2,000 GB of object storage and 15 TB of network egress, all tagged?"
+  answer: "CAD 8,507.43."
+  answer_doc: cloud-cost-chargeback-parameters
+  support_docs: [cloud-cost-chargeback]
+  persona_domain: technology
+  reader_doc: cloud-cost-chargeback
+  working: "Direct = 96 × 38.40 + 384 × 4.70 + 8,000 × 0.186 + 2,000 × 0.047 + 15 × 61.00 = 3,686.40 + 1,804.80 + 1,488.00 + 94.00 + 915.00 = 7,988.20. Overhead 6.5 percent = 519.23. Total = 8,507.43."
+- id: methods-tech-09
+  kind: calculation
+  question: "A private cloud cluster has 4,000 vCPU of usable capacity, a peak of 2,700 vCPU today and growth of 45 vCPU a month. In which month does headroom first fall below the amber threshold, and what is it then?"
+  answer: "Month 6, when headroom is 25.75 percent against the amber threshold of 26.5 percent."
+  answer_doc: capacity-planning-parameters
+  support_docs: [capacity-planning]
+  persona_domain: technology
+  reader_doc: capacity-planning
+  working: "Private cloud amber is below 26.5 percent headroom, so the peak limit is 4,000 × (1 − 0.265) = 2,940. Month 5 peak = 2,700 + 45 × 5 = 2,925 (headroom 26.875 percent); month 6 peak = 2,970 (headroom (4,000 − 2,970) ÷ 4,000 = 25.75 percent)."
+- id: methods-corp-10
+  kind: calculation
+  question: "An entity scores 4, 5, 3, 4, 2 and 4 on financial materiality, regulatory exposure, process complexity, rate of change, fraud susceptibility and technology dependency, has an effective control environment and was last audited on 15 September 2025. What is its residual score and when is its next audit due?"
+  answer: "Residual score 3.51, an 18-month cycle, next audit due by 15 March 2027."
+  answer_doc: audit-risk-assessment-parameters
+  support_docs: [audit-risk-assessment]
+  persona_domain: corporate
+  reader_doc: audit-risk-assessment
+  working: "Weights 24, 21, 13, 14, 9, 19 percent: inherent = 0.96 + 1.05 + 0.39 + 0.56 + 0.18 + 0.76 = 3.90. Effective control factor 0.90: residual = 3.51. Band 3.20 to 3.89 has an 18-month cycle. 15 September 2025 + 18 months = 15 March 2027."
+- id: methods-corp-11
+  kind: calculation
+  question: "An Ontario site burns 380,000 cubic metres of natural gas and uses 5,000,000 kWh of electricity, of which 2,000,000 kWh are covered by retired certificates. What are its Scope 1 plus market-based Scope 2 emissions?"
+  answer: "853.74 tCO2e."
+  answer_doc: operational-emissions-parameters
+  support_docs: [operational-emissions]
+  persona_domain: corporate
+  reader_doc: operational-emissions
+  working: "Scope 1 = 380,000 × 1.923 ÷ 1,000 = 730.74. Market-based Scope 2 = (5,000,000 − 2,000,000) × 0.041 ÷ 1,000 + 2,000,000 × 0 = 123.00. Total = 853.74."
+- id: methods-hr-12
+  question: "Who approves a vulnerability exception that runs 45 days beyond the due date?"
+  answer: "An exception of 31 to 60 days beyond the due date is approved by the Head of Cyber Security."
+  answer_doc: vulnerability-risk-scoring-parameters
+  persona_domain: technology
+  reader_doc: vulnerability-risk-scoring
+- id: methods-corp-13
+  question: "What target seat-sharing ratio applies to hub sites in the office portfolio?"
+  answer: "1.55 employees per seat."
+  answer_doc: workplace-occupancy-and-cost-parameters
+  persona_domain: corporate
+  reader_doc: workplace-occupancy-and-cost
+- id: methods-hr-14
+  question: "How many unused vacation days can an employee carry over into the next year?"
+  answer: "Up to 6.5 days; days above the cap are paid out in the first pay of December."
+  answer_doc: vacation-and-leave-accrual-parameters
+  persona_domain: hr
+  reader_doc: vacation-and-leave-accrual

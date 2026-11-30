@@ -1,0 +1,638 @@
+# Confidential facts introduced by the methods-retail batch.
+facts:
+  - id: mortgage-grid-1y
+    statement: "The 1-year fixed mortgage rate grid from 14 September 2026 is a posted rate of 6.14% and a special rate of 4.89%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.14%", "4.89%"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-grid-2y
+    statement: "The 2-year fixed mortgage rate grid from 14 September 2026 is a posted rate of 6.04% and a special rate of 4.69%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.04%", "4.69%"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-grid-3y
+    statement: "The 3-year fixed mortgage rate grid from 14 September 2026 is a posted rate of 6.09% and a special rate of 4.59%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.09%", "4.59%"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-grid-4y
+    statement: "The 4-year fixed mortgage rate grid from 14 September 2026 is a posted rate of 6.24% and a special rate of 4.64%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.24%", "4.64%"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-grid-5y
+    statement: "The 5-year fixed mortgage rate grid from 14 September 2026 is a posted rate of 6.29% and a special rate of 4.54%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.29%", "4.54%"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-grid-7y
+    statement: "The 7-year fixed mortgage rate grid from 14 September 2026 is a posted rate of 6.54% and a special rate of 4.99%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.54%", "4.99%"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-grid-10y
+    statement: "The 10-year fixed mortgage rate grid from 14 September 2026 is a posted rate of 6.79% and a special rate of 5.19%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.79%", "5.19%"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-discount-mobile
+    statement: "The maximum discretionary mortgage discount in the mobile mortgage specialist channel is 0.26 percentage points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.26 percentage points"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-discount-broker
+    statement: "The maximum discretionary mortgage discount in the broker channel is 0.14 percentage points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.14 percentage points"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-discount-digital
+    statement: "The maximum discretionary mortgage discount in the digital self-serve channel is 0.08 percentage points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.08 percentage points"]
+    source: mortgage-payment-calculation-parameters
+  - id: mortgage-rate-hold-extension
+    statement: "A mortgage rate hold may be extended once, by up to 30 days, with approval of the Head of Mortgages and Home Equity, for new builds with delayed possession."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["extended once, by up to 30 days"]
+    source: mortgage-payment-calculation-parameters
+  - id: vrm-prime-rate
+    statement: "Juniper Bay Bank's prime rate on 1 September 2026 is 4.45%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["prime rate on 1 September 2026 is 4.45%", "prime rate of 4.45%"]
+    source: variable-rate-mortgage-trigger-rate-parameters
+  - id: vrm-spread-standard
+    statement: "The Variable-Rate Mortgage spread for standard clients is prime minus 0.50 percentage points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["prime minus 0.50 percentage points"]
+    source: variable-rate-mortgage-trigger-rate-parameters
+  - id: vrm-spread-refinance
+    statement: "The Variable-Rate Mortgage spread for refinance and switch-in clients is prime minus 0.35 percentage points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["prime minus 0.35 percentage points"]
+    source: variable-rate-mortgage-trigger-rate-parameters
+  - id: vrm-spread-rental
+    statement: "The Variable-Rate Mortgage spread for rental and investment properties is prime minus 0.15 percentage points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["prime minus 0.15 percentage points"]
+    source: variable-rate-mortgage-trigger-rate-parameters
+  - id: vrm-best-qualified-score
+    statement: "The best-qualified Variable-Rate Mortgage segment requires a bureau score of 760 and above."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["bureau score 760 and above"]
+    source: variable-rate-mortgage-trigger-rate-parameters
+  - id: vrm-trigger-point
+    statement: "The variable mortgage trigger point is 103.5% of original principal."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["103.5% of original principal"]
+    source: variable-rate-mortgage-trigger-rate-parameters
+  - id: vrm-early-warning
+    statement: "Clients are contacted when a variable mortgage's remaining amortization reaches 33.5 years."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["remaining amortization of 33.5 years", "33.5-year early warning"]
+    source: variable-rate-mortgage-trigger-rate-parameters
+  - id: vrm-reset-increase-threshold
+    statement: "A variable mortgage payment reset that raises the payment by more than 12.5% triggers an advisor call offer."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["payment rises by more than 12.5%", "12.5% threshold"]
+    source: variable-rate-mortgage-trigger-rate-parameters
+  - id: vrm-outreach-days
+    statement: "Clients are contacted within 7 business days after a variable mortgage reaches its trigger rate."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["within 7 business days"]
+    source: variable-rate-mortgage-trigger-rate-parameters
+  - id: prepay-payment-increase
+    statement: "A mortgage payment increase privilege allows up to 22.5% of the current regular payment, once in each contract year."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["up to 22.5% of the current regular payment"]
+    source: mortgage-prepayment-charge-parameters
+  - id: prepay-quote-validity
+    statement: "A mortgage prepayment charge quote is valid for 16 calendar days."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["16 calendar days"]
+    source: mortgage-prepayment-charge-parameters
+  - id: prepay-waiver-branch-manager
+    statement: "A Branch Manager may waive up to CAD 1,725 of a mortgage prepayment charge."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,725"]
+    source: mortgage-prepayment-charge-parameters
+  - id: prepay-waiver-district-manager
+    statement: "A District Manager may waive up to CAD 6,400 of a mortgage prepayment charge."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 6,400"]
+    source: mortgage-prepayment-charge-parameters
+  - id: prepay-waiver-head
+    statement: "The Head of Mortgages and Home Equity may waive up to CAD 19,250 of a mortgage prepayment charge; larger waivers go to the Retail Pricing Committee."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 19,250"]
+    source: mortgage-prepayment-charge-parameters
+  - id: mdsq-heating-allowance
+    statement: "The standard heating allowance in mortgage debt service calculations is CAD 142 a month."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 142 a month"]
+    source: mortgage-debt-service-qualification-parameters
+  - id: mdsq-card-payment-assumption
+    statement: "Mortgage qualification assumes a payment of 3.25% of the reported balance on credit cards and unsecured lines."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["3.25% of the reported balance"]
+    source: mortgage-debt-service-qualification-parameters
+  - id: mdsq-rental-recognition
+    statement: "Rental income is recognized at 65% of gross rent in mortgage qualification."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["65% of gross rent"]
+    source: mortgage-debt-service-qualification-parameters
+  - id: mdsq-auto-gds
+    statement: "Pilot auto-approves a mortgage only at a GDS of 35.5% or lower."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["GDS of 35.5%", "auto-approval GDS of 35.5%"]
+    source: mortgage-debt-service-qualification-parameters
+  - id: mdsq-auto-tds
+    statement: "Pilot auto-approves a mortgage only at a TDS of 41.0% or lower."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["TDS of 41.0%", "auto-approval TDS of 41.0%"]
+    source: mortgage-debt-service-qualification-parameters
+  - id: mdsq-lti-referral
+    statement: "A mortgage file at 4.2 times income or more is referred to a senior underwriter."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["4.2 times income"]
+    source: mortgage-debt-service-qualification-parameters
+  - id: mdsq-lti-early-warning
+    statement: "The loan-to-income early-warning level is 8.2% of monthly new uninsured volume above 4.5 times income."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["early-warning level of 8.2%", "8.2% early-warning level"]
+    source: mortgage-debt-service-qualification-parameters
+  - id: heloc-spread-tier2
+    statement: "The Juniper Home Equity Line spread for tier 2 clients (bureau score 660 to 699) is prime plus 0.70 percentage points."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["prime plus 0.70 percentage points"]
+    source: heloc-interest-and-limit-parameters
+  - id: heloc-tier1-score
+    statement: "The tier 1 home equity line pricing tier requires a bureau score of 700 and above."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["bureau score 700 and above"]
+    source: heloc-interest-and-limit-parameters
+  - id: heloc-minimum-limit
+    statement: "The minimum Juniper Home Equity Line limit is CAD 14,500."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 14,500"]
+    source: heloc-interest-and-limit-parameters
+  - id: heloc-overlimit-tolerance
+    statement: "The home equity line overlimit tolerance is 0.5% of the limit, to a maximum of CAD 1,450."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,450"]
+    source: heloc-interest-and-limit-parameters
+  - id: card-rate-cashback-travel
+    statement: "The Cash Back Card and Travel Rewards Card purchase rate is 20.99% and the cash advance rate is 22.99% from 1 September 2026."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["20.99%", "22.99%"]
+    source: card-interest-and-grace-period-parameters
+  - id: card-rate-low-rate-cash
+    statement: "The Low Rate Card cash advance rate is 14.99%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["14.99%"]
+    source: card-interest-and-grace-period-parameters
+  - id: card-rate-secured
+    statement: "The Secured Card purchase rate is 18.99% and the cash advance rate is 22.24%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["18.99%", "22.24%"]
+    source: card-interest-and-grace-period-parameters
+  - id: card-promo-bt-rate
+    statement: "The promotional balance transfer rate is 1.99% for 6 months."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["1.99% for 6 months"]
+    source: card-interest-and-grace-period-parameters
+  - id: card-bt-fee
+    statement: "The balance transfer fee on the Cash Back Card and Travel Rewards Card is 2.50% of the amount transferred."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2.50% of the amount transferred"]
+    source: card-interest-and-grace-period-parameters
+  - id: card-due-days
+    statement: "The card payment due date is 25 days after the statement date."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["25 days after the statement date"]
+    source: card-interest-and-grace-period-parameters
+  - id: card-penalty-rate
+    statement: "After two consecutive missed minimum payments the card purchase rate rises by 3.50 percentage points, until 12 consecutive on-time payments are made."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["3.50 percentage points on purchases", "12 consecutive on-time payments"]
+    source: card-interest-and-grace-period-parameters
+  - id: card-min-floor
+    statement: "The credit card minimum payment floor is CAD 13.50."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 13.50"]
+    source: card-minimum-payment-and-allocation-parameters
+  - id: card-min-shortfall-tolerance
+    statement: "A card payment short of the minimum by CAD 3.25 or less counts as meeting the minimum for the missed-payment count."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 3.25"]
+    source: card-minimum-payment-and-allocation-parameters
+  - id: card-min-pastdue
+    statement: "The card minimum payment adds 100% of any past-due amount and 100% of any over-limit amount."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["100% of any past-due amount"]
+    source: card-minimum-payment-and-allocation-parameters
+  - id: rewards-earn-travel
+    statement: "The Travel Rewards Card earns 3 points per dollar on travel booked through the Rewards portal."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["3 points per dollar"]
+    source: rewards-points-accrual-parameters
+  - id: rewards-earn-dining
+    statement: "The Travel Rewards Card earns 2 points per dollar on dining and groceries and 1 point per dollar on other purchases."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2 points per dollar", "1 point per dollar"]
+    source: rewards-points-accrual-parameters
+  - id: rewards-redemption-value
+    statement: "The redemption value of a rewards point is 1.00 cent."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["redemption value of a point is 1.00 cent", "Redemption value of a point | 1.00 cent"]
+    source: rewards-points-accrual-parameters
+  - id: rewards-breakage
+    statement: "The rewards breakage rate is 8.0%, which gives a liability per point of 0.92 cents."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["breakage rate is 8.0%", "Breakage rate | 8.0%"]
+    source: rewards-points-accrual-parameters
+  - id: rewards-campaign-cap
+    statement: "Campaign bonus points are capped at 42,500 points per cardholder per year."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["42,500 points"]
+    source: rewards-points-accrual-parameters
+  - id: deposit-es-tier1-corridor
+    statement: "The Everyday Savings tier 1 rate corridor is 0.05% to 0.15%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.05% to 0.15%"]
+    source: deposit-interest-accrual-parameters
+  - id: deposit-es-tier2-corridor
+    statement: "The Everyday Savings tier 2 rate corridor is 0.10% to 0.30%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.10% to 0.30%"]
+    source: deposit-interest-accrual-parameters
+  - id: deposit-es-tier3-corridor
+    statement: "The Everyday Savings tier 3 rate corridor is 0.15% to 0.60%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.15% to 0.60%"]
+    source: deposit-interest-accrual-parameters
+  - id: deposit-es-rates-in-force
+    statement: "Everyday Savings rates in force from 1 September 2026 are 0.10% on tier 1, 0.20% on tier 2 and 0.35% on tier 3."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.20% on tier 2", "0.35% on tier 3", "0.10% on tier 1"]
+    source: deposit-interest-accrual-parameters
+  - id: deposit-hisa-posted
+    statement: "The High Interest Savings posted rate from 1 September 2026 is 2.65%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["posted rate | 2.65%", "posted rate from 1 September 2026 is 2.65%", "2.65%"]
+    source: deposit-interest-accrual-parameters
+  - id: deposit-new-money-test
+    statement: "Bonus-eligible new money is the balance above the client's average over the 90 days before enrolment, and at least CAD 2,350 of new money is needed."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 2,350"]
+    source: deposit-interest-accrual-parameters
+  - id: deposit-gic-hardship-share
+    statement: "A non-redeemable GIC redeemed on documented hardship pays 55% of the stated rate for the days held."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["55% of the stated rate"]
+    source: deposit-interest-accrual-parameters
+  - id: overdraft-rate
+    statement: "The overdraft annual interest rate is 21.25% from 1 September 2026."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["21.25%"]
+    source: overdraft-and-nsf-charges-parameters
+  - id: overdraft-cushion-a
+    statement: "The discretionary overdraft cushion for behaviour score band A (700 and above) is CAD 85."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["cushion is 85", "Discretionary cushion, behaviour score band A"]
+    source: overdraft-and-nsf-charges-parameters
+  - id: overdraft-cushion-b
+    statement: "The discretionary overdraft cushion for behaviour score band B (640 to 699) is CAD 40."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["Discretionary cushion, behaviour score band B"]
+    source: overdraft-and-nsf-charges-parameters
+  - id: overdraft-item-cap
+    statement: "The maximum item size for a discretionary overdraft payment is CAD 650."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 650"]
+    source: overdraft-and-nsf-charges-parameters
+  - id: overdraft-discretionary-count
+    statement: "An account may receive at most 3 discretionary overdraft payments in any 30 days."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["3 in any 30 days"]
+    source: overdraft-and-nsf-charges-parameters
+  - id: funds-hold-low-band-threshold
+    statement: "A cheque with a risk score below 30 is in the low band for funds holds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["risk score below 30"]
+    source: funds-hold-determination-parameters
+  - id: funds-hold-high-band-threshold
+    statement: "A cheque with a risk score of 65 or more is in the high band, and 88 or more is treated as Suspect."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["risk score of 65 or more", "score of 88 or more"]
+    source: funds-hold-determination-parameters
+  - id: funds-hold-low-band-days-small
+    statement: "For a low-risk cheque of 1,500 dollars or less the internal hold is 2 business days in person and 3 business days through other channels."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["2 business days in person, 3 business days other channels"]
+    source: funds-hold-determination-parameters
+  - id: funds-hold-low-band-days-large
+    statement: "For a low-risk cheque over 1,500 dollars the internal hold is 4 business days in person and 5 business days through other channels."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["4 business days in person, 5 business days other channels"]
+    source: funds-hold-determination-parameters
+  - id: funds-hold-low-band-immediate
+    statement: "On a low-risk cheque the first CAD 750 is available on the next business day."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 750"]
+    source: funds-hold-determination-parameters
+  - id: funds-hold-new-account
+    statement: "A cheque over CAD 1,300 on an account under 90 days old is held for 10 business days."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,300", "new-account hold of 10 business days"]
+    source: funds-hold-determination-parameters
+  - id: loan-grid-tier-a
+    statement: "From 1 September 2026 the personal loan rates for tier A (bureau score 720 and above) are 6.99% for 12 to 36 months, 7.14% for 37 to 60 months and 7.34% for 61 to 84 months."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["6.99%", "7.14%", "7.34%"]
+    source: personal-loan-amortization-and-apr-parameters
+  - id: loan-grid-tier-b
+    statement: "From 1 September 2026 the personal loan rates for tier B (640 to 719) are 8.54% for 12 to 36 months, 8.69% for 37 to 60 months and 8.89% for 61 to 84 months."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["8.54%", "8.69%", "8.89%"]
+    source: personal-loan-amortization-and-apr-parameters
+  - id: loan-grid-tier-c
+    statement: "From 1 September 2026 the personal loan rates for tier C (560 to 639) are 10.89% for 12 to 36 months, 11.04% for 37 to 60 months and 11.24% for 61 to 84 months, a premium of 2.35 points over tier B."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["10.89%", "11.04%", "11.24%", "premium of 2.35 points"]
+    source: personal-loan-amortization-and-apr-parameters
+  - id: loan-max-tier-b
+    statement: "The maximum personal loan amount for tier B is CAD 32,500."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 32,500"]
+    source: personal-loan-amortization-and-apr-parameters
+  - id: loan-max-tier-c
+    statement: "The maximum personal loan amount for tier C is CAD 11,750."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 11,750"]
+    source: personal-loan-amortization-and-apr-parameters
+  - id: scorecard-scale
+    statement: "The application scorecard scale is 600 points at odds of 50 to 1, with 20 points to double the odds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["600 points at odds of 50 to 1", "20 points to double the odds"]
+    source: retail-application-scorecard-parameters
+  - id: scorecard-cutoff-card
+    statement: "The credit card application score approve cut-off is 624 and the decline cut-off is 598."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["Credit card | 624", "decline cut-off is 598", "approve cut-off of 624"]
+    source: retail-application-scorecard-parameters
+  - id: scorecard-cutoff-loan
+    statement: "The personal loan application score approve cut-off is 632 and the decline cut-off is 606."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["Personal loan | 632", "decline cut-off is 606"]
+    source: retail-application-scorecard-parameters
+  - id: scorecard-cutoff-loc
+    statement: "The personal line of credit application score approve cut-off is 640 and the decline cut-off is 612."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["Personal line of credit | 640", "decline cut-off is 612"]
+    source: retail-application-scorecard-parameters
+  - id: scorecard-cutoff-overdraft
+    statement: "The overdraft limit application score approve cut-off is 612 and the decline cut-off is 590."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["Overdraft limit | 612", "decline cut-off is 590"]
+    source: retail-application-scorecard-parameters
+  - id: scorecard-card-limit-matrix
+    statement: "Credit card limit caps by application score are CAD 3,500 for 624 to 649, CAD 7,500 for 650 to 679, CAD 12,250 for 680 to 709 and CAD 18,250 for 710 and above."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 3,500", "CAD 7,500", "CAD 12,250", "CAD 18,250"]
+    source: retail-application-scorecard-parameters
+  - id: scorecard-income-multiplier
+    statement: "The card limit income multiplier is 21.5% of gross annual income."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["21.5% of gross annual income"]
+    source: retail-application-scorecard-parameters
+  - id: scorecard-override-tolerances
+    statement: "The low-side override tolerance is 3.6% of applicants below the approve cut-off and the high-side tolerance is 7.2% of applicants above it."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["3.6% of applicants", "7.2% of applicants"]
+    source: retail-application-scorecard-parameters
+  - id: collections-segment-1
+    statement: "Collections segment 1 (likely to self-cure) is a behaviour score of 655 or higher, with a first call at 10 days past due."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["score of 655 or higher", "655 or higher"]
+    source: collections-roll-rate-and-treatment-parameters
+  - id: collections-segment-2
+    statement: "Collections segment 2 is a behaviour score of 575 to 654, with a first call at 5 days past due."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["575 to 654"]
+    source: collections-roll-rate-and-treatment-parameters
+  - id: collections-segment-3
+    statement: "Collections segment 3 is a behaviour score below 575, with a first call at 3 days past due."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["below 575"]
+    source: collections-roll-rate-and-treatment-parameters
+  - id: collections-recovery-rates
+    statement: "Planning recovery rates are 16.5% on credit cards, 24.5% on personal loans, 20.5% on lines of credit and 12.5% on overdrafts."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["16.5%", "24.5%", "20.5%"]
+    source: collections-roll-rate-and-treatment-parameters
+  - id: collections-hardship-card-rate
+    statement: "A credit card hardship arrangement reduces the interest rate to 11.25% for up to 12 months."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["11.25%"]
+    source: collections-roll-rate-and-treatment-parameters
+  - id: collections-hardship-loan-reduction
+    statement: "A personal loan or line of credit hardship arrangement reduces the rate by up to 3.75 percentage points, never below the funding floor."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["3.75 percentage points"]
+    source: collections-roll-rate-and-treatment-parameters
+  - id: cc-sl-general
+    statement: "The service level target for the general banking queue is 80% of calls answered in 45 seconds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["80% of calls answered in 45 seconds"]
+    source: contact-centre-staffing-parameters
+  - id: cc-sl-cards
+    statement: "The service level target for the cards queue is 80% of calls answered in 30 seconds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["80% of calls answered in 30 seconds"]
+    source: contact-centre-staffing-parameters
+  - id: cc-sl-fraud
+    statement: "The service level target for the lost and stolen cards and fraud queue is 90% of calls answered in 20 seconds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["90% of calls answered in 20 seconds"]
+    source: contact-centre-staffing-parameters
+  - id: cc-sl-mortgage
+    statement: "The service level target for the mortgages and lending queue is 75% of calls answered in 60 seconds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["75% of calls answered in 60 seconds"]
+    source: contact-centre-staffing-parameters
+  - id: cc-sl-collections
+    statement: "The service level target for the inbound collections queue is 70% of calls answered in 90 seconds."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["70% of calls answered in 90 seconds"]
+    source: contact-centre-staffing-parameters
+  - id: cc-shrinkage
+    statement: "The contact centre shrinkage allowance is 31.5%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["shrinkage allowance is 31.5%", "Shrinkage allowance | 31.5%"]
+    source: contact-centre-staffing-parameters
+  - id: cc-occupancy-cap
+    statement: "The contact centre occupancy cap is 86.5%."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["occupancy cap is 86.5%", "Occupancy cap | 86.5%"]
+    source: contact-centre-staffing-parameters
+  - id: cc-short-abandon
+    statement: "Calls abandoned within 8 seconds are excluded from the service level calculation."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["8 seconds"]
+    source: contact-centre-staffing-parameters
+  - id: collections-final-demand
+    statement: "A final demand notice is sent at 107 days past due, before the move to external collections."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["107 days past due"]
+    source: collections-roll-rate-and-treatment-parameters
+  - id: collections-agency-period
+    statement: "An account placed with an external agency is recalled after a placement period of 150 days, or after 60 days with no payment received."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["placement period of 150 days", "after 60 days"]
+    source: collections-roll-rate-and-treatment-parameters
+  - id: branch-vault-limit-tier1
+    statement: "The vault limit at close is CAD 515,000 for tier 1 branches, with a teller drawer limit of CAD 28,500."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 515,000", "CAD 28,500"]
+    source: branch-cash-limits-and-balancing-parameters
+  - id: branch-vault-limit-tier2
+    statement: "The vault limit at close is CAD 345,000 for tier 2 branches, with a teller drawer limit of CAD 21,000."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 345,000", "CAD 21,000"]
+    source: branch-cash-limits-and-balancing-parameters
+  - id: branch-vault-limit-tier3
+    statement: "The vault limit at close is CAD 205,000 for tier 3 branches, with a teller drawer limit of CAD 14,250."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 205,000", "CAD 14,250"]
+    source: branch-cash-limits-and-balancing-parameters
+  - id: branch-insured-limit
+    statement: "The insured limit on premises is CAD 1,160,000 per branch, and cash planning may use at most 80% of it."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,160,000", "80% of the insured limit"]
+    source: branch-cash-limits-and-balancing-parameters
+  - id: branch-atm-buffers
+    statement: "ATM and recycler replenishment uses a safety factor of 1.18 and a minimum reserve of CAD 16,000."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["safety factor of 1.18", "CAD 16,000"]
+    source: branch-cash-limits-and-balancing-parameters
+  - id: branch-teller-variance-tolerance
+    statement: "The teller drawer daily variance tolerance is CAD 14, and any single variance of CAD 55 or more is investigated at once."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["tolerance is CAD 14", "tolerance | CAD 14", "CAD 55 or more"]
+    source: branch-cash-limits-and-balancing-parameters
+  - id: branch-variance-repeat-rule
+    statement: "Three teller variances above the tolerance in 30 days by the same teller are escalated."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["3 variances above the tolerance in 30 days"]
+    source: branch-cash-limits-and-balancing-parameters
+  - id: branch-recycler-tolerance
+    statement: "The ATM and recycler reconciliation tolerance is CAD 40 per replenishment."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 40 per replenishment"]
+    source: branch-cash-limits-and-balancing-parameters

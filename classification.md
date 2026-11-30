@@ -1,7 +1,7 @@
 ---
 layout: default
 title: Classification
-nav_order: 7
+nav_order: 9
 permalink: /classification/
 ---
 
@@ -31,5 +31,5 @@ This site publishes every document, confidential ones included, so the whole ban
 | Type | Typical classification |
 |---|---|
 | Division overview, product sheet, public disclosure | public |
-| Operating model, unit overview, procedure, staff operating guide, system overview, runbook, policy, terms of reference, compliance mapping, programme charter | internal |
-| Strategy, business plan, quarterly review, pricing and risk parameters, recovery plan, limits schedule, minutes, incident review, programme status report, third-party assessment, internal audit report | confidential |
+| Operating model, unit overview, procedure, staff operating guide, system overview, runbook, policy, terms of reference, compliance mapping, programme charter, calculation methodology, standard operating procedure | internal |
+| Strategy, business plan, quarterly review, pricing and risk parameters, recovery plan, limits schedule, minutes, incident review, programme status report, third-party assessment, internal audit report, parameter schedule, security and investigation playbooks | confidential |
