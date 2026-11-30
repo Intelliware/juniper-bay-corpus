@@ -39,6 +39,11 @@ BANNED_RE = re.compile(r"\b(" + "|".join(re.escape(b) for b in BANNED) + r")\b")
 FRONT = re.compile(r"\A---\n(.*?)\n---\n(.*)\Z", re.S)
 
 
+def term_regex(term: str) -> re.Pattern:
+    """Match a term case-insensitively as a whole token: 'CAD 350' must not match 'CAD 350,000'."""
+    return re.compile(r"(?<![\w])" + re.escape(term) + r"(?![\w]|[.,]\d)", re.I)
+
+
 def load_yaml(path: Path):
     return yaml.safe_load(path.read_text()) or {}
 
@@ -58,7 +63,7 @@ def main() -> int:
         return 2
 
     # Facts -----------------------------------------------------------------------------------
-    leak_terms: list[tuple[str, str, str]] = []  # (term, domain, fact id)
+    leak_terms: list[tuple] = []  # (term, domain, fact id, compiled regex)
     fact_ids: set[str] = set()
     for fpath in sorted((ROOT / "facts").glob("*.yaml")):
         data = load_yaml(fpath)
@@ -78,7 +83,7 @@ def main() -> int:
                 for t in f.get("terms") or []:
                     if len(str(t)) < 5:
                         errors.append(f"{where}: term {t!r} is too short to check reliably")
-                    leak_terms.append((str(t), domain, f["id"]))
+                    leak_terms.append((str(t), domain, f["id"], term_regex(str(t))))
             src = f.get("source")
             if src and src not in by_id and not src.startswith("demo/packs/"):
                 errors.append(f"{where}: source {src} is not a catalogue id")
@@ -124,9 +129,8 @@ def main() -> int:
                     errors.append(f"{path}: {k} {ref} is not a catalogue id")
         cls = entry["classification"]
         own = cls.split(":", 1)[1] if cls.startswith("confidential:") else None
-        lowered = text.lower()
-        for term, domain, fid in leak_terms:
-            if domain != own and term.lower() in lowered:
+        for term, domain, fid, rx in leak_terms:
+            if domain != own and rx.search(text):
                 errors.append(f"{path}: LEAK of {fid} ({term!r}, confidential:{domain}) in a {cls} document")
         for bm in set(BANNED_RE.findall(text)):
             errors.append(f"{path}: names a real institution or product: {bm}")

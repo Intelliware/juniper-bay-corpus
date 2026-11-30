@@ -3636,42 +3636,44 @@
   products:
   - gic
 - id: registered-plans-product-sheet
-  title: Registered plans (RRSP
+  title: Registered plans (RRSP, TFSA, RESP, RRIF, FHSA)
   path: corpus/retail/public/registered-plans-product-sheet.md
   division: retail
   classification: public
   doc_type: product-sheet
   owner: Head of Deposits Products, Personal Banking
   batch: retail-products
-  brief: 'Public product page for Registered plans (RRSP: features, eligibility, fees and how to apply. Use only the public
-    terms: Registered savings plans holding deposits and GICs at the bank; investment versions are held at Juniper Bay Wealth.'
+  brief: 'Public product page for Registered plans (RRSP, TFSA, RESP, RRIF, FHSA): features, eligibility, fees and how to
+    apply. Use only the public terms: Registered savings plans holding deposits and GICs at the bank; investment versions
+    are held at Juniper Bay Wealth.'
   products:
   - registered-plans
 - id: registered-plans-operating-guide
-  title: 'Registered plans (RRSP: Staff Operating Guide'
+  title: 'Registered plans (RRSP, TFSA, RESP, RRIF, FHSA): Staff Operating Guide'
   path: corpus/retail/internal/registered-plans-operating-guide.md
   division: retail
   classification: internal
   doc_type: product-guide
   owner: Head of Deposits Products, Personal Banking
   batch: retail-products
-  brief: 'Staff operating guide for Registered plans (RRSP: eligibility checks, how to sell or set it up, servicing, exceptions
-    and escalation, systems used. Public terms: Registered savings plans holding deposits and GICs at the bank; investment
-    versions are held at Juniper Bay Wealth.'
+  brief: 'Staff operating guide for Registered plans (RRSP, TFSA, RESP, RRIF, FHSA): eligibility checks, how to sell or set
+    it up, servicing, exceptions and escalation, systems used. Public terms: Registered savings plans holding deposits and
+    GICs at the bank; investment versions are held at Juniper Bay Wealth.'
   products:
   - registered-plans
   refers_to:
   - registered-plans-pricing-and-parameters
 - id: registered-plans-pricing-and-parameters
-  title: 'Registered plans (RRSP: Pricing and Risk Parameters'
+  title: 'Registered plans (RRSP, TFSA, RESP, RRIF, FHSA): Pricing and Risk Parameters'
   path: corpus/retail/confidential/registered-plans-pricing-and-parameters.md
   division: retail
   classification: confidential:retail
   doc_type: pricing-parameters
   owner: Head of Deposits Products, Personal Banking
   batch: retail-products
-  brief: 'Confidential pricing, credit or risk parameters for Registered plans (RRSP: approval limits, rate floors and discretion,
-    scorecard cut-offs or limits as relevant, and who may change them. Register each figure as a fact.'
+  brief: 'Confidential pricing, credit or risk parameters for Registered plans (RRSP, TFSA, RESP, RRIF, FHSA): approval limits,
+    rate floors and discretion, scorecard cut-offs or limits as relevant, and who may change them. Register each figure as
+    a fact.'
   products:
   - registered-plans
 - id: overdraft-protection-operating-guide

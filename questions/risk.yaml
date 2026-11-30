@@ -1,0 +1,62 @@
+- id: risk-strategy-a-01
+  question: "What is the FY2027 target for completing Tier 1 model validations, measured from submission?"
+  answer: "Within 214 days of submission."
+  answer_doc: risk-strategy-fy2027
+  persona_domain: risk
+  reader_doc: risk-operating-model
+- id: risk-strategy-a-02
+  question: "How large is the FY2027 transformation envelope requested for Risk Management?"
+  answer: "CAD 31.7 million."
+  answer_doc: risk-strategy-fy2027
+  persona_domain: risk
+  reader_doc: risk-operating-model
+- id: risk-third-party-a-01
+  question: "What due diligence score did the Beacon vendor receive in its third-party risk assessment?"
+  answer: "69 out of 100."
+  answer_doc: third-party-assessment-07
+  persona_domain: risk
+  reader_doc: risk-third-party-risk-management-overview
+- id: risk-third-party-a-02
+  question: "What is the estimated exit time for the Tidewater vendor?"
+  answer: "36 months."
+  answer_doc: third-party-assessment-01
+  persona_domain: risk
+  reader_doc: risk-third-party-risk-management-overview
+- id: risk-programmes-a-01
+  question: "How much had the Operational Resilience (E-21) Programme spent by September 2026?"
+  answer: "CAD 17.2 million, with a forecast at completion of CAD 23.1 million."
+  answer_doc: operational-resilience-e-21-programme-status-report
+  persona_domain: risk
+  reader_doc: operational-resilience-e-21-programme-charter
+- id: risk-programmes-a-02
+  question: "What cumulative credit losses did the disorderly-transition climate scenario estimate over five years?"
+  answer: "CAD 1.84 billion."
+  answer_doc: climate-scenario-analysis-status-report
+  persona_domain: risk
+  reader_doc: climate-scenario-analysis-charter
+- id: risk-programmes-a-03
+  question: "What is the approved budget for the Model Risk (E-23) Uplift programme?"
+  answer: "CAD 9.7 million, with a forecast increase to CAD 10.3 million."
+  answer_doc: model-risk-e-23-uplift-status-report
+  persona_domain: risk
+  reader_doc: model-risk-e-23-uplift-charter
+- id: risk-committees-a-01
+  question: "What adjustment did the Senior Credit Committee apply to office facilities rated by the current RiskRate commercial real estate model in May 2026?"
+  answer: "A one-notch downgrade overlay, until a recalibrated model is approved."
+  answer_doc: credit-committee-minutes-2026-05
+  persona_domain: risk
+- id: risk-committees-a-02
+  question: "How many agents was the contact-centre generative AI pilot limited to when the New Product Approval Committee approved it in January 2026?"
+  answer: "650 agents for six months."
+  answer_doc: npa-committee-minutes-2026-01
+  persona_domain: risk
+- id: risk-committees-a-03
+  question: "What peak unemployment rate does the FY2026 severe enterprise stress scenario assume?"
+  answer: "11.4 percent."
+  answer_doc: risk-committee-minutes-2026-01
+  persona_domain: risk
+- id: risk-reviews-a-01
+  question: "What share of model validations was completed on time in FY2026 Q4?"
+  answer: "94.6 percent."
+  answer_doc: risk-quarterly-review-fy2026-q4
+  persona_domain: risk

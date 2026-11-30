@@ -1,0 +1,673 @@
+facts:
+  - id: business-chequing-waiver-advisor
+    statement: "A Small Business Advisor may waive up to CAD 38.50 per month of the Business Chequing plan fee."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 38.50"]
+    source: business-chequing-pricing-and-parameters
+  - id: business-chequing-waiver-head
+    statement: "The Head of Small Business Banking may waive up to CAD 112.75 per month of the Business Chequing plan fee."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 112.75"]
+    source: business-chequing-pricing-and-parameters
+  - id: business-chequing-overdraft-limit
+    statement: "The unsecured Business Chequing overdraft protection limit is up to CAD 8,650 per account."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 8,650"]
+    source: business-chequing-pricing-and-parameters
+  - id: business-chequing-new-account-hold
+    statement: "Cheque deposits above CAD 7,215 into accounts under 90 days old are held for 5 business days."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 7,215"]
+    source: business-chequing-pricing-and-parameters
+  - id: business-savings-rate-ceiling
+    statement: "The Business Investment Account posted rate may not exceed the overnight target less 0.64 percentage points."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["0.64 percentage points"]
+    source: business-savings-pricing-and-parameters
+  - id: business-savings-premium-rm
+    statement: "Relationship managers may negotiate a premium of up to 0.16 percentage points on balances above CAD 1,310,000."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["0.16 percentage points"]
+    source: business-savings-pricing-and-parameters
+  - id: business-savings-premium-head
+    statement: "The Head of Small Business Banking may negotiate a premium of up to 0.43 percentage points."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["0.43 percentage points"]
+    source: business-savings-pricing-and-parameters
+  - id: business-savings-balance-notify
+    statement: "Single-client Business Investment Account balances above CAD 14,500,000 are notified to Treasury."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 14,500,000"]
+    source: business-savings-pricing-and-parameters
+  - id: small-business-loan-limit-advisor
+    statement: "Small Business Advisors may approve up to CAD 87,500 of unsecured Small Business Loan credit per client."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 87,500"]
+    source: small-business-loan-pricing-and-parameters
+  - id: small-business-loan-limit-head
+    statement: "The Head of Small Business Banking may approve Small Business Loan credit up to CAD 237,500 per client."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 237,500"]
+    source: small-business-loan-pricing-and-parameters
+  - id: small-business-loan-min-dscr
+    statement: "The minimum global debt service coverage for a Small Business Loan is 1.27x."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["1.27x"]
+    source: small-business-loan-pricing-and-parameters
+  - id: small-business-loan-rate-floor
+    statement: "The variable rate floor for the Small Business Loan is prime plus 2.35%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["prime plus 2.35%"]
+    source: small-business-loan-pricing-and-parameters
+  - id: business-card-auto-limit
+    statement: "Business Credit Card applications are auto-approved up to CAD 18,500 per business."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 18,500"]
+    source: business-card-pricing-and-parameters
+  - id: business-card-max-limit
+    statement: "The maximum aggregate Business Credit Card limit for a small business without referral is CAD 62,000."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 62,000"]
+    source: business-card-pricing-and-parameters
+  - id: business-card-score-cutoff
+    statement: "The minimum owner bureau score for Business Credit Card auto-approval is a score of 662."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["score of 662"]
+    source: business-card-pricing-and-parameters
+  - id: business-card-employee-default
+    statement: "The default employee-card limit is CAD 4,200."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 4,200"]
+    source: business-card-pricing-and-parameters
+  - id: commercial-term-loan-limit-rd
+    statement: "Relationship Directors may approve up to CAD 3,750,000 total exposure on a Commercial Term Loan."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 3,750,000"]
+    source: commercial-term-loan-pricing-and-parameters
+  - id: commercial-term-loan-limit-head
+    statement: "The Head of Commercial Banking (mid-market) may approve up to CAD 12,500,000 total exposure."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 12,500,000"]
+    source: commercial-term-loan-pricing-and-parameters
+  - id: commercial-term-loan-max-ltv
+    statement: "Maximum loan to value on owner-occupied real estate is 72.5% of appraised value."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["72.5% of appraised value"]
+    source: commercial-term-loan-pricing-and-parameters
+  - id: commercial-term-loan-min-dscr
+    statement: "The minimum debt service coverage ratio for a Commercial Term Loan is 1.31x."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["1.31x"]
+    source: commercial-term-loan-pricing-and-parameters
+  - id: commercial-term-loan-max-leverage
+    statement: "Maximum total debt to EBITDA is 3.45x."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["3.45x"]
+    source: commercial-term-loan-pricing-and-parameters
+  - id: commercial-term-loan-rate-floor
+    statement: "The Commercial Term Loan rate floor is CORRA plus 1.85%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CORRA plus 1.85%"]
+    source: commercial-term-loan-pricing-and-parameters
+  - id: operating-line-adv-ar
+    statement: "The advance rate on eligible receivables is 77.5% of eligible receivables."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["77.5% of eligible receivables"]
+    source: operating-line-pricing-and-parameters
+  - id: operating-line-adv-inv
+    statement: "The advance rate on eligible inventory is 42.5% of eligible inventory."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["42.5% of eligible inventory"]
+    source: operating-line-pricing-and-parameters
+  - id: operating-line-ar-ineligible
+    statement: "Receivables are ineligible after 97 days from invoice date."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["97 days from invoice date"]
+    source: operating-line-pricing-and-parameters
+  - id: operating-line-rate-floor
+    statement: "The Operating Line of Credit rate floor is CORRA plus 1.65%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CORRA plus 1.65%"]
+    source: operating-line-pricing-and-parameters
+  - id: operating-line-unused-fee
+    statement: "The minimum unused fee is 0.27%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["unused fee of 0.27%"]
+    source: operating-line-pricing-and-parameters
+  - id: cre-lending-max-ltv
+    statement: "Maximum loan to value on stabilized income-producing property is 64.5% loan-to-value."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["64.5% loan-to-value"]
+    source: cre-lending-pricing-and-parameters
+  - id: cre-lending-min-dscr
+    statement: "Minimum debt service coverage on Commercial Real Estate Lending is 1.22x debt service coverage."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["1.22x debt service coverage"]
+    source: cre-lending-pricing-and-parameters
+  - id: cre-lending-presales
+    statement: "First condominium construction advances require 68% of units presold."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["68% of units presold"]
+    source: cre-lending-pricing-and-parameters
+  - id: cre-lending-rate-floor
+    statement: "The construction loan rate floor is CORRA plus 2.45%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CORRA plus 2.45%"]
+    source: cre-lending-pricing-and-parameters
+  - id: cre-lending-limit-head
+    statement: "The Head of Commercial Real Estate may approve up to CAD 18,750,000 total exposure."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 18,750,000"]
+    source: cre-lending-pricing-and-parameters
+  - id: agri-lending-max-ltv
+    statement: "The maximum loan to value on a farm mortgage is 58.5% of appraised value."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["58.5% of appraised value"]
+    source: agri-lending-pricing-and-parameters
+  - id: agri-lending-operating-advance
+    statement: "Seasonal operating advances are limited to 68% of expected crop revenue."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["68% of expected crop revenue"]
+    source: agri-lending-pricing-and-parameters
+  - id: agri-lending-limit-rm
+    statement: "Agriculture Relationship Managers may approve up to CAD 2,650,000 total exposure."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 2,650,000"]
+    source: agri-lending-pricing-and-parameters
+  - id: agri-lending-deferral
+    statement: "Weather-related deferrals may run up to 7 months."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["deferral of up to 7 months"]
+    source: agri-lending-pricing-and-parameters
+  - id: equipment-finance-auto-limit
+    statement: "Leaseway auto-approves up to CAD 247,500 total exposure."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 247,500"]
+    source: equipment-finance-pricing-and-parameters
+  - id: equipment-finance-residual-cap
+    statement: "Residual values are capped at 22% of equipment cost."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["22% of equipment cost"]
+    source: equipment-finance-pricing-and-parameters
+  - id: equipment-finance-yield-floor
+    statement: "New Equipment Finance transactions carry a yield floor of 5.35%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["yield floor of 5.35%"]
+    source: equipment-finance-pricing-and-parameters
+  - id: equipment-finance-vendor-exposure
+    statement: "Maximum recourse exposure to a single vendor programme is CAD 9,200,000."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 9,200,000"]
+    source: equipment-finance-pricing-and-parameters
+  - id: cash-management-eft-limit
+    statement: "The default EFT origination limit is CAD 475,000 per day."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 475,000 per day"]
+    source: cash-management-pricing-and-parameters
+  - id: cash-management-intraday
+    statement: "Standard intraday credit exposure for a Portside client is CAD 1,890,000."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 1,890,000"]
+    source: cash-management-pricing-and-parameters
+  - id: cash-management-fee-waiver
+    statement: "Relationship managers may waive up to CAD 215 per month of Portside fees."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 215 per month"]
+    source: cash-management-pricing-and-parameters
+  - id: cash-management-dual-approval
+    statement: "Dual approval is required for single payments of CAD 125,000 or more."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 125,000 or more"]
+    source: cash-management-pricing-and-parameters
+  - id: merchant-services-rate-floor
+    statement: "The Merchant Services blended discount rate floor is 1.12%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["blended discount rate floor of 1.12%"]
+    source: merchant-services-pricing-and-parameters
+  - id: merchant-services-reserve
+    statement: "Higher-risk merchants carry a rolling reserve of 7.5% of monthly volume."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["rolling reserve of 7.5% of monthly volume"]
+    source: merchant-services-pricing-and-parameters
+  - id: merchant-services-chargeback-threshold
+    statement: "Merchants with a chargeback ratio above 0.62% are referred to Fraud Operations."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["chargeback ratio above 0.62%"]
+    source: merchant-services-pricing-and-parameters
+  - id: letters-of-credit-unsecured-limit
+    statement: "Trade Finance relationship managers may issue up to CAD 1,450,000 per applicant unsecured."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 1,450,000"]
+    source: letters-of-credit-pricing-and-parameters
+  - id: letters-of-credit-cash-margin
+    statement: "Applicants without a facility must post a 105% cash margin."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["105% cash margin"]
+    source: letters-of-credit-pricing-and-parameters
+  - id: letters-of-credit-min-fee
+    statement: "The minimum issuance fee is CAD 275."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["minimum issuance fee of CAD 275"]
+    source: letters-of-credit-pricing-and-parameters
+  - id: letters-of-credit-standby-tenor
+    statement: "Standby letter of credit tenor is limited to 38 months."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["standby tenor limit of 38 months"]
+    source: letters-of-credit-pricing-and-parameters
+  - id: supply-chain-finance-programme-limit
+    statement: "The maximum Supply Chain Finance programme limit for a single anchor buyer is CAD 22,500,000."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 22,500,000"]
+    source: supply-chain-finance-pricing-and-parameters
+  - id: supply-chain-finance-margin-floor
+    statement: "The discount margin floor is CORRA plus 0.95%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CORRA plus 0.95%"]
+    source: supply-chain-finance-pricing-and-parameters
+  - id: supply-chain-finance-concentration
+    statement: "Single supplier concentration is capped at 18% of programme limit."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["18% of programme limit"]
+    source: supply-chain-finance-pricing-and-parameters
+  - id: supply-chain-finance-dilution
+    statement: "The dilution reserve is 3.2%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["dilution reserve of 3.2%"]
+    source: supply-chain-finance-pricing-and-parameters
+  - id: strategy-revenue
+    statement: "The FY2027 revenue target for Business and Commercial Banking is CAD 5,142.0 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 5,142.0 million"]
+    source: commercial-strategy-fy2027
+  - id: strategy-efficiency
+    statement: "The FY2027 efficiency ratio target is 44.9%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["efficiency ratio of 44.9%"]
+    source: commercial-strategy-fy2027
+  - id: strategy-loan-growth
+    statement: "The FY2027 loan growth target is 6.3%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["loan growth of 6.3%"]
+    source: commercial-strategy-fy2027
+  - id: strategy-new-clients
+    statement: "The FY2027 target is 410 new mid-market clients."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["410 new mid-market clients"]
+    source: commercial-strategy-fy2027
+  - id: strategy-cross-sell
+    statement: "The FY2027 cross-sell target is 3.4 products per commercial client."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["3.4 products per commercial client"]
+    source: commercial-strategy-fy2027
+  - id: strategy-digital-origination
+    statement: "The FY2027 target is 58% of small business loans originated digitally."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["58% of small business loans originated digitally"]
+    source: commercial-strategy-fy2027
+  - id: strategy-pcl
+    statement: "FY2027 provision for credit losses guidance is CAD 351.0 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 351.0 million"]
+    source: commercial-strategy-fy2027
+  - id: strategy-investment
+    statement: "The FY2027 programme and technology investment envelope is CAD 186.5 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 186.5 million"]
+    source: commercial-strategy-fy2027
+  - id: strategy-office-cap
+    statement: "The FY2027 office real estate exposure cap is CAD 4.1 billion."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["office exposure cap of CAD 4.1 billion"]
+    source: commercial-strategy-fy2027
+  - id: plan-rev-small-business
+    statement: "Small Business Banking FY2027 revenue plan is CAD 1,402.5 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 1,402.5 million"]
+    source: commercial-business-plan-fy2027
+  - id: plan-rev-mid-market
+    statement: "Commercial Banking (mid-market) FY2027 revenue plan is CAD 1,288.4 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 1,288.4 million"]
+    source: commercial-business-plan-fy2027
+  - id: plan-rev-cre
+    statement: "Commercial Real Estate FY2027 revenue plan is CAD 731.9 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 731.9 million"]
+    source: commercial-business-plan-fy2027
+  - id: plan-rev-cms
+    statement: "Cash Management Services FY2027 revenue plan is CAD 889.6 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 889.6 million"]
+    source: commercial-business-plan-fy2027
+  - id: plan-expense
+    statement: "FY2027 planned expense for Business and Commercial Banking is CAD 2,308.9 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 2,308.9 million"]
+    source: commercial-business-plan-fy2027
+  - id: plan-headcount
+    statement: "Planned FY2027 headcount is 6,415 full-time equivalents."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["6,415 full-time equivalents"]
+    source: commercial-business-plan-fy2027
+  - id: plan-rwa
+    statement: "The FY2027 plan requests an allocation of CAD 98.4 billion of risk-weighted assets."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 98.4 billion"]
+    source: commercial-business-plan-fy2027
+  - id: plan-cre-limit
+    statement: "The FY2027 plan requests a commercial real estate sector limit of CAD 31.7 billion."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 31.7 billion"]
+    source: commercial-business-plan-fy2027
+  - id: plan-programme-lending
+    statement: "FY2027 Commercial Lending Digitization budget is CAD 21.3 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 21.3 million"]
+    source: commercial-business-plan-fy2027
+  - id: q1-revenue
+    statement: "FY2026 Q1 revenue for Business and Commercial Banking was CAD 1,184.6 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 1,184.6 million"]
+    source: commercial-quarterly-review-fy2026-q1
+  - id: q1-pcl
+    statement: "FY2026 Q1 provision for credit losses was CAD 71.4 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 71.4 million"]
+    source: commercial-quarterly-review-fy2026-q1
+  - id: q1-gil
+    statement: "Gross impaired loans at FY2026 Q1 were 0.83% of gross loans."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["0.83% of gross loans"]
+    source: commercial-quarterly-review-fy2026-q1
+  - id: q1-loans
+    statement: "Average loans in FY2026 Q1 were CAD 168.5 billion."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 168.5 billion"]
+    source: commercial-quarterly-review-fy2026-q1
+  - id: q1-new-clients
+    statement: "Q1 FY2026 new mid-market clients were 96."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["96 new mid-market clients"]
+    source: commercial-quarterly-review-fy2026-q1
+  - id: q2-revenue
+    statement: "FY2026 Q2 revenue for Business and Commercial Banking was CAD 1,203.9 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 1,203.9 million"]
+    source: commercial-quarterly-review-fy2026-q2
+  - id: q2-pcl
+    statement: "FY2026 Q2 provision for credit losses was CAD 78.9 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 78.9 million"]
+    source: commercial-quarterly-review-fy2026-q2
+  - id: q2-gil
+    statement: "Gross impaired loans at FY2026 Q2 were 0.88% of gross loans."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["0.88% of gross loans"]
+    source: commercial-quarterly-review-fy2026-q2
+  - id: q2-loans
+    statement: "Average loans in FY2026 Q2 were CAD 171.2 billion."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 171.2 billion"]
+    source: commercial-quarterly-review-fy2026-q2
+  - id: q2-office-watch
+    statement: "At the end of Q2 FY2026 office watchlist exposure was CAD 642 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 642 million"]
+    source: commercial-quarterly-review-fy2026-q2
+  - id: q3-revenue
+    statement: "FY2026 Q3 revenue for Business and Commercial Banking was CAD 1,226.3 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 1,226.3 million"]
+    source: commercial-quarterly-review-fy2026-q3
+  - id: q3-pcl
+    statement: "FY2026 Q3 provision for credit losses was CAD 86.2 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 86.2 million"]
+    source: commercial-quarterly-review-fy2026-q3
+  - id: q3-gil
+    statement: "Gross impaired loans at FY2026 Q3 were 0.94% of gross loans."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["0.94% of gross loans"]
+    source: commercial-quarterly-review-fy2026-q3
+  - id: q3-loans
+    statement: "Average loans in FY2026 Q3 were CAD 173.9 billion."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 173.9 billion"]
+    source: commercial-quarterly-review-fy2026-q3
+  - id: q3-turnaround
+    statement: "The Q3 FY2026 median small business credit adjudication turnaround was 2.6 business days."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["median turnaround of 2.6 business days"]
+    source: commercial-quarterly-review-fy2026-q3
+  - id: q4-revenue
+    statement: "FY2026 Q4 revenue for Business and Commercial Banking was CAD 1,251.7 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 1,251.7 million"]
+    source: commercial-quarterly-review-fy2026-q4
+  - id: q4-pcl
+    statement: "FY2026 Q4 provision for credit losses was CAD 92.7 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 92.7 million"]
+    source: commercial-quarterly-review-fy2026-q4
+  - id: q4-gil
+    statement: "Gross impaired loans at FY2026 Q4 were 0.96% of gross loans."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["0.96% of gross loans"]
+    source: commercial-quarterly-review-fy2026-q4
+  - id: q4-loans
+    statement: "Average loans in FY2026 Q4 were CAD 176.8 billion."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 176.8 billion"]
+    source: commercial-quarterly-review-fy2026-q4
+  - id: q4-new-clients
+    statement: "FY2026 full-year new mid-market clients were 371."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["371 new mid-market clients"]
+    source: commercial-quarterly-review-fy2026-q4
+  - id: fy2026-revenue
+    statement: "FY2026 full-year revenue for Business and Commercial Banking was CAD 4,866.5 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 4,866.5 million"]
+    source: commercial-quarterly-review-fy2026-q4
+  - id: fy2026-pcl
+    statement: "FY2026 full-year provision for credit losses was CAD 329.2 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 329.2 million"]
+    source: commercial-quarterly-review-fy2026-q4
+  - id: forum-2026-01-facility
+    statement: "In January 2026 the Commercial Credit Forum approved a CAD 28,400,000 facility for a mid-market manufacturing client."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 28,400,000"]
+    source: commercial-credit-forum-minutes-2026-01
+  - id: forum-2026-01-cre-limit
+    statement: "In January 2026 the Commercial Credit Forum approved a FY2026 commercial real estate sector limit of CAD 29.8 billion."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 29.8 billion"]
+    source: commercial-credit-forum-minutes-2026-01
+  - id: forum-2026-05-old-floor
+    statement: "Before June 2026 the construction loan rate floor was CORRA plus 2.25%."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CORRA plus 2.25%"]
+    source: commercial-credit-forum-minutes-2026-05
+  - id: forum-2026-05-office-hold
+    statement: "In May 2026 the forum required approval for new office transactions above CAD 15,250,000."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 15,250,000"]
+    source: commercial-credit-forum-minutes-2026-05
+  - id: forum-2026-05-syndication
+    statement: "In May 2026 the forum approved a hold of CAD 36,750,000 in a syndicated industrial facility."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 36,750,000"]
+    source: commercial-credit-forum-minutes-2026-05
+  - id: forum-2026-09-restructure
+    statement: "In September 2026 the forum approved restructuring a commercial real estate exposure of CAD 52,300,000."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 52,300,000"]
+    source: commercial-credit-forum-minutes-2026-09
+  - id: forum-2026-09-agri-transfer
+    statement: "In September 2026 the forum approved transfer of an agriculture exposure of CAD 8,730,000 to Special Loans and Workout."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 8,730,000"]
+    source: commercial-credit-forum-minutes-2026-09
+  - id: forum-2026-09-old-deferral
+    statement: "Before September 2026 the maximum weather deferral was 5 months."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["from 5 months to 7 months"]
+    source: commercial-credit-forum-minutes-2026-09
+  - id: lending-budget
+    statement: "The Commercial Lending Digitization approved budget is CAD 62.4 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 62.4 million"]
+    source: commercial-lending-digitization-status-report
+  - id: lending-spend
+    statement: "Commercial Lending Digitization spend to September 2026 was CAD 41.9 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 41.9 million"]
+    source: commercial-lending-digitization-status-report
+  - id: lending-forecast
+    statement: "The Commercial Lending Digitization forecast at completion is CAD 66.1 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 66.1 million"]
+    source: commercial-lending-digitization-status-report
+  - id: lending-overrun
+    statement: "The steering committee was asked to approve an additional CAD 3.7 million for Commercial Lending Digitization."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["additional CAD 3.7 million"]
+    source: commercial-lending-digitization-status-report
+  - id: portal-budget
+    statement: "The Cash Management Portal Replatform approved budget is CAD 48.9 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 48.9 million"]
+    source: cash-management-portal-replatform-status-report
+  - id: portal-spend
+    statement: "Cash Management Portal Replatform spend to September 2026 was CAD 29.6 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 29.6 million"]
+    source: cash-management-portal-replatform-status-report
+  - id: portal-forecast
+    statement: "The Cash Management Portal Replatform forecast at completion is CAD 49.4 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 49.4 million"]
+    source: cash-management-portal-replatform-status-report
+  - id: trade-budget
+    statement: "The Trade Finance Automation approved budget is CAD 24.1 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 24.1 million"]
+    source: trade-finance-automation-status-report
+  - id: trade-spend
+    statement: "Trade Finance Automation spend to September 2026 was CAD 14.6 million."
+    classification: "confidential:commercial"
+    domain: commercial
+    terms: ["CAD 14.6 million"]
+    source: trade-finance-automation-status-report

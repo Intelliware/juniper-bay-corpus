@@ -1,0 +1,602 @@
+# Confidential facts for the Risk Management batch (domain: risk).
+facts:
+  - id: risk-fy27-validation-target
+    statement: "The FY2027 target is to complete Tier 1 model validations within 214 days of submission."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["within 214 days of submission"]
+    source: risk-strategy-fy2027
+  - id: risk-fy26-validation-actual
+    statement: "Tier 1 model validations averaged 251 days from submission in FY2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["average of 251 days"]
+    source: risk-strategy-fy2027
+  - id: risk-fy27-reassessment-target
+    statement: "Critical third parties are to be reassessed every 11 months in FY2027."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Every 11 months"]
+    source: risk-strategy-fy2027
+  - id: risk-fy27-control-automation
+    statement: "The FY2027 target is to automate 62 percent of recurring control tests in Bulwark by Q4 FY2027."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["62 percent of control tests"]
+    source: risk-strategy-fy2027
+  - id: risk-fy27-overdue-actions
+    statement: "Overdue risk-issue actions are to be held below 4.5 percent of open actions in FY2027."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Below 4.5 percent of open actions"]
+    source: risk-strategy-fy2027
+  - id: risk-fy27-risk-data
+    statement: "96.5 percent of Tier 1 risk reports are to be sourced from governed data by the end of FY2027."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["96.5 percent"]
+    source: risk-strategy-fy2027
+  - id: risk-fy27-transformation
+    statement: "The FY2027 Risk Management transformation envelope is CAD 31.7 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 31.7 million"]
+    source: risk-strategy-fy2027
+  - id: risk-fy27-meridian-upgrade
+    statement: "The Meridian FRTB engine upgrade is allocated CAD 8.9 million in FY2027."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Meridian FRTB engine upgrade CAD 8.9 million"]
+    source: risk-strategy-fy2027
+  - id: risk-fy27-registry-ai-workflow
+    statement: "The Model Registry AI workflow is allocated CAD 5.6 million of the FY2027 transformation envelope."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Model Registry AI workflow CAD 5.6 million"]
+    source: risk-strategy-fy2027
+  - id: risk-fy27-expense-budget
+    statement: "The FY2027 Risk Management operating expense budget is CAD 412.6 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 412.6 million"]
+    source: risk-business-plan-fy2027
+  - id: risk-fy27-headcount
+    statement: "Planned Risk Management headcount at the end of FY2027 is 1,386 FTE."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["1,386 FTE"]
+    source: risk-business-plan-fy2027
+  - id: risk-fy26-actual-spend
+    statement: "Risk Management FY2026 operating expense was CAD 388.1 million against a plan of CAD 389.2 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 388.1 million", "CAD 389.2 million"]
+    source: risk-quarterly-review-fy2026-q4
+  - id: risk-fy27-wholesale-budget
+    statement: "The FY2027 budget for Wholesale Credit Risk is CAD 83.9 million and 276 FTE."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Wholesale Credit Risk | 83.9"]
+    source: risk-business-plan-fy2027
+  - id: risk-fy27-retail-budget
+    statement: "The FY2027 budget for Retail Credit Risk is CAD 71.2 million and 221 FTE."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Retail Credit Risk | 71.2"]
+    source: risk-business-plan-fy2027
+  - id: risk-fy27-model-budget
+    statement: "The FY2027 budget for Model Risk Management is CAD 46.8 million and 158 FTE."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Model Risk Management | 46.8"]
+    source: risk-business-plan-fy2027
+  - id: risk-fy27-tprm-budget
+    statement: "The FY2027 budget for Third-Party Risk Management is CAD 32.5 million and 93 FTE."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Third-Party Risk Management | 32.5"]
+    source: risk-business-plan-fy2027
+  - id: risk-fy26q1-spend
+    statement: "Risk Management operating expense in FY2026 Q1 was CAD 94.1 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["| CAD 94.1 million |"]
+    source: risk-quarterly-review-fy2026-q1
+  - id: risk-fy26q1-validations
+    statement: "Model validations completed on time in FY2026 Q1 were 87.4 percent."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Model validations completed on time | 87.4 percent"]
+    source: risk-quarterly-review-fy2026-q1
+  - id: risk-fy26q1-overdue-tp
+    statement: "Overdue critical third-party assessments at the end of FY2026 Q1 numbered 17."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Overdue critical third-party assessments | 17"]
+    source: risk-quarterly-review-fy2026-q1
+  - id: risk-fy26q1-op-losses
+    statement: "Net operational losses in FY2026 Q1 were CAD 18.3 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Net operational losses | CAD 18.3 million"]
+    source: risk-quarterly-review-fy2026-q1
+  - id: risk-fy26q2-spend
+    statement: "Risk Management operating expense in FY2026 Q2 was CAD 96.8 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["| CAD 96.8 million |"]
+    source: risk-quarterly-review-fy2026-q2
+  - id: risk-fy26q2-validations
+    statement: "Model validations completed on time in FY2026 Q2 were 89.9 percent."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Model validations completed on time | 89.9 percent"]
+    source: risk-quarterly-review-fy2026-q2
+  - id: risk-fy26q2-overdue-tp
+    statement: "Overdue critical third-party assessments at the end of FY2026 Q2 numbered 14."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Overdue critical third-party assessments | 14"]
+    source: risk-quarterly-review-fy2026-q2
+  - id: risk-fy26q2-op-losses
+    statement: "Net operational losses in FY2026 Q2 were CAD 21.7 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Net operational losses | CAD 21.7 million"]
+    source: risk-quarterly-review-fy2026-q2
+  - id: risk-fy26q3-spend
+    statement: "Risk Management operating expense in FY2026 Q3 was CAD 97.9 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["| CAD 97.9 million |"]
+    source: risk-quarterly-review-fy2026-q3
+  - id: risk-fy26q3-validations
+    statement: "Model validations completed on time in FY2026 Q3 were 92.3 percent."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Model validations completed on time | 92.3 percent"]
+    source: risk-quarterly-review-fy2026-q3
+  - id: risk-fy26q3-overdue-tp
+    statement: "Overdue critical third-party assessments at the end of FY2026 Q3 numbered 9."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Overdue critical third-party assessments | 9"]
+    source: risk-quarterly-review-fy2026-q3
+  - id: risk-fy26q3-op-losses
+    statement: "Net operational losses in FY2026 Q3 were CAD 16.9 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Net operational losses | CAD 16.9 million"]
+    source: risk-quarterly-review-fy2026-q3
+  - id: risk-fy26q4-spend
+    statement: "Risk Management operating expense in FY2026 Q4 was CAD 99.3 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["| CAD 99.3 million |"]
+    source: risk-quarterly-review-fy2026-q4
+  - id: risk-fy26q4-validations
+    statement: "Model validations completed on time in FY2026 Q4 were 94.6 percent."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Model validations completed on time | 94.6 percent"]
+    source: risk-quarterly-review-fy2026-q4
+  - id: risk-fy26q4-overdue-tp
+    statement: "Overdue critical third-party assessments at the end of FY2026 Q4 numbered 5."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Overdue critical third-party assessments | 5"]
+    source: risk-quarterly-review-fy2026-q4
+  - id: risk-fy26q4-op-losses
+    statement: "Net operational losses in FY2026 Q4 were CAD 19.7 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Net operational losses | CAD 19.7 million"]
+    source: risk-quarterly-review-fy2026-q4
+  - id: risk-fy26q3-breaches
+    statement: "Twelve limit breaches were reported to the Enterprise Risk Committee in FY2026 Q3, the highest of the year."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Limit breaches reported to the Enterprise Risk Committee | 12"]
+    source: risk-quarterly-review-fy2026-q3
+  - id: risk-fy26-op-losses-total
+    statement: "Risk Management reported FY2026 net operational losses of CAD 76.6 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 76.6 million"]
+    source: risk-quarterly-review-fy2026-q4
+  - id: risk-fy26-headcount
+    statement: "Risk Management headcount at the end of FY2026 was 1,312 FTE."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["1,312 FTE"]
+    source: risk-quarterly-review-fy2026-q4
+  - id: risk-stress-unemployment
+    statement: "The FY2026 enterprise severe stress scenario assumes peak unemployment of 11.4 percent."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["peak unemployment of 11.4 percent"]
+    source: risk-committee-minutes-2026-01
+  - id: risk-stress-house-prices
+    statement: "The FY2026 severe stress scenario assumes a house price decline of 31 percent from peak to trough."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["house price decline of 31 percent"]
+    source: risk-committee-minutes-2026-01
+  - id: risk-climate-disorderly-loss
+    statement: "Under the disorderly-transition climate scenario, cumulative credit losses over five years are estimated at CAD 1.84 billion."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 1.84 billion"]
+    source: risk-committee-minutes-2026-05
+  - id: risk-e21-budget
+    statement: "The Operational Resilience (E-21) Programme budget is CAD 23.8 million after a CAD 2.4 million increase from a CAD 21.4 million baseline."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 23.8 million", "CAD 21.4 million"]
+    source: risk-committee-minutes-2026-05
+  - id: risk-e21-increase
+    statement: "The Risk Committee of the Board approved an additional CAD 2.4 million for the E-21 programme in May 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["additional CAD 2.4 million"]
+    source: risk-committee-minutes-2026-05
+  - id: risk-e21-spend
+    statement: "E-21 programme spend to date at September 2026 was CAD 17.2 million with a forecast at completion of CAD 23.1 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 17.2 million", "CAD 23.1 million"]
+    source: operational-resilience-e-21-programme-status-report
+  - id: risk-e21-critical-ops
+    statement: "The E-21 programme has identified 47 critical operations, 41 of them mapped to dependencies, as of September 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["41 of 47 mapped"]
+    source: operational-resilience-e-21-programme-status-report
+  - id: risk-e21-tolerances
+    statement: "Impact tolerances are approved for 38 of 47 critical operations."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Tolerances approved for 38 of 47"]
+    source: operational-resilience-e-21-programme-status-report
+  - id: risk-climate-budget
+    statement: "The Climate Scenario Analysis programme budget is CAD 6.35 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 6.35 million"]
+    source: climate-scenario-analysis-status-report
+  - id: risk-climate-spend
+    statement: "Climate Scenario Analysis programme spend to date at September 2026 was CAD 4.12 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 4.12 million"]
+    source: climate-scenario-analysis-status-report
+  - id: risk-climate-data-coverage
+    statement: "Financed emissions data covers 78.3 percent of the wholesale credit portfolio as of September 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["78.3 percent"]
+    source: climate-scenario-analysis-status-report
+  - id: risk-e23-budget
+    statement: "The Model Risk (E-23) Uplift approved budget is CAD 9.7 million, with a forecast increase to CAD 10.3 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 9.7 million", "CAD 10.3 million"]
+    source: model-risk-e-23-uplift-status-report
+  - id: risk-e23-spend
+    statement: "Model Risk (E-23) Uplift spend to date at September 2026 was CAD 6.88 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 6.88 million"]
+    source: model-risk-e-23-uplift-status-report
+  - id: risk-erc-top-risks
+    statement: "The Enterprise Risk Committee approved a register of 14 top and emerging risks in January 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["14 top and emerging risks"]
+    source: erc-minutes-2026-01
+  - id: risk-erc-extension-rule
+    statement: "Extensions of risk issues beyond 90 days require Chief Risk Officer approval."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Extensions beyond 90 days require Chief Risk Officer approval"]
+    source: erc-minutes-2026-01
+  - id: risk-erc-intraday-refresh
+    statement: "Intraday limit monitoring in Meridian is to move to a ten-minute refresh."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["ten-minute refresh"]
+    source: erc-minutes-2026-09
+  - id: risk-reverse-stress-vendors
+    statement: "The reverse stress test showed that failure of two critical vendors in one cloud region would breach impact tolerances of four critical operations."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["impact tolerance of four critical operations"]
+    source: risk-committee-minutes-2026-09
+  - id: risk-ai-appetite
+    statement: "The AI risk appetite statement allows generative AI to support but not make credit decisions."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["generative AI may support but not make credit decisions"]
+    source: risk-committee-minutes-2026-09
+  - id: credit-jan-infra-facility
+    statement: "The Senior Credit Committee approved a CAD 143 million revolving facility for an infrastructure borrower in January 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 143 million"]
+    source: credit-committee-minutes-2026-01
+  - id: credit-may-construction
+    statement: "The Senior Credit Committee approved a CAD 96.5 million construction facility in May 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 96.5 million"]
+    source: credit-committee-minutes-2026-05
+  - id: credit-may-declined-acquisition
+    statement: "The Senior Credit Committee declined a CAD 212 million acquisition financing request in May 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 212 million"]
+    source: credit-committee-minutes-2026-05
+  - id: credit-may-overlay
+    statement: "A one-notch downgrade overlay applies to office facilities rated through the current RiskRate commercial real estate model."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["one-notch downgrade overlay"]
+    source: credit-committee-minutes-2026-05
+  - id: credit-sep-watchlist-group
+    statement: "A mid-market agri-food borrower group with CAD 61.8 million of exposure was added to the watchlist in September 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 61.8 million"]
+    source: credit-committee-minutes-2026-09
+  - id: orc-jan-eft-loss
+    statement: "A duplicated EFT batch in Current produced a net loss of CAD 4.7 million."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 4.7 million"]
+    source: orc-minutes-2026-01
+  - id: orc-kri-count
+    statement: "The Operational Risk Committee tracks 126 key risk indicators."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["126 key risk indicators"]
+    source: orc-minutes-2026-01
+  - id: orc-may-severity1
+    statement: "A severity 1 vendor incident is escalated to the Operational Risk Committee chair within four hours."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["to the Operational Risk Committee chair within four hours"]
+    source: orc-minutes-2026-05
+  - id: orc-sep-servicing-loss
+    statement: "A mortgage servicing interest adjustment error produced a CAD 6.1 million loss."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["CAD 6.1 million"]
+    source: orc-minutes-2026-09
+  - id: model-registry-jan
+    statement: "The Model Registry held 1,574 models, 187 of them Tier 1, in January 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["1,574 models"]
+    source: model-committee-minutes-2026-01
+  - id: model-registry-may
+    statement: "The Model Registry held 1,611 models, 191 of them Tier 1, in May 2026."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["1,611 models"]
+    source: model-committee-minutes-2026-05
+  - id: model-registry-sep
+    statement: "The Model Registry held 1,640 models in September 2026, of which 212 are AI or machine learning models."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["1,640 models", "212 are AI or machine learning models"]
+    source: model-committee-minutes-2026-09
+  - id: model-beacon-tier1
+    statement: "The Beacon machine learning component is classified Tier 1 and needs validation before the next major rules release."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Beacon machine learning component is classified Tier 1"]
+    source: model-committee-minutes-2026-05
+  - id: npa-genai-pilot-cap
+    statement: "The contact-centre generative AI pilot was approved for 650 agents for six months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["limited to 650 agents"]
+    source: npa-committee-minutes-2026-01
+  - id: npa-genai-expansion
+    statement: "The contact-centre generative AI assistant was approved for expansion to 1,900 agents."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Expansion approved to 1,900 agents"]
+    source: npa-committee-minutes-2026-09
+  - id: npa-rfp-business-launch
+    statement: "Request for payment for business clients was approved for a controlled launch with 300 business clients."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["controlled launch with 300 business clients"]
+    source: npa-committee-minutes-2026-05
+  - id: npa-heloc-pilot-cap
+    statement: "The Home Equity Line digital limit increase pilot is capped at 4,800 clients over four months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["capped at 4,800 clients"]
+    source: npa-committee-minutes-2026-09
+  - id: tpa-tidewater-score
+    statement: "The Tidewater vendor's third-party due diligence score was 84 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 84 out of 100"]
+    source: third-party-assessment-01
+  - id: tpa-tidewater-exit
+    statement: "The estimated exit time for the Tidewater vendor is 36 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 36 months", "Estimated exit time of 36 months"]
+    source: third-party-assessment-01
+  - id: tpa-cardinal-score
+    statement: "The Cardinal vendor's third-party due diligence score was 79 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 79 out of 100"]
+    source: third-party-assessment-02
+  - id: tpa-cardinal-exit
+    statement: "The estimated exit time for the Cardinal vendor is 24 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 24 months", "Estimated exit time of 24 months"]
+    source: third-party-assessment-02
+  - id: tpa-pilot-score
+    statement: "The Pilot vendor's third-party due diligence score was 76 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 76 out of 100"]
+    source: third-party-assessment-03
+  - id: tpa-pilot-exit
+    statement: "The estimated exit time for the Pilot vendor is 18 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 18 months", "Estimated exit time of 18 months"]
+    source: third-party-assessment-03
+  - id: tpa-fathom-score
+    statement: "The Fathom vendor's third-party due diligence score was 81 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 81 out of 100"]
+    source: third-party-assessment-04
+  - id: tpa-fathom-exit
+    statement: "The estimated exit time for the Fathom vendor is 22 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 22 months", "Estimated exit time of 22 months"]
+    source: third-party-assessment-04
+  - id: tpa-compass-score
+    statement: "The Compass vendor's third-party due diligence score was 72 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 72 out of 100"]
+    source: third-party-assessment-05
+  - id: tpa-compass-exit
+    statement: "The estimated exit time for the Compass vendor is 13 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 13 months", "Estimated exit time of 13 months"]
+    source: third-party-assessment-05
+  - id: tpa-current-score
+    statement: "The Current vendor's third-party due diligence score was 88 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 88 out of 100"]
+    source: third-party-assessment-06
+  - id: tpa-current-exit
+    statement: "The estimated exit time for the Current vendor is 30 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 30 months", "Estimated exit time of 30 months"]
+    source: third-party-assessment-06
+  - id: tpa-beacon-score
+    statement: "The Beacon vendor's third-party due diligence score was 69 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 69 out of 100"]
+    source: third-party-assessment-07
+  - id: tpa-beacon-exit
+    statement: "The estimated exit time for the Beacon vendor is 16 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 16 months", "Estimated exit time of 16 months"]
+    source: third-party-assessment-07
+  - id: tpa-breakwater-score
+    statement: "The Breakwater vendor's third-party due diligence score was 83 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 83 out of 100"]
+    source: third-party-assessment-08
+  - id: tpa-breakwater-exit
+    statement: "The estimated exit time for the Breakwater vendor is 20 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 20 months", "Estimated exit time of 20 months"]
+    source: third-party-assessment-08
+  - id: tpa-undertow-score
+    statement: "The Undertow vendor's third-party due diligence score was 77 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 77 out of 100"]
+    source: third-party-assessment-09
+  - id: tpa-undertow-exit
+    statement: "The estimated exit time for the Undertow vendor is 19 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 19 months", "Estimated exit time of 19 months"]
+    source: third-party-assessment-09
+  - id: tpa-lighthouse-score
+    statement: "The Lighthouse vendor's third-party due diligence score was 74 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 74 out of 100"]
+    source: third-party-assessment-10
+  - id: tpa-lighthouse-exit
+    statement: "The estimated exit time for the Lighthouse vendor is 15 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 15 months", "Estimated exit time of 15 months"]
+    source: third-party-assessment-10
+  - id: tpa-verity-score
+    statement: "The Verity vendor's third-party due diligence score was 66 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 66 out of 100"]
+    source: third-party-assessment-11
+  - id: tpa-verity-exit
+    statement: "The estimated exit time for the Verity vendor is 11 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 11 months", "Estimated exit time of 11 months"]
+    source: third-party-assessment-11
+  - id: tpa-crestline-score
+    statement: "The Crestline vendor's third-party due diligence score was 86 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 86 out of 100"]
+    source: third-party-assessment-12
+  - id: tpa-crestline-exit
+    statement: "The estimated exit time for the Crestline vendor is 33 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 33 months", "Estimated exit time of 33 months"]
+    source: third-party-assessment-12
+  - id: tpa-helm-iam-score
+    statement: "The Helm vendor's third-party due diligence score was 80 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 80 out of 100"]
+    source: third-party-assessment-13
+  - id: tpa-helm-iam-exit
+    statement: "The estimated exit time for the Helm vendor is 17 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 17 months", "Estimated exit time of 17 months"]
+    source: third-party-assessment-13
+  - id: tpa-mooring-idp-score
+    statement: "The Mooring vendor's third-party due diligence score was 71 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 71 out of 100"]
+    source: third-party-assessment-14
+  - id: tpa-mooring-idp-exit
+    statement: "The estimated exit time for the Mooring vendor is 23 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 23 months", "Estimated exit time of 23 months"]
+    source: third-party-assessment-14
+  - id: tpa-lifeline-score
+    statement: "The Lifeline vendor's third-party due diligence score was 73 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["score of 73 out of 100"]
+    source: third-party-assessment-15
+  - id: tpa-lifeline-exit
+    statement: "The estimated exit time for the Lifeline vendor is 26 months."
+    classification: "confidential:risk"
+    domain: risk
+    terms: ["Estimated exit time | 26 months", "Estimated exit time of 26 months"]
+    source: third-party-assessment-15

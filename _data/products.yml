@@ -12,7 +12,7 @@
 - {id: high-interest-savings, name: High Interest Savings, division: retail, category: Deposits, showcase: true, summary: "Savings; no monthly fee, two free withdrawals, a higher rate posted monthly."}
 - {id: usd-account, name: US Dollar Account, division: retail, category: Deposits, summary: "US-dollar chequing and savings for personal clients."}
 - {id: gic, name: Guaranteed Investment Certificates, division: retail, category: Deposits, summary: "Non-redeemable and cashable GICs from 30 days to 5 years, in registered and non-registered plans."}
-- {id: registered-plans, name: Registered plans (RRSP, TFSA, RESP, RRIF, FHSA), division: retail, category: Deposits, summary: "Registered savings plans holding deposits and GICs at the bank; investment versions are held at Juniper Bay Wealth."}
+- {id: registered-plans, name: "Registered plans (RRSP, TFSA, RESP, RRIF, FHSA)", division: retail, category: Deposits, summary: "Registered savings plans holding deposits and GICs at the bank; investment versions are held at Juniper Bay Wealth."}
 - {id: overdraft-protection, name: Overdraft Protection, division: retail, category: Lending, showcase: true, summary: "Optional overdraft on personal chequing; limits from CAD 100 to CAD 1,000; CAD 5 in months it's used."}
 - {id: fixed-mortgage, name: Fixed-Rate Mortgage, division: retail, category: Mortgages, summary: "Closed fixed-rate mortgages with 1- to 10-year terms; annual prepayment of up to 15% of the original principal."}
 - {id: variable-mortgage, name: Variable-Rate Mortgage, division: retail, category: Mortgages, summary: "Closed variable-rate mortgages with 3- and 5-year terms; payments fixed, amortization adjusts."}
