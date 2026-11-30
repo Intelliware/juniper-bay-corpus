@@ -7,7 +7,8 @@ Checks:
 - every document matches its catalogue entry (id, path, division, classification, type) and has the
   required front matter, an H1 equal to its title and at least MIN_WORDS words;
 - `related` and `refers_to` ids exist;
-- the leak rule: no document outside confidential:<domain> contains a term of a confidential:<domain> fact;
+- the leak rule: no public or internal document contains a term of a confidential fact (an error);
+  a term found in another domain's confidential document is reported as a warning;
 - no real institution, vendor or card-network names;
 - facts files and question files are well formed and point at real documents.
 """
@@ -54,6 +55,7 @@ def main() -> int:
     args = ap.parse_args()
 
     errors: list[str] = []
+    warnings: list[str] = []
     catalogue = load_yaml(ROOT / "catalogue" / "documents.yaml")
     by_id = {d["id"]: d for d in catalogue}
     by_path = {d["path"]: d for d in catalogue}
@@ -129,9 +131,14 @@ def main() -> int:
                     errors.append(f"{path}: {k} {ref} is not a catalogue id")
         cls = entry["classification"]
         own = cls.split(":", 1)[1] if cls.startswith("confidential:") else None
+        lowered = text.lower()
         for term, domain, fid, rx in leak_terms:
-            if domain != own and rx.search(text):
-                errors.append(f"{path}: LEAK of {fid} ({term!r}, confidential:{domain}) in a {cls} document")
+            if domain == own or term.lower() not in lowered or not rx.search(text):
+                continue
+            msg = f"{path}: LEAK of {fid} ({term!r}, confidential:{domain}) in a {cls} document"
+            # Public or internal: a real leak. Another domain's confidential document: usually a
+            # coincidental figure, so report it without failing.
+            (warnings if own else errors).append(msg)
         for bm in set(BANNED_RE.findall(text)):
             errors.append(f"{path}: names a real institution or product: {bm}")
 
@@ -148,11 +155,13 @@ def main() -> int:
             if q.get("reader_doc") in by_id and by_id[q["reader_doc"]]["classification"].startswith("confidential"):
                 errors.append(f"{where}: reader_doc must be public or internal")
 
+    for w in warnings:
+        print(f"warning: {w}")
     for e in errors:
         print(e)
     n = len(scope)
     present = sum(1 for d in scope if d["path"] in files)
-    print(f"\n{present}/{n} documents present, {len(leak_terms)} leak terms, {len(errors)} errors")
+    print(f"\n{present}/{n} documents present, {len(leak_terms)} leak terms, {len(warnings)} warnings, {len(errors)} errors")
     return 1 if errors else 0
 
 

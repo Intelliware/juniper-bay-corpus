@@ -1,56 +1,63 @@
 # Juniper Bay corpus
 
-A bulk synthetic document corpus for a fictional Canadian financial group, Juniper Bay Financial Group. It's built to demonstrate and evaluate [openCG](https://github.com/Intelliware/opencg) at volume: retrieval that has to find the right document among thousands, a dense knowledge graph, and access control that holds across every classification.
+The document library of a fictional Canadian tier 1 bank, Juniper Bay Financial Group: 1,170 policies, procedures, product sheets, system runbooks, recovery plans, committee minutes, strategy papers, audit reports and public disclosures across 14 divisions. It's built to demonstrate and evaluate enterprise AI retrieval, such as [openCG](https://github.com/Intelliware/opencg), at bank scale.
+
+**Read it online:** https://intelliware.github.io/juniper-bay-corpus/
 
 > Juniper Bay Financial Group is fictional. Its people, figures and documents are illustrative and are not legal or regulatory guidance.
 
-**Status:** bootstrap. Only the fact sheet exists so far; the generator, leak checker and first release come next. In openCG this is roadmap item [`add-demo-corpus`](https://github.com/Intelliware/opencg/blob/main/ROADMAP.md#add-demo-corpus).
+## What's in it
 
-## How it relates to openCG
+| | |
+|---|---|
+| Documents | 1,170: 101 public, 654 internal, 415 confidential; about 533,000 words |
+| Divisions | Personal Banking, Business and Commercial Banking, Wealth Management, Insurance, Payments, Capital Markets, Corporate Treasury, Digital Banking, Technology and Operations, Risk, Compliance, Finance, Human Resources, Corporate Office |
+| World model | 102 systems, 92 products, 68 policies, 25 committees, the real regulators and laws documents cite |
+| Facts | 1,438 facts (1,302 from this corpus, 136 mirrored from openCG), with 1,817 leak terms |
+| Questions | 208 question-and-answer pairs, most of them split: the answer is confidential and an internal document refers to it |
 
-openCG ships a small set of hand-written showcase packs (`demo/packs/`, 32 documents) that CI checks on every pull request. This corpus is the large, optional companion:
-
-| | openCG showcase packs | This corpus |
-|---|---|---|
-| Size | 32 documents | thousands |
-| Job | CI fixture: prove the persona split | Demo at scale, evaluation set, connector test content |
-| Changes | With openCG code | Versioned releases |
-| Loaded by | `make demo-seed` | `make demo-seed CORPUS=juniper-bay@<version>` (planned) |
+People appear by role only. Systems, vendors and products are fictional or unnamed. Real regulators and laws are named but never quoted.
 
 ## Layout
 
 ```
-facts/facts.yaml      canonical fact sheet: divisions, roles, products, documents and classified facts
-generator/            (planned) writes documents from the fact sheet
-checks/               (planned) leak checker and consistency checks
-corpus/<division>/<classification>/   (planned) generated documents
-questions/            (planned) question-and-answer pairs for evaluation
+corpus/<division>/<public|internal|confidential>/<id>.md   the documents (Markdown + YAML front matter)
+_data/                 the world model: bank, systems, products, policies, committees, regulations
+catalogue/documents.yaml   every document's id, path, classification, type, owner and brief (generated)
+facts/<batch>.yaml     confidential facts and their leak terms; showcase-packs.yaml mirrors openCG's packs
+questions/<batch>.yaml question-and-answer pairs for evaluation
+checks/check.py        catalogue, front matter, leak and banned-name checks
+generator/             build_catalogue.py, WRITING.md (the writing rules), list_batch.py, generate.py
+*.md, _layouts/        the Jekyll site (just-the-docs theme)
 ```
 
-## The fact sheet
+## Classification
 
-`facts/facts.yaml` is extracted from openCG's showcase packs, so every generated document agrees with them. The CAD 50,000 wire fraud-review threshold means the same thing everywhere. If the two disagreed, openCG's scripted demo answers would break when both are loaded.
+Every document in `corpus/<division>/confidential/` is `confidential:<division>`. **A public or internal document never states a confidential fact**; it refers to the confidential document by title. `checks/check.py` enforces this with each fact's leak terms. A term found in another division's confidential document is a warning, because it's usually a coincidental figure.
 
-Each fact records:
-- a one-sentence statement;
-- the classification of the document that states it (`public`, `internal` or `confidential:<wealth|payments|retail>`);
-- its source document;
-- for confidential facts, the `terms` whose appearance anywhere else counts as a leak.
+## Working on it
 
-## The classification rule
+```bash
+uv run --with pyyaml python checks/check.py              # the whole corpus
+uv run --with pyyaml python generator/build_catalogue.py # after changing _data/
+docker run --rm -p 4000:4000 -v "$PWD":/site -w /site ruby:3.3 \
+  bash -c "bundle install && bundle exec jekyll serve --host 0.0.0.0"   # site at localhost:4000/juniper-bay-corpus/
+```
 
-**A public or internal document must never state a confidential fact.** It may refer to one ("thresholds are set by the fraud team"), which is exactly what openCG's demo shows: a reader gets the referral, and a persona with the domain role gets the figure. At this volume nobody can review every document by hand, so the leak checker enforces the rule on every release.
+To add documents: change `_data/` or `generator/build_catalogue.py`, rebuild the catalogue, then write the new entries following `generator/WRITING.md`, by hand, with a coding agent, or with `generator/generate.py` (Claude API; needs a key). Register every confidential figure as a fact and run the checks.
 
-## Releases
+The first release was written by Claude subagents, one per batch, following `generator/WRITING.md`.
 
-Each release will be a tagged version with an archive of the corpus and its SHA-256 checksum. openCG pins a version and verifies the checksum before ingesting.
+## Using it with openCG
+
+Ingest each `corpus/<division>/<classification>/` folder as its own run with the matching classification. openCG roadmap item [`add-demo-corpus`](https://github.com/Intelliware/opencg/blob/main/ROADMAP.md#add-demo-corpus) adds a one-command loader. See [Using it with openCG](https://intelliware.github.io/juniper-bay-corpus/using-with-opencg/).
 
 ## Contributing
 
-- Everything here is synthetic: no real institutions, people, clients or trademarks.
-- Add a figure or rule to `facts/facts.yaml` first, then generate documents from it.
+- Everything stays synthetic: no real institutions, people, clients, vendors or card networks.
 - Never put credentials or real data in this repository.
+- Pull requests must pass `checks/check.py` and the site build.
 
 ## Licence
 
-MIT, the same as openCG. See [LICENSE](LICENSE).
+MIT. See [LICENSE](LICENSE).

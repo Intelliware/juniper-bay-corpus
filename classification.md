@@ -21,7 +21,7 @@ The domain is the division's key, for example `confidential:payments` or `confid
 
 **A public or internal document never states a confidential fact.** It may refer to one: "approval limits are set out in the confidential limits schedule". That's what makes the corpus useful for access-control demos: someone without the role gets the referral, someone with it gets the figure.
 
-Every confidential figure is recorded in `facts/<batch>.yaml` with the exact phrases (`terms`) that would give it away. `checks/check.py` fails if any of those phrases appears in a document outside the fact's domain. Confidential documents of one domain don't contain another domain's confidential facts either.
+Every confidential figure is recorded in `facts/<batch>.yaml` with the exact phrases (`terms`) that would give it away. `checks/check.py` fails if any of those phrases appears in a public or internal document. A term found in another domain's confidential document is reported as a warning: at this volume it's usually a coincidental figure, so a person checks it.
 
 {: .note }
 This site publishes every document, confidential ones included, so the whole bank can be read. The labels say how an access-controlled system should treat each one.

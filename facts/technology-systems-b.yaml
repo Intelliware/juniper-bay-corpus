@@ -1,0 +1,506 @@
+# Confidential facts for batch technology-systems-b: recovery objectives and test results.
+facts:
+  - id: current-rto
+    statement: "Current's recovery time objective (RTO) is 75 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["75 minutes"]
+    source: current-recovery-plan
+  - id: current-rpo
+    statement: "Current's recovery point objective (RPO) is 9 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["9 seconds"]
+    source: current-recovery-plan
+  - id: current-last-test
+    statement: "In the last recovery test of Current, on 20 June 2026, recovery took 63 minutes, inside the objective (63 minutes against 75 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["63 minutes"]
+    source: current-recovery-plan
+  - id: lynx-gateway-rto
+    statement: "Lynx Gateway's recovery time objective (RTO) is 55 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["55 minutes"]
+    source: lynx-gateway-recovery-plan
+  - id: lynx-gateway-rpo
+    statement: "Lynx Gateway's recovery point objective (RPO) is 10 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["10 seconds"]
+    source: lynx-gateway-recovery-plan
+  - id: lynx-gateway-last-test
+    statement: "In the last recovery test of Lynx Gateway, on 11 September 2026, recovery took 62 minutes, over the objective (62 minutes against 55 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["62 minutes"]
+    source: lynx-gateway-recovery-plan
+  - id: rtr-gateway-rto
+    statement: "RTR Gateway's recovery time objective (RTO) is 31 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["31 minutes"]
+    source: rtr-gateway-recovery-plan
+  - id: rtr-gateway-rpo
+    statement: "RTR Gateway's recovery point objective (RPO) is 22 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["22 seconds"]
+    source: rtr-gateway-recovery-plan
+  - id: rtr-gateway-last-test
+    statement: "In the last recovery test of RTR Gateway, on 29 May 2026, recovery took 29 minutes, inside the objective (29 minutes against 31 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["29 minutes"]
+    source: rtr-gateway-recovery-plan
+  - id: acss-gateway-rto
+    statement: "ACSS Gateway's recovery time objective (RTO) is 108 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["108 minutes"]
+    source: acss-gateway-recovery-plan
+  - id: acss-gateway-rpo
+    statement: "ACSS Gateway's recovery point objective (RPO) is 92 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["92 seconds"]
+    source: acss-gateway-recovery-plan
+  - id: acss-gateway-last-test
+    statement: "In the last recovery test of ACSS Gateway, on 18 March 2026, recovery took 112 minutes, over the objective (112 minutes against 108 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["112 minutes"]
+    source: acss-gateway-recovery-plan
+  - id: swift-gateway-rto
+    statement: "SWIFT Gateway's recovery time objective (RTO) is 123 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["123 minutes"]
+    source: swift-gateway-recovery-plan
+  - id: swift-gateway-rpo
+    statement: "SWIFT Gateway's recovery point objective (RPO) is 32 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["32 seconds"]
+    source: swift-gateway-recovery-plan
+  - id: swift-gateway-last-test
+    statement: "In the last recovery test of SWIFT Gateway, on 25 July 2026, recovery took 118 minutes, inside the objective (118 minutes against 123 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["118 minutes"]
+    source: swift-gateway-recovery-plan
+  - id: image-clearing-rto
+    statement: "Cheque Image Exchange's recovery time objective (RTO) is 188 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["188 minutes"]
+    source: image-clearing-recovery-plan
+  - id: image-clearing-rpo
+    statement: "Cheque Image Exchange's recovery point objective (RPO) is 1 hour 10 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1 hour 10 minutes"]
+    source: image-clearing-recovery-plan
+  - id: image-clearing-last-test
+    statement: "In the last recovery test of Cheque Image Exchange, on 14 February 2026, recovery took 184 minutes, inside the objective (184 minutes against 188 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["184 minutes"]
+    source: image-clearing-recovery-plan
+  - id: switchyard-rto
+    statement: "Switchyard's recovery time objective (RTO) is 80 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["80 minutes"]
+    source: switchyard-recovery-plan
+  - id: switchyard-rpo
+    statement: "Switchyard's recovery point objective (RPO) is 8 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["8 seconds"]
+    source: switchyard-recovery-plan
+  - id: switchyard-last-test
+    statement: "In the last recovery test of Switchyard, on 22 August 2026, recovery took 85 minutes, over the objective (85 minutes against 80 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["85 minutes"]
+    source: switchyard-recovery-plan
+  - id: acquirer-host-rto
+    statement: "Wharf's recovery time objective (RTO) is 100 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["100 minutes"]
+    source: acquirer-host-recovery-plan
+  - id: acquirer-host-rpo
+    statement: "Wharf's recovery point objective (RPO) is 34 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["34 seconds"]
+    source: acquirer-host-recovery-plan
+  - id: acquirer-host-last-test
+    statement: "In the last recovery test of Wharf, on 4 April 2026, recovery took 98 minutes, inside the objective (98 minutes against 100 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["98 minutes"]
+    source: acquirer-host-recovery-plan
+  - id: beacon-rto
+    statement: "Beacon's recovery time objective (RTO) is 65 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["65 minutes"]
+    source: beacon-recovery-plan
+  - id: beacon-rpo
+    statement: "Beacon's recovery point objective (RPO) is 30 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["30 seconds"]
+    source: beacon-recovery-plan
+  - id: beacon-last-test
+    statement: "In the last recovery test of Beacon, on 9 August 2026, recovery took 72 minutes, over the objective (72 minutes against 65 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["72 minutes"]
+    source: beacon-recovery-plan
+  - id: breakwater-rto
+    statement: "Breakwater's recovery time objective (RTO) is 81 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["81 minutes"]
+    source: breakwater-recovery-plan
+  - id: breakwater-rpo
+    statement: "Breakwater's recovery point objective (RPO) is 46 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["46 seconds"]
+    source: breakwater-recovery-plan
+  - id: breakwater-last-test
+    statement: "In the last recovery test of Breakwater, on 13 June 2026, recovery took 76 minutes, inside the objective (76 minutes against 81 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["76 minutes"]
+    source: breakwater-recovery-plan
+  - id: undertow-rto
+    statement: "Undertow's recovery time objective (RTO) is 163 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["163 minutes"]
+    source: undertow-recovery-plan
+  - id: undertow-rpo
+    statement: "Undertow's recovery point objective (RPO) is 2 hours 5 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["2 hours 5 minutes"]
+    source: undertow-recovery-plan
+  - id: undertow-last-test
+    statement: "In the last recovery test of Undertow, on 7 March 2026, recovery took 159 minutes, inside the objective (159 minutes against 163 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["159 minutes"]
+    source: undertow-recovery-plan
+  - id: kyc-hub-rto
+    statement: "Mariner KYC's recovery time objective (RTO) is 178 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["178 minutes"]
+    source: kyc-hub-recovery-plan
+  - id: kyc-hub-rpo
+    statement: "Mariner KYC's recovery point objective (RPO) is 1 hour 25 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1 hour 25 minutes"]
+    source: kyc-hub-recovery-plan
+  - id: kyc-hub-last-test
+    statement: "In the last recovery test of Mariner KYC, on 21 February 2026, recovery took 182 minutes, over the objective (182 minutes against 178 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["182 minutes"]
+    source: kyc-hub-recovery-plan
+  - id: mooring-idp-rto
+    statement: "Mooring's recovery time objective (RTO) is 45 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["45 minutes"]
+    source: mooring-idp-recovery-plan
+  - id: mooring-idp-rpo
+    statement: "Mooring's recovery point objective (RPO) is 18 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["18 seconds"]
+    source: mooring-idp-recovery-plan
+  - id: mooring-idp-last-test
+    statement: "In the last recovery test of Mooring, on 15 May 2026, recovery took 33 minutes, inside the objective (33 minutes against 45 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["33 minutes"]
+    source: mooring-idp-recovery-plan
+  - id: helm-iam-rto
+    statement: "Helm's recovery time objective (RTO) is 104 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["104 minutes"]
+    source: helm-iam-recovery-plan
+  - id: helm-iam-rpo
+    statement: "Helm's recovery point objective (RPO) is 40 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["40 seconds"]
+    source: helm-iam-recovery-plan
+  - id: helm-iam-last-test
+    statement: "In the last recovery test of Helm, on 6 June 2026, recovery took 99 minutes, inside the objective (99 minutes against 104 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["99 minutes"]
+    source: helm-iam-recovery-plan
+  - id: lookout-rto
+    statement: "Lookout's recovery time objective (RTO) is 87 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["87 minutes"]
+    source: lookout-recovery-plan
+  - id: lookout-rpo
+    statement: "Lookout's recovery point objective (RPO) is 56 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["56 seconds"]
+    source: lookout-recovery-plan
+  - id: lookout-last-test
+    statement: "In the last recovery test of Lookout, on 2 May 2026, recovery took 91 minutes, over the objective (91 minutes against 87 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["91 minutes"]
+    source: lookout-recovery-plan
+  - id: esb-rto
+    statement: "Slipway's recovery time objective (RTO) is 51 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["51 minutes"]
+    source: esb-recovery-plan
+  - id: esb-rpo
+    statement: "Slipway's recovery point objective (RPO) is 24 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["24 seconds"]
+    source: esb-recovery-plan
+  - id: esb-last-test
+    statement: "In the last recovery test of Slipway, on 19 September 2026, recovery took 50 minutes, inside the objective (50 minutes against 51 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["50 minutes"]
+    source: esb-recovery-plan
+  - id: tributary-rto
+    statement: "Tributary's recovery time objective (RTO) is 198 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["198 minutes"]
+    source: tributary-recovery-plan
+  - id: tributary-rpo
+    statement: "Tributary's recovery point objective (RPO) is 3 hours 20 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["3 hours 20 minutes"]
+    source: tributary-recovery-plan
+  - id: tributary-last-test
+    statement: "In the last recovery test of Tributary, on 25 October 2026, recovery took 202 minutes, over the objective (202 minutes against 198 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["202 minutes"]
+    source: tributary-recovery-plan
+  - id: estuary-rto
+    statement: "Estuary's recovery time objective (RTO) is 210 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["210 minutes"]
+    source: estuary-recovery-plan
+  - id: estuary-rpo
+    statement: "Estuary's recovery point objective (RPO) is 1 hour 40 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1 hour 40 minutes"]
+    source: estuary-recovery-plan
+  - id: estuary-last-test
+    statement: "In the last recovery test of Estuary, on 10 October 2026, recovery took 214 minutes, over the objective (214 minutes against 210 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["214 minutes"]
+    source: estuary-recovery-plan
+  - id: service-desk-rto
+    statement: "Deckhand's recovery time objective (RTO) is 152 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["152 minutes"]
+    source: service-desk-recovery-plan
+  - id: service-desk-rpo
+    statement: "Deckhand's recovery point objective (RPO) is 1 hour 5 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1 hour 5 minutes"]
+    source: service-desk-recovery-plan
+  - id: service-desk-last-test
+    statement: "In the last recovery test of Deckhand, on 28 March 2026, recovery took 148 minutes, inside the objective (148 minutes against 152 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["148 minutes"]
+    source: service-desk-recovery-plan
+  - id: cloud-platform-rto
+    statement: "Skyward's recovery time objective (RTO) is 90 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["90 minutes"]
+    source: cloud-platform-recovery-plan
+  - id: cloud-platform-rpo
+    statement: "Skyward's recovery point objective (RPO) is 36 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["36 seconds"]
+    source: cloud-platform-recovery-plan
+  - id: cloud-platform-last-test
+    statement: "In the last recovery test of Skyward, on 8 August 2026, recovery took 86 minutes, inside the objective (86 minutes against 90 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["86 minutes"]
+    source: cloud-platform-recovery-plan
+  - id: private-cloud-rto
+    statement: "Drydock's recovery time objective (RTO) is 35 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["35 minutes"]
+    source: private-cloud-recovery-plan
+  - id: private-cloud-rpo
+    statement: "Drydock's recovery point objective (RPO) is 52 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["52 seconds"]
+    source: private-cloud-recovery-plan
+  - id: private-cloud-last-test
+    statement: "In the last recovery test of Drydock, on 4 July 2026, recovery took 40 minutes, over the objective (40 minutes against 35 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["40 minutes"]
+    source: private-cloud-recovery-plan
+  - id: mainframe-rto
+    statement: "Bedrock's recovery time objective (RTO) is 64 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["64 minutes"]
+    source: mainframe-recovery-plan
+  - id: mainframe-rpo
+    statement: "Bedrock's recovery point objective (RPO) is 16 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["16 seconds"]
+    source: mainframe-recovery-plan
+  - id: mainframe-last-test
+    statement: "In the last recovery test of Bedrock, on 16 January 2026, recovery took 70 minutes, over the objective (70 minutes against 64 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["70 minutes"]
+    source: mainframe-recovery-plan
+  - id: network-rto
+    statement: "Tideline Network's recovery time objective (RTO) is 25 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["25 minutes"]
+    source: network-recovery-plan
+  - id: network-rpo
+    statement: "Tideline Network's recovery point objective (RPO) is 8 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["8 minutes"]
+    source: network-recovery-plan
+  - id: network-last-test
+    statement: "In the last recovery test of Tideline Network, on 26 September 2026, recovery took 16 minutes, inside the objective (16 minutes against 25 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["16 minutes"]
+    source: network-recovery-plan
+  - id: devops-rto
+    statement: "Shipwright's recovery time objective (RTO) is 168 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["168 minutes"]
+    source: devops-recovery-plan
+  - id: devops-rpo
+    statement: "Shipwright's recovery point objective (RPO) is 2 hours 35 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["2 hours 35 minutes"]
+    source: devops-recovery-plan
+  - id: devops-last-test
+    statement: "In the last recovery test of Shipwright, on 22 November 2025, recovery took 172 minutes, over the objective (172 minutes against 168 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["172 minutes"]
+    source: devops-recovery-plan
+  - id: payroll-rto
+    statement: "Payline's recovery time objective (RTO) is 191 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["191 minutes"]
+    source: payroll-recovery-plan
+  - id: payroll-rpo
+    statement: "Payline's recovery point objective (RPO) is 3 hours 45 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["3 hours 45 minutes"]
+    source: payroll-recovery-plan
+  - id: payroll-last-test
+    statement: "In the last recovery test of Payline, on 29 August 2026, recovery took 186 minutes, inside the objective (186 minutes against 191 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["186 minutes"]
+    source: payroll-recovery-plan
+  - id: anchor-rto
+    statement: "Anchor's recovery time objective (RTO) is 115 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["115 minutes"]
+    source: anchor-recovery-plan
+  - id: anchor-rpo
+    statement: "Anchor's recovery point objective (RPO) is 58 seconds."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["58 seconds"]
+    source: anchor-recovery-plan
+  - id: anchor-last-test
+    statement: "In the last recovery test of Anchor, on 2 May 2026, recovery took 120 minutes, over the objective (120 minutes against 115 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["120 minutes"]
+    source: anchor-recovery-plan
+  - id: ledgerline-rto
+    statement: "Ledgerline's recovery time objective (RTO) is 199 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["199 minutes"]
+    source: ledgerline-recovery-plan
+  - id: ledgerline-rpo
+    statement: "Ledgerline's recovery point objective (RPO) is 1 hour 50 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["1 hour 50 minutes"]
+    source: ledgerline-recovery-plan
+  - id: ledgerline-last-test
+    statement: "In the last recovery test of Ledgerline, on 13 December 2025, recovery took 195 minutes, inside the objective (195 minutes against 199 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["195 minutes"]
+    source: ledgerline-recovery-plan
+  - id: ifrs9-engine-rto
+    statement: "Provision's recovery time objective (RTO) is 227 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["227 minutes"]
+    source: ifrs9-engine-recovery-plan
+  - id: ifrs9-engine-rpo
+    statement: "Provision's recovery point objective (RPO) is 2 hours 50 minutes."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["2 hours 50 minutes"]
+    source: ifrs9-engine-recovery-plan
+  - id: ifrs9-engine-last-test
+    statement: "In the last recovery test of Provision, on 17 October 2026, recovery took 231 minutes, over the objective (231 minutes against 227 minutes)."
+    classification: "confidential:technology"
+    domain: "technology"
+    terms: ["231 minutes"]
+    source: ifrs9-engine-recovery-plan

@@ -1,0 +1,275 @@
+# Confidential facts for batch technology-systems-c: recovery objectives and test results.
+facts:
+- id: crestline-rto
+  statement: Crestline's recovery time objective (RTO) is 47 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 47 minutes
+  source: crestline-recovery-plan
+- id: crestline-rpo
+  statement: Crestline's recovery point objective (RPO) is 19 seconds.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 19 seconds
+  source: crestline-recovery-plan
+- id: crestline-last-test
+  statement: In the last recovery test of Crestline, on 14 March 2026, recovery took 52 minutes, over the objective (52 minutes against 47 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 52 minutes
+  source: crestline-recovery-plan
+- id: flux-fx-rto
+  statement: Flux's recovery time objective (RTO) is 44 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 44 minutes
+  source: flux-fx-recovery-plan
+- id: flux-fx-rpo
+  statement: Flux's recovery point objective (RPO) is 12 seconds.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 12 seconds
+  source: flux-fx-recovery-plan
+- id: flux-fx-last-test
+  statement: In the last recovery test of Flux, on 20 June 2026, recovery took 38 minutes, inside the objective (38 minutes against 44 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 38 minutes
+  source: flux-fx-recovery-plan
+- id: equities-oms-rto
+  statement: Spinnaker's recovery time objective (RTO) is 58 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 58 minutes
+  source: equities-oms-recovery-plan
+- id: equities-oms-rpo
+  statement: Spinnaker's recovery point objective (RPO) is 14 seconds.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 14 seconds
+  source: equities-oms-recovery-plan
+- id: equities-oms-last-test
+  statement: In the last recovery test of Spinnaker, on 9 August 2026, recovery took 49 minutes, inside the objective (49 minutes against 58 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 49 minutes
+  source: equities-oms-recovery-plan
+- id: clearpoint-rto
+  statement: Clearpoint's recovery time objective (RTO) is 67 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 67 minutes
+  source: clearpoint-recovery-plan
+- id: clearpoint-rpo
+  statement: Clearpoint's recovery point objective (RPO) is 28 seconds.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 28 seconds
+  source: clearpoint-recovery-plan
+- id: clearpoint-last-test
+  statement: In the last recovery test of Clearpoint, on 7 May 2026, recovery took 71 minutes, over the objective (71 minutes against 67 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 71 minutes
+  source: clearpoint-recovery-plan
+- id: collateral-mgmt-rto
+  statement: Margin Call's recovery time objective (RTO) is 189 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 189 minutes
+  source: collateral-mgmt-recovery-plan
+- id: collateral-mgmt-rpo
+  statement: Margin Call's recovery point objective (RPO) is 12 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 12 minutes
+  source: collateral-mgmt-recovery-plan
+- id: collateral-mgmt-last-test
+  statement: In the last recovery test of Margin Call, on 28 March 2026, recovery took 193 minutes, over the objective (193 minutes against 189 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 193 minutes
+  source: collateral-mgmt-recovery-plan
+- id: market-data-hub-rto
+  statement: Ticker's recovery time objective (RTO) is 37 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 37 minutes
+  source: market-data-hub-recovery-plan
+- id: market-data-hub-rpo
+  statement: Ticker's recovery point objective (RPO) is 13 seconds.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 13 seconds
+  source: market-data-hub-recovery-plan
+- id: market-data-hub-last-test
+  statement: In the last recovery test of Ticker, on 1 August 2026, recovery took 34 minutes, inside the objective (34 minutes against 37 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 34 minutes
+  source: market-data-hub-recovery-plan
+- id: controlroom-rto
+  statement: Watchkeeper's recovery time objective (RTO) is 167 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 167 minutes
+  source: controlroom-recovery-plan
+- id: controlroom-rpo
+  statement: Watchkeeper's recovery point objective (RPO) is 19 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 19 minutes
+  source: controlroom-recovery-plan
+- id: controlroom-last-test
+  statement: In the last recovery test of Watchkeeper, on 17 May 2026, recovery took 161 minutes, inside the objective (161 minutes against 167 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 161 minutes
+  source: controlroom-recovery-plan
+- id: meridian-risk-rto
+  statement: Meridian's recovery time objective (RTO) is 347 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 347 minutes
+  source: meridian-risk-recovery-plan
+- id: meridian-risk-rpo
+  statement: Meridian's recovery point objective (RPO) is 27 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 27 minutes
+  source: meridian-risk-recovery-plan
+- id: meridian-risk-last-test
+  statement: In the last recovery test of Meridian, on 4 April 2026, recovery took 339 minutes, inside the objective (339 minutes against 347 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 339 minutes
+  source: meridian-risk-recovery-plan
+- id: keystone-alm-rto
+  statement: Keystone's recovery time objective (RTO) is 197 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 197 minutes
+  source: keystone-alm-recovery-plan
+- id: keystone-alm-rpo
+  statement: Keystone's recovery point objective (RPO) is 24 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 24 minutes
+  source: keystone-alm-recovery-plan
+- id: keystone-alm-last-test
+  statement: In the last recovery test of Keystone, on 23 May 2026, recovery took 209 minutes, over the objective (209 minutes against 197 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 209 minutes
+  source: keystone-alm-recovery-plan
+- id: treasury-ops-rto
+  statement: Sounding Line's recovery time objective (RTO) is 59 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 59 minutes
+  source: treasury-ops-recovery-plan
+- id: treasury-ops-rpo
+  statement: Sounding Line's recovery point objective (RPO) is 21 seconds.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 21 seconds
+  source: treasury-ops-recovery-plan
+- id: treasury-ops-last-test
+  statement: In the last recovery test of Sounding Line, on 12 July 2026, recovery took 56 minutes, inside the objective (56 minutes against 59 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 56 minutes
+  source: treasury-ops-recovery-plan
+- id: capital-calc-rto
+  statement: Plimsoll's recovery time objective (RTO) is 373 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 373 minutes
+  source: capital-calc-recovery-plan
+- id: capital-calc-rpo
+  statement: Plimsoll's recovery point objective (RPO) is 43 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 43 minutes
+  source: capital-calc-recovery-plan
+- id: capital-calc-last-test
+  statement: In the last recovery test of Plimsoll, on 18 July 2026, recovery took 361 minutes, inside the objective (361 minutes against 373 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 361 minutes
+  source: capital-calc-recovery-plan
+- id: bureau-gateway-rto
+  statement: Bureau Gateway's recovery time objective (RTO) is 157 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 157 minutes
+  source: bureau-gateway-recovery-plan
+- id: bureau-gateway-rpo
+  statement: Bureau Gateway's recovery point objective (RPO) is 21 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 21 minutes
+  source: bureau-gateway-recovery-plan
+- id: bureau-gateway-last-test
+  statement: In the last recovery test of Bureau Gateway, on 13 June 2026, recovery took 151 minutes, inside the objective (151 minutes against 157 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 151 minutes
+  source: bureau-gateway-recovery-plan
+- id: collab-rto
+  statement: Crow's Nest's recovery time objective (RTO) is 181 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 181 minutes
+  source: collab-recovery-plan
+- id: collab-rpo
+  statement: Crow's Nest's recovery point objective (RPO) is 13 minutes.
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 13 minutes
+  source: collab-recovery-plan
+- id: collab-last-test
+  statement: In the last recovery test of Crow's Nest, on 6 June 2026, recovery took 177 minutes, inside the objective (177 minutes against 181 minutes).
+  classification: confidential:technology
+  domain: technology
+  terms:
+  - 177 minutes
+  source: collab-recovery-plan

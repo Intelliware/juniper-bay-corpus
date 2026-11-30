@@ -1,0 +1,488 @@
+# Confidential facts for batch digital: Digital Banking strategy, plans, results, recovery objectives, programmes and incidents.
+facts:
+  - id: digital-gull-rto
+    statement: "Gull's recovery time objective (RTO) is 54 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["54 minutes"]
+    source: gull-recovery-plan
+  - id: digital-gull-rpo
+    statement: "Gull's recovery point objective (RPO) is 17 seconds."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["17 seconds"]
+    source: gull-recovery-plan
+  - id: digital-gull-last-test
+    statement: "In the last recovery test of Gull, on 12 September 2026, recovery took 48 minutes, inside the objective (48 minutes against 54 minutes)."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["48 minutes"]
+    source: gull-recovery-plan
+  - id: digital-webbank-rto
+    statement: "Shorefront's recovery time objective (RTO) is 57 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["57 minutes"]
+    source: webbank-recovery-plan
+  - id: digital-webbank-rpo
+    statement: "Shorefront's recovery point objective (RPO) is 23 seconds."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["23 seconds"]
+    source: webbank-recovery-plan
+  - id: digital-webbank-last-test
+    statement: "In the last recovery test of Shorefront, on 15 August 2026, recovery took 68 minutes, missing the objective (68 minutes against 57 minutes)."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["68 minutes"]
+    source: webbank-recovery-plan
+  - id: digital-api-gateway-rto
+    statement: "Causeway's recovery time objective (RTO) is 41 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["41 minutes"]
+    source: api-gateway-recovery-plan
+  - id: digital-api-gateway-rpo
+    statement: "Causeway's recovery point objective (RPO) is 11 seconds."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["11 seconds"]
+    source: api-gateway-recovery-plan
+  - id: digital-api-gateway-last-test
+    statement: "In the last recovery test of Causeway, on 18 July 2026, recovery took 39 minutes, inside the objective (39 minutes against 41 minutes)."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["39 minutes"]
+    source: api-gateway-recovery-plan
+  - id: digital-onboard-rto
+    statement: "Gangway's recovery time objective (RTO) is 206 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["206 minutes"]
+    source: onboard-recovery-plan
+  - id: digital-onboard-rpo
+    statement: "Gangway's recovery point objective (RPO) is 9 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["9 minutes"]
+    source: onboard-recovery-plan
+  - id: digital-onboard-last-test
+    statement: "In the last recovery test of Gangway, on 20 June 2026, recovery took 194 minutes, inside the objective (194 minutes against 206 minutes)."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["194 minutes"]
+    source: onboard-recovery-plan
+  - id: digital-verity-rto
+    statement: "Verity's recovery time objective (RTO) is 239 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["239 minutes"]
+    source: verity-recovery-plan
+  - id: digital-verity-rpo
+    statement: "Verity's recovery point objective (RPO) is 17 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["17 minutes"]
+    source: verity-recovery-plan
+  - id: digital-verity-last-test
+    statement: "In the last failover test of Verity, on 23 May 2026, recovery took 259 minutes, missing the objective (259 minutes against 239 minutes)."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["259 minutes"]
+    source: verity-recovery-plan
+  - id: digital-verity-manual-capacity
+    statement: "The manual verification fallback for Verity is sized for about 400 applications a day."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["400 applications"]
+    source: verity-recovery-plan
+  - id: digital-open-banking-rto
+    statement: "Openwater's recovery time objective (RTO) is 187 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["187 minutes"]
+    source: open-banking-recovery-plan
+  - id: digital-open-banking-rpo
+    statement: "Openwater's recovery point objective (RPO) is 7 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["7 minutes"]
+    source: open-banking-recovery-plan
+  - id: digital-open-banking-last-test
+    statement: "In the last recovery test of Openwater, on 10 October 2026, recovery took 203 minutes, missing the objective (203 minutes against 187 minutes)."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["203 minutes"]
+    source: open-banking-recovery-plan
+  - id: digital-notify-rto
+    statement: "Signal Flag's recovery time objective (RTO) is 164 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["164 minutes"]
+    source: notify-recovery-plan
+  - id: digital-notify-rpo
+    statement: "Signal Flag's recovery point objective (RPO) is 26 seconds."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["26 seconds"]
+    source: notify-recovery-plan
+  - id: digital-notify-last-test
+    statement: "In the last recovery test of Signal Flag, on 26 September 2026, recovery took 158 minutes, inside the objective (158 minutes against 164 minutes)."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["158 minutes"]
+    source: notify-recovery-plan
+  - id: digital-strategy-mau-target
+    statement: "The FY2027 target for Gull monthly active users is 8.62 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["8.62 million"]
+    source: digital-strategy-fy2027
+  - id: digital-strategy-digital-share
+    statement: "The FY2027 target for the share of new-to-bank accounts opened digitally is 62.5%."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["62.5%"]
+    source: digital-strategy-fy2027
+  - id: digital-strategy-onboarding-completion
+    statement: "The FY2027 target for Gangway application completion rate is 74.6%."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["74.6%"]
+    source: digital-strategy-fy2027
+  - id: digital-strategy-passkeys
+    statement: "The FY2027 target is 2.93 million clients enrolled in passkeys."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["2.93 million"]
+    source: digital-strategy-fy2027
+  - id: digital-strategy-crash-free
+    statement: "The FY2027 target for Gull crash-free sessions is 99.87%."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["99.87%"]
+    source: digital-strategy-fy2027
+  - id: digital-strategy-spend-insights
+    statement: "The FY2027 target for Spend Insights monthly users is 3.14 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["3.14 million"]
+    source: digital-strategy-fy2027
+  - id: digital-strategy-accredited
+    statement: "The FY2027 target is 42 accredited data recipients live on Openwater."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["42 accredited"]
+    source: digital-strategy-fy2027
+  - id: digital-strategy-change-envelope
+    statement: "Digital Banking's FY2027 change investment envelope is CAD 186.4 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 186.4 million"]
+    source: digital-strategy-fy2027
+  - id: digital-plan-revenue
+    statement: "Attributed digital revenue in the FY2027 plan is CAD 1,284 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 1,284 million"]
+    source: digital-business-plan-fy2027
+  - id: digital-plan-expense
+    statement: "Digital Banking's FY2027 operating expense plan is CAD 743.6 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 743.6 million"]
+    source: digital-business-plan-fy2027
+  - id: digital-plan-headcount
+    statement: "Digital Banking's planned year-end headcount for FY2027 is 2,184 FTE."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["2,184"]
+    source: digital-business-plan-fy2027
+  - id: digital-plan-capital
+    statement: "Digital Banking's FY2027 capital ask is CAD 96.2 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 96.2 million"]
+    source: digital-business-plan-fy2027
+  - id: digital-plan-mobile-expense
+    statement: "The FY2027 plan for Mobile Banking operating expense is CAD 219.1 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 219.1 million"]
+    source: digital-business-plan-fy2027
+  - id: digital-plan-openbanking-expense
+    statement: "The FY2027 plan for Open Banking (consumer-driven banking) operating expense is CAD 67.9 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 67.9 million"]
+    source: digital-business-plan-fy2027
+  - id: digital-plan-rebuild-capital
+    statement: "The FY2027 capital for the Mobile App Platform Rebuild is CAD 41.85 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 41.85 million"]
+    source: digital-business-plan-fy2027
+  - id: digital-plan-shared-expense
+    statement: "The FY2027 plan for the Office of the Chief Digital Officer and shared platforms operating expense is CAD 53.7 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 53.7 million"]
+    source: digital-business-plan-fy2027
+  - id: digital-q1-mau
+    statement: "At the end of FY2026 Q1 Gull had 7.41 million monthly active users."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["7.41 million"]
+    source: digital-quarterly-review-fy2026-q1
+  - id: digital-q1-expense
+    statement: "Digital Banking's FY2026 Q1 operating expense was CAD 164.2 million against a plan of CAD 166.0 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 164.2 million"]
+    source: digital-quarterly-review-fy2026-q1
+  - id: digital-q1-openings
+    statement: "Digital accounts opened through Gangway in FY2026 Q1 numbered 142,300."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["142,300"]
+    source: digital-quarterly-review-fy2026-q1
+  - id: digital-q1-availability
+    statement: "Gull availability in FY2026 Q1 was 99.962%."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["99.962%"]
+    source: digital-quarterly-review-fy2026-q1
+  - id: digital-q2-mau
+    statement: "At the end of FY2026 Q2 Gull had 7.52 million monthly active users."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["7.52 million"]
+    source: digital-quarterly-review-fy2026-q2
+  - id: digital-q2-expense
+    statement: "Digital Banking's FY2026 Q2 operating expense was CAD 176.8 million against a plan of CAD 174.5 million, CAD 2.3 million over plan."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 176.8 million"]
+    source: digital-quarterly-review-fy2026-q2
+  - id: digital-q2-openings
+    statement: "Digital accounts opened through Gangway in FY2026 Q2 numbered 158,900."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["158,900"]
+    source: digital-quarterly-review-fy2026-q2
+  - id: digital-q2-availability
+    statement: "Gull availability in FY2026 Q2 was 99.951%."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["99.951%"]
+    source: digital-quarterly-review-fy2026-q2
+  - id: digital-q3-mau
+    statement: "At the end of FY2026 Q3 Gull had 7.67 million monthly active users."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["7.67 million"]
+    source: digital-quarterly-review-fy2026-q3
+  - id: digital-q3-expense
+    statement: "Digital Banking's FY2026 Q3 operating expense was CAD 181.5 million against a plan of CAD 183.0 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 181.5 million"]
+    source: digital-quarterly-review-fy2026-q3
+  - id: digital-q3-openings
+    statement: "Digital accounts opened through Gangway in FY2026 Q3 numbered 171,400."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["171,400"]
+    source: digital-quarterly-review-fy2026-q3
+  - id: digital-q3-availability
+    statement: "Gull availability in FY2026 Q3 was 99.977%."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["99.977%"]
+    source: digital-quarterly-review-fy2026-q3
+  - id: digital-q4-mau
+    statement: "At the end of FY2026 Q4 Gull had 7.81 million monthly active users."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["7.81 million"]
+    source: digital-quarterly-review-fy2026-q4
+  - id: digital-q4-expense
+    statement: "Digital Banking's FY2026 Q4 operating expense was CAD 191.4 million against a plan of CAD 192.7 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 191.4 million"]
+    source: digital-quarterly-review-fy2026-q4
+  - id: digital-q4-openings
+    statement: "Digital accounts opened through Gangway in FY2026 Q4 numbered 166,800."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["166,800"]
+    source: digital-quarterly-review-fy2026-q4
+  - id: digital-q4-availability
+    statement: "Gull availability in FY2026 Q4 was 99.944%."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["99.944%"]
+    source: digital-quarterly-review-fy2026-q4
+  - id: digital-fy2026-expense
+    statement: "Digital Banking's FY2026 operating expense was CAD 713.9 million against a plan of CAD 716.2 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 713.9 million", "CAD 716.2 million"]
+    source: digital-quarterly-review-fy2026-q4
+  - id: digital-fy2026-openings
+    statement: "Digital accounts opened through Gangway in FY2026 totalled 639,400."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["639,400"]
+    source: digital-quarterly-review-fy2026-q4
+  - id: digital-openbanking-budget
+    statement: "The approved budget for the Open Banking Launch programme is CAD 38.7 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 38.7 million"]
+    source: open-banking-launch-status-report
+  - id: digital-openbanking-spend
+    statement: "Open Banking Launch spend to the end of September 2026 was CAD 29.4 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 29.4 million"]
+    source: open-banking-launch-status-report
+  - id: digital-openbanking-eac
+    statement: "The forecast cost at completion for Open Banking Launch is CAD 40.2 million, an overrun of CAD 1.5 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 40.2 million"]
+    source: open-banking-launch-status-report
+  - id: digital-rebuild-budget
+    statement: "The approved budget for the Mobile App Platform Rebuild is CAD 84.5 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 84.5 million"]
+    source: mobile-app-platform-rebuild-status-report
+  - id: digital-rebuild-spend
+    statement: "Mobile App Platform Rebuild spend to the end of September 2026 was CAD 57.3 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 57.3 million"]
+    source: mobile-app-platform-rebuild-status-report
+  - id: digital-rebuild-eac
+    statement: "The forecast cost at completion for the Mobile App Platform Rebuild is CAD 88.1 million, an overrun of CAD 3.6 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 88.1 million"]
+    source: mobile-app-platform-rebuild-status-report
+  - id: digital-passkeys-budget
+    statement: "The approved budget for Digital Identity and Passkeys is CAD 32.45 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 32.45 million"]
+    source: digital-identity-and-passkeys-status-report
+  - id: digital-passkeys-spend
+    statement: "Digital Identity and Passkeys spend to the end of September 2026 was CAD 14.2 million."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 14.2 million"]
+    source: digital-identity-and-passkeys-status-report
+  - id: digital-council-jan-tranche
+    statement: "In January 2026 the Digital Product Council approved a first capital tranche of CAD 12.65 million for the Mobile App Platform Rebuild."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 12.65 million"]
+    source: digital-council-minutes-2026-01
+  - id: digital-council-may-second-provider
+    statement: "In May 2026 the Digital Product Council approved CAD 740,000 for the assessment of a second identity verification provider."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 740,000"]
+    source: digital-council-minutes-2026-05
+  - id: digital-council-sep-rebuild
+    statement: "In September 2026 the Digital Product Council approved CAD 1.8 million of the Mobile App Platform Rebuild overrun immediately and deferred the rest."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["CAD 1.8 million"]
+    source: digital-council-minutes-2026-09
+  - id: digital-council-sep-passkey-cohort
+    statement: "The passkey early adopter cohort approved in September 2026 is 400,000 clients."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["400,000 clients"]
+    source: digital-council-minutes-2026-09
+  - id: digital-inc01-duration
+    statement: "The Gull login failures of 4 December 2025 lasted 94 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["94 minutes"]
+    source: digital-incident-review-01
+  - id: digital-inc01-clients
+    statement: "About 214,300 clients attempted to sign in and failed during the Gull login incident of 4 December 2025."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["214,300"]
+    source: digital-incident-review-01
+  - id: digital-inc02-delay
+    statement: "The 27 February 2026 Signal Flag incident delayed fraud alerts by up to 61 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["61 minutes"]
+    source: digital-incident-review-02
+  - id: digital-inc02-alerts
+    statement: "In the 27 February 2026 Signal Flag incident, 38,400 fraud alerts were delayed."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["38,400"]
+    source: digital-incident-review-02
+  - id: digital-inc03-duration
+    statement: "The Gangway application stall of 16 April 2026 during the Verity degradation lasted 142 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["142 minutes"]
+    source: digital-incident-review-03
+  - id: digital-inc03-applications
+    statement: "About 5,870 applications were interrupted in the Gangway stall of 16 April 2026."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["5,870"]
+    source: digital-incident-review-03
+  - id: digital-inc04-duration
+    statement: "The Causeway rate limit incident of 26 June 2026 lasted 82 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["82 minutes"]
+    source: digital-incident-review-04
+  - id: digital-inc04-sessions
+    statement: "About 286,000 client sessions were affected by the Causeway rate limit incident of 26 June 2026."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["286,000"]
+    source: digital-incident-review-04
+  - id: digital-inc04-rejection
+    statement: "At its peak, 31 percent of account summary calls were rejected in the Causeway rate limit incident."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["31 percent"]
+    source: digital-incident-review-04
+  - id: digital-inc05-consents
+    statement: "1,340 consents were affected by the Openwater consent revocation defect of August 2026."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["1,340"]
+    source: digital-incident-review-05
+  - id: digital-inc05-hours
+    statement: "In the Openwater revocation defect data continued to be shared for up to 26 hours after revocation."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["26 hours"]
+    source: digital-incident-review-05
+  - id: digital-inc06-clients
+    statement: "21,600 clients saw the ineligible Wavelength pre-approved offer on 18 September 2026."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["21,600"]
+    source: digital-incident-review-06
+  - id: digital-inc06-duration
+    statement: "The ineligible Wavelength banner was live for 156 minutes."
+    classification: "confidential:digital"
+    domain: "digital"
+    terms: ["156 minutes"]
+    source: digital-incident-review-06
