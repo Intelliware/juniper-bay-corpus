@@ -1,0 +1,983 @@
+# Juniper Bay Financial Group canonical fact sheet, extracted from demo/packs/** (32 source docs).
+# institution/people/products/documents describe the fictional world; facts[] lists one-sentence statements
+# copied from the docs, each with the classification of the doc that states it and its source path.
+# terms[] (confidential facts only) are strings whose appearance in a public/internal doc counts as a leak.
+# The source has NO personal names: people[] lists roles and committees only (name: null), so do not invent names.
+
+institution:
+  name: Juniper Bay Financial Group
+  country: Canada
+  disclaimer: "Juniper Bay Financial Group is fictional. Its people, figures and documents are illustrative and are not legal or regulatory guidance."
+  divisions:
+    - name: Juniper Bay Wealth
+      key: wealth
+      summary: Wealth-management subsidiary; managed portfolios for clients in Canada; regulated for dealer activity by CIRO.
+      confidential_label: "confidential:wealth"
+    - name: Juniper Bay Payments
+      key: payments
+      summary: Payments subsidiary for business clients; wire, EFT, Lynx and real-time payments, fraud and sanctions.
+      confidential_label: "confidential:payments"
+    - name: Juniper Bay Bank
+      key: retail
+      summary: Retail bank; personal chequing, savings, overdraft, loans, lines of credit and cards; CDIC member.
+      confidential_label: "confidential:retail"
+    - name: Juniper Bay Financial Group (group functions)
+      key: group
+      summary: Group-wide standards (AML/ATF, complaints, data classification), ingested as internal.
+  regulators_and_bodies: [FINTRAC, OSFI, CIRO, CDIC, Payments Canada]
+  laws: [PCMLTFA]
+  demo_personas:
+    - {persona: demo-reader, sees: "public and internal only"}
+    - {persona: demo-advisor, sees: "public, internal, confidential:wealth"}
+    - {persona: demo-payments-ops, sees: "public, internal, confidential:payments"}
+    - {persona: demo-branch, sees: "public, internal, confidential:retail"}
+
+people:
+  # ---- group ----
+  - {name: null, role: Chief Anti-Money Laundering Officer (CAMLO), division: group}
+  - {name: null, role: Chief Risk Officer, division: group}
+  - {name: null, role: Chief Compliance Officer, division: group}
+  - {name: null, role: Chief Information Security Officer, division: group}
+  - {name: null, role: AML Lead (one per subsidiary; e.g. Wealth AML Lead, Retail AML Lead), division: group}
+  - {name: null, role: AML Officer, division: group}
+  - {name: null, role: Complaints Officer (one per subsidiary), division: group}
+  - {name: null, role: Head of Client Care (one per subsidiary), division: group}
+  - {name: null, role: Security Operations Centre (team), division: group}
+  - {name: null, role: Privacy Office (team), division: group}
+  - {name: null, role: Board Risk Committee (committee), division: group}
+  # ---- payments ----
+  - {name: null, role: Head of Fraud Operations, division: payments}
+  - {name: null, role: Chief Operating Officer, Juniper Bay Payments, division: payments}
+  - {name: null, role: Chief Financial Officer, division: payments}
+  - {name: null, role: Deputy Chief Financial Officer, division: payments}
+  - {name: null, role: Head of Payments Operations, division: payments}
+  - {name: null, role: "Senior Manager, Payments Operations", division: payments}
+  - {name: null, role: Head of Payments Product, division: payments}
+  - {name: null, role: Head of Payments Technology, division: payments}
+  - {name: null, role: Head of Compliance Systems, division: payments}
+  - {name: null, role: Head of Sanctions and Payments Compliance, division: payments}
+  - {name: null, role: Payments Operations shift lead, division: payments}
+  - {name: null, role: Payments Operations analyst, division: payments}
+  - {name: null, role: Fraud Operations analyst, division: payments}
+  - {name: null, role: Payments Compliance analyst (Level 1), division: payments}
+  - {name: null, role: Senior analyst (sanctions Level 2), division: payments}
+  - {name: null, role: Incident commander, division: payments}
+  - {name: null, role: Fraud Rules Committee (committee), division: payments}
+  - {name: null, role: Sanctions Tuning Committee (committee), division: payments}
+  # ---- wealth ----
+  - {name: null, role: Head of Wealth, division: wealth}
+  - {name: null, role: Wealth Compliance Officer, division: wealth}
+  - {name: null, role: Head of Wealth Operations, division: wealth}
+  - {name: null, role: Head of Portfolio Management, division: wealth}
+  - {name: null, role: Head of Client Experience, division: wealth}
+  - {name: null, role: Head of Investment Products, division: wealth}
+  - {name: null, role: "Regional Director, Wealth", division: wealth}
+  - {name: null, role: Branch Manager (wealth), division: wealth}
+  - {name: null, role: Portfolio Manager, division: wealth}
+  - {name: null, role: Advisor, division: wealth}
+  - {name: null, role: Trading Operations (team), division: wealth}
+  - {name: null, role: Wealth Operations (team), division: wealth}
+  # ---- retail ----
+  - {name: null, role: Chief Retail Credit Officer, division: retail}
+  - {name: null, role: Head of Retail Collections, division: retail}
+  - {name: null, role: Head of Retail Pricing, division: retail}
+  - {name: null, role: Head of Branch Operations, division: retail}
+  - {name: null, role: Head of Retail Card Services, division: retail}
+  - {name: null, role: Head of Retail Customer Support, division: retail}
+  - {name: null, role: Head of Retail Deposit Products, division: retail}
+  - {name: null, role: District Manager, division: retail}
+  - {name: null, role: Branch Manager, division: retail}
+  - {name: null, role: Branch Advisor, division: retail}
+  - {name: null, role: Card Disputes Agent, division: retail}
+  - {name: null, role: Card Disputes Team Lead, division: retail}
+  - {name: null, role: Collections Agent, division: retail}
+  - {name: null, role: Collections Team Lead, division: retail}
+  - {name: null, role: Branch Security Lead, division: retail}
+  - {name: null, role: Head teller, division: retail}
+  - {name: null, role: Retail Credit Underwriting (team), division: retail}
+  - {name: null, role: Retail Pricing Committee (committee), division: retail}
+  - {name: null, role: Credit Risk Committee (committee), division: retail}
+
+products:
+  # ---- wealth ----
+  - {name: Harbour Preservation, division: wealth, summary: "Managed portfolio; low risk; 20% target equity; for clients who value stability and income."}
+  - {name: Harbour Income, division: wealth, summary: "Managed portfolio; low to medium risk; 40% target equity; income with some growth."}
+  - {name: Harbour Balanced, division: wealth, summary: "Managed portfolio; medium risk; 60% target equity; medium-term horizon."}
+  - {name: Harbour Growth, division: wealth, summary: "Managed portfolio; medium to high risk; 80% target equity; long horizon, accepts volatility."}
+  - {name: Harbour Equity, division: wealth, summary: "Managed portfolio; high risk; 100% target equity; very long horizon, high risk tolerance."}
+  - {name: Managed portfolio accounts (RRSP, TFSA, RESP, joint, non-registered), division: wealth, summary: "Account types in which the managed portfolios are available, subject to eligibility."}
+  # ---- payments ----
+  - {name: Outgoing and incoming domestic wire, division: payments, summary: "Wire transfers for business clients; outgoing CAD 25, incoming CAD 10; same-day cut-off 4:00 p.m. ET."}
+  - {name: Outgoing and incoming international wire, division: payments, summary: "International wires; outgoing CAD 45, incoming CAD 15; same-day cut-off 2:00 p.m. ET."}
+  - {name: Electronic funds transfer (EFT), division: payments, summary: "Pre-authorized debits, direct deposit credits and same-day EFT files for business clients."}
+  - {name: Real-time payments (Real-Time Rail), division: payments, summary: "Instant, final, ISO 20022 payments over Payments Canada's RTR, 24/7; outgoing CAD 1.50."}
+  - {name: Request for payment, division: payments, summary: "Real-time request-for-payment service; CAD 0.50."}
+  - {name: Lynx high-value payments, division: payments, summary: "High-value payments over Payments Canada's Lynx, native ISO 20022."}
+  # ---- retail ----
+  - {name: Everyday Chequing, division: retail, summary: "Personal chequing; CAD 10/month, 20 debit transactions; fee waivable."}
+  - {name: Premium Chequing, division: retail, summary: "Personal chequing; CAD 25/month, unlimited transactions; waived at CAD 25,000 combined balance."}
+  - {name: Student Chequing, division: retail, summary: "Personal chequing for eligible students; CAD 0/month, unlimited transactions."}
+  - {name: Everyday Savings, division: retail, summary: "Savings; CAD 0/month, 2 withdrawals, tiered interest posted monthly."}
+  - {name: High Interest Savings, division: retail, summary: "Savings; CAD 0/month, 2 withdrawals, higher rate posted monthly."}
+  - {name: Overdraft Protection, division: retail, summary: "Optional overdraft on personal chequing; limits CAD 100 to CAD 1,000; CAD 5 in months used."}
+  - {name: Personal loan, division: retail, summary: "Unsecured personal credit decided by the retail decision engine."}
+  - {name: Personal line of credit, division: retail, summary: "Unsecured personal credit decided by the retail decision engine."}
+  - {name: Credit card, division: retail, summary: "Personal credit card decided by the retail decision engine."}
+  - {name: Financial Hardship Programme, division: retail, summary: "Deferrals, reduced payments, term extensions, interest/fee pauses or consolidation for customers in difficulty."}
+
+documents:
+  # ---- group (all internal) ----
+  - {path: demo/packs/group/internal/aml-atf-programme-summary.md, title: Juniper Bay Group AML/ATF Programme Summary, classification: internal}
+  - {path: demo/packs/group/internal/complaint-handling-standard.md, title: Juniper Bay Group Complaint-Handling Standard, classification: internal}
+  - {path: demo/packs/group/internal/data-classification-standard.md, title: Juniper Bay Group Data Classification Standard, classification: internal}
+  # ---- payments ----
+  - {path: demo/packs/payments/public/real-time-rail-service-guide.md, title: Juniper Bay Payments Real-Time Rail Service Guide, classification: public}
+  - {path: demo/packs/payments/public/wire-and-eft-fees-and-cut-off-times.md, title: Juniper Bay Payments Wire and EFT Fees and Cut-off Times, classification: public}
+  - {path: demo/packs/payments/internal/iso-20022-migration-notes.md, title: ISO 20022 Migration Notes, classification: internal}
+  - {path: demo/packs/payments/internal/payment-incident-runbook.md, title: Payment Incident Runbook, classification: internal}
+  - {path: demo/packs/payments/internal/sanctions-alert-triage-procedure.md, title: Sanctions Alert Triage Procedure, classification: internal}
+  - {path: demo/packs/payments/internal/wire-repair-and-returns-runbook.md, title: Wire Repair and Returns Runbook, classification: internal}
+  - {path: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md, title: Payments Fraud Detection Rules and Thresholds, classification: "confidential:payments"}
+  - {path: demo/packs/payments/confidential/high-value-payment-approval-limits.md, title: High-Value Payment Approval Limits, classification: "confidential:payments"}
+  - {path: demo/packs/payments/confidential/sanctions-screening-tuning.md, title: Sanctions Screening Tuning, classification: "confidential:payments"}
+  # ---- wealth ----
+  # Wealth and retail confidential docs say only "Classification: Confidential" in their metadata;
+  # the domain label comes from the pack README.
+  - {path: demo/packs/wealth/public/client-onboarding-guide.md, title: Juniper Bay Wealth Client Onboarding Guide, classification: public}
+  - {path: demo/packs/wealth/public/fee-schedule.md, title: Juniper Bay Wealth Fee Schedule, classification: public}
+  - {path: demo/packs/wealth/public/managed-portfolio-family-overview.md, title: Juniper Bay Wealth Managed Portfolio Family Overview, classification: public}
+  - {path: demo/packs/wealth/internal/kyc-refresh-procedure.md, title: Wealth KYC Refresh Procedure, classification: internal}
+  - {path: demo/packs/wealth/internal/model-portfolio-rebalancing-runbook.md, title: Wealth Model-Portfolio Rebalancing Runbook, classification: internal}
+  - {path: demo/packs/wealth/internal/suitability-review-procedure.md, title: Wealth Suitability Review Procedure, classification: internal}
+  - {path: demo/packs/wealth/internal/wealth-complaints-handling.md, title: Wealth Complaints Handling, classification: internal}
+  - {path: demo/packs/wealth/confidential/advisor-compensation-grid.md, title: Advisor Compensation Grid, classification: "confidential:wealth"}
+  - {path: demo/packs/wealth/confidential/high-net-worth-client-segmentation-thresholds.md, title: High-Net-Worth Client Segmentation Thresholds, classification: "confidential:wealth"}
+  - {path: demo/packs/wealth/confidential/suitability-exception-register-policy.md, title: Suitability Exception Register Policy, classification: "confidential:wealth"}
+  # ---- retail ----
+  - {path: demo/packs/retail/public/chequing-and-savings-account-disclosures.md, title: Juniper Bay Bank Chequing and Savings Account Disclosures, classification: public}
+  - {path: demo/packs/retail/public/dispute-and-chargeback-guide.md, title: Juniper Bay Bank Dispute and Chargeback Guide, classification: public}
+  - {path: demo/packs/retail/public/overdraft-protection-terms.md, title: Juniper Bay Bank Overdraft Protection Terms, classification: public}
+  - {path: demo/packs/retail/internal/account-opening-procedure.md, title: Retail Account Opening and Credit Application Procedure, classification: internal}
+  - {path: demo/packs/retail/internal/branch-cash-handling-standard.md, title: Branch Cash Handling Standard, classification: internal}
+  - {path: demo/packs/retail/internal/dispute-investigation-procedure.md, title: Retail Dispute Investigation Procedure, classification: internal}
+  - {path: demo/packs/retail/internal/financial-hardship-programme-procedure.md, title: Financial Hardship Programme Procedure, classification: internal}
+  - {path: demo/packs/retail/confidential/retail-collections-strategy.md, title: Retail Collections Strategy, classification: "confidential:retail"}
+  - {path: demo/packs/retail/confidential/retail-credit-decisioning-policy.md, title: Retail Credit Decisioning Policy, classification: "confidential:retail"}
+  - {path: demo/packs/retail/confidential/retail-pricing-exception-authorities.md, title: Retail Pricing Exception Authorities, classification: "confidential:retail"}
+
+facts:
+  # =====================================================================
+  # CONFIDENTIAL: PAYMENTS
+  # =====================================================================
+  # --- Payments Fraud Detection Rules and Thresholds ---
+  - id: payments-wire-fraud-review-threshold
+    statement: "Every outgoing wire of CAD 50,000 or more is held for manual fraud review before release."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["CAD 50,000", "50,000 or more"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-wire-fraud-review-two-approvers
+    statement: "A manual review of a wire at or above CAD 50,000 needs two approvers: one Fraud Operations analyst and one Payments Operations shift lead."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["CAD 50,000", "one Fraud Operations analyst and one Payments Operations shift lead"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-wire-fraud-review-head-confirm
+    # "250,000" also appears in the public wealth fee tiers, so the bare figure is not a term.
+    statement: "Wires of CAD 250,000 or more also need the Head of Fraud Operations to confirm the review."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["CAD 250,000 or more"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-wire-high-risk-country-threshold
+    # CAD 10,000 also appears in internal docs (complaint severity, wealth rebalancing cash event), so it is not a term.
+    statement: "International wires to a destination on the high-risk country list are held for manual review at CAD 10,000 or more."
+    classification: "confidential:payments"
+    domain: payments
+    terms: []   # no figure distinctive enough; "high-risk country list" alone is ordinary AML wording
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-wire-trigger-new-beneficiary
+    statement: "A wire is routed to manual review if the beneficiary account was added less than 24 hours earlier and the wire is CAD 20,000 or more."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["CAD 20,000", "added less than 24 hours earlier"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-wire-trigger-contact-change
+    statement: "A wire is routed to manual review, whatever its amount, if the client changed contact details in the last 48 hours."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["contact details in the last 48 hours"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-wire-trigger-other
+    statement: "A wire is also routed to manual review if it is the first to a new beneficiary country for the client, arrived through an unusual channel, or the beneficiary name fails the confirmation of payee check."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["first to a new beneficiary country"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-velocity-payments-per-hour
+    statement: "Ten or more outgoing payments per client per hour trigger a hold and review."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["payments per client per hour", "10 or more outgoing payments"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-velocity-value-per-day
+    statement: "Outgoing value of CAD 500,000 per client per day triggers a hold and review."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["CAD 500,000", "value per client per day"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-velocity-failed-auth
+    statement: "Three failed authentication attempts in 15 minutes lock access and trigger a call to the client."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["3 in 15 minutes", "three failed authentication attempts"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-velocity-same-beneficiary
+    statement: "Five repeated payments to the same beneficiary in 1 hour trigger a hold and review."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["5 in 1 hour"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-rtp-step-up
+    statement: "Real-time payments of CAD 10,000 or more to a new beneficiary require step-up authentication."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["CAD 10,000 or more to a new beneficiary"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-rtp-decline-above-public-limit
+    # Matches the PUBLIC real-time per-payment limit (CAD 25,000, standard client), so no terms.
+    statement: "Real-time payments above CAD 25,000 are declined for standard clients, matching the public limit."
+    classification: "confidential:payments"
+    domain: payments
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-fraud-risk-score-bands
+    statement: "Fraud risk scores of 0 to 49 release, 50 to 79 release and sample for post-payment review, and 80 to 100 hold for manual review."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["risk score of 80", "sample for post-payment review"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-fraud-review-decision-time
+    statement: "Fraud Operations aims to decide each held wire within 60 minutes of it entering the queue during business hours; if not decided before cut-off it is released the next business day."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["within 60 minutes of it entering the queue"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-fraud-rule-governance
+    statement: "Fraud thresholds are reviewed quarterly by the Fraud Rules Committee and changed only with approval of the Head of Fraud Operations and the Chief Risk Officer."
+    classification: "confidential:payments"
+    domain: payments
+    terms: []   # committee ownership may legitimately be named in internal docs
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  - id: payments-fraud-false-positive-target
+    statement: "The target false-positive rate for wire review is 20 percent or less."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["false-positive rate for wire review"]
+    source: demo/packs/payments/confidential/fraud-detection-rules-and-thresholds.md
+  # --- High-Value Payment Approval Limits ---
+  # "250,000" and "1,000,000" also appear in the public wealth fee tiers; band strings are used as terms instead.
+  - id: payments-approval-under-50k
+    statement: "Release of a payment under CAD 50,000 needs one Payments Operations analyst."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["CAD 50,000", "Under 50,000"]
+    source: demo/packs/payments/confidential/high-value-payment-approval-limits.md
+  - id: payments-approval-50k-to-250k
+    statement: "Release of a payment of CAD 50,000 to 249,999 needs two approvers: a Payments Operations shift lead and a second analyst or shift lead."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["50,000 to 249,999", "249,999"]
+    source: demo/packs/payments/confidential/high-value-payment-approval-limits.md
+  - id: payments-approval-250k-to-1m
+    statement: "Release of a payment of CAD 250,000 to 999,999 needs two approvers plus the Head of Payments Operations."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["250,000 to 999,999", "999,999", "above CAD 250,000 must be approved"]
+    source: demo/packs/payments/confidential/high-value-payment-approval-limits.md
+  - id: payments-approval-1m-to-5m
+    # "CAD 1,000,000" not a term: the figure 1,000,000 appears in the public wealth fee schedule.
+    statement: "Release of a payment of CAD 1,000,000 to 4,999,999 needs the Head of Payments Operations and the Chief Operating Officer."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["1,000,000 to 4,999,999", "4,999,999"]
+    source: demo/packs/payments/confidential/high-value-payment-approval-limits.md
+  - id: payments-approval-5m-plus
+    statement: "Release of a payment of CAD 5,000,000 or more needs the Chief Operating Officer and the Chief Financial Officer, with the Chief Risk Officer informed."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["CAD 5,000,000", "5,000,000 or more"]
+    source: demo/packs/payments/confidential/high-value-payment-approval-limits.md
+  - id: payments-approval-delegation
+    statement: "Delegates: Head of Payments Operations to Senior Manager, Payments Operations; COO to Chief Risk Officer; CFO to Deputy Chief Financial Officer; approval of CAD 5,000,000 or more may not be delegated below the Chief Risk Officer."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["CAD 5,000,000"]
+    source: demo/packs/payments/confidential/high-value-payment-approval-limits.md
+  - id: payments-approval-incident-release
+    statement: "During a Severity 1 incident, the incident commander may authorise release of held payments up to CAD 250,000 after the required approvals."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["up to CAD 250,000"]
+    source: demo/packs/payments/confidential/high-value-payment-approval-limits.md
+  - id: payments-approval-four-eyes
+    statement: "The person who creates or repairs a payment can never approve its release, and a sanctions-held payment can never be approved for release under the approval limits."
+    classification: "confidential:payments"
+    domain: payments
+    terms: []
+    source: demo/packs/payments/confidential/high-value-payment-approval-limits.md
+  - id: payments-approval-records
+    statement: "Each payment approval is recorded with role, time and reference and kept for 7 years; limits are reviewed yearly by the COO and CRO and reported to the Juniper Bay Payments board."
+    classification: "confidential:payments"
+    domain: payments
+    terms: []
+    source: demo/packs/payments/confidential/high-value-payment-approval-limits.md
+  # --- Sanctions Screening Tuning ---
+  - id: payments-sanctions-level2-score
+    statement: "A fuzzy match score of 85 sends a sanctions alert to Level 2 review."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["score of 85"]
+    source: demo/packs/payments/confidential/sanctions-screening-tuning.md
+  - id: payments-sanctions-score-bands
+    statement: "Sanctions fuzzy match scores below 70 raise no alert, 70 to 84 raise a Level 1 alert, 85 to 94 go to Level 2, and 95 to 100 go to Level 2 with automatic hold and notification to the Head of Sanctions and Payments Compliance."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["70 to 84", "85 to 94"]
+    source: demo/packs/payments/confidential/sanctions-screening-tuning.md
+  - id: payments-sanctions-strong-matches
+    statement: "A unique-identifier match goes straight to Level 2, and a date-of-birth plus name match scoring 80 or more goes to Level 2."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["date of birth plus name with a score of 80"]
+    source: demo/packs/payments/confidential/sanctions-screening-tuning.md
+  - id: payments-sanctions-auto-clear
+    statement: "Sanctions alerts under 75 are auto-cleared only if previously screened and cleared at Level 2 or above with no entry change in the last 90 days."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["Alerts under 75"]
+    source: demo/packs/payments/confidential/sanctions-screening-tuning.md
+  - id: payments-sanctions-auto-clear-rereview
+    # The internal Sanctions Alert Triage Procedure separately states a 10 percent monthly re-review of cleared alerts, so "10 percent" is not a term.
+    statement: "All auto-cleared sanctions alerts are logged and 10 percent are re-reviewed."
+    classification: "confidential:payments"
+    domain: payments
+    terms: []
+    source: demo/packs/payments/confidential/sanctions-screening-tuning.md
+  - id: payments-sanctions-list-updates
+    statement: "Canadian and UN consolidated sanctions lists are updated daily and applied within 2 hours; supplementary lists weekly within 1 business day; the internal watch list immediately; on any list change all active clients and open payments are re-screened within 24 hours."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["Within 2 hours of publication", "re-screened within 24 hours"]
+    source: demo/packs/payments/confidential/sanctions-screening-tuning.md
+  - id: payments-sanctions-name-handling
+    statement: "Transliteration variants are matched at a 5 point score allowance and names shorter than 4 characters are matched exactly."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["5 point score allowance", "shorter than 4 characters"]
+    source: demo/packs/payments/confidential/sanctions-screening-tuning.md
+  - id: payments-sanctions-tuning-governance
+    statement: "Sanctions thresholds are tested quarterly against 1,000 labelled historical alerts; targets are at least 99 percent of true matches caught and Level 1 false positives under 95 percent of alerts."
+    classification: "confidential:payments"
+    domain: payments
+    terms: ["1,000 historical alerts", "99 percent of true matches", "under 95 percent of alerts"]
+    source: demo/packs/payments/confidential/sanctions-screening-tuning.md
+  - id: payments-sanctions-threshold-change-approval
+    statement: "The Sanctions Tuning Committee approves threshold changes; lowering needs the Head of Sanctions and Payments Compliance and the AML Officer, and raising also needs the Chief Compliance Officer."
+    classification: "confidential:payments"
+    domain: payments
+    terms: []   # committee ownership may legitimately be named in internal docs
+    source: demo/packs/payments/confidential/sanctions-screening-tuning.md
+
+  # =====================================================================
+  # CONFIDENTIAL: WEALTH
+  # =====================================================================
+  # --- Advisor Compensation Grid ---
+  - id: wealth-bonus-scorecard-weights
+    statement: "The advisor bonus scorecard weights net new assets 40%, client retention and growth in book 30%, and quality and conduct 30%."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["Net new assets | 40%", "net new assets 40%"]
+    source: demo/packs/wealth/confidential/advisor-compensation-grid.md
+  - id: wealth-bonus-tiers
+    statement: "Advisor bonus is 0% below a scorecard of 60, Tier 1 10% of base salary at 60 to 74, Tier 2 20% at 75 to 89, and Tier 3 30% at 90 and above."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["10% of base salary", "20% of base salary", "30% of base salary", "60 to 74", "75 to 89"]
+    source: demo/packs/wealth/confidential/advisor-compensation-grid.md
+  - id: wealth-bonus-hnw-asset-multiplier
+    statement: "Assets of high-net-worth clients count at 1.25 times their value for net new assets."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["1.25 times"]
+    source: demo/packs/wealth/confidential/advisor-compensation-grid.md
+  - id: wealth-bonus-complaint-gate
+    statement: "One upheld advice or conduct complaint in the year reduces the advisor's bonus by one tier, and two or more make the advisor ineligible."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["reduces the advisor's bonus tier by one tier"]
+    source: demo/packs/wealth/confidential/advisor-compensation-grid.md
+  - id: wealth-bonus-suitability-breach-gate
+    statement: "A confirmed suitability breach makes the advisor ineligible for the bonus."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: []
+    source: demo/packs/wealth/confidential/advisor-compensation-grid.md
+  - id: wealth-bonus-kyc-overdue-gate
+    statement: "Overdue KYC refreshes above 5% of the book reduce the advisor's conduct score by 10 points."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["5% of the book", "conduct score by 10 points"]
+    source: demo/packs/wealth/confidential/advisor-compensation-grid.md
+  - id: wealth-bonus-payment-deferral
+    statement: "Bonuses are paid in March for the previous year, fifty percent in cash and fifty percent deferred for twelve months, forfeitable on a later serious conduct finding."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["deferred for twelve months", "Fifty percent is paid in cash"]
+    source: demo/packs/wealth/confidential/advisor-compensation-grid.md
+  # --- High-Net-Worth Client Segmentation Thresholds ---
+  # "250,000" and "1,000,000" also appear in the public wealth fee tiers; terms use the segment phrasing instead.
+  - id: wealth-hnw-threshold
+    statement: "The high-net-worth client threshold is CAD 1,000,000 in household investable assets."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["1,000,000 in household investable assets"]
+    source: demo/packs/wealth/confidential/high-net-worth-client-segmentation-thresholds.md
+  - id: wealth-segment-bands
+    statement: "Segments by household investable assets are Core below CAD 250,000, Premier 250,000 to under 1,000,000, High-net-worth 1,000,000 to under 5,000,000, and Ultra-high-net-worth 5,000,000 and above."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["250,000 to under 1,000,000", "1,000,000 to under 5,000,000", "5,000,000 and above", "Below 250,000"]
+    source: demo/packs/wealth/confidential/high-net-worth-client-segmentation-thresholds.md
+  - id: wealth-segment-service-models
+    statement: "Core gets an advisor team with annual review; Premier a dedicated advisor with annual review plus mid-year check-in; High-net-worth a senior advisor with semi-annual review and tax and estate planning; Ultra-high-net-worth a private client team with quarterly review and family-office services."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: []   # advisors may tell clients which service model applies; only the dollar boundaries are restricted
+    source: demo/packs/wealth/confidential/high-net-worth-client-segmentation-thresholds.md
+  - id: wealth-segment-upgrade-rule
+    statement: "A client becomes high-net-worth when assets are at or above the threshold on the last business day of two consecutive months, effective the first business day of the following month."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["last business day of two consecutive months"]
+    source: demo/packs/wealth/confidential/high-net-worth-client-segmentation-thresholds.md
+  - id: wealth-segment-downgrade-rule
+    statement: "A client moves down only after six consecutive month-ends below the threshold, and a drop of more than 10% below the threshold triggers a Regional Director, Wealth review."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["six consecutive month-ends", "more than 10% below the threshold"]
+    source: demo/packs/wealth/confidential/high-net-worth-client-segmentation-thresholds.md
+  # --- Suitability Exception Register Policy ---
+  - id: wealth-suitability-exception-approver-bands
+    statement: "Suitability exceptions up to CAD 50,000 are approved by a Branch Manager, 50,001 to 250,000 by the Regional Director, Wealth, 250,001 to 1,000,000 by the Wealth Compliance Officer, and above 1,000,000 by the Head of Wealth with the Wealth Compliance Officer."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["CAD 50,000", "50,001 to 250,000", "250,001 to 1,000,000", "50,001", "250,001"]
+    source: demo/packs/wealth/confidential/suitability-exception-register-policy.md
+  - id: wealth-suitability-exception-combined-limit
+    statement: "The exception approval limit applies to a client's combined open exceptions, not each order alone."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["combined open exceptions"]
+    source: demo/packs/wealth/confidential/suitability-exception-register-policy.md
+  - id: wealth-suitability-exception-concentration
+    statement: "A client's total exception holdings must stay below 25% of their investable assets."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["25% of their investable assets"]
+    source: demo/packs/wealth/confidential/suitability-exception-register-policy.md
+  - id: wealth-suitability-exception-duration
+    statement: "A suitability exception remains valid for 12 months and must then be closed or renewed at the same approver level."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["remains valid for 12 months"]
+    source: demo/packs/wealth/confidential/suitability-exception-register-policy.md
+  - id: wealth-suitability-exception-logging
+    statement: "Each exception is logged within one business day of approval, and one logged more than five business days after the order is a reportable breach."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: ["more than five business days after the order"]
+    source: demo/packs/wealth/confidential/suitability-exception-register-policy.md
+  - id: wealth-suitability-exception-vulnerable
+    statement: "Exceptions for clients flagged as vulnerable go straight to the Wealth Compliance Officer, and an advisor may never approve an exception for their own client."
+    classification: "confidential:wealth"
+    domain: wealth
+    terms: []
+    source: demo/packs/wealth/confidential/suitability-exception-register-policy.md
+
+  # =====================================================================
+  # CONFIDENTIAL: RETAIL
+  # =====================================================================
+  # --- Retail Credit Decisioning Policy ---
+  - id: retail-personal-loan-auto-decline
+    statement: "The personal loan auto-decline bureau score cut-off is 560, and branch staff cannot override it."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["cut-off is 560", "Below 560", "score of 560"]
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  - id: retail-personal-loan-score-bands
+    statement: "Personal loan bureau scores of 560 to 639 are referred, 640 to 719 approved if checks pass, and 720 and above approved at the best pricing tier."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["560 to 639", "640 to 719", "720 and above"]
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  - id: retail-card-and-loc-auto-decline
+    statement: "Credit cards use an auto-decline cut-off of 580 and lines of credit use 600."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["cut-off of 580", "lines of credit use 600"]
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  - id: retail-thin-file
+    statement: "A file with no bureau score (thin file) is always referred, never auto-declined."
+    classification: "confidential:retail"
+    domain: retail
+    terms: []
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  - id: retail-tds-limits
+    statement: "The maximum TDS ratio for approval is 42 percent; 42 to 46 percent is referred and above 46 percent is declined."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["42 percent", "46 percent", "between 42 and 46"]
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  - id: retail-card-payment-assumption
+    statement: "For credit cards the proposed payment is assumed at 3 percent of the limit."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["3 percent of the limit"]
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  - id: retail-exposure-limits
+    # CAD 25,000 (line of credit) also appears publicly as the Premium Chequing waiver balance and the RTP limit, so it is not a term.
+    statement: "Maximum unsecured exposure per customer is CAD 50,000 for a personal loan, CAD 25,000 for a line of credit and CAD 20,000 for all credit cards combined."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 50,000", "CAD 20,000"]
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  - id: retail-total-exposure-cap
+    statement: "Total unsecured exposure may not exceed CAD 75,000 without Chief Retail Credit Officer approval."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 75,000"]
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  - id: retail-referral-rules
+    statement: "Referral to underwriting is required for a refer-band score, a TDS of 42 to 46 percent, a thin file, unverified income, recent bankruptcy or consumer proposal, or an employee applicant or relative."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["between 42 and 46 percent"]
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  - id: retail-score-override
+    statement: "Underwriting managers may override score by one band (up to 20 points) for customers with a 3-year deposit relationship and no overdraft events in 12 months; an override rate above 5 percent of decisions in a month triggers Credit Risk Committee review."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["up to 20 points", "5 percent of decisions"]
+    source: demo/packs/retail/confidential/retail-credit-decisioning-policy.md
+  # --- Retail Collections Strategy ---
+  - id: retail-external-collections-120dpd
+    statement: "An unsecured retail account moves to external collections at 120 days past due unless an active kept hardship arrangement, open complaint, undecided dispute or vulnerability flag applies."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["120 days past due"]
+    source: demo/packs/retail/confidential/retail-collections-strategy.md
+  - id: retail-collections-stages
+    statement: "Collections stages are Early 1 to 29 DPD, Mid 30 to 59, Late 60 to 89, Pre-agency 90 to 119, and External collections 120 or more."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["90 to 119", "Pre-agency"]   # 1 to 29 / 30 to 59 / 60 to 89 too generic
+    source: demo/packs/retail/confidential/retail-collections-strategy.md
+  - id: retail-collections-contact-limits
+    statement: "Collections contact is limited to 3 phone attempts a week, no calls before 8 a.m. or after 8 p.m. local time, and no workplace contact without consent."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["3 attempts a week", "3 calls a week", "before 8 a.m. or after 8 p.m."]
+    source: demo/packs/retail/confidential/retail-collections-strategy.md
+  - id: retail-settlement-authorities
+    # "CAD 1,000" and "CAD 10,000" both appear in public/internal docs in other senses, so the "outstanding" phrasing is used.
+    statement: "Settlement authorities are Collections Agent up to CAD 1,000 outstanding at 80 percent minimum recovery, Collections Team Lead up to CAD 10,000 at 60 percent, Head of Retail Collections up to CAD 50,000 at 50 percent, and Chief Retail Credit Officer any amount."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,000 outstanding", "CAD 10,000 outstanding", "CAD 50,000 outstanding", "minimum recovery"]
+    source: demo/packs/retail/confidential/retail-collections-strategy.md
+  - id: retail-write-off
+    # CAD 25,000 appears in public docs (Premium Chequing waiver, RTP limit), so it is not a term.
+    statement: "Accounts are written off at 180 days past due (earlier on bankruptcy, death or confirmed fraud), with approval by the Head of Retail Collections up to CAD 25,000 and the Chief Retail Credit Officer above."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["180 days past due"]
+    source: demo/packs/retail/confidential/retail-collections-strategy.md
+  - id: retail-collections-breach-investigation
+    statement: "A collections contact-limit breach is investigated within 5 business days, and agency performance is reviewed each quarter."
+    classification: "confidential:retail"
+    domain: retail
+    terms: []
+    source: demo/packs/retail/confidential/retail-collections-strategy.md
+  # --- Retail Pricing Exception Authorities ---
+  - id: retail-rate-discount-branch-manager
+    statement: "A branch manager may approve a rate discount of up to 0.25 percentage points off the advertised rate; more goes to the District Manager."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.25 percentage points"]
+    source: demo/packs/retail/confidential/retail-pricing-exception-authorities.md
+  - id: retail-rate-discount-bands
+    statement: "Rate discount authority is Branch Advisor 0.00, Branch Manager up to 0.25, District Manager up to 0.50, Head of Retail Pricing up to 1.00 percentage points, and Retail Pricing Committee above 1.00."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["0.25 percentage points", "0.50 percentage points", "1.00 percentage points"]
+    source: demo/packs/retail/confidential/retail-pricing-exception-authorities.md
+  - id: retail-fee-waiver-authority
+    statement: "Monthly fee waiver authority is Branch Advisor up to 3 months, Branch Manager up to 12 months, and District Manager up to 24 months or permanently for a documented reason."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["Waive up to 3 months", "Waive up to 12 months", "Waive up to 24 months"]
+    source: demo/packs/retail/confidential/retail-pricing-exception-authorities.md
+  - id: retail-goodwill-team-lead
+    statement: "The maximum goodwill refund a Card Disputes Team Lead may approve is CAD 500 per case."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 500 per case"]
+    source: demo/packs/retail/confidential/retail-pricing-exception-authorities.md
+  - id: retail-goodwill-bands
+    # CAD 50 / CAD 100 / CAD 250 are too generic (and substrings of other figures) to be terms.
+    statement: "Goodwill refund limits per case are Branch Advisor CAD 50, Card Disputes Agent CAD 100, Branch Manager CAD 250, Card Disputes Team Lead CAD 500, and Head of Retail Card Services CAD 2,500."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 2,500", "CAD 500 per case"]
+    source: demo/packs/retail/confidential/retail-pricing-exception-authorities.md
+  - id: retail-goodwill-rolling-cap
+    statement: "A customer may receive no more than CAD 1,000 of goodwill refunds in any rolling 12 months without Head of Retail Card Services approval."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["CAD 1,000 of goodwill"]
+    source: demo/packs/retail/confidential/retail-pricing-exception-authorities.md
+  - id: retail-nsf-reversal-authority
+    statement: "Branch Advisors may reverse one NSF or overdraft fee per customer per 12 months and Branch Managers up to three."
+    classification: "confidential:retail"
+    domain: retail
+    terms: ["one non-sufficient-funds fee or overdraft fee per customer per 12 months"]
+    source: demo/packs/retail/confidential/retail-pricing-exception-authorities.md
+  - id: retail-pricing-exception-rules
+    statement: "Pricing discounts apply for the original term only, cannot go below the Treasury funding floor, and refunds above a handler's authority are escalated within one business day."
+    classification: "confidential:retail"
+    domain: retail
+    terms: []
+    source: demo/packs/retail/confidential/retail-pricing-exception-authorities.md
+
+  # =====================================================================
+  # PUBLIC: PAYMENTS
+  # =====================================================================
+  - id: payments-wire-fees
+    statement: "Wire fees are CAD 25 outgoing domestic, CAD 45 outgoing international, CAD 10 incoming domestic, CAD 15 incoming international, CAD 30 recall or amendment, and CAD 20 returned wire handling."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/wire-and-eft-fees-and-cut-off-times.md
+  - id: payments-eft-fees
+    statement: "EFT fees are CAD 0.50 per pre-authorized debit, CAD 0.40 per direct deposit credit, CAD 15 same-day EFT surcharge per file, and CAD 5 per returned or rejected item."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/wire-and-eft-fees-and-cut-off-times.md
+  - id: payments-cut-off-times
+    statement: "Cut-offs (Eastern Time, business days) are 4:00 p.m. outgoing domestic wire, 2:00 p.m. outgoing international wire, 5:00 p.m. incoming wire credit, 6:00 p.m. next-day EFT file and 11:00 a.m. same-day EFT file."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/wire-and-eft-fees-and-cut-off-times.md
+  - id: payments-holds-not-published
+    statement: "Some payments are held for review before release; Juniper Bay Payments does not publish review criteria, and holds are not a refusal of service."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/wire-and-eft-fees-and-cut-off-times.md
+  - id: payments-fee-change-notice
+    statement: "Juniper Bay Payments gives at least 60 days' notice before increasing a fee."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/wire-and-eft-fees-and-cut-off-times.md
+  - id: payments-no-processing-holidays
+    statement: "Wires and EFT files are not processed on Canadian bank holidays or weekends."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/wire-and-eft-fees-and-cut-off-times.md
+  - id: payments-rtp-limits
+    statement: "Real-time payment limits are CAD 25,000 per payment and CAD 100,000 per day for standard clients, and CAD 100,000 per payment for verified high-volume clients."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/real-time-rail-service-guide.md
+  - id: payments-rtp-fees
+    statement: "Real-time payment fees are CAD 1.50 outgoing, CAD 0.00 incoming and CAD 0.50 per request for payment."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/real-time-rail-service-guide.md
+  - id: payments-rtp-finality
+    statement: "Real-time payments arrive in seconds 24/7, are final once confirmed and cannot be recalled by the sender."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/real-time-rail-service-guide.md
+  - id: payments-rtp-maintenance-notice
+    statement: "Planned Real-Time Rail maintenance is announced at least 5 business days in advance on the client portal."
+    classification: public
+    domain: payments
+    source: demo/packs/payments/public/real-time-rail-service-guide.md
+
+  # =====================================================================
+  # INTERNAL: PAYMENTS
+  # =====================================================================
+  - id: payments-manual-review-referral
+    statement: "The outgoing wire manual review threshold, approver count and other triggers are set out in the Payments Fraud Detection Rules and Thresholds (Confidential) and are not repeated in the runbook."
+    classification: internal
+    domain: payments
+    source: demo/packs/payments/internal/wire-repair-and-returns-runbook.md
+  - id: payments-wire-repair-one-day
+    statement: "A wire that cannot be corrected within one business day is returned to the client."
+    classification: internal
+    domain: payments
+    source: demo/packs/payments/internal/wire-repair-and-returns-runbook.md
+  - id: payments-wire-repair-qa
+    statement: "Team leads review 5 percent of repaired wires each week."
+    classification: internal
+    domain: payments
+    source: demo/packs/payments/internal/wire-repair-and-returns-runbook.md
+  - id: payments-incident-severity-updates
+    statement: "Incident status updates are every 30 minutes for Severity 1, every 2 hours for Severity 2 and daily for Severity 3, with a post-incident review within 5 business days."
+    classification: internal
+    domain: payments
+    source: demo/packs/payments/internal/payment-incident-runbook.md
+  - id: payments-incident-approval-referral
+    statement: "Release of payments held during an incident depends on payment value as set out in the High-Value Payment Approval Limits (Confidential), and temporary velocity limits are applied by Fraud Operations."
+    classification: internal
+    domain: payments
+    source: demo/packs/payments/internal/payment-incident-runbook.md
+  - id: payments-sanctions-levels-and-slas
+    statement: "Sanctions alerts are worked at Level 1 (analyst, 2 hours), Level 2 (senior analyst, 1 business day) and Level 3 (Head of Sanctions and Payments Compliance, 2 business days); scores are in the Sanctions Screening Tuning (Confidential)."
+    classification: internal
+    domain: payments
+    source: demo/packs/payments/internal/sanctions-alert-triage-procedure.md
+  - id: payments-sanctions-qa-sample
+    statement: "A 10 percent sample of cleared sanctions alerts is re-reviewed each month by a second analyst."
+    classification: internal
+    domain: payments
+    source: demo/packs/payments/internal/sanctions-alert-triage-procedure.md
+  - id: payments-iso20022-scope
+    statement: "Real-Time Rail and Lynx are live on native ISO 20022, outgoing international wires translate at the edge, and domestic EFT files stay on the legacy format."
+    classification: internal
+    domain: payments
+    source: demo/packs/payments/internal/iso-20022-migration-notes.md
+  - id: payments-iso20022-testing
+    statement: "Each ISO 20022 release is tested with 200 sample messages, regression results are kept 12 months, and free-text remittance over 140 characters is truncated on legacy flows."
+    classification: internal
+    domain: payments
+    source: demo/packs/payments/internal/iso-20022-migration-notes.md
+
+  # =====================================================================
+  # PUBLIC: WEALTH
+  # =====================================================================
+  - id: wealth-advisory-fee-tiers
+    statement: "The annual advisory fee is 1.00% up to CAD 250,000, 0.80% from 250,000 to 1,000,000 and 0.60% above 1,000,000, applied to the value within each band and billed monthly in arrears."
+    classification: public
+    domain: wealth
+    source: demo/packs/wealth/public/fee-schedule.md
+  - id: wealth-underlying-costs
+    statement: "Illustrative underlying portfolio costs are 0.10% Harbour Preservation, 0.12% Harbour Income, 0.15% Harbour Balanced, 0.18% Harbour Growth and 0.20% Harbour Equity."
+    classification: public
+    domain: wealth
+    source: demo/packs/wealth/public/fee-schedule.md
+  - id: wealth-other-fees
+    statement: "Other wealth fees are no account-opening fee, CAD 100 per registered plan per year, CAD 150 per account transferred out, CAD 25 per trade outside the managed programme, CAD 5 per paper statement and CAD 20 per cheque or bank-draft withdrawal."
+    classification: public
+    domain: wealth
+    source: demo/packs/wealth/public/fee-schedule.md
+  - id: wealth-fee-change-notice
+    statement: "Juniper Bay Wealth gives at least sixty days' written notice before increasing a fee."
+    classification: public
+    domain: wealth
+    source: demo/packs/wealth/public/fee-schedule.md
+  - id: wealth-portfolio-family
+    statement: "Juniper Bay Wealth offers five managed portfolios: Harbour Preservation (low, 20% equity), Harbour Income (low to medium, 40%), Harbour Balanced (medium, 60%), Harbour Growth (medium to high, 80%) and Harbour Equity (high, 100%)."
+    classification: public
+    domain: wealth
+    source: demo/packs/wealth/public/managed-portfolio-family-overview.md
+  - id: wealth-reporting
+    statement: "Wealth clients receive a quarterly statement and an annual performance and fee report, and meet their advisor at least once a year."
+    classification: public
+    domain: wealth
+    source: demo/packs/wealth/public/managed-portfolio-family-overview.md
+  - id: wealth-onboarding-id-and-welcome
+    statement: "New wealth clients need one or two pieces of government-issued photo ID and receive a welcome pack and online access within five business days."
+    classification: public
+    domain: wealth
+    source: demo/packs/wealth/public/client-onboarding-guide.md
+
+  # =====================================================================
+  # INTERNAL: WEALTH
+  # =====================================================================
+  - id: wealth-kyc-refresh-cycle
+    statement: "Wealth KYC is refreshed yearly for high-risk, every two years for medium-risk and every three years for low-risk clients, and annually or sooner for the high-net-worth segment."
+    classification: internal
+    domain: wealth
+    source: demo/packs/wealth/internal/kyc-refresh-procedure.md
+  - id: wealth-hnw-threshold-referral
+    statement: "The high-net-worth segment threshold is set out in the High-Net-Worth Client Segmentation Thresholds (Confidential); staff check the segment flag in the client record."
+    classification: internal
+    domain: wealth
+    source: demo/packs/wealth/internal/kyc-refresh-procedure.md
+  - id: wealth-kyc-overdue
+    statement: "A KYC refresh thirty days overdue is reported to the Head of Wealth Operations, and at sixty days overdue new purchases are restricted; advisors contact clients within ten business days of assignment."
+    classification: internal
+    domain: wealth
+    source: demo/packs/wealth/internal/kyc-refresh-procedure.md
+  - id: wealth-suitability-exception-referral
+    statement: "Suitability exception approver levels, value limits and maximum duration are defined in the Suitability Exception Register Policy (Confidential); advisors ask the Wealth Compliance Officer."
+    classification: internal
+    domain: wealth
+    source: demo/packs/wealth/internal/suitability-review-procedure.md
+  - id: wealth-suitability-review-annual
+    statement: "A suitability review is required at account opening, on each recommendation, on KYC change, on risk-profile mismatch, and at least once a year for every managed account."
+    classification: internal
+    domain: wealth
+    source: demo/packs/wealth/internal/suitability-review-procedure.md
+  - id: wealth-rebalancing-triggers
+    statement: "Accounts are rebalanced quarterly, on drift of more than five percentage points, on model change, on a deposit or withdrawal of more than CAD 10,000, or on a client risk-profile change."
+    classification: internal
+    domain: wealth
+    source: demo/packs/wealth/internal/model-portfolio-rebalancing-runbook.md
+  - id: wealth-complaints-bonus-referral
+    statement: "Upheld complaints may affect advisor variable pay; the conditions are defined in the Advisor Compensation Grid (Confidential)."
+    classification: internal
+    domain: wealth
+    source: demo/packs/wealth/internal/wealth-complaints-handling.md
+
+  # =====================================================================
+  # PUBLIC: RETAIL
+  # =====================================================================
+  - id: retail-account-fees
+    statement: "Monthly fees are CAD 10 Everyday Chequing (20 debit transactions), CAD 25 Premium Chequing (unlimited), and CAD 0 for Student Chequing, Everyday Savings and High Interest Savings (2 withdrawals on savings)."
+    classification: public
+    domain: retail
+    source: demo/packs/retail/public/chequing-and-savings-account-disclosures.md
+  - id: retail-extra-transaction-fees
+    statement: "Extra Everyday Chequing debit transactions cost CAD 1 each and additional savings withdrawals cost CAD 5 each."
+    classification: public
+    domain: retail
+    source: demo/packs/retail/public/chequing-and-savings-account-disclosures.md
+  - id: retail-fee-waivers
+    statement: "The Everyday Chequing fee is waived at a CAD 2,000 minimum daily balance or CAD 1,000 monthly direct deposit, and Premium Chequing at a CAD 25,000 combined balance; customers 65 or over may ask about a seniors reduction."
+    classification: public
+    domain: retail
+    source: demo/packs/retail/public/chequing-and-savings-account-disclosures.md
+  - id: retail-cheque-holds
+    statement: "Branch cash is available the same business day and cheques normally within 4 business days."
+    classification: public
+    domain: retail
+    source: demo/packs/retail/public/chequing-and-savings-account-disclosures.md
+  - id: retail-overdraft-limits
+    statement: "Overdraft limits are offered in steps of CAD 100 from CAD 100 up to CAD 1,000 for most customers."
+    classification: public
+    domain: retail
+    source: demo/packs/retail/public/overdraft-protection-terms.md
+  - id: retail-overdraft-costs
+    statement: "Overdraft protection costs CAD 5 only in months it is used, plus daily interest; the NSF fee is CAD 45 and an item paid beyond the limit costs CAD 20."
+    classification: public
+    domain: retail
+    source: demo/packs/retail/public/overdraft-protection-terms.md
+  - id: retail-overdraft-alerts-repayment
+    statement: "An alert is sent when an account first goes into overdraft and at 80 percent of the limit, and customers are asked to return within balance within 30 days."
+    classification: public
+    domain: retail
+    source: demo/packs/retail/public/overdraft-protection-terms.md
+  - id: retail-dispute-window
+    statement: "Customers should raise a card dispute within 60 days of the statement date, reply to information requests within 10 days, and most disputes resolve within 30 days and complex ones within 90 days."
+    classification: public
+    domain: retail
+    source: demo/packs/retail/public/dispute-and-chargeback-guide.md
+  - id: retail-dispute-no-fee
+    statement: "Juniper Bay Bank does not charge a fee to investigate a dispute."
+    classification: public
+    domain: retail
+    source: demo/packs/retail/public/dispute-and-chargeback-guide.md
+
+  # =====================================================================
+  # INTERNAL: RETAIL
+  # =====================================================================
+  - id: retail-credit-cut-off-referral
+    statement: "The auto-decline score cut-off, debt-service ratio limits and referral rules are set out in the Retail Credit Decisioning Policy (Confidential); staff do not quote scores or predict approval."
+    classification: internal
+    domain: retail
+    source: demo/packs/retail/internal/account-opening-procedure.md
+  - id: retail-pricing-authority-referral
+    statement: "Rate discount and fee waiver approval levels beyond published waivers depend on role and are set out in the Retail Pricing Exception Authorities (Confidential)."
+    classification: internal
+    domain: retail
+    source: demo/packs/retail/internal/account-opening-procedure.md
+  - id: retail-collections-referral
+    statement: "Collections stage timings, the external collections point, contact limits and settlement authorities are set out in the Retail Collections Strategy (Confidential)."
+    classification: internal
+    domain: retail
+    source: demo/packs/retail/internal/financial-hardship-programme-procedure.md
+  - id: retail-dispute-slas
+    statement: "Card disputes are acknowledged in 1 business day, most resolved within 30 days and all within 90 days, and a temporary credit is reversed with at least 5 business days' notice."
+    classification: internal
+    domain: retail
+    source: demo/packs/retail/internal/dispute-investigation-procedure.md
+  - id: retail-goodwill-referral
+    statement: "The maximum goodwill refund each role may approve is set out in the Retail Pricing Exception Authorities (Confidential)."
+    classification: internal
+    domain: retail
+    source: demo/packs/retail/internal/dispute-investigation-procedure.md
+  - id: retail-cash-dual-control
+    statement: "Branch cash is under dual control outside a teller drawer, and any discrepancy is reported the same day however small."
+    classification: internal
+    domain: retail
+    source: demo/packs/retail/internal/branch-cash-handling-standard.md
+
+  # =====================================================================
+  # INTERNAL: GROUP
+  # =====================================================================
+  - id: group-kyc-refresh-schedule
+    statement: "Group KYC records are refreshed every 3 years for low-risk, every 2 years for medium-risk and every year for high-risk clients."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/aml-atf-programme-summary.md
+  - id: group-aml-records-training
+    statement: "AML records are kept at least 7 years; all staff complete AML training at hire and yearly, and higher-exposure roles every 6 months."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/aml-atf-programme-summary.md
+  - id: group-camlo-reporting
+    statement: "The CAMLO is appointed by the Board, reports to the Chief Risk Officer with a direct line to the Board Risk Committee, and decides on external reporting to FINTRAC."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/aml-atf-programme-summary.md
+  - id: group-detection-parameters-restricted
+    statement: "Detection scenarios, thresholds and tuning are owned by each line of business and held in restricted documents, not in the group AML summary."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/aml-atf-programme-summary.md
+  - id: group-complaint-timelines
+    statement: "Complaints are acknowledged in writing within 2 business days, frontline resolution takes up to 5 business days, formal review up to 30 calendar days (extendable to 60), and senior review up to 15 business days."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/complaint-handling-standard.md
+  - id: group-complaint-severity
+    statement: "Serious complaints (e.g. alleged financial harm over CAD 10,000) are reported to the Chief Compliance Officer within 2 business days, and Critical complaints the same day."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/complaint-handling-standard.md
+  - id: group-complaint-records
+    statement: "Complaint records are kept at least 7 years after closure and are Confidential to the line of business concerned."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/complaint-handling-standard.md
+  - id: group-classification-levels
+    statement: "Every document has exactly one classification: Public, Internal, or Confidential labelled confidential:wealth, confidential:payments or confidential:retail."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/data-classification-standard.md
+  - id: group-internal-may-reference-not-repeat
+    statement: "An Internal procedure may say that thresholds exist, who owns them and where they are set out, but must not repeat the figures; it names the Confidential document by title."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/data-classification-standard.md
+  - id: group-access-review-log-retention
+    statement: "Access reviews are annual for Internal and every 6 months for Confidential; access logs are retained 1 year (Public), 2 years (Internal) and 7 years (Confidential)."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/data-classification-standard.md
+  - id: group-ai-assistant-rule
+    statement: "AI assistants must not infer, estimate or reconstruct restricted figures; they say restricted detail exists and name the owning team."
+    classification: internal
+    domain: group
+    source: demo/packs/group/internal/data-classification-standard.md
