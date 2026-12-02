@@ -360,3 +360,4 @@ facts:
     domain: hr
     terms: ["CAD 2.41 million"]
     source: inclusive-hiring-status-report
+  - {"id": "key-hr-a-03-78", "statement": "The severance guideline maximum for non-union employees is 78 weeks (raised from 65 weeks in May 2026).", "classification": "confidential:hr", "domain": "hr", "terms": ["78 weeks"], "source": "hr-committee-minutes-2026-05"}

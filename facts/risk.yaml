@@ -600,3 +600,4 @@ facts:
     domain: risk
     terms: ["Estimated exit time | 26 months", "Estimated exit time of 26 months"]
     source: third-party-assessment-15
+  - {"id": "key-risk-programmes-a-02-1840000000", "statement": "The disorderly-transition climate scenario estimates cumulative credit losses of CAD 1.84 billion over five years.", "classification": "confidential:risk", "domain": "risk", "terms": ["CAD 1.84 billion"], "source": "climate-scenario-analysis-status-report"}

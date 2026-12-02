@@ -372,3 +372,4 @@ facts:
     domain: retail
     terms: ["11 consecutive on-time payments"]
     source: secured-card-pricing-and-parameters
+  - {"id": "key-retail-products-a-08-560", "statement": "Personal loan applications with a bureau score below 560 are auto-declined.", "classification": "confidential:retail", "domain": "retail", "terms": ["Below 560"], "source": "personal-loan-pricing-and-parameters"}

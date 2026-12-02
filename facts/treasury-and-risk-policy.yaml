@@ -473,3 +473,4 @@ facts:
     domain: treasury
     terms: ["CAD 2.9 million", "CAD 7.0 million", "CAD 11 million a year", "CAD 2.9 billion"]
     source: collateral-optimization-status-report
+  - {"id": "key-synonym-treasury-52-0-3", "statement": "A CET1 move of more than 0.3 percentage points in a month, other than from a pre-approved distribution, needs a written explanation to the Group Treasurer.", "classification": "confidential:treasury", "domain": "treasury", "terms": ["0.3 percentage points"], "source": "capital-management-policy-limits-schedule"}

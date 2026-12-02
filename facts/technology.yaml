@@ -336,3 +336,4 @@ facts:
     domain: "technology"
     terms: ["5 hours 5 minutes"]
     source: technology-incident-review-12
+  - {"id": "key-synonym-technology-52-1100", "statement": "About 1,100 service desk tickets were logged manually during the Deckhand outage.", "classification": "confidential:technology", "domain": "technology", "terms": ["About 1,100 tickets"], "source": "technology-incident-review-12"}

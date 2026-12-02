@@ -486,3 +486,5 @@ facts:
     domain: "digital"
     terms: ["156 minutes"]
     source: digital-incident-review-06
+  - {"id": "key-digital-a-08-3600000", "statement": "The Mobile App Platform Rebuild is forecast CAD 3.6 million over its approved budget.", "classification": "confidential:digital", "domain": "digital", "terms": ["Forecast overrun | CAD 3.6 million"], "source": "mobile-app-platform-rebuild-status-report"}
+  - {"id": "key-digital-a-11-183000000", "statement": "Digital Banking's fiscal Q3 2026 operating expense plan was CAD 183.0 million (actual CAD 181.5 million).", "classification": "confidential:digital", "domain": "digital", "terms": ["CAD 183.0 million"], "source": "digital-quarterly-review-fy2026-q3"}

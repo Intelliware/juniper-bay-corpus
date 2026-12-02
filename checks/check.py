@@ -14,7 +14,8 @@ Checks:
   names its `source` document;
 - every question has a `kind` and an `expect` block of the shape its kind needs (the benchmark's answer
   key, see using-with-opencg.md); its confidential documents come from one division, its `persona_domain`;
-  an unanswerable question's `absent_terms` appear in its `near_doc`; supersession questions point at a
+  a confidential value a lookup, synonym or supersession question expects is a fact term sourced to one
+  of its confidential documents; an unanswerable question's `absent_terms` appear in its `near_doc`; supersession questions point at a
   superseded document version; and each kind has at least the benchmark's minimum number of questions.
 """
 
@@ -190,6 +191,15 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
                         len(term_values) == 1 and term_values[0]["value"] in near_values)
                     if near and not stated:
                         errors.append(f"{where}: absent term {t!r} is not in near_doc {q['near_doc']}")
+            # A confidential value the question looks up is a leak fact sourced to its document, so the
+            # benchmark can tell when an answer or a context states it.
+            conf_docs = [d for d in docs if conf_division(d) and d != q.get("near_doc")]
+            if kind in ("lookup", "synonym", "supersession") and conf_docs:
+                registered = {n["value"] for f in facts or [] if f.get("source") in conf_docs
+                              for t in f.get("terms") or [] for n in answer_values(str(t))}
+                for v in (q.get("expect") or {}).get("values") or []:
+                    if isinstance(v, dict) and v.get("value") not in registered:
+                        errors.append(f"{where}: value {v.get('value')} is no fact's term sourced to {', '.join(conf_docs)}")
             if kind == "multi_hop" and len({q.get("answer_doc"), *(q.get("support_docs") or [])} - {None}) < 3:
                 errors.append(f"{where}: a multi_hop question needs three or more documents")
             if kind == "supersession":

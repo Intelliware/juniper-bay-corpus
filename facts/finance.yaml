@@ -210,3 +210,6 @@ facts:
     domain: finance
     terms: ["9,420", "6,150", "52.4%", "touchless rate of 83%"]
     source: procure-to-pay-simplification-status-report
+  - {"id": "key-finance-07-4-5", "statement": "The Faster Close programme targets a month-end close of 4.5 business days at programme end.", "classification": "confidential:finance", "domain": "finance", "terms": ["4.5 business days"], "source": "faster-close-status-report"}
+  - {"id": "key-finance-10-14", "statement": "The FY2026 Q2 expected credit loss allowance weighted the upside scenario at 14%.", "classification": "confidential:finance", "domain": "finance", "terms": ["14% upside"], "source": "disclosure-committee-minutes-2026-05"}
+  - {"id": "key-synonym-finance-61-62-3", "statement": "The touchless invoice rate in Provisioner reached 62.3% in FY2026 Q3.", "classification": "confidential:finance", "domain": "finance", "terms": ["62.3%"], "source": "procure-to-pay-simplification-status-report"}

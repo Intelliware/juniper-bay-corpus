@@ -476,3 +476,4 @@ facts:
   terms:
   - 6 of 90 identity verification overrides
   source: internal-audit-report-15
+- {"id": "key-corporate-performance-a-01-471800000", "statement": "Corporate Office's FY2026 operating expense budget was CAD 471.8 million (actual CAD 468.2 million).", "classification": "confidential:corporate", "domain": "corporate", "terms": ["CAD 471.8 million"], "source": "corporate-quarterly-review-fy2026-q4"}

@@ -671,3 +671,4 @@ facts:
     domain: commercial
     terms: ["CAD 14.6 million"]
     source: trade-finance-automation-status-report
+  - {"id": "key-commercial-lending-a-04-2-45", "statement": "The commercial real estate construction loan rate floor is CORRA plus 2.45% from 1 June 2026 (CORRA plus 2.25% before).", "classification": "confidential:commercial", "domain": "commercial", "terms": ["plus 2.45%"], "source": "commercial-credit-forum-minutes-2026-05"}

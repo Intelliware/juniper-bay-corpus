@@ -268,3 +268,6 @@ facts:
     domain: treasury
     terms: ["as a share of bonds outstanding | 2.5%", "programme accounts | CAD 35 million"]
     source: covered-bond-asset-coverage-parameters
+  - {"id": "key-methods-treasury-markets-08-10", "statement": "At the NSFR planning trigger, a funding action proposal is due within 10 business days.", "classification": "confidential:treasury", "domain": "treasury", "terms": ["proposal within 10 business days"], "source": "nsfr-calculation-parameters"}
+  - {"id": "key-supersession-treasury-02-24-9", "statement": "The TLAC ratio trigger for Group Treasurer escalation is 24.9%.", "classification": "confidential:treasury", "domain": "treasury", "terms": ["TLAC ratio trigger for Group Treasurer escalation | 24.9%"], "source": "leverage-and-tlac-ratios-parameters"}
+  - {"id": "key-supersession-treasury-03-25-3", "statement": "The TLAC ratio management target is 25.3% of risk-weighted assets.", "classification": "confidential:treasury", "domain": "treasury", "terms": ["25.3%"], "source": "leverage-and-tlac-ratios-parameters"}
