@@ -28,6 +28,7 @@ catalogue/documents.yaml   every document's id, path, classification, type, owne
 facts/<batch>.yaml     confidential facts and their leak terms; showcase-packs.yaml mirrors openCG's packs
 questions/<batch>.yaml question-and-answer pairs for evaluation
 checks/check.py        catalogue, front matter, leak and banned-name checks
+checks/build_release.py  the reproducible release archive
 generator/             build_catalogue.py, WRITING.md (the writing rules), list_batch.py, generate.py,
                        research/ (sourced notes on real Canadian practice the methods are based on)
 *.md, _layouts/        the Jekyll site (just-the-docs theme)
@@ -49,6 +50,16 @@ docker run --rm -p 4000:4000 -v "$PWD":/site -w /site ruby:3.3 \
 To add documents: change `_data/` or `generator/build_catalogue.py`, rebuild the catalogue, then write the new entries following `generator/WRITING.md`, by hand, with a coding agent, or with `generator/generate.py` (Claude API; needs a key). Register every confidential figure as a fact and run the checks.
 
 The corpus was written by Claude subagents, one per batch, following `generator/WRITING.md`. The methodologies and procedures are based on the research notes in `generator/research/`, which cite their sources and flag what couldn't be verified.
+
+## Releases
+
+Each release is a reproducible archive, `juniper-bay-corpus-<version>.tar.gz`, with `corpus/`, `questions/`, `facts/`, `catalogue/` and the licence, plus its SHA-256. Pushing a `v<major>.<minor>.<patch>` tag runs the checks, builds the archive and publishes the release. To build one locally:
+
+```bash
+python3 checks/build_release.py 1.0.0    # writes dist/juniper-bay-corpus-1.0.0.tar.gz and .sha256
+```
+
+Pin a release by its checksum, not by the tag: openCG lists the versions it can load with their checksums.
 
 ## Using it with openCG
 

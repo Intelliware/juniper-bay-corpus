@@ -10,7 +10,7 @@ permalink: /using-with-opencg/
 [openCG](https://github.com/Intelliware/opencg) ships a small set of showcase packs that its CI checks on every pull request. This corpus is the large companion for demonstrating and evaluating at bank scale.
 
 {: .note }
-A one-command loader (`make demo-seed CORPUS=juniper-bay@<version>`) is planned in openCG as roadmap item [`add-demo-corpus`](https://github.com/Intelliware/opencg/blob/main/ROADMAP.md#add-demo-corpus). Until it ships, ingest by folder as below.
+A one-command loader (`make demo-seed CORPUS=juniper-bay@<version>`) is planned in openCG as roadmap item [`add-demo-corpus`](https://github.com/Intelliware/opencg/blob/main/ROADMAP.md#add-demo-corpus). It loads a released archive whose checksum openCG pins. Until it ships, ingest by folder as below.
 
 ## Ingest by folder
 

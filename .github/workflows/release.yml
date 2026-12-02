@@ -1,0 +1,32 @@
+# Publish a corpus release when a v<major>.<minor>.<patch> tag is pushed.
+# The archive is reproducible (checks/build_release.py), and openCG pins its SHA-256.
+name: Release
+
+on:
+  push:
+    tags: ["v[0-9]+.[0-9]+.[0-9]+"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Check the corpus
+        run: |
+          python -m pip install --quiet pyyaml==6.0.2
+          python checks/check.py
+      - name: Build the archive
+        run: python checks/build_release.py "${GITHUB_REF_NAME#v}" dist
+      - name: Publish the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" dist/* \
+            --title "Juniper Bay corpus ${GITHUB_REF_NAME}" \
+            --notes "Archive: corpus, questions, facts, catalogue. Verify with: sha256sum -c juniper-bay-corpus-${GITHUB_REF_NAME#v}.tar.gz.sha256"
