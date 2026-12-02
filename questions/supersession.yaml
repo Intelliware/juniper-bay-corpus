@@ -321,10 +321,10 @@
   reader_doc: derivative-valuation-and-ipv
   fictional: true
   expect:
-    values:
-      - {value: 3.2}
     superseded_values:
       - {value: 4.0}
+    phrases:
+      - {any_of: ["3.2 pips", "3.2 pip"]}
 - id: supersession-capital-markets-05
   kind: supersession
   question: "What independent price verification tolerance currently applies to provincial and investment-grade corporate bonds?"
@@ -349,10 +349,10 @@
   reader_doc: derivative-valuation-and-ipv
   fictional: true
   expect:
-    values:
-      - {value: 0.75}
     superseded_values:
       - {value: 1.0}
+    phrases:
+      - {any_of: ["0.75 volatility point", "0.75 vol point", "0.75 points", "0.75 of a volatility point"]}
 - id: supersession-treasury-01
   kind: supersession
   question: "What maturity ladder limit currently applies to TLAC-eligible debt falling below 365 days in any 12-month window?"
@@ -433,10 +433,10 @@
   reader_doc: next-best-action-scoring
   fictional: true
   expect:
-    values:
-      - {value: 2}
     superseded_values:
       - {value: 3}
+    phrases:
+      - {any_of: ["2 per client", "two per client", "2 marketing emails", "two marketing emails", "2 emails", "two emails"]}
 - id: supersession-digital-02
   kind: supersession
   question: "What minimum expected value must a next-best-action offer currently have?"
@@ -559,10 +559,10 @@
   reader_doc: transaction-monitoring-scoring
   fictional: true
   expect:
-    values:
-      - {value: 12, unit: pp}
     superseded_values:
       - {value: 10, unit: pp}
+    phrases:
+      - {any_of: ["12 points", "12 score points", "+12", "adds 12", "by 12"]}
 - id: supersession-finance-01
   kind: supersession
   question: "What expected life does Finance currently use for fixed-rate mortgages under the effective interest rate method?"
