@@ -283,13 +283,13 @@
     absent_terms: ["166,800"]
 - id: unanswerable-digital-04
   kind: unanswerable
-  question: "What recovery time objective applies to Wavelength, the personalization platform?"
-  near_doc: gull-recovery-plan
+  question: "What Gangway application completion rate did Digital Banking report for fiscal Q1 2027?"
+  near_doc: digital-quarterly-review-fy2026-q4
   persona_domain: digital
-  note: "Wavelength is tier 3 with no recovery plan; Gull's plan only says it degrades gracefully."
+  note: "No FY2027 quarterly review exists. The FY2026 Q4 review reports 68.3% against a plan of 70.0%, and the FY2027 strategy sets a target, not a result."
   expect:
     abstain: true
-    absent_terms: ["54 minutes"]
+    absent_terms: ["68.3%", "70.0%"]
 - id: unanswerable-digital-05
   kind: unanswerable
   question: "What FY2027 target has Digital Banking set for the share of clients on paperless statements?"
@@ -698,12 +698,12 @@
 - id: unanswerable-technology-07
   kind: unanswerable
   question: "What is the recovery time objective for Crewlist, the HR system of record?"
-  near_doc: crewlist-system-overview
+  near_doc: payroll-recovery-plan
   persona_domain: technology
-  note: "Crewlist is tier 3. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
+  note: "Crewlist is tier 3. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system; Payline's plan, which takes Crewlist's feed, sets Payline's own objective only."
   expect:
     abstain: true
-    absent_terms: ["tier 3"]
+    absent_terms: ["191 minutes"]
 - id: unanswerable-technology-08
   kind: unanswerable
   question: "What is the recovery time objective for Lifeboat, the business continuity planning tool?"
@@ -716,48 +716,48 @@
 - id: unanswerable-technology-09
   kind: unanswerable
   question: "What recovery time objective has been set for Fairway, the complaints management system?"
-  near_doc: complaints-system-overview
+  near_doc: chorus-recovery-plan
   persona_domain: technology
-  note: "Fairway is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
+  note: "Fairway is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system; Chorus's plan covers the contact centre that logs complaints into Fairway, not Fairway."
   expect:
     abstain: true
-    absent_terms: ["tier 3"]
+    absent_terms: ["71 minutes"]
 - id: unanswerable-technology-10
   kind: unanswerable
   question: "What is the recovery time objective for Provisioner, the procurement system?"
-  near_doc: procure-system-overview
+  near_doc: anchor-recovery-plan
   persona_domain: technology
-  note: "Provisioner is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
+  note: "Provisioner is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system; Anchor's plan covers the ledger that Provisioner posts to, not Provisioner."
   expect:
     abstain: true
-    absent_terms: ["tier 3"]
+    absent_terms: ["115 minutes"]
 - id: unanswerable-technology-11
   kind: unanswerable
   question: "What recovery time objective applies to Quarterdeck, the board portal?"
-  near_doc: board-portal-system-overview
+  near_doc: helm-iam-recovery-plan
   persona_domain: technology
-  note: "Quarterdeck is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
+  note: "Quarterdeck is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system; Helm's plan covers the identity service Quarterdeck relies on, not Quarterdeck."
   expect:
     abstain: true
-    absent_terms: ["tier 3"]
+    absent_terms: ["104 minutes"]
 - id: unanswerable-technology-12
   kind: unanswerable
   question: "What is the recovery time objective for Estatewise, the trust administration system?"
-  near_doc: estatewise-system-overview
+  near_doc: ballast-recovery-plan
   persona_domain: technology
-  note: "Estatewise is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
+  note: "Estatewise is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system; Ballast's plan covers the brokerage records Estatewise exchanges data with, not Estatewise."
   expect:
     abstain: true
-    absent_terms: ["tier 3"]
+    absent_terms: ["131 minutes"]
 - id: unanswerable-technology-13
   kind: unanswerable
   question: "What is the recovery time objective for Leaseway, the equipment finance system?"
-  near_doc: leaseway-system-overview
+  near_doc: fathom-recovery-plan
   persona_domain: technology
-  note: "Leaseway is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
+  note: "Leaseway is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system; Fathom's plan covers commercial origination, which feeds Leaseway, not Leaseway."
   expect:
     abstain: true
-    absent_terms: ["tier 3"]
+    absent_terms: ["143 minutes"]
 - id: unanswerable-technology-14
   kind: unanswerable
   question: "What chargeback rate applies to GPU capacity in the cloud cost model?"
@@ -797,12 +797,12 @@
 - id: unanswerable-technology-18
   kind: unanswerable
   question: "What is the recovery time objective for Soundings, the actuarial valuation engine?"
-  near_doc: actuarial-engine-system-overview
+  near_doc: lifeline-recovery-plan
   persona_domain: technology
-  note: "Soundings is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
+  note: "Soundings is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system; Lifeline's plan covers the policy administration system Soundings values, not Soundings."
   expect:
     abstain: true
-    absent_terms: ["tier 3"]
+    absent_terms: ["317 minutes"]
 - id: unanswerable-treasury-01
   kind: unanswerable
   question: "What term wholesale funding plan has Treasury set for FY2028?"
@@ -901,7 +901,7 @@
   note: "The schedule sets rates on capital receipts, capital disbursements and revenue receipts only."
   expect:
     abstain: true
-    absent_terms: ["4.75%"]
+    absent_terms: ["4.75%", "2.45%"]
 - id: unanswerable-wealth-05
   kind: unanswerable
   question: "What fixed administration rate applies to Series I units of Juniper Bay Mutual Funds?"
