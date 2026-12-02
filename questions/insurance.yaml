@@ -58,8 +58,8 @@
       - {value: 18.0, unit: "%"}
 - id: insurance-travel-a-06
   kind: lookup
-  question: "What is a travel Claims Adjudicator's pre-authorization authority per emergency medical case, and who approves above it?"
-  answer: "CAD 17,800 per case; the Senior Adjudicator approves up to CAD 68,000 and the Medical Director above that."
+  question: "What is a travel Claims Adjudicator's pre-authorization authority per emergency medical case, and up to what amount may the Senior Adjudicator approve?"
+  answer: "CAD 17,800 per case; the Senior Adjudicator approves up to CAD 68,000, and the Medical Director above that."
   answer_doc: travel-medical-pricing-and-parameters
   persona_domain: insurance
   reader_doc: insurance-travel-insurance-procedure
@@ -67,8 +67,7 @@
   expect:
     values:
       - {value: 17800, unit: CAD}
-    phrases:
-      - {any_of: ["Senior Adjudicator"]}
+      - {value: 68000, unit: CAD}
 - id: insurance-claims-a-07
   kind: lookup
   question: "What payment authority does a Claims Adjudicator have on creditor claims, and when did it take effect?"

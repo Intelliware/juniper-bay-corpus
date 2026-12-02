@@ -18,8 +18,8 @@
   reader_doc: lynx-gateway-runbook
   fictional: true
   expect:
-    values:
-      - {value: 10}
+    phrases:
+      - {any_of: ["10 seconds", "ten seconds", "10-second", "ten-second"]}
 - id: technology-systems-b-03
   kind: lookup
   question: "Did Beacon, the fraud detection platform, meet its recovery time objective in its last recovery test, and how long did recovery take?"

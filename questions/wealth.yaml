@@ -23,8 +23,8 @@
       - {value: 3.95, unit: CAD}
 - id: wealth-pb-a-03
   kind: lookup
-  question: "What credit authority does a Private Banker have per client, and who approves above it?"
-  answer: "A Private Banker can approve up to CAD 1,350,000 per client; the Head of Private Banking approves up to CAD 4,800,000 and the Senior Credit Committee above that."
+  question: "What credit authority does a Private Banker have per client?"
+  answer: "Up to CAD 1,350,000 per client."
   answer_doc: private-banking-pricing-and-parameters
   persona_domain: wealth
   reader_doc: private-banking-operating-guide
@@ -32,8 +32,6 @@
   expect:
     values:
       - {value: 1350000, unit: CAD}
-    phrases:
-      - {any_of: ["Head of Private Banking"]}
 - id: wealth-mf-a-04
   kind: lookup
   question: "What short-term trading fee applies to Juniper Bay Mutual Funds and within what period?"

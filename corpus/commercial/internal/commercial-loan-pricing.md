@@ -95,9 +95,9 @@ Illustrative values, not current parameters. A term loan has CAD 12,000,000 draw
 2. PD 0.60% and LGD 38% give expected loss of 0.006 × 0.38 × 13,200,000 = CAD 30,096.
 3. With a risk weight density of 90%, RWA = 11,880,000. At an assumed 9.65% attribution, capital is CAD 1,146,420.
 4. Hurdle 15%, tax 26.5% and a capital benefit rate of 3.10%: capital charge = 1,146,420 × (0.15 ÷ 0.735 − 0.031) = CAD 198,424.
-5. Liquidity premium 0.15% of drawn = 18,000; cost-to-serve 0.47% = 56,400; target margin 0.22% = 26,400; fee income (standby fee 0.25% on the undrawn amount) = 7,500.
-6. Required margin = (18,000 + 30,096 + 198,424 + 56,400 + 26,400 − 7,500) ÷ 12,000,000 = 2.68% over the funds transfer price of 3.40%, so the required all-in rate is about 6.08%. Without the target margin the figure is 2.46%, and RAROC at that price equals the 15% hurdle.
-7. If the director offers a margin of 2.55%, RAROC = ((0.0255 − 0.0015) × 12,000,000 + 7,500 + 35,539 − 30,096 − 56,400) × 0.735 ÷ 1,146,420 = 15.7%. The offer clears the hurdle but sits 0.13 percentage points below the required margin, so it is a pricing exception.
+5. Liquidity premium 0.15% of drawn = 18,000; cost-to-serve 0.47% = 56,400; target margin 0.24% = 28,800; fee income (standby fee 0.25% on the undrawn amount) = 7,500.
+6. Required margin = (18,000 + 30,096 + 198,424 + 56,400 + 28,800 − 7,500) ÷ 12,000,000 = 2.70% over the funds transfer price of 3.40%, so the required all-in rate is about 6.10%. Without the target margin the figure is 2.46%, and RAROC at that price equals the 15% hurdle.
+7. If the director offers a margin of 2.55%, RAROC = ((0.0255 − 0.0015) × 12,000,000 + 7,500 + 35,539 − 30,096 − 56,400) × 0.735 ÷ 1,146,420 = 15.7%. The offer clears the hurdle but sits 0.15 percentage points below the required margin, so it is a pricing exception.
 
 ## Parameters
 

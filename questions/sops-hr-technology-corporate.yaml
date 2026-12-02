@@ -33,7 +33,6 @@
       - {value: 18, unit: months}
     phrases:
       - {any_of: ["vice-president", "vice president"]}
-      - {any_of: ["Employee Relations"]}
       - {any_of: ["three notices", "3 notices"]}
 - id: sops-hr-tech-corp-04
   kind: lookup

@@ -171,9 +171,9 @@
   reader_doc: next-best-action-scoring
   fictional: true
   expect:
-    values:
-      - {value: 4}
-      - {value: 2}
+    phrases:
+      - {any_of: ["4 marketing contacts", "four marketing contacts", "4 contacts", "four contacts"]}
+      - {any_of: ["2 push", "two push", "push notification cap of 2", "push cap of 2", "push notifications: 2"]}
 - id: methods-pfd-14
   kind: lookup
   question: "What planning payout ceiling does Finance use on the reported basis when it tests a dividend?"

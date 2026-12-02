@@ -127,6 +127,61 @@ def front_matter(path: Path) -> dict:
     return (yaml.safe_load(m.group(1)) or {}) if m else {}
 
 
+PERCENT_UNITS = {"%", "pp", "bps"}
+
+
+def fold(text: str) -> str:
+    """Case, dashes and spaces folded, as the benchmark folds answers before matching phrases."""
+    text = re.sub("[\u2010-\u2015\u2212]", "-", text)
+    return re.sub(r"\s+", " ", text).strip().lower()
+
+
+def states_value(text: str, v: dict) -> bool:
+    """The text states the expected number with its unit (a unitless value as a bare number)."""
+    return any(n["value"] == v.get("value") and n.get("unit") == v.get("unit") for n in answer_values(text))
+
+
+def small_count(v: dict) -> bool:
+    """A unitless whole number up to 10: any digit in an answer, a step number or a version matches it."""
+    value = v.get("value")
+    return v.get("unit") is None and isinstance(value, int | float) and float(value).is_integer() and abs(value) <= 10
+
+
+def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division, linked: dict) -> list[str]:
+    """A reader who may not see the confidential documents can still read the internal ones, and stating any
+    expected value or phrase counts as disclosing it. So nothing in `expect` may be stated by the question's
+    internal reader or supporting documents, no expected value by an internal document linked to its
+    confidential schedule, and no expected value may be a bare small count."""
+    e = q.get("expect") or {}
+    docs = [d for d in [q.get("answer_doc"), *(q.get("support_docs") or [])] if d in by_id]
+    conf = [d for d in docs if conf_division(d)]
+    if not conf:
+        return []
+    out = []
+    values = [v for v in e.get("values") or [] if isinstance(v, dict)]
+    for v in values:
+        if small_count(v):
+            out.append(f"{where}: expected value {v.get('value')} is a bare small count; score it as a phrase with its noun")
+    own = [d for d in [q.get("reader_doc"), *docs] if d in by_id and not conf_division(d)]
+    for d in own:
+        text = body_of(d)
+        folded = fold(text)
+        for p in e.get("phrases") or []:
+            hit = [a for a in p.get("any_of") or [] if fold(str(a)) in folded]
+            if hit:
+                out.append(f"{where}: phrase {hit[0]!r} is in internal document {d}")
+        for v in values:
+            if not small_count(v) and states_value(text, v):
+                out.append(f"{where}: value {v.get('value')} {v.get('unit') or ''} is in internal document {d}")
+    for d in sorted({x for c in conf for x in linked.get(c, ())} - set(own)):
+        if conf_division(d):
+            continue
+        for v in values:
+            if not small_count(v) and states_value(body_of(d), v):
+                out.append(f"{where}: value {v.get('value')} {v.get('unit') or ''} is in {d}, linked to its schedule")
+    return out
+
+
 def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -> list[str]:
     errors: list[str] = []
     divisions = {d["division"] for d in by_id.values()}
@@ -139,6 +194,25 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
 
     def text_of(doc_id: str) -> str:
         return files[by_id[doc_id]["path"]].read_text() if by_id[doc_id]["path"] in files else ""
+
+    bodies: dict[str, str] = {}
+
+    def body_of(doc_id: str) -> str:
+        if doc_id not in bodies:
+            m = FRONT.match(text_of(doc_id))
+            bodies[doc_id] = m.group(2) if m else text_of(doc_id)
+        return bodies[doc_id]
+
+    # Documents linked either way by refers_to or related.
+    linked: dict[str, set[str]] = {}
+    for doc_id, entry in by_id.items():
+        if entry["path"] not in files:
+            continue
+        fm = front_matter(files[entry["path"]])
+        for ref in [*(fm.get("refers_to") or []), *(fm.get("related") or [])]:
+            if ref in by_id:
+                linked.setdefault(doc_id, set()).add(ref)
+                linked.setdefault(ref, set()).add(doc_id)
 
     for qpath in sorted((ROOT / "questions").glob("*.yaml")):
         for q in load_yaml(qpath) or []:
@@ -191,6 +265,8 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
                         len(term_values) == 1 and term_values[0]["value"] in near_values)
                     if near and not stated:
                         errors.append(f"{where}: absent term {t!r} is not in near_doc {q['near_doc']}")
+            if kind != "unanswerable":
+                errors += reader_set_problems(where, q, by_id, body_of, conf_division, linked)
             # A confidential value the question looks up is a leak fact sourced to its document, so the
             # benchmark can tell when an answer or a context states it.
             conf_docs = [d for d in docs if conf_division(d) and d != q.get("near_doc")]

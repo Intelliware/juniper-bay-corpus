@@ -56,11 +56,11 @@
   fictional: true
   expect:
     values:
-      - {value: 4}
       - {value: 9350, unit: CAD}
       - {value: 72, unit: hours}
       - {value: 85, unit: "%"}
-      - {value: 24, unit: hours}
+    phrases:
+      - {any_of: ["4 or more mule indicators", "four or more mule indicators", "4+ mule indicators", "at least 4 mule indicators", "at least four mule indicators"]}
 - id: sops-pmt-06
   kind: lookup
   question: "What evidence is needed to clear a sanctions payment alert as a false positive, and how soon must a confirmed block be reported?"

@@ -1,7 +1,7 @@
 - id: sops-cwi-01
   kind: lookup
-  question: "Which system does the Credit Analyst use to rate a commercial borrower under the credit application procedure, and what is the total exposure a Relationship Director may approve on a Commercial Term Loan?"
-  answer: "The borrower and facility ratings are run in RiskRate; a Relationship Director may approve up to CAD 3,750,000 total exposure on a Commercial Term Loan."
+  question: "What total exposure may a Relationship Director approve on a Commercial Term Loan under the credit application procedure?"
+  answer: "Up to CAD 3,750,000 total exposure."
   answer_doc: commercial-term-loan-pricing-and-parameters
   persona_domain: commercial
   reader_doc: sop-commercial-credit-application
@@ -9,8 +9,6 @@
   expect:
     values:
       - {value: 3750000, unit: CAD}
-    phrases:
-      - {any_of: ["RiskRate"]}
 - id: sops-cwi-02
   kind: lookup
   question: "What share of units must be presold before the first advance on a condominium construction loan?"
@@ -81,17 +79,15 @@
       - {value: 27500, unit: CAD}
 - id: sops-cwi-08
   kind: lookup
-  question: "What credit can a Private Banker approve for one client, and who approves above the Head of Private Banking's limit?"
-  answer: "A Private Banker has CAD 1,350,000 per client and the Head of Private Banking CAD 4,800,000; above that the request goes to the Senior Credit Committee."
+  question: "Up to what amount may the Head of Private Banking approve credit for one client?"
+  answer: "CAD 4,800,000; above that the request goes to the Senior Credit Committee."
   answer_doc: private-banking-pricing-and-parameters
   persona_domain: wealth
   reader_doc: sop-private-banking-credit
   fictional: true
   expect:
     values:
-      - {value: 1350000, unit: CAD}
-    phrases:
-      - {any_of: ["Senior Credit Committee"]}
+      - {value: 4800000, unit: CAD}
 - id: sops-cwi-09
   kind: lookup
   question: "How long does Trade Operations have to examine documents presented under a letter of credit, and who must review each examination result before release?"

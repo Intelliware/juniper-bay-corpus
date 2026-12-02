@@ -69,8 +69,8 @@
       - {value: 101300000, unit: CAD}
 - id: capital-markets-a-07
   kind: lookup
-  question: "What is the forecast at completion for the Trade Lifecycle Automation programme, and which workstream is rated Red?"
-  answer: "CAD 58.1 million; the collateral and margin workflow in Margin Call is Red."
+  question: "What is the forecast at completion for the Trade Lifecycle Automation programme?"
+  answer: "CAD 58.1 million."
   answer_doc: trade-lifecycle-automation-status-report
   persona_domain: capital-markets
   reader_doc: trade-lifecycle-automation-charter
@@ -78,8 +78,6 @@
   expect:
     values:
       - {value: 58100000, unit: CAD}
-    phrases:
-      - {any_of: ["collateral and margin"]}
 - id: capital-markets-a-08
   kind: lookup
   question: "What is the Capital Markets revenue target for FY2027?"

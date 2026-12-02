@@ -361,3 +361,4 @@ facts:
     terms: ["CAD 2.41 million"]
     source: inclusive-hiring-status-report
   - {"id": "key-hr-a-03-78", "statement": "The severance guideline maximum for non-union employees is 78 weeks (raised from 65 weeks in May 2026).", "classification": "confidential:hr", "domain": "hr", "terms": ["78 weeks"], "source": "hr-committee-minutes-2026-05"}
+  - {"id": "key-synonym-hr-61-700000", "statement": "The Skills-Based Workforce Planning programme's forecast overrun of CAD 0.7 million comes from extra data cleansing in Crewlist.", "classification": "confidential:hr", "domain": "hr", "terms": ["overrun of CAD 0.7 million"], "source": "skills-based-workforce-planning-status-report"}

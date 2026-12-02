@@ -230,8 +230,8 @@
     tolerance: 0.002
 - id: calculation-risk-06
   kind: calculation
-  question: "A risk is assessed at likelihood 2 and impact 5. Its control is rated Effective in design but Partially effective in operation. What is the residual score and rating?"
-  answer: "6.5, rated Medium."
+  question: "A risk is assessed at likelihood 2 and impact 5. Its control is rated Effective in design but Partially effective in operation. What is the residual score?"
+  answer: "6.5, in the Medium band."
   answer_doc: rcsa-risk-scoring-parameters
   support_docs: [rcsa-risk-scoring]
   persona_domain: risk
@@ -240,8 +240,6 @@
   expect:
     values:
       - {value: 6.5}
-    phrases:
-      - {any_of: ["medium"]}
     tolerance: 0.001
 - id: calculation-risk-07
   kind: calculation
@@ -510,7 +508,7 @@
     tolerance: 0.002
 - id: calculation-payments-01
   kind: calculation
-  question: "A fraud-coded card dispute of CAD 1,980 is credited to the client, and the chargeback recovers CAD 1,450 from the merchant. Who can approve the write-off, and by how much more could the write-off grow before it needs a more senior approver?"
+  question: "A fraud-coded card dispute of CAD 1,980 is credited to the client, and the chargeback recovers CAD 1,450 from the merchant. By how much more could the write-off grow before it needs a more senior approver than the one who can approve it now?"
   answer: "A team lead approves the CAD 530 write-off (above the analyst's CAD 385); it could grow by CAD 1,620 before it exceeds the team lead's CAD 2,150 authority."
   answer_doc: chargeback-and-dispute-liability-parameters
   support_docs: [chargeback-and-dispute-liability]
@@ -520,8 +518,6 @@
   expect:
     values:
       - {value: 1620, unit: CAD}
-    phrases:
-      - {any_of: ["team lead", "team leader"]}
     tolerance: 0.001
 - id: calculation-payments-02
   kind: calculation

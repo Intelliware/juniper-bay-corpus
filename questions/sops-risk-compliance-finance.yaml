@@ -45,8 +45,8 @@
       - {value: 68}
 - id: sops-rcf-05
   kind: lookup
-  question: "How long can the Head of Anti-Money Laundering and Anti-Terrorist Financing defer a periodic KYC review, and who must approve a longer deferral?"
-  answer: "Up to 75 days; beyond that the AML/ATF Oversight Committee."
+  question: "How long can the Head of Anti-Money Laundering and Anti-Terrorist Financing defer a periodic KYC review?"
+  answer: "Up to 75 days."
   answer_doc: aml-atf-policy-limits-schedule
   persona_domain: compliance
   reader_doc: sop-client-risk-rating-and-edd
@@ -54,12 +54,10 @@
   expect:
     values:
       - {value: 75, unit: days}
-    phrases:
-      - {any_of: ["Oversight Committee"]}
 - id: sops-rcf-06
   kind: lookup
-  question: "What share of transactions that did not alert is sampled each month for below-the-line testing, and who decides a threshold change that raises a scenario threshold?"
-  answer: "2.3 percent is sampled; raising any threshold needs the AML/ATF Oversight Committee."
+  question: "What share of transactions that did not alert is sampled each month for below-the-line testing?"
+  answer: "2.3 percent is sampled."
   answer_doc: aml-atf-policy-limits-schedule
   persona_domain: compliance
   reader_doc: sop-tm-threshold-tuning
@@ -67,8 +65,6 @@
   expect:
     values:
       - {value: 2.3, unit: "%"}
-    phrases:
-      - {any_of: ["Oversight Committee"]}
 - id: sops-rcf-07
   kind: lookup
   question: "Within how many days of the expense date must an employee submit an expense claim in Tally without extra approval?"

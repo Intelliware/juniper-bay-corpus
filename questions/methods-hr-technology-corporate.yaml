@@ -162,15 +162,15 @@
     tolerance: 0.001
 - id: methods-hr-12
   kind: lookup
-  question: "Who approves a vulnerability exception that runs 45 days beyond the due date?"
-  answer: "An exception of 31 to 60 days beyond the due date is approved by the Head of Cyber Security."
+  question: "How long after approval does a vulnerability exception expire at the latest?"
+  answer: "No later than 180 days after approval."
   answer_doc: vulnerability-risk-scoring-parameters
   persona_domain: technology
   reader_doc: vulnerability-risk-scoring
   fictional: true
   expect:
-    phrases:
-      - {any_of: ["Head of Cyber Security"]}
+    values:
+      - {value: 180, unit: days}
 - id: methods-corp-13
   kind: lookup
   question: "What target seat-sharing ratio applies to hub sites in the office portfolio?"

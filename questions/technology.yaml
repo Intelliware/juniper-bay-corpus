@@ -52,8 +52,8 @@
   reader_doc: vuln-mgmt-standard
   fictional: true
   expect:
-    values:
-      - {value: 8}
+    phrases:
+      - {any_of: ["8 critical", "eight critical"]}
 - id: technology-a-06
   kind: lookup
   question: "How many critical data elements are in the register approved by the Data and AI Governance Council in January 2026?"

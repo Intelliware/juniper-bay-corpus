@@ -145,8 +145,8 @@
   system: Switchyard
   fictional: true
   expect:
-    values:
-      - {value: 8}
+    phrases:
+      - {any_of: ["8 seconds", "eight seconds", "8-second", "eight-second"]}
 - id: synonym-technology-26
   kind: synonym
   question: "What recovery time objective has been set for the platform that processes card sales for the bank's business customers' shops?"
@@ -485,16 +485,16 @@
       - {value: 62.3, unit: "%"}
 - id: synonym-hr-61
   kind: synonym
-  question: "Which executive handles departures from the pay rules that get logged, with the reason and approver, in the bank's people-records and org-chart software?"
-  answer: "The Chief Human Resources Officer, who reports each one to the Human Resources Committee."
-  answer_doc: compensation-policy-limits-schedule
+  question: "How much over budget is the workforce-capability initiative expected to finish because of tidying records in the bank's people-records and org-chart software?"
+  answer: "CAD 0.7 million."
+  answer_doc: skills-based-workforce-planning-status-report
   persona_domain: hr
   reader_doc: crewlist-system-overview
   system: Crewlist
   fictional: true
   expect:
-    phrases:
-      - {any_of: ["Chief Human Resources Officer", "CHRO"]}
+    values:
+      - {value: 700000, unit: CAD}
 - id: synonym-capital-markets-61
   kind: synonym
   question: "Above what ticket size does the bank's stock-dealing execution software, which handles smart routing and algos for institutional desks, refuse a lone instruction outright?"

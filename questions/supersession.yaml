@@ -40,11 +40,12 @@
   fictional: true
   expect:
     values:
-      - {value: 0.5, unit: "%"}
       - {value: 1450, unit: CAD}
     superseded_values:
       - {value: 1.0, unit: "%"}
       - {value: 2500, unit: CAD}
+    phrases:
+      - {any_of: ["0.5% of the limit", "0.5 percent of the limit", "0.5% of the credit limit", "0.50% of the limit", "half a percent of the limit", "0.5% of the line limit"]}
 - id: supersession-retail-04
   kind: supersession
   question: "What standard heating allowance is currently used in the mortgage debt service calculation?"
