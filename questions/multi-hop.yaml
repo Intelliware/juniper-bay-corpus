@@ -1,5 +1,7 @@
-# Multi-document questions for the benchmark: each needs three or more of a division's programme status
-# reports. Totals are stated in no document (checked).
+# Multi-document questions for the benchmark: each needs three or more documents, and most combine different
+# kinds (minutes, quarterly reviews, parameter and limits schedules, strategies, incident reviews, status
+# reports). working says which fact comes from which document; no single document states an expected value
+# (checked against every document's numbers).
 
 - id: multi-hop-capital-markets-01
   kind: multi_hop
@@ -13,24 +15,12 @@
   expect:
     values:
       - {value: 187300000, unit: CAD}
-- id: multi-hop-capital-markets-02
-  kind: multi_hop
-  question: "How much had Capital Markets' three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 125.8 million."
-  answer_doc: electronic-fx-expansion-status-report
-  support_docs: [frtb-implementation-status-report, trade-lifecycle-automation-status-report]
-  persona_domain: capital-markets
-  working: "Electronic FX Expansion 24.7 + FRTB Implementation 71.8 + Trade Lifecycle Automation 29.3 = 125.8 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 125800000, unit: CAD}
 - id: multi-hop-capital-markets-03
   kind: multi_hop
-  question: "Which of Capital Markets' three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  question: "Which of Capital Markets' three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
   answer: "Trade Lifecycle Automation, forecast CAD 5.4 million over its approved budget of CAD 52.7 million."
-  answer_doc: electronic-fx-expansion-status-report
-  support_docs: [frtb-implementation-status-report, trade-lifecycle-automation-status-report]
+  answer_doc: trade-lifecycle-automation-status-report
+  support_docs: [electronic-fx-expansion-status-report, frtb-implementation-status-report]
   persona_domain: capital-markets
   working: "Electronic FX Expansion: 39.6 - 38.2 = 1.4; FRTB Implementation: 101.3 - 96.4 = 4.9; Trade Lifecycle Automation: 58.1 - 52.7 = 5.4."
   fictional: true
@@ -39,36 +29,12 @@
       - {value: 5400000, unit: CAD}
     phrases:
       - {any_of: ["Trade Lifecycle Automation"]}
-- id: multi-hop-commercial-01
-  kind: multi_hop
-  question: "What is the combined approved budget of Business and Commercial Banking's three transformation programmes?"
-  answer: "CAD 135.4 million across Cash Management Portal Replatform, Commercial Lending Digitization and Trade Finance Automation."
-  answer_doc: cash-management-portal-replatform-status-report
-  support_docs: [commercial-lending-digitization-status-report, trade-finance-automation-status-report]
-  persona_domain: commercial
-  working: "Cash Management Portal Replatform 48.9 + Commercial Lending Digitization 62.4 + Trade Finance Automation 24.1 = 135.4 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 135400000, unit: CAD}
-- id: multi-hop-commercial-02
-  kind: multi_hop
-  question: "How much had Business and Commercial Banking's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 86.1 million."
-  answer_doc: cash-management-portal-replatform-status-report
-  support_docs: [commercial-lending-digitization-status-report, trade-finance-automation-status-report]
-  persona_domain: commercial
-  working: "Cash Management Portal Replatform 29.6 + Commercial Lending Digitization 41.9 + Trade Finance Automation 14.6 = 86.1 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 86100000, unit: CAD}
 - id: multi-hop-commercial-03
   kind: multi_hop
-  question: "Which of Business and Commercial Banking's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  question: "Which of Business and Commercial Banking's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
   answer: "Commercial Lending Digitization, forecast CAD 3.7 million over its approved budget of CAD 62.4 million."
-  answer_doc: cash-management-portal-replatform-status-report
-  support_docs: [commercial-lending-digitization-status-report, trade-finance-automation-status-report]
+  answer_doc: commercial-lending-digitization-status-report
+  support_docs: [cash-management-portal-replatform-status-report, trade-finance-automation-status-report]
   persona_domain: commercial
   working: "Cash Management Portal Replatform: 49.4 - 48.9 = 0.5; Commercial Lending Digitization: 66.1 - 62.4 = 3.7; Trade Finance Automation: 24.1 - 24.1 = 0."
   fictional: true
@@ -89,30 +55,6 @@
   expect:
     values:
       - {value: 66500000, unit: CAD}
-- id: multi-hop-compliance-02
-  kind: multi_hop
-  question: "How much had Compliance's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 41.7 million."
-  answer_doc: aml-transformation-status-report
-  support_docs: [privacy-law-25-readiness-status-report, regulatory-change-management-tooling-status-report]
-  persona_domain: compliance
-  working: "AML Transformation 27.8 + Privacy Law 25 Readiness 10.6 + Regulatory Change Management Tooling 3.3 = 41.7 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 41700000, unit: CAD}
-- id: multi-hop-corporate-01
-  kind: multi_hop
-  question: "How much had Corporate Office's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 99.8 million."
-  answer_doc: enterprise-records-modernization-status-report
-  support_docs: [integrity-and-security-programme-status-report, workplace-consolidation-status-report]
-  persona_domain: corporate
-  working: "Enterprise Records Modernization 31.6 + Integrity and Security Programme 29.3 + Workplace Consolidation 38.9 = 99.8 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 99800000, unit: CAD}
 - id: multi-hop-digital-01
   kind: multi_hop
   question: "What is the combined approved budget of Digital Banking's three transformation programmes?"
@@ -125,24 +67,12 @@
   expect:
     values:
       - {value: 155650000, unit: CAD}
-- id: multi-hop-digital-02
-  kind: multi_hop
-  question: "How much had Digital Banking's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 100.9 million."
-  answer_doc: digital-identity-and-passkeys-status-report
-  support_docs: [mobile-app-platform-rebuild-status-report, open-banking-launch-status-report]
-  persona_domain: digital
-  working: "Digital Identity and Passkeys 14.2 + Mobile App Platform Rebuild 57.3 + Open Banking Launch 29.4 = 100.9 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 100900000, unit: CAD}
 - id: multi-hop-digital-03
   kind: multi_hop
-  question: "Which of Digital Banking's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  question: "Which of Digital Banking's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
   answer: "Mobile App Platform Rebuild, forecast CAD 3.6 million over its approved budget of CAD 84.5 million."
-  answer_doc: digital-identity-and-passkeys-status-report
-  support_docs: [mobile-app-platform-rebuild-status-report, open-banking-launch-status-report]
+  answer_doc: mobile-app-platform-rebuild-status-report
+  support_docs: [digital-identity-and-passkeys-status-report, open-banking-launch-status-report]
   persona_domain: digital
   working: "Digital Identity and Passkeys: 32.45 - 32.45 = 0; Mobile App Platform Rebuild: 88.1 - 84.5 = 3.6; Open Banking Launch: 40.2 - 38.7 = 1.5."
   fictional: true
@@ -151,84 +81,12 @@
       - {value: 3600000, unit: CAD}
     phrases:
       - {any_of: ["Mobile App Platform Rebuild"]}
-- id: multi-hop-finance-01
-  kind: multi_hop
-  question: "What is the combined approved budget of Finance's three transformation programmes?"
-  answer: "CAD 229.9 million across Faster Close, Finance Data Modernization and Procure-to-Pay Simplification."
-  answer_doc: faster-close-status-report
-  support_docs: [finance-data-modernization-status-report, procure-to-pay-simplification-status-report]
-  persona_domain: finance
-  working: "Faster Close 64.2 + Finance Data Modernization 118.4 + Procure-to-Pay Simplification 47.3 = 229.9 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 229900000, unit: CAD}
-- id: multi-hop-finance-02
-  kind: multi_hop
-  question: "How much had Finance's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 110.3 million."
-  answer_doc: faster-close-status-report
-  support_docs: [finance-data-modernization-status-report, procure-to-pay-simplification-status-report]
-  persona_domain: finance
-  working: "Faster Close 28.1 + Finance Data Modernization 61.7 + Procure-to-Pay Simplification 20.5 = 110.3 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 110300000, unit: CAD}
-- id: multi-hop-hr-01
-  kind: multi_hop
-  question: "What is the combined approved budget of Human Resources' three transformation programmes?"
-  answer: "CAD 28.12 million across HR Service Delivery Redesign, Inclusive Hiring and Skills-Based Workforce Planning."
-  answer_doc: hr-service-delivery-redesign-status-report
-  support_docs: [inclusive-hiring-status-report, skills-based-workforce-planning-status-report]
-  persona_domain: hr
-  working: "HR Service Delivery Redesign 14.55 + Inclusive Hiring 3.72 + Skills-Based Workforce Planning 9.85 = 28.12 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 28120000, unit: CAD}
-- id: multi-hop-hr-02
-  kind: multi_hop
-  question: "How much had Human Resources' three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 17.26 million."
-  answer_doc: hr-service-delivery-redesign-status-report
-  support_docs: [inclusive-hiring-status-report, skills-based-workforce-planning-status-report]
-  persona_domain: hr
-  working: "HR Service Delivery Redesign 8.7 + Inclusive Hiring 2.41 + Skills-Based Workforce Planning 6.15 = 17.26 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 17260000, unit: CAD}
-- id: multi-hop-insurance-01
-  kind: multi_hop
-  question: "What is the combined approved budget of Insurance's three transformation programmes?"
-  answer: "CAD 32.9 million across Creditor Insurance Fair Treatment Review, Digital Claims Intake and IFRS 17 Sustainment and Automation."
-  answer_doc: creditor-insurance-fair-treatment-review-status-report
-  support_docs: [digital-claims-intake-status-report, ifrs-17-sustainment-and-automation-status-report]
-  persona_domain: insurance
-  working: "Creditor Insurance Fair Treatment Review 6.9 + Digital Claims Intake 11.2 + IFRS 17 Sustainment and Automation 14.8 = 32.9 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 32900000, unit: CAD}
-- id: multi-hop-insurance-02
-  kind: multi_hop
-  question: "How much had Insurance's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 20.8 million."
-  answer_doc: creditor-insurance-fair-treatment-review-status-report
-  support_docs: [digital-claims-intake-status-report, ifrs-17-sustainment-and-automation-status-report]
-  persona_domain: insurance
-  working: "Creditor Insurance Fair Treatment Review 5.3 + Digital Claims Intake 6.2 + IFRS 17 Sustainment and Automation 9.3 = 20.8 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 20800000, unit: CAD}
 - id: multi-hop-insurance-03
   kind: multi_hop
-  question: "Which of Insurance's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  question: "Which of Insurance's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
   answer: "IFRS 17 Sustainment and Automation, forecast CAD 0.5 million over its approved budget of CAD 14.8 million."
-  answer_doc: creditor-insurance-fair-treatment-review-status-report
-  support_docs: [digital-claims-intake-status-report, ifrs-17-sustainment-and-automation-status-report]
+  answer_doc: ifrs-17-sustainment-and-automation-status-report
+  support_docs: [creditor-insurance-fair-treatment-review-status-report, digital-claims-intake-status-report]
   persona_domain: insurance
   working: "Creditor Insurance Fair Treatment Review: 6.6 - 6.9 = -0.3; Digital Claims Intake: 11.6 - 11.2 = 0.4; IFRS 17 Sustainment and Automation: 15.3 - 14.8 = 0.5."
   fictional: true
@@ -237,60 +95,12 @@
       - {value: 500000, unit: CAD}
     phrases:
       - {any_of: ["IFRS 17 Sustainment and Automation"]}
-- id: multi-hop-payments-01
-  kind: multi_hop
-  question: "What is the combined approved budget of Payments' three transformation programmes?"
-  answer: "CAD 85.7 million across Fraud Model Refresh, ISO 20022 Migration Completion and Real-Time Rail Launch."
-  answer_doc: fraud-model-refresh-status-report
-  support_docs: [iso-20022-migration-completion-status-report, real-time-rail-launch-status-report]
-  persona_domain: payments
-  working: "Fraud Model Refresh 19.4 + ISO 20022 Migration Completion 24.8 + Real-Time Rail Launch 41.5 = 85.7 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 85700000, unit: CAD}
-- id: multi-hop-payments-02
-  kind: multi_hop
-  question: "How much had Payments' three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 68.5 million."
-  answer_doc: fraud-model-refresh-status-report
-  support_docs: [iso-20022-migration-completion-status-report, real-time-rail-launch-status-report]
-  persona_domain: payments
-  working: "Fraud Model Refresh 12.1 + ISO 20022 Migration Completion 19.6 + Real-Time Rail Launch 36.8 = 68.5 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 68500000, unit: CAD}
-- id: multi-hop-retail-01
-  kind: multi_hop
-  question: "What is the combined approved budget of Personal Banking's three transformation programmes?"
-  answer: "CAD 257.5 million across Branch of the Future, Collections Digital Self-Serve and Mortgage Origination Modernization."
-  answer_doc: branch-of-the-future-status-report
-  support_docs: [collections-digital-self-serve-status-report, mortgage-origination-modernization-status-report]
-  persona_domain: retail
-  working: "Branch of the Future 148.5 + Collections Digital Self-Serve 22.6 + Mortgage Origination Modernization 86.4 = 257.5 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 257500000, unit: CAD}
-- id: multi-hop-retail-02
-  kind: multi_hop
-  question: "How much had Personal Banking's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 163.1 million."
-  answer_doc: branch-of-the-future-status-report
-  support_docs: [collections-digital-self-serve-status-report, mortgage-origination-modernization-status-report]
-  persona_domain: retail
-  working: "Branch of the Future 97.3 + Collections Digital Self-Serve 13.9 + Mortgage Origination Modernization 51.9 = 163.1 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 163100000, unit: CAD}
 - id: multi-hop-retail-03
   kind: multi_hop
-  question: "Which of Personal Banking's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  question: "Which of Personal Banking's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
   answer: "Mortgage Origination Modernization, forecast CAD 4.8 million over its approved budget of CAD 86.4 million."
-  answer_doc: branch-of-the-future-status-report
-  support_docs: [collections-digital-self-serve-status-report, mortgage-origination-modernization-status-report]
+  answer_doc: mortgage-origination-modernization-status-report
+  support_docs: [branch-of-the-future-status-report, collections-digital-self-serve-status-report]
   persona_domain: retail
   working: "Branch of the Future: 146.9 - 148.5 = -1.6; Collections Digital Self-Serve: 23.9 - 22.6 = 1.3; Mortgage Origination Modernization: 91.2 - 86.4 = 4.8."
   fictional: true
@@ -299,30 +109,6 @@
       - {value: 4800000, unit: CAD}
     phrases:
       - {any_of: ["Mortgage Origination Modernization"]}
-- id: multi-hop-risk-01
-  kind: multi_hop
-  question: "What is the combined approved budget of Risk Management's three transformation programmes?"
-  answer: "CAD 39.85 million across Climate Scenario Analysis, Model Risk (E-23) Uplift and Operational Resilience (E-21) Programme."
-  answer_doc: climate-scenario-analysis-status-report
-  support_docs: [model-risk-e-23-uplift-status-report, operational-resilience-e-21-programme-status-report]
-  persona_domain: risk
-  working: "Climate Scenario Analysis 6.35 + Model Risk (E-23) Uplift 9.7 + Operational Resilience (E-21) Programme 23.8 = 39.85 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 39850000, unit: CAD}
-- id: multi-hop-risk-02
-  kind: multi_hop
-  question: "How much had Risk Management's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 28.2 million."
-  answer_doc: climate-scenario-analysis-status-report
-  support_docs: [model-risk-e-23-uplift-status-report, operational-resilience-e-21-programme-status-report]
-  persona_domain: risk
-  working: "Climate Scenario Analysis 4.12 + Model Risk (E-23) Uplift 6.88 + Operational Resilience (E-21) Programme 17.2 = 28.2 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 28200000, unit: CAD}
 - id: multi-hop-technology-01
   kind: multi_hop
   question: "What is the combined approved budget of Technology and Operations' four transformation programmes?"
@@ -335,69 +121,9 @@
   expect:
     values:
       - {value: 753500000, unit: CAD}
-- id: multi-hop-technology-02
-  kind: multi_hop
-  question: "How much had Technology and Operations' four transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 307.7 million."
-  answer_doc: cloud-migration-wave-3-status-report
-  support_docs: [generative-ai-platform-status-report, mainframe-modernization-status-report, zero-trust-security-status-report]
-  persona_domain: technology
-  working: "Cloud Migration Wave 3 98.2 + Generative AI Platform 21.3 + Mainframe Modernization 126.5 + Zero Trust Security 61.7 = 307.7 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 307700000, unit: CAD}
-- id: multi-hop-treasury-01
-  kind: multi_hop
-  question: "What is the combined approved budget of Corporate Treasury's three transformation programmes?"
-  answer: "CAD 29.1 million across Collateral Optimization, IRRBB Model Replacement and Intraday Liquidity Monitoring."
-  answer_doc: collateral-optimization-status-report
-  support_docs: [irrbb-model-replacement-status-report, intraday-liquidity-monitoring-status-report]
-  persona_domain: treasury
-  working: "Collateral Optimization 7.3 + IRRBB Model Replacement 12.4 + Intraday Liquidity Monitoring 9.4 = 29.1 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 29100000, unit: CAD}
-- id: multi-hop-treasury-02
-  kind: multi_hop
-  question: "How much had Corporate Treasury's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 16.9 million."
-  answer_doc: collateral-optimization-status-report
-  support_docs: [irrbb-model-replacement-status-report, intraday-liquidity-monitoring-status-report]
-  persona_domain: treasury
-  working: "Collateral Optimization 2.9 + IRRBB Model Replacement 8.1 + Intraday Liquidity Monitoring 5.9 = 16.9 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 16900000, unit: CAD}
-- id: multi-hop-wealth-01
-  kind: multi_hop
-  question: "What is the combined approved budget of Wealth Management's three transformation programmes?"
-  answer: "CAD 75.3 million across Advisor Desktop Consolidation, Client Focused Reforms Sustainment and Direct Investing Mobile Rebuild."
-  answer_doc: advisor-desktop-consolidation-status-report
-  support_docs: [client-focused-reforms-sustainment-status-report, direct-investing-mobile-rebuild-status-report]
-  persona_domain: wealth
-  working: "Advisor Desktop Consolidation 38.6 + Client Focused Reforms Sustainment 9.8 + Direct Investing Mobile Rebuild 26.9 = 75.3 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 75300000, unit: CAD}
-- id: multi-hop-wealth-02
-  kind: multi_hop
-  question: "How much had Wealth Management's three transformation programmes spent in total at their latest steering committee reports?"
-  answer: "CAD 47.9 million."
-  answer_doc: advisor-desktop-consolidation-status-report
-  support_docs: [client-focused-reforms-sustainment-status-report, direct-investing-mobile-rebuild-status-report]
-  persona_domain: wealth
-  working: "Advisor Desktop Consolidation 22.9 + Client Focused Reforms Sustainment 7.2 + Direct Investing Mobile Rebuild 17.8 = 47.9 million."
-  fictional: true
-  expect:
-    values:
-      - {value: 47900000, unit: CAD}
 - id: multi-hop-wealth-03
   kind: multi_hop
-  question: "Which of Wealth Management's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  question: "Which of Wealth Management's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
   answer: "Advisor Desktop Consolidation, forecast CAD 3.4 million over its approved budget of CAD 38.6 million."
   answer_doc: advisor-desktop-consolidation-status-report
   support_docs: [client-focused-reforms-sustainment-status-report, direct-investing-mobile-rebuild-status-report]
@@ -409,3 +135,302 @@
       - {value: 3400000, unit: CAD}
     phrases:
       - {any_of: ["Advisor Desktop Consolidation"]}
+- id: multi-hop-retail-11
+  kind: multi_hop
+  question: "The Retail Pricing Committee approved a High Interest Savings new-money promotion in January 2026. What share of the product's maximum permitted promotional premium did the approved premium use, and by what percentage did the promotion's final reported cost exceed the estimate made when it was approved? Give both to one decimal place."
+  answer: "The 0.35 percentage point premium used 46.7% of the 0.75 point maximum, and the final cost of CAD 10.4 million was 15.6% above the January estimate."
+  answer_doc: retail-pricing-committee-minutes-2026-01
+  support_docs: [high-interest-savings-pricing-and-parameters, retail-pricing-committee-minutes-2026-05]
+  persona_domain: retail
+  working: "From retail-pricing-committee-minutes-2026-01: promotional premium 0.35 percentage points, Finance cost estimate about CAD 9 million; from high-interest-savings-pricing-and-parameters: a promotional premium may not exceed 0.75 percentage points above the posted rate; from retail-pricing-committee-minutes-2026-05: Finance reported the cost at CAD 10.4 million. 0.35 / 0.75 = 46.7%; (10.4 - 9) / 9 = 15.6%."
+  fictional: true
+  expect:
+    values:
+      - {value: 46.7, unit: "%"}
+      - {value: 15.6, unit: "%"}
+- id: multi-hop-retail-12
+  kind: multi_hop
+  question: "Suppose Personal Banking's card book were at the receivables limit it requests for FY2027. How much lower would annual credit card net write-offs be at the FY2027 strategy's target write-off rate than at the annualized rate reported for FY2026 Q4? Answer in CAD millions to two decimal places."
+  answer: "About CAD 34.65 million lower: the rate falls from 2.66% to 2.55% on a CAD 31.5 billion receivables book."
+  answer_doc: retail-strategy-fy2027
+  support_docs: [retail-quarterly-review-fy2026-q4, retail-business-plan-fy2027]
+  persona_domain: retail
+  working: "From retail-strategy-fy2027: credit card net write-off rate of 2.55% or lower by the fourth quarter; from retail-quarterly-review-fy2026-q4: Q4 annualized credit card net write-off rate 2.66%; from retail-business-plan-fy2027: requested credit card receivables limit CAD 31.5 billion. (2.66% - 2.55%) x 31,500 million = 0.11% x 31,500 million = CAD 34.65 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 34650000, unit: CAD}
+- id: multi-hop-commercial-11
+  kind: multi_hop
+  question: "By what percentage would the commercial real estate sector limit Business and Commercial Banking requests for FY2027 exceed the FY2026 sector limit the Commercial Credit Forum approved, and what share of the requested FY2027 limit does the strategy's office exposure cap represent? Give both to two decimal places."
+  answer: "The requested CAD 31.7 billion limit is 6.38% above the FY2026 limit of CAD 29.8 billion, and the CAD 4.1 billion office cap is 12.93% of it."
+  answer_doc: commercial-business-plan-fy2027
+  support_docs: [commercial-credit-forum-minutes-2026-01, commercial-strategy-fy2027]
+  persona_domain: commercial
+  working: "From commercial-business-plan-fy2027: requested commercial real estate sector limit CAD 31.7 billion; from commercial-credit-forum-minutes-2026-01: FY2026 commercial real estate sector limit CAD 29.8 billion; from commercial-strategy-fy2027: office exposure cap CAD 4.1 billion. (31.7 - 29.8) / 29.8 = 6.38%; 4.1 / 31.7 = 12.93%."
+  fictional: true
+  expect:
+    values:
+      - {value: 6.38, unit: "%"}
+      - {value: 12.93, unit: "%"}
+- id: multi-hop-commercial-12
+  kind: multi_hop
+  question: "Adding up the quarterly revenue plans in Business and Commercial Banking's four FY2026 quarterly reviews, what was the division's FY2026 revenue plan, and by how much does the FY2027 revenue target exceed that plan?"
+  answer: "The FY2026 plan was CAD 4,814.5 million; the FY2027 target of CAD 5,142.0 million is CAD 327.5 million above it."
+  answer_doc: commercial-strategy-fy2027
+  support_docs: [commercial-quarterly-review-fy2026-q1, commercial-quarterly-review-fy2026-q2, commercial-quarterly-review-fy2026-q3, commercial-quarterly-review-fy2026-q4]
+  persona_domain: commercial
+  working: "Quarterly revenue plans: commercial-quarterly-review-fy2026-q1 CAD 1,170.2 million; commercial-quarterly-review-fy2026-q2 CAD 1,191.5 million; commercial-quarterly-review-fy2026-q3 CAD 1,214.8 million; commercial-quarterly-review-fy2026-q4 CAD 1,238.0 million (the Q4 review states the full-year actual, CAD 4,866.5 million, but not the full-year plan). Sum = 4,814.5 million. From commercial-strategy-fy2027: FY2027 revenue target CAD 5,142.0 million. 5,142.0 - 4,814.5 = 327.5 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 4814500000, unit: CAD}
+      - {value: 327500000, unit: CAD}
+- id: multi-hop-wealth-11
+  kind: multi_hop
+  question: "Wealth Management's overdue know-your-client refreshes: by what percentage (relative, not in points) did the overdue share of accounts fall between the end of FY2026 Q1 and the end of FY2026, and what further relative reduction from the year-end level does the FY2027 strategy's level require? Give both to two decimal places."
+  answer: "The overdue share fell 39.71% over FY2026, from 6.8% to 4.1% of accounts; reaching the strategy's 3.0% needs a further 26.83% reduction."
+  answer_doc: wealth-strategy-fy2027
+  support_docs: [wealth-quarterly-review-fy2026-q1, wealth-quarterly-review-fy2026-q4]
+  persona_domain: wealth
+  working: "From wealth-quarterly-review-fy2026-q1: overdue KYC refreshes 6.8% of accounts at the end of Q1; from wealth-quarterly-review-fy2026-q4: 4.1% of accounts at year end; from wealth-strategy-fy2027: cut overdue KYC refreshes to below 3.0% of accounts by Q4. (6.8 - 4.1) / 6.8 = 39.71%; (4.1 - 3.0) / 4.1 = 26.83%."
+  fictional: true
+  expect:
+    values:
+      - {value: 39.71, unit: "%"}
+      - {value: 26.83, unit: "%"}
+- id: multi-hop-wealth-12
+  kind: multi_hop
+  question: "Direct Investing's FY2026 trade-error losses: by what percentage must annual losses fall to meet the post-launch target set for the Direct Investing Mobile Rebuild, and by what percentage did the FY2026 total exceed four quarters of the quarterly trade-error tolerance? Give both to one decimal place."
+  answer: "FY2026 losses of CAD 4.2 million must fall by 64.3% to reach the CAD 1.5 million target, and they were 16.7% above four quarters of the CAD 0.9 million tolerance."
+  answer_doc: wealth-quarterly-review-fy2026-q4
+  support_docs: [direct-investing-mobile-rebuild-status-report, wealth-quarterly-review-fy2026-q2]
+  persona_domain: wealth
+  working: "From wealth-quarterly-review-fy2026-q4: trade-error losses for the year CAD 4.2 million; from direct-investing-mobile-rebuild-status-report: trade-error losses target below CAD 1.5 million a year after launch; from wealth-quarterly-review-fy2026-q2: CAD 1.46 million of error losses in the quarter, above the CAD 0.9 million tolerance. (4.2 - 1.5) / 4.2 = 64.3%; 4 x 0.9 = 3.6; 4.2 / 3.6 - 1 = 16.7%."
+  fictional: true
+  expect:
+    values:
+      - {value: 64.3, unit: "%"}
+      - {value: 16.7, unit: "%"}
+- id: multi-hop-insurance-11
+  kind: multi_hop
+  question: "Holding claims at the FY2026 Q3 level, what premium increase would travel medical have needed for its Q3 loss ratio to come down to the FY2027 blended claims loss ratio target, and how many percentage points more is that than the travel rate increase the Insurance Risk and Conduct Committee approved in May 2026? Give both to two decimal places."
+  answer: "A 14.51% premium increase would take the 74.2% travel loss ratio to the 64.8% target; that is 6.01 percentage points more than the approved increase."
+  answer_doc: insurance-quarterly-review-fy2026-q3
+  support_docs: [insurance-strategy-fy2027, insurance-risk-committee-minutes-2026-05]
+  persona_domain: insurance
+  working: "From insurance-quarterly-review-fy2026-q3: travel medical loss ratio 74.2%; from insurance-strategy-fy2027: blended claims loss ratio target 64.8%; from insurance-risk-committee-minutes-2026-05: increase of 8.5% on annual plans for travellers aged 65 and over. 74.2 / 64.8 = 1.1451, so a 14.51% increase; 14.51 - 8.5 = 6.01 points."
+  fictional: true
+  expect:
+    values:
+      - {value: 14.51, unit: "%"}
+      - {value: 6.01, unit: pp}
+- id: multi-hop-insurance-12
+  kind: multi_hop
+  question: "Adding up the gross premiums written plans in Insurance's four FY2026 quarterly reviews, what was the FY2026 premium plan, and by how much does the FY2027 premiums written target exceed it?"
+  answer: "The FY2026 plan was CAD 1,634 million; the FY2027 target of CAD 1,742 million is CAD 108 million above it."
+  answer_doc: insurance-strategy-fy2027
+  support_docs: [insurance-quarterly-review-fy2026-q1, insurance-quarterly-review-fy2026-q2, insurance-quarterly-review-fy2026-q3, insurance-quarterly-review-fy2026-q4]
+  persona_domain: insurance
+  working: "Quarterly gross premiums written plans: insurance-quarterly-review-fy2026-q1 CAD 388 million; insurance-quarterly-review-fy2026-q2 CAD 401 million; insurance-quarterly-review-fy2026-q3 CAD 421 million; insurance-quarterly-review-fy2026-q4 CAD 424 million (the Q4 review states the full-year actual, CAD 1,642 million, but not the full-year plan). Sum = 1,634 million. From insurance-strategy-fy2027: FY2027 premiums written target CAD 1,742 million. 1,742 - 1,634 = 108 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 1634000000, unit: CAD}
+      - {value: 108000000, unit: CAD}
+- id: multi-hop-payments-11
+  kind: multi_hop
+  question: "The June 2026 Real-Time Rail connectivity loss was the only outage that month. Treating the service as running around the clock for all 30 days of June, by what percentage did the outage exceed the downtime that the Payments Risk Policy's monthly availability objective allows (to one decimal place), and what fee value did the declined outgoing payments represent at the published outgoing fee?"
+  answer: "The 53-minute outage was 145.4% more than the 21.6 minutes the 99.95% objective allows in June, and the declined outgoing payments represented CAD 32,100 of fees at the published outgoing fee."
+  answer_doc: payments-incident-review-03
+  support_docs: [payments-risk-policy-limits-schedule, rtr-payments-pricing-and-parameters]
+  persona_domain: payments
+  working: "From payments-incident-review-03: connectivity lost for 53 minutes on 9 June 2026, 21,400 outgoing payments declined; from payments-risk-policy-limits-schedule: Real-Time Rail availability objective, monthly, 99.95 percent; from rtr-payments-pricing-and-parameters: published outgoing fee CAD 1.50. June = 30 x 24 x 60 = 43,200 minutes; allowed downtime = 43,200 x (1 - 0.9995) = 21.6 minutes; 53 / 21.6 - 1 = 145.4% (June availability 1 - 53 / 43,200 = 99.877%); 21,400 x 1.50 = CAD 32,100."
+  fictional: true
+  expect:
+    values:
+      - {value: 145.4, unit: "%"}
+      - {value: 32100, unit: CAD}
+- id: multi-hop-payments-12
+  kind: multi_hop
+  question: "By what percentage (relative, not in points) did the wire fraud review false-positive rate fall from FY2026 Q1 to FY2026 Q4, and by what further percentage was the Fraud Model Refresh pilot's rate below the Q4 level? Give both to two decimal places."
+  answer: "The rate fell 24.68%, from 23.1% to 17.4%, and the pilot's 12.8% was a further 26.44% lower."
+  answer_doc: fraud-model-refresh-status-report
+  support_docs: [payments-quarterly-review-fy2026-q1, payments-quarterly-review-fy2026-q4]
+  persona_domain: payments
+  working: "From payments-quarterly-review-fy2026-q1: wire fraud review false-positive rate 23.1 percent; from payments-quarterly-review-fy2026-q4: 17.4 percent; from fraud-model-refresh-status-report: wire false-positive rate in the pilot 12.8 percent. (23.1 - 17.4) / 23.1 = 24.68%; (17.4 - 12.8) / 17.4 = 26.44%."
+  fictional: true
+  expect:
+    values:
+      - {value: 24.68, unit: "%"}
+      - {value: 26.44, unit: "%"}
+- id: multi-hop-capital-markets-11
+  kind: multi_hop
+  question: "The Capital Markets Risk Committee minutes for 2026 record two temporary increases above standing trading limits, one for Rates and one for Credit. Measured as a percentage above the standing limit, which was the larger, and how far above its standing limit was each? Give both to two decimal places."
+  answer: "The September high-yield inventory increase was larger, 12.02% above its CAD 183 million limit; the May Rates DV01 excess was 10.85% above its CAD 3.78 million limit."
+  answer_doc: cm-risk-committee-minutes-2026-09
+  support_docs: [fixed-income-trading-pricing-and-parameters, cm-risk-committee-minutes-2026-05, trading-limits-policy-limits-schedule]
+  persona_domain: capital-markets
+  working: "From cm-risk-committee-minutes-2026-09: temporary increase in the high-yield inventory limit to CAD 205 million; from fixed-income-trading-pricing-and-parameters: high-yield corporate inventory limit CAD 183 million; from cm-risk-committee-minutes-2026-05: temporary excess of the DV01 limit to CAD 4.19 million; from trading-limits-policy-limits-schedule: Global Markets - Rates DV01 limit CAD 3.78 million. 205 / 183 - 1 = 12.02%; 4.19 / 3.78 - 1 = 10.85%."
+  fictional: true
+  expect:
+    values:
+      - {value: 12.02, unit: "%"}
+      - {value: 10.85, unit: "%"}
+    phrases:
+      - {any_of: ["high-yield", "high yield"]}
+- id: multi-hop-capital-markets-12
+  kind: multi_hop
+  question: "By the end of FY2026, what percentage of the gap between Capital Markets' FY2026 Q1 electronic share of client FX flow and its FY2027 target had been closed? Give the answer to two decimal places."
+  answer: "75.93% of the gap: the share rose from 47.2% to 55.4%, against a 58% target."
+  answer_doc: capital-markets-strategy-fy2027
+  support_docs: [capital-markets-quarterly-review-fy2026-q1, capital-markets-quarterly-review-fy2026-q4]
+  persona_domain: capital-markets
+  working: "From capital-markets-quarterly-review-fy2026-q1: electronic share of client FX flow 47.2 percent; from capital-markets-quarterly-review-fy2026-q4: 55.4 percent; from capital-markets-strategy-fy2027: 58 percent of client FX flow. (55.4 - 47.2) / (58 - 47.2) = 8.2 / 10.8 = 75.93%."
+  fictional: true
+  expect:
+    values:
+      - {value: 75.93, unit: "%"}
+- id: multi-hop-treasury-11
+  kind: multi_hop
+  question: "Compared with the quarterly peak in intraday liquidity usage that the Group Treasurer reported to ALCO in May 2026, how much higher was the peak reached in Corporate Treasury's FY2026 Q3, and how much headroom did that Q3 peak leave below the intraday usage limit now in force and below the limit that applied before February 2026? Answer in CAD billions."
+  answer: "The Q3 peak of CAD 34.6 billion was CAD 1.8 billion above the May figure. It left CAD 3.9 billion of headroom below the current CAD 38.5 billion limit, and would have left only CAD 1.4 billion below the previous limit."
+  answer_doc: treasury-quarterly-review-fy2026-q3
+  support_docs: [alco-minutes-2026-05, intraday-liquidity-monitoring-parameters]
+  persona_domain: treasury
+  working: "From treasury-quarterly-review-fy2026-q3: peak intraday liquidity usage CAD 34.6 billion (July 14). From alco-minutes-2026-05: peak intraday usage in the quarter CAD 32.8 billion. From intraday-liquidity-monitoring-parameters: peak daily intraday usage limit CAD 38.5 billion (effective 2026-02-01), previous value CAD 36.0 billion. 34.6 - 32.8 = 1.8; 38.5 - 34.6 = 3.9; 36.0 - 34.6 = 1.4 (CAD billions)."
+  fictional: true
+  expect:
+    values:
+      - {value: 1800000000, unit: CAD}
+      - {value: 3900000000, unit: CAD}
+      - {value: 1400000000, unit: CAD}
+- id: multi-hop-treasury-12
+  kind: multi_hop
+  question: "In FY2026 ALCO approved two items that were above the Group Treasurer's delegated authority: the May risk-weighted asset reallocation to Business and Commercial Banking and the September senior unsecured transaction. How much room did each leave below ALCO's own ceiling for that kind of decision? Answer in CAD billions."
+  answer: "The RWA reallocation left CAD 4.1 billion below ALCO's CAD 9.5 billion quarterly ceiling, and the senior unsecured transaction left CAD 1.75 billion below ALCO's CAD 7.25 billion per-transaction ceiling."
+  answer_doc: alco-minutes-2026-09
+  support_docs: [alco-minutes-2026-05, capital-management-policy-limits-schedule, liquidity-risk-policy-limits-schedule]
+  persona_domain: treasury
+  working: "From alco-minutes-2026-05: RWA reallocation of CAD 5.4 billion approved. From capital-management-policy-limits-schedule: ALCO may reallocate RWA above CAD 4.2 billion up to CAD 9.5 billion per quarter. From alco-minutes-2026-09: senior unsecured transaction of CAD 5.5 billion approved. From liquidity-risk-policy-limits-schedule: ALCO authority for unsecured wholesale issuance above CAD 3.5 billion up to CAD 7.25 billion per transaction. 9.5 - 5.4 = 4.1; 7.25 - 5.5 = 1.75 (CAD billions)."
+  fictional: true
+  expect:
+    values:
+      - {value: 4100000000, unit: CAD}
+      - {value: 1750000000, unit: CAD}
+- id: multi-hop-technology-11
+  kind: multi_hop
+  question: "Measured against the tier 1 SLO and error budget window that were in force when the Helm sign-in outage happened in June 2026, by how many minutes did that outage exceed a single window's error budget, and what percentage of the budget did it consume (to one decimal place)? Count the outage as full downtime."
+  answer: "Helm is a top-tier system, and the SLO then in force was 99.94 percent, giving an error budget of 25.92 minutes. The 86-minute outage exceeded it by 60.08 minutes and consumed 331.8 percent of the budget."
+  answer_doc: technology-incident-review-08
+  support_docs: [helm-iam-system-overview, service-availability-and-slo-parameters]
+  persona_domain: technology
+  working: "From technology-incident-review-08: on 25 June 2026 the standby did not accept connections for 1 hour 26 minutes = 86 minutes. From helm-iam-system-overview: Helm is a resilience tier 1 system. From service-availability-and-slo-parameters: the current tier 1 SLO of 99.964 percent took effect 2026-11-01, previous value 99.94 percent; the 30 rolling days, 43,200 minutes window took effect 2026-06-01. Budget = (1 - 0.9994) x 43,200 = 25.92 minutes; 86 - 25.92 = 60.08 minutes; 86 / 25.92 = 331.8 percent."
+  fictional: true
+  expect:
+    values:
+      - {value: 60.08, unit: minutes}
+      - {value: 331.8, unit: "%"}
+- id: multi-hop-technology-12
+  kind: multi_hop
+  question: "Using the SLO parameters in force on the day of the March 2026 Causeway rate-limit misconfiguration, and treating its partial rejection of calls as degraded service, what was the error budget for that month (in minutes, to two decimal places), and what percentage of it did the incident consume (to one decimal place)?"
+  answer: "The SLO for Causeway's tier was then 99.94 percent over a calendar month, so the March error budget was 26.78 minutes. Degraded service is weighted at half, so the 52 minutes count as 26 minutes, or 97.1 percent of the budget."
+  answer_doc: technology-incident-review-04
+  support_docs: [api-gateway-system-overview, service-availability-and-slo-parameters]
+  persona_domain: technology
+  working: "From technology-incident-review-04: on 18 March 2026, 17.6 percent of API calls were rejected for 52 minutes (degraded, not a full outage). From api-gateway-system-overview: Causeway is a resilience tier 1 system. From service-availability-and-slo-parameters: before the current values took effect the tier 1 SLO was 99.94 percent (current value from 2026-11-01), the window was a calendar month (rolling 30 days from 2026-06-01) and the degraded-service weight was 0.5 (0.4 from 2026-06-01). March = 31 x 1,440 = 44,640 minutes; budget = 0.0006 x 44,640 = 26.784 minutes; weighted downtime = 52 x 0.5 = 26 minutes; 26 / 26.784 = 97.1 percent."
+  fictional: true
+  expect:
+    values:
+      - {value: 26.78, unit: minutes}
+      - {value: 97.1, unit: "%"}
+- id: multi-hop-risk-11
+  kind: multi_hop
+  question: "How much headroom did FY2026 net operational losses leave below the management tolerance for annual net operational losses and below the Board tolerance? Answer in CAD millions."
+  answer: "FY2026 net operational losses were CAD 76.6 million, leaving CAD 198.4 million below the CAD 275 million management tolerance and CAD 233.4 million below the CAD 310 million Board tolerance."
+  answer_doc: risk-quarterly-review-fy2026-q4
+  support_docs: [operational-risk-framework-limits-schedule, risk-appetite-framework-limits-schedule]
+  persona_domain: risk
+  working: "From risk-quarterly-review-fy2026-q4: net operational losses FY total CAD 76.6 million. From operational-risk-framework-limits-schedule: annual net operational losses, management tolerance CAD 275 million. From risk-appetite-framework-limits-schedule: annual net operational loss, Board tolerance CAD 310 million. 275 - 76.6 = 198.4; 310 - 76.6 = 233.4 (CAD millions)."
+  fictional: true
+  expect:
+    values:
+      - {value: 198400000, unit: CAD}
+      - {value: 233400000, unit: CAD}
+- id: multi-hop-risk-12
+  kind: multi_hop
+  question: "Risk Management reported peak market risk usage of 91 percent of limit during the FY2026 Q3 rates volatility episode. Taking that as usage of the trading book 1-day 99% VaR management limit, what was the peak VaR in CAD millions (to two decimal places), and how far below the Board VaR limit was it?"
+  answer: "Peak VaR was CAD 41.86 million against the CAD 46 million management limit, which is CAD 11.64 million below the Board limit of CAD 53.5 million."
+  answer_doc: risk-quarterly-review-fy2026-q3
+  support_docs: [market-risk-policy-limits-schedule, risk-appetite-framework-limits-schedule]
+  persona_domain: risk
+  working: "From risk-quarterly-review-fy2026-q3: peak usage of the market risk limit was 91 percent of limit. From market-risk-policy-limits-schedule: trading book 1-day 99% VaR management limit CAD 46 million (amber CAD 39.2 million). From risk-appetite-framework-limits-schedule: trading book 1-day 99% VaR Board limit CAD 53.5 million. 0.91 x 46 = 41.86; 53.5 - 41.86 = 11.64 (CAD millions)."
+  fictional: true
+  expect:
+    values:
+      - {value: 41860000, unit: CAD}
+      - {value: 11640000, unit: CAD}
+- id: multi-hop-compliance-11
+  kind: multi_hop
+  question: "By what percentage did open Level 1 transaction monitoring alerts fall between the end of FY2026 Q1 and the end of FY2026 Q4, and by what further percentage of the Q4 level must they fall to meet the FY2027 month-end ceiling in the Compliance strategy? Give both to one decimal place."
+  answer: "Open alerts fell from 2,940 to 1,980, a fall of 32.7%. Reaching the ceiling of 1,420 needs a further fall of 28.3%."
+  answer_doc: compliance-quarterly-review-fy2026-q4
+  support_docs: [compliance-quarterly-review-fy2026-q1, compliance-strategy-fy2027]
+  persona_domain: compliance
+  working: "From compliance-quarterly-review-fy2026-q1: Level 1 alerts open at quarter end 2,940. From compliance-quarterly-review-fy2026-q4: 1,980 open alerts. From compliance-strategy-fy2027: open Level 1 alerts held at or below 1,420 at each month-end by the close of FY2027. (2,940 - 1,980) / 2,940 = 32.7%; (1,980 - 1,420) / 1,980 = 28.3%."
+  fictional: true
+  expect:
+    values:
+      - {value: 32.7, unit: "%"}
+      - {value: 28.3, unit: "%"}
+- id: multi-hop-finance-11
+  kind: multi_hop
+  question: "Measured from the Procure-to-Pay Simplification programme's baseline touchless invoice rate to its programme-end goal, what share of the planned improvement had been achieved by Finance's FY2026 Q4 result, and what share will have been achieved if the FY2027 strategy target is met? Give both as percentages to two decimal places."
+  answer: "Against the programme's baseline-to-goal improvement of 30.6 points, the year-end rate of 64.0% is 37.91% of the way, and the FY2027 target of 71.5% would be 62.42%."
+  answer_doc: procure-to-pay-simplification-status-report
+  support_docs: [finance-quarterly-review-fy2026-q4, finance-strategy-fy2027]
+  persona_domain: finance
+  working: "From procure-to-pay-simplification-status-report: touchless invoice rate baseline 52.4%, programme end 83%. From finance-quarterly-review-fy2026-q4: touchless invoice rate 64.0% in Q4. From finance-strategy-fy2027: touchless invoice rate of 71.5% by the fourth quarter of FY2027. Improvement = 83 - 52.4 = 30.6; (64.0 - 52.4) / 30.6 = 37.91%; (71.5 - 52.4) / 30.6 = 62.42%."
+  fictional: true
+  expect:
+    values:
+      - {value: 37.91, unit: "%"}
+      - {value: 62.42, unit: "%"}
+- id: multi-hop-finance-12
+  kind: multi_hop
+  question: "If Juniper Bay pays the newly approved quarterly common dividend in all four quarters of FY2027, what is the lowest diluted EPS, to the cent, that keeps the dividend payout ratio (as the bank defines it) within Finance's current planning payout ceiling?"
+  answer: "Four dividends of CAD 1.06 are CAD 4.24 a share; with payout defined as dividends per share over diluted EPS and a 73.5% ceiling, diluted EPS must be at least CAD 5.77."
+  answer_doc: dividend-capacity-parameters
+  support_docs: [fy2026-q4-earnings-release, financial-kpi-definitions]
+  persona_domain: finance
+  working: "From fy2026-q4-earnings-release: quarterly dividend increased to CAD 1.06 per common share for Q1 FY2027; FY2026 diluted EPS CAD 5.73. From dividend-capacity-parameters: planning payout ceiling 73.5% (current value from 2026-09-01). From financial-kpi-definitions: dividend payout ratio = dividends declared per common share / diluted EPS. 4 x 1.06 = 4.24; 4.24 / 0.735 = 5.7687, so CAD 5.77."
+  fictional: true
+  expect:
+    values:
+      - {value: 5.77, unit: CAD}
+- id: multi-hop-hr-11
+  kind: multi_hop
+  question: "What was the combined size of the FY2026 enterprise short-term incentive pool and the retention pool for critical technology and risk roles approved by the Human Resources Committee of the Board in 2026, and what percentage of the bank's FY2026 net income is that (to one decimal place)?"
+  answer: "The CAD 1.31 billion incentive pool and the CAD 18.6 million retention pool total CAD 1,328.6 million, which is 15.8% of FY2026 net income of CAD 8,385 million."
+  answer_doc: hr-committee-minutes-2026-09
+  support_docs: [hr-committee-minutes-2026-05, fy2026-q4-earnings-release]
+  persona_domain: hr
+  working: "From hr-committee-minutes-2026-09: FY2026 enterprise short-term incentive pool of CAD 1.31 billion approved. From hr-committee-minutes-2026-05: retention pool of CAD 18.6 million approved. From fy2026-q4-earnings-release: FY2026 net income CAD 8,385 million. 1,310 + 18.6 = 1,328.6 million; 1,328.6 / 8,385 = 15.8%."
+  fictional: true
+  expect:
+    values:
+      - {value: 1328600000, unit: CAD}
+      - {value: 15.8, unit: "%"}
+- id: multi-hop-corporate-11
+  kind: multi_hop
+  question: "After the hub 3 savings the Executive Committee endorsed in September 2026, what would Workplace Consolidation's forecast at completion be in CAD millions, and what share of the Corporate Office strategy's released-space target had the programme reached by the end of August 2026 (as a percentage to two decimal places)?"
+  answer: "The forecast falls to CAD 64.1 million after the CAD 2.7 million saving at the third hub, still above the CAD 63.4 million budget. The space released by August is 46.27% of the target of 1.34 million square feet."
+  answer_doc: workplace-consolidation-status-report
+  support_docs: [exec-committee-minutes-2026-09, corporate-strategy-fy2027]
+  persona_domain: corporate
+  working: "From workplace-consolidation-status-report: forecast at completion CAD 66.8 million (approved budget 63.4); 0.62 million square feet released by the end of August 2026. From exec-committee-minutes-2026-09: reduced fit-out specification for hub 3 saves CAD 2.7 million. From corporate-strategy-fy2027: 1.34 million square feet released by FY2028. 66.8 - 2.7 = 64.1; 0.62 / 1.34 = 46.27%."
+  fictional: true
+  expect:
+    values:
+      - {value: 64100000, unit: CAD}
+      - {value: 46.27, unit: "%"}
