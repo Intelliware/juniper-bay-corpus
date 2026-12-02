@@ -12,7 +12,7 @@ summary: "Superseded version of the IFRS 17 Insurance Contract Measurement: Para
 systems: [actuarial-engine, anchor]
 policies: [accounting-policy-manual]
 refers_to: [ifrs17-measurement-parameters, ifrs17-measurement]
-related: [ifrs17-measurement-parameters, insurance-risk-committee-minutes-2026-01, term-life-pricing-and-parameters]
+related: [ifrs17-measurement-parameters, term-life-pricing-and-parameters]
 superseded_by: ifrs17-measurement-parameters
 ---
 

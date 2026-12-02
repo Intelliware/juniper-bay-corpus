@@ -5,7 +5,7 @@ division: treasury
 classification: confidential:treasury
 doc_type: parameter-schedule
 owner: "Head of Capital Management"
-version: "2.0"
+version: "1.9"
 effective: 2025-08-03
 review: 2026-02-01
 summary: "Superseded version of the Leverage and TLAC Ratio Calculation: Parameter Schedule, in force from 2025-08-03 until 2026-02-01."
@@ -18,7 +18,7 @@ superseded_by: leverage-and-tlac-ratios-parameters
 
 # Leverage and TLAC Ratio Calculation: Parameter Schedule (superseded)
 
-**Superseded.** This version applied from 2025-08-03 until 2026-02-01. It was replaced by the *Leverage and TLAC Ratio Calculation: Parameter Schedule*, which holds the values in force now. Use the current schedule for any calculation, quote or decision made from 2026-02-01. This version is kept for the record: it explains the values behind decisions made while it applied, for example when a file is reviewed or a past calculation is checked.
+**Superseded.** This version applied from 2025-08-03 until 2026-02-01, when version 2.0 replaced it. The schedule changed again on 2026-07-01; the current *Leverage and TLAC Ratio Calculation: Parameter Schedule*, version 2.1, holds the values in force now. Use the current schedule for any calculation, quote or decision made now. This version is kept for the record: it explains the values behind decisions made while it applied, for example when a file is reviewed or a past calculation is checked.
 
 ## Purpose
 

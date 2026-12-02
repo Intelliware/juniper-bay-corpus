@@ -55,6 +55,8 @@ NARRATES_CHANGE = re.compile(
     re.I,
 )
 DROP_SECTIONS = re.compile(r"^## .*(worked example|rationale)", re.I)
+EVENT_TYPES = {"minutes", "quarterly-review", "incident-review", "audit-report", "programme-status", "programme-charter",
+               "business-plan", "strategy", "public-disclosure", "third-party-assessment"}
 PAST = {"holds": "held", "gives": "gave", "lists": "listed", "sets out": "set out", "sets": "set"}
 NOW_CLAIM = re.compile(r"\bThis schedule (holds|gives|lists|sets out|sets) (?:the )?(?:current )?", re.I)
 SENTENCE = re.compile(r"(?<=\.)\s+(?=[A-Z*])")
@@ -105,14 +107,16 @@ def is_date(text: str) -> bool:
     return bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", text.strip()))
 
 
-def revert_tables(body: str, until, undated: bool = False) -> tuple[str, list[tuple[str, str, str]], list[str]]:
+def revert_tables(body: str, until, undated: bool = False) -> tuple[str, list[tuple[str, str, str]], list[str], list[str]]:
     """Rewrite every table with a previous-value column. Returns the body, the reverted values
-    (parameter, old value, current value) and the effective dates of the rows that kept their value.
+    (parameter, old value, current value), the effective dates of the rows that kept their value and
+    the dates of the changes that were reverted.
     A previous cell such as "0.06 / 0.04" or "21.49% and 23.49%" covers several value columns; a
     "Previous first call" column belongs to the "First call at" column."""
     out: list[str] = []
     reverted: list[tuple[str, str, str]] = []
     kept_dates: list[str] = []
+    change_dates: list[str] = []
     cols = None  # (value columns, previous column, effective column, dropped columns, header)
     for line in body.split("\n"):
         if not line.startswith("|"):
@@ -164,12 +168,14 @@ def revert_tables(body: str, until, undated: bool = False) -> tuple[str, list[tu
                 label = c[0] if len(value_cols) == 1 else f"{c[0]}, {names[i]}"
                 reverted.append((label, new, c[i]))
                 c[i] = new
+                if is_date(eff):
+                    change_dates.append(eff)
         if due and eff_i is not None and is_date(eff):
             c[eff_i] = "{v1_effective}"  # unchanged, or reverted: in force when the old version applied
         elif is_date(eff):
             kept_dates.append(eff)
         out.append(row([x for i, x in enumerate(c) if i not in drop]))
-    return "\n".join(out), reverted, kept_dates
+    return "\n".join(out), reverted, kept_dates, change_dates
 
 
 def drop_sections(body: str) -> str:
@@ -284,9 +290,11 @@ def leak_clauses(old: str, current: str) -> list[str]:
     return out
 
 
-def older(version: str) -> str:
+def older(version: str, steps: int = 1) -> str:
     major, minor = (int(x) for x in str(version).split("."))
-    return f"{major}.{minor - 1}" if minor > 0 else f"{major - 1}.9"
+    for _ in range(steps):
+        major, minor = (major, minor - 1) if minor > 0 else (major - 1, 9)
+    return f"{major}.{minor}"
 
 
 def dump_front(fm: dict) -> str:
@@ -329,7 +337,7 @@ def main() -> int:
         m = FRONT.match(cur_path.read_text())
         fm, body = yaml.safe_load(m.group(1)), m.group(2)
         until = spec["until"]
-        body, reverted, kept = revert_tables(body, until, undated=bool(spec.get("undated")))
+        body, reverted, kept, changes = revert_tables(body, until, undated=bool(spec.get("undated")))
         for rw in spec.get("rewrite") or []:
             if rw["from"] not in body:
                 problems.append(f"{old_id}: rewrite row not found: {rw['from']!r}")
@@ -362,13 +370,23 @@ def main() -> int:
             if not line.startswith("|") and re.search(r"\b(current|currently|now)\b", line, re.I):
                 problems.append(f"{old_id}: still claims to be current: {line[:120]!r}")
         body = re.sub(r"^# .+$", f"# {old_entry['title']}", body, count=1, flags=re.M)
-        banner = (
-            f"**Superseded.** This version applied from {v1_effective} until {replaced}. It was replaced by "
-            f"the *{entry['title']}*, which holds the values in force now. Use the current schedule for any "
-            f"calculation, quote or decision made from {replaced}. This version is kept for the record: it explains "
-            "the values behind decisions made while it applied, for example when a file is reviewed or a past "
-            "calculation is checked."
-        )
+        # Each later change date is a later version: the schedule may have changed again after `until`.
+        later = sorted({d for d in [*changes, str(fm["effective"])] if d >= replaced} | {replaced})
+        record = ("This version is kept for the record: it explains the values behind decisions made while it "
+                  "applied, for example when a file is reviewed or a past calculation is checked.")
+        if len(later) == 1:
+            banner = (
+                f"**Superseded.** This version applied from {v1_effective} until {replaced}. It was replaced by "
+                f"the *{entry['title']}*, which holds the values in force now. Use the current schedule for any "
+                f"calculation, quote or decision made from {replaced}. {record}"
+            )
+        else:
+            banner = (
+                f"**Superseded.** This version applied from {v1_effective} until {replaced}, when version "
+                f"{older(fm['version'], len(later) - 1)} replaced it. The schedule changed again on "
+                f"{', '.join(later[1:])}; the current *{entry['title']}*, version {fm['version']}, holds the values in "
+                f"force now. Use the current schedule for any calculation, quote or decision made now. {record}"
+            )
         body = re.sub(r"^(# .+\n)", lambda h: h.group(1) + "\n" + banner + "\n", body, count=1, flags=re.M)
         old_fm = {
             "title": old_entry["title"],
@@ -377,7 +395,7 @@ def main() -> int:
             "classification": entry["classification"],
             "doc_type": entry["doc_type"],
             "owner": entry["owner"],
-            "version": older(fm["version"]),
+            "version": older(fm["version"], len(later)),
             "effective": v1_effective,
             "review": replaced,
             "summary": f"Superseded version of the {entry['title']}, in force from {v1_effective} until {replaced}.",
@@ -386,9 +404,13 @@ def main() -> int:
             if fm.get(k):
                 old_fm[k] = fm[k]
         old_fm["refers_to"] = [cur_id] + [r for r in fm.get("refers_to") or [] if r != cur_id]
-        # Only documents that existed while the old version applied.
-        old_fm["related"] = [cur_id] + [r for r in fm.get("related") or []
-                                        if r != cur_id and r in dated and dated[r] < replaced][:3]
+        # Only documents the old version could cite: an event document (minutes, a review, a plan) dated by
+        # the old version's issue, or a versioned document (a policy, SOP, schedule) dated before its end.
+        def citable(r: str) -> bool:
+            if r == cur_id or r not in dated:
+                return False
+            return dated[r] <= str(v1_effective) if catalogue[r]["doc_type"] in EVENT_TYPES else dated[r] < replaced
+        old_fm["related"] = [cur_id] + [r for r in fm.get("related") or [] if citable(r)][:3]
         old_fm["superseded_by"] = cur_id
         old_path = ROOT / old_entry["path"]
         old_path.write_text(dump_front(old_fm) + "\n" + body.lstrip("\n"))

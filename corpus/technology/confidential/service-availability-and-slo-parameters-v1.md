@@ -5,7 +5,7 @@ division: technology
 classification: confidential:technology
 doc_type: parameter-schedule
 owner: "Head of IT Service Management"
-version: "2.1"
+version: "2.0"
 effective: 2025-12-01
 review: 2026-06-01
 summary: "Superseded version of the Service Availability, SLOs and Error Budgets: Parameter Schedule, in force from 2025-12-01 until 2026-06-01."
@@ -17,7 +17,7 @@ superseded_by: service-availability-and-slo-parameters
 
 # Service Availability, SLOs and Error Budgets: Parameter Schedule (superseded)
 
-**Superseded.** This version applied from 2025-12-01 until 2026-06-01. It was replaced by the *Service Availability, SLOs and Error Budgets: Parameter Schedule*, which holds the values in force now. Use the current schedule for any calculation, quote or decision made from 2026-06-01. This version is kept for the record: it explains the values behind decisions made while it applied, for example when a file is reviewed or a past calculation is checked.
+**Superseded.** This version applied from 2025-12-01 until 2026-06-01, when version 2.1 replaced it. The schedule changed again on 2026-11-01; the current *Service Availability, SLOs and Error Budgets: Parameter Schedule*, version 2.2, holds the values in force now. Use the current schedule for any calculation, quote or decision made now. This version is kept for the record: it explains the values behind decisions made while it applied, for example when a file is reviewed or a past calculation is checked.
 
 ## Purpose
 

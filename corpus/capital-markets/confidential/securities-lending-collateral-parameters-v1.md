@@ -11,7 +11,7 @@ review: 2026-02-16
 summary: "Superseded version of the Securities Lending Fees and Collateral Haircuts: Parameter Schedule, in force from 2025-08-18 until 2026-02-16."
 systems: [collateral-mgmt, custody-hub]
 refers_to: [securities-lending-collateral-parameters, securities-lending-collateral, prime-brokerage-pricing-and-parameters]
-related: [securities-lending-collateral-parameters, trading-limits-policy-limits-schedule, collateral-optimization-charter]
+related: [securities-lending-collateral-parameters, trading-limits-policy-limits-schedule]
 superseded_by: securities-lending-collateral-parameters
 ---
 

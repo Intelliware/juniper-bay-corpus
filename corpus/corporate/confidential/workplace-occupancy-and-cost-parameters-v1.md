@@ -11,7 +11,7 @@ review: 2026-04-01
 summary: "Superseded version of the Workplace Occupancy and Cost per Seat: Parameter Schedule, in force from 2025-10-01 until 2026-04-01."
 systems: [facilities]
 refers_to: [workplace-occupancy-and-cost-parameters, workplace-occupancy-and-cost]
-related: [workplace-occupancy-and-cost-parameters, workplace-consolidation-charter]
+related: [workplace-occupancy-and-cost-parameters]
 superseded_by: workplace-occupancy-and-cost-parameters
 ---
 

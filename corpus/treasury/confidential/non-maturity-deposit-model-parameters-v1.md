@@ -12,7 +12,7 @@ summary: "Superseded version of the Non-Maturity Deposit Replicating Portfolio: 
 systems: [keystone-alm, tidewater]
 policies: [irrbb-policy, ftp-policy, model-risk-policy]
 refers_to: [non-maturity-deposit-model-parameters, non-maturity-deposit-model, irrbb-policy-limits-schedule]
-related: [non-maturity-deposit-model-parameters, ftp-policy, irrbb-policy, alco-minutes-2026-01]
+related: [non-maturity-deposit-model-parameters, ftp-policy, irrbb-policy]
 superseded_by: non-maturity-deposit-model-parameters
 ---
 

@@ -14,7 +14,9 @@
   until: 2026-09-01
   undated: true
   drop: ["Earlier calls on lower-scoring accounts raised the cure rate without raising complaints."]
-- {id: heloc-interest-and-limit-parameters, until: 2026-03-02}
+- id: heloc-interest-and-limit-parameters
+  until: 2026-03-02
+  drop: ["Juniper Bay Bank's prime rate on the effective date is 4.45%."]  # prime as of the current version
 - {id: mortgage-debt-service-qualification-parameters, until: 2026-09-01}
 - {id: cash-management-account-analysis-parameters, until: 2026-02-23}
 - {id: commercial-loan-pricing-parameters, until: 2026-01-12}

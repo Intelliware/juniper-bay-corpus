@@ -11,7 +11,7 @@ review: 2026-06-01
 summary: "Superseded version of the Transaction Monitoring Scenarios and Alert Scoring: Parameter Schedule, in force from 2025-09-15 until 2026-06-01."
 systems: [undertow, tributary]
 refers_to: [transaction-monitoring-scoring-parameters, transaction-monitoring-scoring]
-related: [transaction-monitoring-scoring-parameters, aml-committee-minutes-2026-05, sop-tm-threshold-tuning]
+related: [transaction-monitoring-scoring-parameters, sop-tm-threshold-tuning]
 superseded_by: transaction-monitoring-scoring-parameters
 ---
 
