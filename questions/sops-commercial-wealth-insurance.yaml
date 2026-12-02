@@ -98,7 +98,7 @@
   answer: "Within five banking days following the day of presentation; the Trade Checker reviews every examination."
   answer_doc: sop-letter-of-credit-issuance
   persona_domain: internal
-  fictional: false
+  fictional: true
   expect:
     phrases:
       - {any_of: ["five banking days", "5 banking days"]}

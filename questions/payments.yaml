@@ -70,17 +70,17 @@
       - {value: 30000, unit: CAD}
 - id: payments-a-07
   kind: lookup
-  question: "What is the standard single-client daily payments exposure limit, and what temporary increase can the Head of Payments Operations approve?"
-  answer: "CAD 12.5 million as scheduled in early 2026 (raised to CAD 14.0 million from 1 November 2026 by the Payments Risk Committee). The Head of Payments Operations may approve up to CAD 18.0 million for no more than 5 business days."
-  answer_doc: payments-risk-policy-limits-schedule
+  question: "From 1 November 2026, what is the standard single-client daily payments exposure limit, and what temporary increase can the Head of Payments Operations approve?"
+  answer: "CAD 14.0 million from 1 November 2026; the Head of Payments Operations may approve up to CAD 18.0 million for no more than 5 business days."
+  answer_doc: payment-limits-and-cutoffs-parameters
+  support_docs: [payments-risk-committee-minutes-2026-09]
   persona_domain: payments
   reader_doc: payments-risk-policy
   fictional: true
   expect:
     values:
+      - {value: 14000000, unit: CAD}
       - {value: 18000000, unit: CAD}
-    phrases:
-      - {any_of: ["12.5 million", "14.0 million", "14 million", "12,500,000", "14,000,000"]}
 - id: payments-a-08
   kind: lookup
   question: "What is the annual fraud loss appetite for Payments and at what point does the early-warning trigger apply?"

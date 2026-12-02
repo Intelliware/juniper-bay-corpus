@@ -120,8 +120,8 @@
   answer: "Quarterly, and a majority of members is a quorum."
   answer_doc: hr-committee-terms-of-reference
   persona_domain: internal
-  fictional: false
+  fictional: true
   expect:
     phrases:
       - {any_of: ["quarterly", "four times a year"]}
-      - {any_of: ["majority"]}
+      - {any_of: ["majority of members", "majority of the members", "majority of its members", "majority of committee members", "majority of the committee"]}

@@ -230,18 +230,18 @@
     tolerance: 0.002
 - id: calculation-risk-06
   kind: calculation
-  question: "A risk is assessed at likelihood 3 and impact 5. Its control is rated Effective in design but Partially effective in operation. What is the residual score and rating?"
-  answer: "9.75, rated High."
+  question: "A risk is assessed at likelihood 2 and impact 5. Its control is rated Effective in design but Partially effective in operation. What is the residual score and rating?"
+  answer: "6.5, rated Medium."
   answer_doc: rcsa-risk-scoring-parameters
   support_docs: [rcsa-risk-scoring]
   persona_domain: risk
-  working: "Inherent = 3 x 5 = 15. Control rating = the weaker, Partially effective, factor 0.65. Residual = 15 x 0.65 = 9.75, in the High band (9.0 to below 16.0)."
+  working: "Inherent = 2 x 5 = 10. Control rating = the weaker, Partially effective, factor 0.65. Residual = 10 x 0.65 = 6.5 (carried to one decimal), in the Medium band (4.5 to below 9.0)."
   fictional: true
   expect:
     values:
-      - {value: 9.75}
+      - {value: 6.5}
     phrases:
-      - {any_of: ["high"]}
+      - {any_of: ["medium"]}
     tolerance: 0.001
 - id: calculation-risk-07
   kind: calculation

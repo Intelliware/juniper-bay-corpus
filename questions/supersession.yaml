@@ -351,6 +351,7 @@
   expect:
     superseded_values:
       - {value: 1.0}
+      - {value: 1.0, unit: pp}
     phrases:
       - {any_of: ["0.75 volatility point", "0.75 vol point", "0.75 points", "0.75 of a volatility point"]}
 - id: supersession-treasury-01
@@ -561,8 +562,9 @@
   expect:
     superseded_values:
       - {value: 10, unit: pp}
+      - {value: 10}
     phrases:
-      - {any_of: ["12 points", "12 score points", "+12", "adds 12", "by 12"]}
+      - {any_of: ["12 points", "12 score points", "12-point"]}
 - id: supersession-finance-01
   kind: supersession
   question: "What expected life does Finance currently use for fixed-rate mortgages under the effective interest rate method?"

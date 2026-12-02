@@ -77,7 +77,7 @@
   fictional: true
   expect:
     phrases:
-      - {any_of: ["Chief Executive Officer", "CEO"]}
+      - {any_of: ["Chief Executive Officer", "President and CEO"]}
       - {any_of: ["Chair of the Risk Committee"]}
 - id: sops-hr-tech-corp-08
   kind: lookup

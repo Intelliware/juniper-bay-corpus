@@ -92,17 +92,17 @@
     tolerance: 0.001
 - id: methods-cwi-08
   kind: calculation
-  question: "For Loan and Line Protection, a recent accident period has earned premium of CAD 2,000 (thousands) and paid claims of CAD 500 (thousands), with a cumulative development factor of 3.0. What is the Bornhuetter-Ferguson ultimate?"
-  answer: "CAD 1,133 thousand (1,133.33)."
+  question: "For Loan and Line Protection, a recent accident period has earned premium of CAD 2,000,000 and paid claims of CAD 500,000, with a cumulative development factor of 3.0. What is the Bornhuetter-Ferguson ultimate, in Canadian dollars?"
+  answer: "CAD 1,133,333 (about CAD 1.13 million)."
   answer_doc: claims-reserving-parameters
   support_docs: [claims-reserving]
   persona_domain: insurance
-  working: "Expected loss ratio for Loan and Line Protection is 47.5%. Ultimate = 500 + 0.475 × 2,000 × (1 − 1 ÷ 3) = 500 + 633.33 = 1,133.33."
+  working: "Expected loss ratio for Loan and Line Protection is 47.5%. Ultimate = 500,000 + 0.475 x 2,000,000 x (1 - 1 / 3) = 500,000 + 633,333 = 1,133,333."
   fictional: true
   expect:
-    phrases:
-      - {any_of: ["1,133", "1133", "1.133 million", "1.13 million"]}
-    tolerance: 0.001
+    values:
+      - {value: 1133333, unit: CAD}
+    tolerance: 0.005
 - id: methods-cwi-09
   kind: lookup
   question: "What cap applies to EBITDA add-backs when a commercial borrower's EBITDA is normalized?"

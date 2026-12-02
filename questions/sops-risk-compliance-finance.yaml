@@ -31,7 +31,7 @@
     values:
       - {value: 19, unit: months}
     phrases:
-      - {any_of: ["restrict", "exit"]}
+      - {any_of: ["restrict or exit", "restricting or exiting", "exit the relationship", "exiting the relationship", "restrict the relationship", "end the relationship"]}
 - id: sops-rcf-04
   kind: lookup
   question: "At what client risk score does Mariner KYC rate a client high risk and trigger enhanced due diligence under the client risk rating procedure?"
@@ -113,3 +113,5 @@
   expect:
     values:
       - {value: 30, unit: days}
+    phrases:
+      - {any_of: ["further 30", "another 30", "additional 30", "extra 30", "by 30 days", "by up to 30 days", "60 days in total", "total of 60 days"]}
