@@ -1,0 +1,495 @@
+# Synonym and codename questions for the benchmark. Each names a system only by a business description
+# that its answering document doesn't use; `system` gives the codename for the reviewer.
+
+- id: synonym-technology-01
+  kind: synonym
+  question: "What recovery time objective has been set for the mortgage application and underwriting system?"
+  answer: "127 minutes."
+  answer_doc: bayline-recovery-plan
+  persona_domain: technology
+  reader_doc: bayline-system-overview
+  system: Bayline
+  fictional: true
+  expect:
+    values:
+      - {value: 127, unit: minutes}
+- id: synonym-technology-02
+  kind: synonym
+  question: "What recovery point objective has been set for the platform that collects mortgage payments and processes renewals?"
+  answer: "29 seconds."
+  answer_doc: mooring-servicing-recovery-plan
+  persona_domain: technology
+  reader_doc: mooring-servicing-system-overview
+  system: Mooring Servicing
+  fictional: true
+  expect:
+    values:
+      - {value: 29}
+- id: synonym-technology-03
+  kind: synonym
+  question: "What recovery time objective has been set for the retail credit adjudication engine?"
+  answer: "83 minutes."
+  answer_doc: pilot-recovery-plan
+  persona_domain: technology
+  reader_doc: pilot-system-overview
+  system: Pilot
+  fictional: true
+  expect:
+    values:
+      - {value: 83, unit: minutes}
+- id: synonym-technology-04
+  kind: synonym
+  question: "What recovery time objective has been set for the delinquency management system?"
+  answer: "233 minutes."
+  answer_doc: salvage-recovery-plan
+  persona_domain: technology
+  reader_doc: salvage-system-overview
+  system: Salvage
+  fictional: true
+  expect:
+    values:
+      - {value: 233, unit: minutes}
+- id: synonym-technology-05
+  kind: synonym
+  question: "What recovery point objective has been set for the client relationship desktop for branch and contact-centre staff?"
+  answer: "22 minutes."
+  answer_doc: lighthouse-recovery-plan
+  persona_domain: technology
+  reader_doc: lighthouse-system-overview
+  system: Lighthouse
+  fictional: true
+  expect:
+    values:
+      - {value: 22, unit: minutes}
+- id: synonym-technology-06
+  kind: synonym
+  question: "What recovery point objective has been set for the system tellers use for counter transactions?"
+  answer: "47 seconds."
+  answer_doc: teller-one-recovery-plan
+  persona_domain: technology
+  reader_doc: teller-one-system-overview
+  system: Teller One
+  fictional: true
+  expect:
+    values:
+      - {value: 47}
+- id: synonym-technology-07
+  kind: synonym
+  question: "What recovery time objective has been set for the branch cash ordering system?"
+  answer: "223 minutes."
+  answer_doc: vaultline-recovery-plan
+  persona_domain: technology
+  reader_doc: vaultline-system-overview
+  system: Vaultline
+  fictional: true
+  expect:
+    values:
+      - {value: 223, unit: minutes}
+- id: synonym-technology-08
+  kind: synonym
+  question: "What recovery time objective has been set for the software that runs the bank's cash machines?"
+  answer: "109 minutes."
+  answer_doc: atm-fleet-recovery-plan
+  persona_domain: technology
+  reader_doc: atm-fleet-system-overview
+  system: Shoreline ATM
+  fictional: true
+  expect:
+    values:
+      - {value: 109, unit: minutes}
+- id: synonym-technology-09
+  kind: synonym
+  question: "What recovery time objective has been set for the lien and PPSA registration system?"
+  answer: "281 minutes."
+  answer_doc: sextant-recovery-plan
+  persona_domain: technology
+  reader_doc: sextant-system-overview
+  system: Sextant
+  fictional: true
+  expect:
+    values:
+      - {value: 281, unit: minutes}
+- id: synonym-technology-10
+  kind: synonym
+  question: "What recovery point objective has been set for the commercial loan servicing platform?"
+  answer: "67 seconds."
+  answer_doc: bollard-recovery-plan
+  persona_domain: technology
+  reader_doc: bollard-system-overview
+  system: Bollard
+  fictional: true
+  expect:
+    values:
+      - {value: 67}
+- id: synonym-technology-11
+  kind: synonym
+  question: "What recovery time objective has been set for the commercial borrower rating system?"
+  answer: "307 minutes."
+  answer_doc: riskrate-recovery-plan
+  persona_domain: technology
+  reader_doc: riskrate-system-overview
+  system: RiskRate
+  fictional: true
+  expect:
+    values:
+      - {value: 307, unit: minutes}
+- id: synonym-technology-12
+  kind: synonym
+  question: "What recovery time objective has been set for the trade finance platform?"
+  answer: "269 minutes."
+  answer_doc: tradewind-recovery-plan
+  persona_domain: technology
+  reader_doc: tradewind-system-overview
+  system: Tradewind
+  fictional: true
+  expect:
+    values:
+      - {value: 269, unit: minutes}
+- id: synonym-technology-13
+  kind: synonym
+  question: "What recovery time objective has been set for the wealth advisors' planning and suitability workstation?"
+  answer: "241 minutes."
+  answer_doc: compass-recovery-plan
+  persona_domain: technology
+  reader_doc: compass-system-overview
+  system: Compass
+  fictional: true
+  expect:
+    values:
+      - {value: 241, unit: minutes}
+- id: synonym-technology-14
+  kind: synonym
+  question: "What recovery point objective has been set for the wealth books-and-records system?"
+  answer: "71 seconds."
+  answer_doc: ballast-recovery-plan
+  persona_domain: technology
+  reader_doc: ballast-system-overview
+  system: Ballast
+  fictional: true
+  expect:
+    values:
+      - {value: 71}
+- id: synonym-technology-15
+  kind: synonym
+  question: "What recovery time objective has been set for the managed-portfolio rebalancing system?"
+  answer: "211 minutes."
+  answer_doc: tiller-recovery-plan
+  persona_domain: technology
+  reader_doc: tiller-system-overview
+  system: Tiller
+  fictional: true
+  expect:
+    values:
+      - {value: 211, unit: minutes}
+- id: synonym-technology-16
+  kind: synonym
+  question: "What recovery time objective has been set for the asset management order management system?"
+  answer: "251 minutes."
+  answer_doc: galleon-recovery-plan
+  persona_domain: technology
+  reader_doc: galleon-system-overview
+  system: Galleon
+  fictional: true
+  expect:
+    values:
+      - {value: 251, unit: minutes}
+- id: synonym-technology-17
+  kind: synonym
+  question: "What recovery time objective has been set for the mutual fund unitholder recordkeeping system?"
+  answer: "293 minutes."
+  answer_doc: fund-admin-recovery-plan
+  persona_domain: technology
+  reader_doc: fund-admin-system-overview
+  system: Navigator Fund Services
+  fictional: true
+  expect:
+    values:
+      - {value: 293, unit: minutes}
+- id: synonym-technology-18
+  kind: synonym
+  question: "What recovery point objective has been set for the corporate actions and depository settlement system?"
+  answer: "83 seconds."
+  answer_doc: custody-hub-recovery-plan
+  persona_domain: technology
+  reader_doc: custody-hub-system-overview
+  system: Custody Hub
+  fictional: true
+  expect:
+    values:
+      - {value: 83}
+- id: synonym-technology-19
+  kind: synonym
+  question: "What recovery time objective has been set for the insurance policy administration system?"
+  answer: "317 minutes."
+  answer_doc: lifeline-recovery-plan
+  persona_domain: technology
+  reader_doc: lifeline-system-overview
+  system: Lifeline
+  fictional: true
+  expect:
+    values:
+      - {value: 317, unit: minutes}
+- id: synonym-technology-20
+  kind: synonym
+  question: "What recovery time objective has been set for the insurance claims system?"
+  answer: "331 minutes."
+  answer_doc: claimsdesk-recovery-plan
+  persona_domain: technology
+  reader_doc: claimsdesk-system-overview
+  system: ClaimsDesk
+  fictional: true
+  expect:
+    values:
+      - {value: 331, unit: minutes}
+- id: synonym-technology-21
+  kind: synonym
+  question: "What recovery time objective has been set for the bank's real-time payments connection?"
+  answer: "31 minutes."
+  answer_doc: rtr-gateway-recovery-plan
+  persona_domain: technology
+  reader_doc: rtr-gateway-system-overview
+  system: RTR Gateway
+  fictional: true
+  expect:
+    values:
+      - {value: 31, unit: minutes}
+- id: synonym-technology-22
+  kind: synonym
+  question: "What recovery point objective has been set for the EFT and cheque clearing connection?"
+  answer: "92 seconds."
+  answer_doc: acss-gateway-recovery-plan
+  persona_domain: technology
+  reader_doc: acss-gateway-system-overview
+  system: ACSS Gateway
+  fictional: true
+  expect:
+    values:
+      - {value: 92}
+- id: synonym-technology-23
+  kind: synonym
+  question: "What recovery time objective has been set for the international wire messaging gateway?"
+  answer: "123 minutes."
+  answer_doc: swift-gateway-recovery-plan
+  persona_domain: technology
+  reader_doc: swift-gateway-system-overview
+  system: SWIFT Gateway
+  fictional: true
+  expect:
+    values:
+      - {value: 123, unit: minutes}
+- id: synonym-technology-24
+  kind: synonym
+  question: "What recovery time objective has been set for the remote deposit capture system?"
+  answer: "188 minutes."
+  answer_doc: image-clearing-recovery-plan
+  persona_domain: technology
+  reader_doc: image-clearing-system-overview
+  system: Cheque Image Exchange
+  fictional: true
+  expect:
+    values:
+      - {value: 188, unit: minutes}
+- id: synonym-technology-25
+  kind: synonym
+  question: "What recovery point objective has been set for the debit and credit card authorization switch?"
+  answer: "8 seconds."
+  answer_doc: switchyard-recovery-plan
+  persona_domain: technology
+  reader_doc: switchyard-system-overview
+  system: Switchyard
+  fictional: true
+  expect:
+    values:
+      - {value: 8}
+- id: synonym-technology-26
+  kind: synonym
+  question: "What recovery time objective has been set for the merchant acquiring platform?"
+  answer: "100 minutes."
+  answer_doc: acquirer-host-recovery-plan
+  persona_domain: technology
+  reader_doc: acquirer-host-system-overview
+  system: Wharf
+  fictional: true
+  expect:
+    values:
+      - {value: 100, unit: minutes}
+- id: synonym-technology-27
+  kind: synonym
+  question: "What recovery time objective has been set for the AML transaction monitoring system?"
+  answer: "163 minutes."
+  answer_doc: undertow-recovery-plan
+  persona_domain: technology
+  reader_doc: undertow-system-overview
+  system: Undertow
+  fictional: true
+  expect:
+    values:
+      - {value: 163, unit: minutes}
+- id: synonym-technology-28
+  kind: synonym
+  question: "What recovery time objective has been set for the client due diligence records system?"
+  answer: "178 minutes."
+  answer_doc: kyc-hub-recovery-plan
+  persona_domain: technology
+  reader_doc: kyc-hub-system-overview
+  system: Mariner KYC
+  fictional: true
+  expect:
+    values:
+      - {value: 178, unit: minutes}
+- id: synonym-digital-01
+  kind: synonym
+  question: "What recovery time objective has been set for the online and mobile account application flow?"
+  answer: "206 minutes."
+  answer_doc: onboard-recovery-plan
+  persona_domain: digital
+  reader_doc: onboard-system-overview
+  system: Gangway
+  fictional: true
+  expect:
+    values:
+      - {value: 206, unit: minutes}
+- id: synonym-technology-29
+  kind: synonym
+  question: "What recovery time objective has been set for the workforce single sign-on platform?"
+  answer: "104 minutes."
+  answer_doc: helm-iam-recovery-plan
+  persona_domain: technology
+  reader_doc: helm-iam-system-overview
+  system: Helm
+  fictional: true
+  expect:
+    values:
+      - {value: 104, unit: minutes}
+- id: synonym-technology-30
+  kind: synonym
+  question: "What recovery point objective has been set for the security operations centre's SIEM?"
+  answer: "56 seconds."
+  answer_doc: lookout-recovery-plan
+  persona_domain: technology
+  reader_doc: lookout-system-overview
+  system: Lookout
+  fictional: true
+  expect:
+    values:
+      - {value: 56}
+- id: synonym-technology-31
+  kind: synonym
+  question: "What recovery time objective has been set for the machine-learning platform?"
+  answer: "210 minutes."
+  answer_doc: estuary-recovery-plan
+  persona_domain: technology
+  reader_doc: estuary-system-overview
+  system: Estuary
+  fictional: true
+  expect:
+    values:
+      - {value: 210, unit: minutes}
+- id: synonym-technology-32
+  kind: synonym
+  question: "What recovery time objective has been set for the IT service management tool?"
+  answer: "152 minutes."
+  answer_doc: service-desk-recovery-plan
+  persona_domain: technology
+  reader_doc: service-desk-system-overview
+  system: Deckhand
+  fictional: true
+  expect:
+    values:
+      - {value: 152, unit: minutes}
+- id: synonym-technology-33
+  kind: synonym
+  question: "What recovery point objective has been set for the public-cloud landing zone?"
+  answer: "36 seconds."
+  answer_doc: cloud-platform-recovery-plan
+  persona_domain: technology
+  reader_doc: cloud-platform-system-overview
+  system: Skyward
+  fictional: true
+  expect:
+    values:
+      - {value: 36}
+- id: synonym-technology-34
+  kind: synonym
+  question: "What recovery time objective has been set for the enterprise network?"
+  answer: "25 minutes."
+  answer_doc: network-recovery-plan
+  persona_domain: technology
+  reader_doc: network-system-overview
+  system: Tideline Network
+  fictional: true
+  expect:
+    values:
+      - {value: 25, unit: minutes}
+- id: synonym-technology-35
+  kind: synonym
+  question: "What recovery time objective has been set for the CI/CD pipeline platform?"
+  answer: "168 minutes."
+  answer_doc: devops-recovery-plan
+  persona_domain: technology
+  reader_doc: devops-system-overview
+  system: Shipwright
+  fictional: true
+  expect:
+    values:
+      - {value: 168, unit: minutes}
+- id: synonym-technology-36
+  kind: synonym
+  question: "What recovery time objective has been set for the payroll system?"
+  answer: "191 minutes."
+  answer_doc: payroll-recovery-plan
+  persona_domain: technology
+  reader_doc: payroll-system-overview
+  system: Payline
+  fictional: true
+  expect:
+    values:
+      - {value: 191, unit: minutes}
+- id: synonym-technology-37
+  kind: synonym
+  question: "What recovery time objective has been set for the financial close and regulatory reporting system?"
+  answer: "199 minutes."
+  answer_doc: ledgerline-recovery-plan
+  persona_domain: technology
+  reader_doc: ledgerline-system-overview
+  system: Ledgerline
+  fictional: true
+  expect:
+    values:
+      - {value: 199, unit: minutes}
+- id: synonym-technology-38
+  kind: synonym
+  question: "What recovery time objective has been set for the IFRS 9 expected credit loss engine?"
+  answer: "227 minutes."
+  answer_doc: ifrs9-engine-recovery-plan
+  persona_domain: technology
+  reader_doc: ifrs9-engine-system-overview
+  system: Provision
+  fictional: true
+  expect:
+    values:
+      - {value: 227, unit: minutes}
+- id: synonym-technology-39
+  kind: synonym
+  question: "What recovery time objective has been set for the Control Room's watch list and pre-clearance tooling?"
+  answer: "167 minutes."
+  answer_doc: controlroom-recovery-plan
+  persona_domain: technology
+  reader_doc: controlroom-system-overview
+  system: Watchkeeper
+  fictional: true
+  expect:
+    values:
+      - {value: 167, unit: minutes}
+- id: synonym-technology-40
+  kind: synonym
+  question: "What recovery time objective has been set for the VaR and FRTB capital calculator?"
+  answer: "347 minutes."
+  answer_doc: meridian-risk-recovery-plan
+  persona_domain: technology
+  reader_doc: meridian-risk-system-overview
+  system: Meridian
+  fictional: true
+  expect:
+    values:
+      - {value: 347, unit: minutes}
