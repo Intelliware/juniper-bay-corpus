@@ -11,7 +11,7 @@ review: 2026-02-16
 summary: "Superseded version of the Securities Lending Fees and Collateral Haircuts: Parameter Schedule, in force from 2025-08-18 until 2026-02-16."
 systems: [collateral-mgmt, custody-hub]
 refers_to: [securities-lending-collateral-parameters, securities-lending-collateral, prime-brokerage-pricing-and-parameters]
-related: [securities-lending-collateral-parameters, prime-brokerage-operating-guide, trading-limits-policy-limits-schedule, collateral-optimization-charter]
+related: [securities-lending-collateral-parameters, trading-limits-policy-limits-schedule, collateral-optimization-charter]
 superseded_by: securities-lending-collateral-parameters
 ---
 
@@ -30,7 +30,6 @@ This schedule held the calibrated values behind *Securities Lending Fees and Col
 | Cash or Level 1 sovereign collateral, same currency as the loan | 102% | 2025-08-18 |
 | All other collateral, or any loan collateralized in a different currency | 104% | 2025-08-18 |
 
-Wholesale Credit Risk approved the increase from 104% because cross-currency loans moved more with the exchange rate than the old margin allowed.
 
 ## Haircut schedule
 
@@ -45,6 +44,7 @@ The haircut is applied to the market value of non-cash collateral before it coun
 | Large-capitalization listed equities | 10.0% | 2025-08-18 | Wholesale Credit Risk |
 | Other listed equities | 15% | 2025-08-18 | Wholesale Credit Risk |
 
+Collateral outside this list has a haircut of 100%.
 
 ## Operating parameters
 

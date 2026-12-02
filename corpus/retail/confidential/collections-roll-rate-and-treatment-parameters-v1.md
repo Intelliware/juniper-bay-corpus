@@ -11,7 +11,7 @@ review: 2026-09-01
 summary: "Superseded version of the Collections Roll Rates and Treatment Strategy: Parameter Schedule, in force from 2026-03-02 until 2026-09-01."
 systems: [salvage, keelson, cardinal]
 refers_to: [collections-roll-rate-and-treatment-parameters, collections-roll-rate-and-treatment]
-related: [collections-roll-rate-and-treatment-parameters, sop-collections-early-stage, sop-charge-off-and-agency-placement, collections-digital-self-serve-status-report]
+related: [collections-roll-rate-and-treatment-parameters, sop-collections-early-stage, sop-charge-off-and-agency-placement, retail-credit-policy-limits-schedule]
 superseded_by: collections-roll-rate-and-treatment-parameters
 ---
 
@@ -27,10 +27,11 @@ The behaviour score is read on the first day an account becomes past due. Contac
 
 | Segment | Behaviour score | Strategy | First call at |
 |---|---|---|---|
-| 1, likely to self-cure | 655 or higher | Digital reminders from day 3 | 10 days past due |
-| 2, uncertain | 575 to 654 | Reminder, then call | 5 days past due |
-| 3, high risk | below 575 | Call first | 3 days past due |
+| 1, likely to self-cure | 655 or higher | Digital reminders from day 3 | 12 days past due |
+| 2, uncertain | 575 to 654 | Reminder, then call | 7 days past due |
+| 3, high risk | below 575 | Call first | 4 days past due |
 
+Segment 1 and 2 clients are offered the digital self-serve payment arrangement first, under the *Collections Digital Self-Serve: Programme Charter*.
 
 ## Pre-agency, placement and recovery parameters
 
@@ -52,6 +53,7 @@ The behaviour score is read on the first day an account becomes past due. Contac
 | Personal loan and line of credit | Interest rate reduced by up to 3.75 percentage points, never below the funding floor | up to 12 months | Retail Credit Underwriting |
 | Overdraft | Interest paused on a repayment plan | up to 12 months | Customer Support team lead |
 
+The reductions are effective from 2026-03-02. Options are described in the *Financial Hardship Programme: Staff Operating Guide*.
 
 ## Review triggers
 

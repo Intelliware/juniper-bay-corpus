@@ -11,7 +11,7 @@ review: 2026-04-01
 summary: "Superseded version of the Workplace Occupancy and Cost per Seat: Parameter Schedule, in force from 2025-10-01 until 2026-04-01."
 systems: [facilities]
 refers_to: [workplace-occupancy-and-cost-parameters, workplace-occupancy-and-cost]
-related: [workplace-occupancy-and-cost-parameters, workplace-consolidation-status-report, workplace-consolidation-charter, corporate-business-plan-fy2027]
+related: [workplace-occupancy-and-cost-parameters, workplace-consolidation-charter]
 superseded_by: workplace-occupancy-and-cost-parameters
 ---
 
@@ -23,16 +23,16 @@ superseded_by: workplace-occupancy-and-cost-parameters
 
 This schedule held the calibrated values for the *Workplace Occupancy and Cost per Seat* methodology. The Workplace Consolidation steering committee approves them each April, with the Chief Financial Officer approving the payback hurdle. The values are confidential because they affect negotiations with landlords and the timing of site decisions.
 
-## Current parameters
+## Parameters
 
 | Parameter | Value | Effective | Approved by |
 |---|---|---|---|
 | Target seat-sharing ratio, hub sites | 1.40 employees per seat | 2025-10-01 | Workplace Consolidation steering committee |
 | Target seat-sharing ratio, satellite sites | 1.15 employees per seat | 2025-10-01 | Workplace Consolidation steering committee |
-| Consolidation review threshold | 30 percent | 2025-10-01 | Workplace Consolidation steering committee |
-| Capacity pressure threshold | 85 percent | 2025-10-01 | Workplace Consolidation steering committee |
-| Cost per seat review ceiling | CAD 8,900 | 2025-10-01 | Head of Real Estate and Facilities |
-| Payback hurdle | 5 years | 2025-10-01 | Chief Financial Officer |
+| Consolidation review threshold | Sites with peak utilization below 30 percent for two quarters go into consolidation review | 2025-10-01 | Workplace Consolidation steering committee |
+| Capacity pressure threshold | Sites with peak utilization above 85 percent are flagged for capacity pressure | 2025-10-01 | Workplace Consolidation steering committee |
+| Cost per seat review ceiling | Sites costing more than CAD 8,900 per seat a year are reviewed | 2025-10-01 | Head of Real Estate and Facilities |
+| Payback hurdle | Consolidation business cases must pay back in 5 years or less | 2025-10-01 | Chief Financial Officer |
 
 ## Review triggers
 

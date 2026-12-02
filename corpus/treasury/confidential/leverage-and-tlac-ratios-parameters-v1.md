@@ -12,7 +12,7 @@ summary: "Superseded version of the Leverage and TLAC Ratio Calculation: Paramet
 systems: [capital-calc]
 policies: [capital-management-policy]
 refers_to: [leverage-and-tlac-ratios-parameters, leverage-and-tlac-ratios, capital-management-policy-limits-schedule]
-related: [leverage-and-tlac-ratios-parameters, capital-ratio-calculation-parameters, capital-management-policy, treasury-wholesale-funding-and-debt-investor-relations-procedure]
+related: [leverage-and-tlac-ratios-parameters]
 superseded_by: leverage-and-tlac-ratios-parameters
 ---
 
@@ -22,7 +22,7 @@ superseded_by: leverage-and-tlac-ratios-parameters
 
 ## Purpose
 
-This schedule lists the internal values used with the *Leverage and TLAC Ratio Calculation* methodology. The targets and the TLAC escalation trigger repeat those in the *Capital Management Policy: Limits and Delegated Authorities Schedule*, which is the source of record. The issuance planning trigger, the maturity ladder limit and the exposure contingency are set here. The Board leverage floor is in the *Risk Appetite Framework: Limits and Delegated Authorities Schedule*.
+This schedule listed the internal values used with the *Leverage and TLAC Ratio Calculation* methodology. The targets and the TLAC escalation trigger repeat those in the *Capital Management Policy: Limits and Delegated Authorities Schedule*, which is the source of record. The issuance planning trigger, the maturity ladder limit and the exposure contingency are set here. The Board leverage floor is in the *Risk Appetite Framework: Limits and Delegated Authorities Schedule*.
 
 ## Management levels
 

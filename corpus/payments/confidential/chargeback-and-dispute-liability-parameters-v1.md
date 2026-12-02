@@ -12,7 +12,7 @@ summary: "Superseded version of the Card Dispute and Chargeback Liability: Param
 systems: [cardinal, switchyard]
 policies: [fraud-mgmt-policy]
 refers_to: [chargeback-and-dispute-liability-parameters, chargeback-and-dispute-liability, fraud-mgmt-policy-limits-schedule]
-related: [chargeback-and-dispute-liability-parameters, chargeback-and-dispute-liability, fraud-mgmt-policy-limits-schedule, sop-card-dispute-chargeback]
+related: [chargeback-and-dispute-liability-parameters, fraud-mgmt-policy-limits-schedule, sop-card-dispute-chargeback, credit-card-pricing-and-parameters]
 superseded_by: chargeback-and-dispute-liability-parameters
 ---
 
@@ -36,7 +36,7 @@ This schedule held the calibrated values named in *Card Dispute and Chargeback L
 | Write-off authority, team lead | CAD 1,750 per case | 2025-10-15 | Payments Risk Committee |
 | Write-off authority, Head of Card Issuing Processing | CAD 15,000 per case | 2025-10-15 | Payments Risk Committee |
 | Write-off authority above the Head of Card Issuing Processing | Chief Risk Officer | 2025-10-15 | Payments Risk Committee |
-| Recovery-rate review trigger | 58.0% | 2025-10-15 | Payments Risk Committee |
+| Recovery-rate review trigger | Quarterly recovery rate below 58.0% | 2025-10-15 | Payments Risk Committee |
 
 The public commitments are unchanged: clients should raise a dispute within 60 days of the statement date, no fee is charged to investigate, most disputes resolve within 30 days and all within 90, and a provisional credit is reversed with at least 5 business days' notice.
 

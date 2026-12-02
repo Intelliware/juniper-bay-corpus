@@ -12,7 +12,7 @@ summary: "Superseded version of the IFRS 17 Insurance Contract Measurement: Para
 systems: [actuarial-engine, anchor]
 policies: [accounting-policy-manual]
 refers_to: [ifrs17-measurement-parameters, ifrs17-measurement]
-related: [ifrs17-measurement-parameters, insurance-risk-committee-minutes-2026-01, ifrs-17-sustainment-and-automation-status-report, term-life-pricing-and-parameters]
+related: [ifrs17-measurement-parameters, insurance-risk-committee-minutes-2026-01, term-life-pricing-and-parameters]
 superseded_by: ifrs17-measurement-parameters
 ---
 
@@ -22,7 +22,7 @@ superseded_by: ifrs17-measurement-parameters
 
 ## Purpose and status
 
-This schedule holds the current calibrated parameters for *IFRS 17 Insurance Contract Measurement*. It is confidential to Insurance because the confidence level and the illiquidity premiums affect reported profit and are disclosed only at the level the standard requires. Soundings carries a copy of each value and the Head of Actuarial confirms the match after each change. The Insurance Risk and Conduct Committee approves changes before the next quarter close.
+This schedule held the calibrated parameters for *IFRS 17 Insurance Contract Measurement*. It is confidential to Insurance because the confidence level and the illiquidity premiums affect reported profit and are disclosed only at the level the standard requires. Soundings carries a copy of each value and the Head of Actuarial confirms the match after each change. The Insurance Risk and Conduct Committee approves changes before the next quarter close.
 
 ## Parameters
 
@@ -32,7 +32,7 @@ This schedule holds the current calibrated parameters for *IFRS 17 Insurance Con
 | Risk adjustment confidence level, liability for incurred claims (PAA) | 75th percentile | 2025-08-18 | Insurance Risk and Conduct Committee |
 | Illiquidity premium, Mortgage Protection Insurance and Term Life Insurance | 35 basis points | 2025-08-18 | Insurance Risk and Conduct Committee |
 | Illiquidity premium, Loan and Line Protection | 25 basis points | 2025-08-18 | Insurance Risk and Conduct Committee |
-| PAA onerous test trigger | 100% | 2025-08-18 | Head of Actuarial and Appointed Actuary |
+| PAA onerous test trigger | combined ratio above 100% | 2025-08-18 | Head of Actuarial and Appointed Actuary |
 | Coverage units, Term Life Insurance | policies in force | 2025-08-18 | Appointed Actuary |
 | Coverage units, Mortgage Protection Insurance | insured balance at year end | 2025-08-18 | Appointed Actuary |
 | Coverage units, Health and Dental Insurance | plan-months | 2025-08-18 | Appointed Actuary |

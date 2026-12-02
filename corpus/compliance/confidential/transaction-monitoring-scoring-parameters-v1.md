@@ -11,7 +11,7 @@ review: 2026-06-01
 summary: "Superseded version of the Transaction Monitoring Scenarios and Alert Scoring: Parameter Schedule, in force from 2025-09-15 until 2026-06-01."
 systems: [undertow, tributary]
 refers_to: [transaction-monitoring-scoring-parameters, transaction-monitoring-scoring]
-related: [transaction-monitoring-scoring-parameters, transaction-monitoring-scoring, aml-atf-policy-limits-schedule, aml-committee-minutes-2026-05]
+related: [transaction-monitoring-scoring-parameters, aml-committee-minutes-2026-05, sop-tm-threshold-tuning]
 superseded_by: transaction-monitoring-scoring-parameters
 ---
 
@@ -21,7 +21,7 @@ superseded_by: transaction-monitoring-scoring-parameters
 
 ## Purpose
 
-This schedule held the calibrated values read by Undertow for alert scoring under the *Transaction Monitoring Scenarios and Alert Scoring* methodology. It is confidential because knowing the scoring would help someone shape activity to stay below the review bands. The scenario thresholds (the structuring, rapid movement, wire velocity, higher-risk jurisdiction and dormant account triggers) and the rule for changing them are in the *Enterprise AML/ATF and Sanctions Policy: Limits and Delegated Authorities Schedule* and are not repeated here. The AML/ATF Oversight Committee approved this schedule at its May 2026 meeting, alongside the lowered structuring threshold.
+This schedule held the calibrated values read by Undertow for alert scoring under the *Transaction Monitoring Scenarios and Alert Scoring* methodology. It is confidential because knowing the scoring would help someone shape activity to stay below the review bands. The scenario thresholds (the structuring, rapid movement, wire velocity, higher-risk jurisdiction and dormant account triggers) and the rule for changing them are in the *Enterprise AML/ATF and Sanctions Policy: Limits and Delegated Authorities Schedule* and are not repeated here.
 
 ## Base scores
 
@@ -50,7 +50,7 @@ The ratio r is the observed measure divided by the scenario threshold.
 | Uplift, client rated high | +20% |
 | Uplift, politically exposed person or head of an international organization | +25% |
 | Network uplift, link to a suspicious transaction report subject | +10 points |
-| Priority: auto-close | Below 40 |
+| Priority: auto-close | Score below 40 |
 | Priority: Level 1 review | 40 to 69 |
 | Priority: Level 2 review and case | 70 or above |
 | Quality assurance sample of auto-closed alerts | 5% a month |

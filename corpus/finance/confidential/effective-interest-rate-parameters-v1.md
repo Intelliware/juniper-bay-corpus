@@ -12,7 +12,7 @@ summary: "Superseded version of the Effective Interest Rate Method for Loan Fees
 systems: [anchor, keelson, mooring-servicing]
 policies: [accounting-policy-manual]
 refers_to: [effective-interest-rate-parameters, effective-interest-rate, accounting-policy-manual]
-related: [effective-interest-rate-parameters, effective-interest-rate, accounting-policy-manual, fixed-mortgage-pricing-and-parameters]
+related: [effective-interest-rate-parameters, accounting-policy-manual]
 superseded_by: effective-interest-rate-parameters
 ---
 
@@ -35,9 +35,9 @@ This schedule held the calibrated values named in *Effective Interest Rate Metho
 | Expected life, auto loan | 39 months | 2025-08-03 | Accounting Policy Committee |
 | Cost capitalisation threshold | CAD 75 per loan | 2025-08-03 | Head of Accounting Policy |
 | Fee recognition threshold | CAD 35 per loan | 2025-08-03 | Head of Accounting Policy |
-| Line for an individual EIR schedule | CAD 2.0 million | 2025-08-03 | Head of Accounting Policy |
-| Catch-up trigger, change in expected life | 6 months | 2025-08-03 | Accounting Policy Committee |
-| Catch-up trigger, size | CAD 1.0 million | 2025-08-03 | Accounting Policy Committee |
+| Line for an individual EIR schedule | Loans above CAD 2.0 million | 2025-08-03 | Head of Accounting Policy |
+| Catch-up trigger, change in expected life | 6 months or more for a product | 2025-08-03 | Accounting Policy Committee |
+| Catch-up trigger, size | Net catch-up above CAD 1.0 million for a quarter | 2025-08-03 | Accounting Policy Committee |
 
 ## Review triggers
 

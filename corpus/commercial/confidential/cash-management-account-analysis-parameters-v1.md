@@ -12,7 +12,7 @@ summary: "Superseded version of the Business Account Analysis and Earnings Credi
 systems: [portside, tidewater]
 products: [cash-management]
 refers_to: [cash-management-account-analysis-parameters, cash-management-account-analysis]
-related: [cash-management-account-analysis-parameters, cash-management-pricing-and-parameters, business-fee-guide, cash-management-operating-guide]
+related: [cash-management-account-analysis-parameters, cash-management-operating-guide]
 superseded_by: cash-management-account-analysis-parameters
 ---
 

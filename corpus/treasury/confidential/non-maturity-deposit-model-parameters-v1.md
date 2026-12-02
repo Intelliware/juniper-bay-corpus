@@ -12,7 +12,7 @@ summary: "Superseded version of the Non-Maturity Deposit Replicating Portfolio: 
 systems: [keystone-alm, tidewater]
 policies: [irrbb-policy, ftp-policy, model-risk-policy]
 refers_to: [non-maturity-deposit-model-parameters, non-maturity-deposit-model, irrbb-policy-limits-schedule]
-related: [non-maturity-deposit-model-parameters, funds-transfer-pricing-parameters, ftp-policy, irrbb-policy]
+related: [non-maturity-deposit-model-parameters, ftp-policy, irrbb-policy, alco-minutes-2026-01]
 superseded_by: non-maturity-deposit-model-parameters
 ---
 
@@ -35,6 +35,7 @@ This schedule held the calibrated values for the *Non-Maturity Deposit Replicati
 | Core share cap, high-interest savings | 42.0% | 2025-10-01 | ALCO |
 | Core share cap, business operating accounts | 60.0% | 2025-10-01 | ALCO |
 
+The statistical core share is used unless it exceeds the segment cap, in which case the cap applies. The supervisory caps still apply on top.
 
 ## Deposit betas
 
@@ -49,7 +50,7 @@ This schedule held the calibrated values for the *Non-Maturity Deposit Replicati
 
 | Segment | 1 month | 12 months | 36 months | 60 months |
 |---|---|---|---|---|
-| Retail chequing | 10% | 15% | 35% | 40% |
+| Retail chequing | 12% | 18% | 35% | 35% |
 | Retail savings | 30% | 40% | 30% | 0% |
 | High-interest savings | 45% | 40% | 15% | 0% |
 

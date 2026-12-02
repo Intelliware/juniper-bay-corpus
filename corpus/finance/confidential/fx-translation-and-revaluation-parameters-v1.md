@@ -12,7 +12,7 @@ summary: "Superseded version of the Foreign Currency Translation and Revaluation
 systems: [anchor, market-data-hub]
 policies: [accounting-policy-manual]
 refers_to: [fx-translation-and-revaluation-parameters, fx-translation-and-revaluation, sop-fx-revaluation]
-related: [fx-translation-and-revaluation-parameters, fx-translation-and-revaluation, sop-fx-revaluation, finance-quarterly-review-fy2026-q4]
+related: [fx-translation-and-revaluation-parameters]
 superseded_by: fx-translation-and-revaluation-parameters
 ---
 
@@ -28,14 +28,14 @@ This schedule held the calibrated values named in *Foreign Currency Translation 
 
 | Parameter | Value | Effective | Approving body |
 |---|---|---|---|
-| Closing-rate snapshot time | 16:30 ET | 2025-07-17 | Head of Financial Reporting |
+| Closing-rate snapshot time | 16:30 ET on the last business day of the month | 2025-07-17 | Head of Financial Reporting |
 | Independent check rate | Bank of Canada daily rate for the same business day | 2025-07-17 | Head of Financial Reporting |
-| Rate source tolerance | 0.10% | 2025-07-17 | Head of Financial Reporting |
-| Switch to daily average rates | 3.50% | 2025-07-17 | Head of Financial Reporting |
+| Rate source tolerance | Ticker snapshot within 0.10% of the independent rate | 2025-07-17 | Head of Financial Reporting |
+| Switch to daily average rates | When a currency moves more than 3.50% from its opening rate within the month | 2025-07-17 | Head of Financial Reporting |
 | Revaluation tolerance, per ledger account | CAD 8,500 unexplained difference per month | 2025-07-17 | Head of Financial Reporting |
 | Revaluation tolerance, total | CAD 340,000 unexplained difference per month | 2025-07-17 | Head of Financial Reporting |
-| Hedge effectiveness review band | 80% to 125% | 2025-07-17 | Head of Financial Reporting, with the Group Treasurer |
-| Monthly hedge assessment | Day 5 | 2025-07-17 | Head of Financial Reporting |
+| Hedge effectiveness review band | Dollar-offset ratio outside 80% to 125% for a month | 2025-07-17 | Head of Financial Reporting, with the Group Treasurer |
+| Monthly hedge assessment | Day 5 of the close | 2025-07-17 | Head of Financial Reporting |
 
 ## Review triggers
 

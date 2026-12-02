@@ -12,7 +12,7 @@ summary: "Superseded version of the Commercial Loan Risk-Based Pricing: Paramete
 systems: [fathom, riskrate, keystone-alm]
 policies: [wholesale-credit-policy, ftp-policy]
 refers_to: [commercial-loan-pricing-parameters, commercial-loan-pricing]
-related: [commercial-loan-pricing-parameters, commercial-term-loan-pricing-and-parameters, commercial-credit-forum-minutes-2026-01, sop-commercial-loan-pricing-exceptions]
+related: [commercial-loan-pricing-parameters]
 superseded_by: commercial-loan-pricing-parameters
 ---
 
@@ -22,7 +22,7 @@ superseded_by: commercial-loan-pricing-parameters
 
 ## Purpose and status
 
-This schedule gives the current calibrated parameters for *Commercial Loan Risk-Based Pricing*. It is confidential to Business and Commercial Banking. Product rate floors (for example the term loan and operating line floors) remain in each product's *Pricing and Risk Parameters* document; this schedule governs the model price above those floors. Funds transfer prices and liquidity premiums are set by Corporate Treasury under the Funds Transfer Pricing Policy and are not repeated here.
+This schedule gave the calibrated parameters for *Commercial Loan Risk-Based Pricing*. It is confidential to Business and Commercial Banking. Product rate floors (for example the term loan and operating line floors) remain in each product's *Pricing and Risk Parameters* document; this schedule governs the model price above those floors. Funds transfer prices and liquidity premiums are set by Corporate Treasury under the Funds Transfer Pricing Policy and are not repeated here.
 
 ## Parameters
 
@@ -36,9 +36,9 @@ This schedule gives the current calibrated parameters for *Commercial Loan Risk-
 | Cost-to-serve, equipment finance | 0.60% of average drawn balance | 2025-07-14 | Commercial Credit Forum |
 | Target margin | 0.25% of drawn balance | 2025-07-14 | Commercial Credit Forum |
 | Relationship RAROC floor for exceptions | 11.0% | 2025-07-14 | Senior Credit Committee |
-| Exception authority, Relationship Director | 0.10 | 2025-07-14 | Chief Commercial Credit Officer |
-| Exception authority, Head of Commercial Banking (mid-market) | 0.25 | 2025-07-14 | Chief Commercial Credit Officer |
-| Exception authority, Chief Commercial Credit Officer | 0.40 | 2025-07-14 | Senior Credit Committee |
+| Exception authority, Relationship Director | up to 0.10 percentage points below the required margin | 2025-07-14 | Chief Commercial Credit Officer |
+| Exception authority, Head of Commercial Banking (mid-market) | up to 0.25 percentage points below the required margin | 2025-07-14 | Chief Commercial Credit Officer |
+| Exception authority, Chief Commercial Credit Officer | up to 0.40 percentage points below the required margin | 2025-07-14 | Senior Credit Committee |
 
 Anything beyond the Chief Commercial Credit Officer's authority, or any exception where RAROC falls below the relationship floor, goes to the Senior Credit Committee.
 

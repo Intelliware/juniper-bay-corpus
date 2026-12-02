@@ -12,7 +12,7 @@ summary: "Superseded version of the Insurance Subsidiary Capital Ratio: Paramete
 systems: [actuarial-engine]
 policies: [capital-management-policy]
 refers_to: [insurance-capital-ratio-parameters, insurance-capital-ratio]
-related: [insurance-capital-ratio-parameters, insurance-strategy-fy2027, insurance-business-plan-fy2027, insurance-risk-committee-minutes-2026-09]
+related: [insurance-capital-ratio-parameters]
 superseded_by: insurance-capital-ratio-parameters
 ---
 
@@ -22,7 +22,7 @@ superseded_by: insurance-capital-ratio-parameters
 
 ## Purpose and status
 
-This schedule holds the internal capital levels for *Insurance Subsidiary Capital Ratio*. OSFI's supervisory targets (100% total and 70% core) and minimums (90% and 55%) are public and are in the methodology. The internal operating target for the total ratio is the 147.5% shown in *Insurance Strategy FY2027*; it is repeated here so that all levels are in one place. Soundings carries copies and the Appointed Actuary confirms the match after each change. The Board's Risk Committee receives these levels with the annual capital plan.
+This schedule held the internal capital levels for *Insurance Subsidiary Capital Ratio*. OSFI's supervisory targets (100% total and 70% core) and minimums (90% and 55%) are public and are in the methodology. Soundings carries copies and the Appointed Actuary confirms the match after each change. The Board's Risk Committee receives these levels with the annual capital plan.
 
 ## Parameters
 

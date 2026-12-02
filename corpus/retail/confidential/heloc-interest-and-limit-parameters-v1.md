@@ -12,7 +12,7 @@ summary: "Superseded version of the Home Equity Line Interest and Readvanceable 
 systems: [keelson, mooring-servicing]
 products: [home-equity-line]
 refers_to: [heloc-interest-and-limit-parameters, heloc-interest-and-limit, home-equity-line-pricing-and-parameters]
-related: [heloc-interest-and-limit-parameters, home-equity-line-pricing-and-parameters, sop-heloc-limit-review, variable-rate-mortgage-trigger-rate-parameters]
+related: [heloc-interest-and-limit-parameters, home-equity-line-pricing-and-parameters, sop-heloc-limit-review]
 superseded_by: heloc-interest-and-limit-parameters
 ---
 
@@ -27,9 +27,9 @@ This schedule held the calibrated values for the *Home Equity Line Interest and 
 | Parameter | Value | Effective | Approving body |
 |---|---|---|---|
 | Spread, tier 1 (bureau score 700 and above) | prime plus 0.45 percentage points | 2025-11-03 | Retail Pricing Committee |
-| Spread, tier 2 (bureau score 660 to 699) | prime plus 0.65 | 2025-11-03 | Retail Pricing Committee |
+| Spread, tier 2 (bureau score 660 to 699) | prime plus 0.65 percentage points | 2025-11-03 | Retail Pricing Committee |
 | Minimum line limit | CAD 12,000 | 2025-11-03 | Head of Mortgages and Home Equity |
-| Overlimit tolerance | 1.0%, maximum CAD 2,500 | 2025-11-03 | Chief Retail Credit Officer |
+| Overlimit tolerance | 1.0% of the limit, to a maximum of CAD 2,500 | 2025-11-03 | Chief Retail Credit Officer |
 
 The tolerance applies only to interest, fees and pending items that post after an advance; a client advance above the limit is always declined.
 
@@ -38,5 +38,6 @@ The tolerance applies only to interest, fees and pending items that post after a
 The Head of Mortgages and Home Equity reviews the schedule when:
 
 - the tier 2 share of balances exceeds 22% of the line book;
+- the number of lines frozen after a valuation falls by more than 10% from the previous quarter;
 - more than 0.9% of lines sit in overlimit status at month end;
 - OSFI changes the treatment of revolving mortgage balances.

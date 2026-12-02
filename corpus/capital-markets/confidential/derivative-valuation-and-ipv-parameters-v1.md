@@ -22,7 +22,7 @@ superseded_by: derivative-valuation-and-ipv-parameters
 
 ## Purpose
 
-This schedule holds the current tolerances and escalation thresholds used by Capital Markets Middle Office when it compares desk marks with independent prices under *Derivative Valuation and Independent Price Verification*. The tolerances sit inside the whole-bank limits in the *Market Risk Policy: Limits and Delegated Authorities Schedule*. Desk limits are held in the *Trading Book Limits and Delegation Policy: Limits and Delegated Authorities Schedule*.
+This schedule held the tolerances and escalation thresholds used by Capital Markets Middle Office when it compares desk marks with independent prices under *Derivative Valuation and Independent Price Verification*. The tolerances sit inside the whole-bank limits in the *Market Risk Policy: Limits and Delegated Authorities Schedule*. Desk limits are held in the *Trading Book Limits and Delegation Policy: Limits and Delegated Authorities Schedule*.
 
 ## Tolerances by product
 
@@ -30,12 +30,12 @@ A difference larger than the tolerance is a breach. Differences are measured in 
 
 | Product class | Tolerance | Effective | Approved by |
 |---|---|---|---|
-| Government of Canada bonds | 1.0 basis point | 2025-11-03 | Valuation Committee |
-| Provincial and investment-grade corporate bonds | 8 basis points | 2025-11-03 | Valuation Committee |
+| Government of Canada bonds | 1.0 basis points of yield | 2025-11-03 | Valuation Committee |
+| Provincial and investment-grade corporate bonds | 8 basis points of yield | 2025-11-03 | Valuation Committee |
 | High-yield bonds | 35 basis points of yield | 2025-11-03 | Valuation Committee |
 | Vanilla CAD and USD swaps, par rate | 1.5 basis points | 2025-11-03 | Valuation Committee |
 | FX spot and forwards | 4.0 pips | 2025-11-03 | Valuation Committee |
-| Swaption volatility | 1.0 volatility point | 2025-11-03 | Valuation Committee |
+| Swaption volatility | 1.0 volatility points | 2025-11-03 | Valuation Committee |
 
 ## Escalation thresholds
 

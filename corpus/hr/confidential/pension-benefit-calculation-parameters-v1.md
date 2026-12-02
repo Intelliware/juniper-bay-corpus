@@ -11,7 +11,7 @@ review: 2026-05-01
 summary: "Superseded version of the Pension Benefit Calculation: Parameter Schedule, in force from 2026-01-01 until 2026-05-01."
 systems: [crewlist]
 refers_to: [pension-benefit-calculation-parameters, pension-benefit-calculation]
-related: [pension-benefit-calculation-parameters, compensation-policy-limits-schedule, hr-committee-minutes-2026-05, hr-business-plan-fy2027]
+related: [pension-benefit-calculation-parameters]
 superseded_by: pension-benefit-calculation-parameters
 ---
 
@@ -21,16 +21,16 @@ superseded_by: pension-benefit-calculation-parameters
 
 ## Purpose
 
-This schedule holds the plan terms that the *Pension Benefit Calculation* methodology treats as parameters. Changes to the defined benefit formula are plan amendments, approved by the Human Resources Committee of the Board and filed with OSFI. The defined contribution match is reviewed annually by the Head of Total Rewards and approved by the Committee.
+This schedule held the plan terms that the *Pension Benefit Calculation* methodology treats as parameters. Changes to the defined benefit formula are plan amendments, approved by the Human Resources Committee of the Board and filed with OSFI. The defined contribution match is reviewed annually by the Head of Total Rewards and approved by the Committee.
 
-## Current parameters
+## Parameters
 
 | Parameter | Value | Effective | Approved by |
 |---|---|---|---|
-| Accrual rate below the average YMPE | 1.30 percent | 2026-01-01 | Human Resources Committee of the Board |
-| Accrual rate above the average YMPE | 1.80 percent | 2026-01-01 | Human Resources Committee of the Board |
+| Accrual rate below the average YMPE | 1.30 percent of best average earnings up to the average YMPE | 2026-01-01 | Human Resources Committee of the Board |
+| Accrual rate above the average YMPE | 1.80 percent of best average earnings above the average YMPE | 2026-01-01 | Human Resources Committee of the Board |
 | Averaging period | Best three consecutive years | 2026-01-01 | Human Resources Committee of the Board |
-| Unreduced retirement age | age 60 | 2026-01-01 | Human Resources Committee of the Board |
+| Unreduced retirement age | Unreduced from age 60 | 2026-01-01 | Human Resources Committee of the Board |
 | Early retirement reduction | 3.0 percent per year | 2026-01-01 | Human Resources Committee of the Board |
 | Defined contribution match rate | 80 percent of employee contributions | 2026-01-01 | Human Resources Committee of the Board |
 | Defined contribution match ceiling | Up to 6.5 percent of pensionable earnings | 2026-01-01 | Human Resources Committee of the Board |

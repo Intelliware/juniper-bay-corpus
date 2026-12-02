@@ -11,7 +11,7 @@ review: 2026-03-09
 summary: "Superseded version of the Underwriting Fee and Syndicate Economics: Parameter Schedule, in force from 2025-09-08 until 2026-03-09."
 systems: [deal-pipeline]
 refers_to: [underwriting-fee-allocation-parameters, underwriting-fee-allocation]
-related: [underwriting-fee-allocation-parameters, ecm-operating-guide, dcm-operating-guide, capital-markets-business-plan-fy2027]
+related: [underwriting-fee-allocation-parameters]
 superseded_by: underwriting-fee-allocation-parameters
 ---
 
@@ -40,10 +40,11 @@ This schedule held the calibrated values behind *Underwriting Fee and Syndicate 
 
 | Parameter | Equity offerings | Debt offerings |
 |---|---|---|
-| Management fee | 17.5% | 12.5% |
-| Underwriting fee | 22.5% | 32.5% |
+| Management fee | 20.0% | 15.0% |
+| Underwriting fee | 20.0% | 30.0% |
 | Selling concession | 60.0% | 55.0% |
 
+They are approved by the Head of Investment Banking.
 
 ## Internal revenue sharing with Corporate Banking
 

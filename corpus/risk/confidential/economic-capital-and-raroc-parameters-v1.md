@@ -11,7 +11,7 @@ review: 2026-04-01
 summary: "Superseded version of the Economic Capital and Risk-Adjusted Return: Parameter Schedule, in force from 2025-10-01 until 2026-04-01."
 systems: [meridian-risk, capital-calc]
 refers_to: [economic-capital-and-raroc-parameters, economic-capital-and-raroc]
-related: [economic-capital-and-raroc-parameters, economic-capital-and-raroc, risk-appetite-framework-limits-schedule, capital-management-policy-limits-schedule]
+related: [economic-capital-and-raroc-parameters, risk-appetite-framework-limits-schedule, capital-management-policy-limits-schedule]
 superseded_by: economic-capital-and-raroc-parameters
 ---
 

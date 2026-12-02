@@ -12,7 +12,7 @@ summary: "Superseded version of the Fund Net Asset Value and Management Expense 
 systems: [fund-admin, galleon]
 products: [jb-mutual-funds]
 refers_to: [fund-nav-and-mer-parameters, fund-nav-and-mer, jb-mutual-funds-pricing-and-parameters]
-related: [fund-nav-and-mer-parameters, jb-mutual-funds-operating-guide, wealth-investment-committee-minutes-2026-05, sop-fund-nav-oversight]
+related: [fund-nav-and-mer-parameters]
 superseded_by: fund-nav-and-mer-parameters
 ---
 
@@ -22,7 +22,7 @@ superseded_by: fund-nav-and-mer-parameters
 
 ## Purpose and status
 
-This schedule holds the calibrated parameters for *Fund Net Asset Value and Management Expense Ratio*. The Series A management fees (0.42% money market, 0.97% fixed income, 1.58% balanced and 1.83% equity) and the rule that Series F is 0.85 percentage points lower than Series A are owned by *Juniper Bay Mutual Funds: Pricing and Risk Parameters*; they are shown for the worked example only. Money market funds are valued at amortized cost and have no Series F. Navigator Fund Services carries copies of every value and the fund accounting lead confirms the match after each change.
+This schedule held the calibrated parameters for *Fund Net Asset Value and Management Expense Ratio*. The Series A management fees (0.42% money market, 0.97% fixed income, 1.58% balanced and 1.83% equity) and the rule that Series F is 0.85 percentage points lower than Series A are owned by *Juniper Bay Mutual Funds: Pricing and Risk Parameters*; they are shown for the worked example only. Money market funds are valued at amortized cost and have no Series F. Navigator Fund Services carries copies of every value and the fund accounting lead confirms the match after each change.
 
 ## Parameters
 
@@ -33,8 +33,8 @@ This schedule holds the calibrated parameters for *Fund Net Asset Value and Mana
 | NAV error materiality, non-money-market funds | 0.5% of NAV per unit | 2025-09-08 | Chief Investment Officer, Juniper Bay Asset Management |
 | NAV error materiality, money market funds | 0.25% of NAV per unit | 2025-09-08 | Chief Investment Officer, Juniper Bay Asset Management |
 | Investor-level compensation threshold | CAD 10 per investor per transaction | 2025-09-08 | Head of Juniper Bay Asset Management |
-| Fair-value trigger | 2.0% | 2025-09-08 | Chief Investment Officer, Juniper Bay Asset Management |
-| Stale price rule | 10 business days | 2025-09-08 | Head of Juniper Bay Asset Management |
+| Fair-value trigger | reference index move of 2.0% after the local market close | 2025-09-08 | Chief Investment Officer, Juniper Bay Asset Management |
+| Stale price rule | a price unchanged for 10 business days is reviewed | 2025-09-08 | Head of Juniper Bay Asset Management |
 
 Series F management fees follow the 0.85 percentage point rule: fixed income 0.12%, balanced 0.73% and equity 0.98%.
 

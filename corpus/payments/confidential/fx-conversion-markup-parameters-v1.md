@@ -12,7 +12,7 @@ summary: "Superseded version of the Foreign Exchange Conversion Rate and Markup:
 systems: [flux-fx, current, cardinal]
 policies: [payments-risk-policy]
 refers_to: [fx-conversion-markup-parameters, fx-conversion-markup, international-wire-pricing-and-parameters]
-related: [fx-conversion-markup-parameters, fx-conversion-markup, international-wire-pricing-and-parameters, fx-services-pricing-and-parameters]
+related: [fx-conversion-markup-parameters, international-wire-pricing-and-parameters, fx-services-pricing-and-parameters, payments-risk-policy-limits-schedule]
 superseded_by: fx-conversion-markup-parameters
 ---
 

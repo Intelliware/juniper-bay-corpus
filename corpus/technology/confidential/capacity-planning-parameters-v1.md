@@ -11,7 +11,7 @@ review: 2026-05-15
 summary: "Superseded version of the Infrastructure Capacity Planning: Parameter Schedule, in force from 2025-11-14 until 2026-05-15."
 systems: [mainframe, private-cloud, cloud-platform]
 refers_to: [capacity-planning-parameters, capacity-planning]
-related: [capacity-planning-parameters, sop-capacity-review, mainframe-modernization-status-report, technology-strategy-fy2027]
+related: [capacity-planning-parameters, sop-capacity-review]
 superseded_by: capacity-planning-parameters
 ---
 
@@ -23,16 +23,16 @@ superseded_by: capacity-planning-parameters
 
 This schedule held the calibrated values behind the *Infrastructure Capacity Planning* methodology. The Head of Infrastructure and Cloud proposes them each May and the Technology and Cyber Risk Committee approves them. Headroom below the amber threshold starts a funded plan; headroom below the red threshold is reported to the Committee.
 
-## Current parameters
+## Parameters
 
 | Parameter | Value | Effective | Approved by |
 |---|---|---|---|
-| Mainframe headroom | Amber 20.0, red 12.0 percent | 2025-11-14 | Technology and Cyber Risk Committee |
-| Private cloud headroom | Amber 25.0, red 15.0 percent | 2025-11-14 | Technology and Cyber Risk Committee |
-| Public cloud headroom | Amber 15.0, red 8.0 percent | 2025-11-14 | Technology and Cyber Risk Committee |
-| Payday uplift | 1.10 | 2025-11-14 | Head of Infrastructure and Cloud |
-| Tax season uplift | 1.15 | 2025-11-14 | Head of Infrastructure and Cloud |
-| Year-end uplift | 1.12 | 2025-11-14 | Head of Infrastructure and Cloud |
+| Mainframe headroom | Amber below 20.0 percent; red below 12.0 percent | 2025-11-14 | Technology and Cyber Risk Committee |
+| Private cloud headroom | Amber below 25.0 percent; red below 15.0 percent | 2025-11-14 | Technology and Cyber Risk Committee |
+| Public cloud headroom | Amber below 15.0 percent; red below 8.0 percent, against quotas and commitments | 2025-11-14 | Technology and Cyber Risk Committee |
+| Payday uplift | Payday uplift of 1.10 on the baseline peak | 2025-11-14 | Head of Infrastructure and Cloud |
+| Tax season uplift | Tax season uplift of 1.15 on the baseline peak, February to April | 2025-11-14 | Head of Infrastructure and Cloud |
+| Year-end uplift | Year-end uplift of 1.12 on the baseline peak, in October and the first week of November | 2025-11-14 | Head of Infrastructure and Cloud |
 | Planning horizon | 12 months | 2025-11-14 | Technology and Cyber Risk Committee |
 
 Where events overlap, the larger uplift applies; uplifts are not multiplied together.

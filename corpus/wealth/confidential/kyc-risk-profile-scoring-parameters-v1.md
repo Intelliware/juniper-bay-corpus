@@ -12,7 +12,7 @@ summary: "Superseded version of the Client Risk Profile Scoring: Parameter Sched
 systems: [compass]
 policies: [suitability-standard]
 refers_to: [kyc-risk-profile-scoring-parameters, kyc-risk-profile-scoring]
-related: [kyc-risk-profile-scoring-parameters, suitability-standard, full-service-brokerage-pricing-and-parameters, wealth-investment-committee-minutes-2026-05]
+related: [kyc-risk-profile-scoring-parameters, suitability-standard]
 superseded_by: kyc-risk-profile-scoring-parameters
 ---
 
@@ -28,26 +28,27 @@ This schedule held the calibrated values for *Client Risk Profile Scoring*. It i
 
 | Band | Tolerance score | Capacity score |
 |---|---|---|
-| Low | 0 to 23 | 0 to 27 |
-| Low-Medium | 24 to 41 | 28 to 44 |
-| Medium | 42 to 59 | 45 to 62 |
-| Medium-High | 60 to 77 | 63 to 81 |
-| High | 78 to 100 | 82 to 100 |
+| Low | 0 to 19 | 0 to 24 |
+| Low-Medium | 20 to 39 | 25 to 44 |
+| Medium | 40 to 59 | 45 to 64 |
+| Medium-High | 60 to 79 | 65 to 84 |
+| High | 80 to 100 | 85 to 100 |
 
+The questionnaire weights are 20, 15, 15, 10, 10, 10, 10 and 10, and the capacity factor weights are 30 (time horizon), 20, 20, 20 and 10.
 
 ## Other parameters
 
 | Parameter | Value | Effective | Approving body |
 |---|---|---|---|
-| Time horizon cap: Low | under 24 months | 2025-07-28 | Wealth Investment Committee |
-| Time horizon cap: Medium | under 60 months | 2025-07-28 | Wealth Investment Committee |
+| Time horizon cap: Low | horizon under 24 months | 2025-07-28 | Wealth Investment Committee |
+| Time horizon cap: Medium | horizon under 60 months | 2025-07-28 | Wealth Investment Committee |
 | Concentration limit, holdings one band above profile | 20% of the portfolio | 2025-07-28 | Head of Wealth Compliance |
 | Single issuer limit (excluding government and index funds) | 20% of the portfolio | 2025-07-28 | Head of Wealth Compliance |
 | Holdings two bands above profile | permitted up to 5% | 2025-07-28 | Head of Wealth Compliance |
-| Override authority, Regional Director, Wealth | 25% | 2025-07-28 | Head of Wealth Compliance |
-| Override authority, Head of Wealth Compliance | 35% | 2025-07-28 | Chief Compliance Officer |
+| Override authority, Regional Director, Wealth | above-profile holdings up to 25% | 2025-07-28 | Head of Wealth Compliance |
+| Override authority, Head of Wealth Compliance | above-profile holdings up to 35% | 2025-07-28 | Chief Compliance Officer |
 
-Beyond 29.5% an override is not available. An advisor has no authority to override. Every override is recorded in Compass with the client's signed acknowledgement of the added risk.
+Beyond 35% an override is not available. An advisor has no authority to override. Every override is recorded in Compass with the client's signed acknowledgement of the added risk.
 
 ## Review triggers
 

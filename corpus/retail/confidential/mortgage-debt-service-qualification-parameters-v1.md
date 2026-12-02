@@ -19,7 +19,7 @@ superseded_by: mortgage-debt-service-qualification-parameters
 
 **Superseded.** This version applied from 2025-09-01 until 2026-09-01. It was replaced by the *Mortgage Debt Service Ratios and Qualifying Rate: Parameter Schedule*, which holds the values in force now. Use the current schedule for any calculation, quote or decision made from 2026-09-01. This version is kept for the record: it explains the values behind decisions made while it applied, for example when a file is reviewed or a past calculation is checked.
 
-This schedule holds the retail operating values for the *Mortgage Debt Service Ratios and Qualifying Rate* methodology. The policy maximum GDS and TDS ratios, the internal stress overlay on the qualifying rate, the minimum bureau score for uninsured mortgages and the portfolio limit on loan-to-income are set in the *Residential Mortgage Underwriting Policy: Limits and Delegated Authorities Schedule* and are not restated here. The values below are tighter than those limits for files that Pilot approves automatically; a file between the auto-approval ratio and the policy maximum goes to an underwriter. All figures are fictional and illustrative.
+This schedule held the retail operating values for the *Mortgage Debt Service Ratios and Qualifying Rate* methodology. The policy maximum GDS and TDS ratios, the internal stress overlay on the qualifying rate, the minimum bureau score for uninsured mortgages and the portfolio limit on loan-to-income are set in the *Residential Mortgage Underwriting Policy: Limits and Delegated Authorities Schedule* and are not restated here. The values below are tighter than those limits for files that Pilot approves automatically; a file between the auto-approval ratio and the policy maximum goes to an underwriter. All figures are fictional and illustrative.
 
 ## Parameters
 
@@ -30,7 +30,7 @@ This schedule holds the retail operating values for the *Mortgage Debt Service R
 | Rental income recognition | 65% of gross rent | 2025-09-01 | Head of Retail Credit Risk Strategy |
 | Pilot auto-approval GDS | 36.0% | 2025-09-01 | Chief Retail Credit Officer |
 | Pilot auto-approval TDS | 41.5% | 2025-09-01 | Chief Retail Credit Officer |
-| Senior underwriter referral on loan-to-income | 4.3 times | 2025-09-01 | Head of Retail Credit Risk Strategy |
+| Senior underwriter referral on loan-to-income | 4.3 times income | 2025-09-01 | Head of Retail Credit Risk Strategy |
 | Loan-to-income early-warning level | 7.8% of monthly new uninsured volume above 4.5 times income | 2025-09-01 | Chief Retail Credit Officer |
 
 ## Review triggers

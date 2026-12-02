@@ -12,7 +12,7 @@ summary: "Superseded version of the Next-Best-Action Scoring: Parameter Schedule
 systems: [wavelength, estuary]
 policies: [model-risk-policy, fair-treatment]
 refers_to: [next-best-action-scoring-parameters, next-best-action-scoring, fair-treatment]
-related: [next-best-action-scoring-parameters, next-best-action-scoring, digital-strategy-fy2027, model-risk-policy-limits-schedule]
+related: [next-best-action-scoring-parameters, model-risk-policy-limits-schedule]
 superseded_by: next-best-action-scoring-parameters
 ---
 
@@ -40,9 +40,9 @@ This schedule held the calibrated values named in *Next-Best-Action Scoring*. It
 | Control group size | 3.0% of eligible clients per action | 2025-12-15 | Head of Personalization and Digital Marketing |
 | Cooling-off after a declined offer | 21 days | 2025-12-15 | Head of Personalization and Digital Marketing |
 | Cooling-off after 3 ignored impressions | 10 days | 2025-12-15 | Head of Personalization and Digital Marketing |
-| Suppression after a complaint on the topic | 60 days | 2025-12-15 | Chief Compliance Officer |
+| Suppression after a complaint on the topic | 60 days from closure | 2025-12-15 | Chief Compliance Officer |
 | Suppression after the end of a hardship arrangement | 45 days | 2025-12-15 | Chief Compliance Officer |
-| Quiet hours for push and email | 22:00 to 08:00 | 2025-12-15 | Head of Personalization and Digital Marketing |
+| Quiet hours for push and email | No sends between 22:00 and 08:00 local time | 2025-12-15 | Head of Personalization and Digital Marketing |
 
 Clients with a vulnerability flag receive no sales offers while the flag is active, and the rule has no time limit.
 
