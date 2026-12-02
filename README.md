@@ -14,7 +14,7 @@ The document library of a fictional Canadian tier 1 bank, Juniper Bay Financial 
 | Divisions | Personal Banking, Business and Commercial Banking, Wealth Management, Insurance, Payments, Capital Markets, Corporate Treasury, Digital Banking, Technology and Operations, Risk, Compliance, Finance, Human Resources, Corporate Office |
 | World model | 102 systems, 92 products, 68 policies, 25 committees, 97 calculation methodologies, 167 standard operating procedures, the real regulators and laws documents cite |
 | How the bank calculates | Each methodology is internal: formula, variables, conventions and a worked example. The bank's calibrated values are in 90 confidential parameter schedules |
-| Facts | 2,160 facts (136 mirrored from openCG), with 2,953 leak terms |
+| Facts | 2,189 facts (136 mirrored from openCG), with 2,983 leak terms |
 | Questions | 618 benchmark questions, each with an answer key: 293 lookups, 100 calculations that combine a methodology with its confidential parameters, 47 that ask for a value a superseded document gets wrong, 43 that name a system only by a business description, 33 that combine three or more documents, and 102 with no answer in the corpus. Most answers are confidential, and an internal document refers to them |
 
 People appear by role only. Systems, vendors and products are fictional or unnamed. Real regulators and laws are named but never quoted.
