@@ -131,7 +131,7 @@
   answer: "Juniper Bay Securities USA LLC, registered with the SEC and FINRA."
   answer_doc: capital-markets-overview
   persona_domain: public
-  fictional: false
+  fictional: true
   expect:
     phrases:
       - {any_of: ["Juniper Bay Securities USA"]}

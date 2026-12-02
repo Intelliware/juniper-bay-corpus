@@ -114,7 +114,7 @@
   answer: "Up to 15% of the original principal."
   answer_doc: fixed-mortgage-product-sheet
   persona_domain: public
-  fictional: false
+  fictional: true
   expect:
     values:
       - {value: 15, unit: "%"}

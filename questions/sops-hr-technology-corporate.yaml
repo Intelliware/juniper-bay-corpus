@@ -74,7 +74,7 @@
   answer: "The President and Chief Executive Officer and the Chair of the Risk Committee of the Board, after Legal completes sanctions screening."
   answer_doc: sop-cyber-incident-response
   persona_domain: technology
-  fictional: false
+  fictional: true
   expect:
     phrases:
       - {any_of: ["Chief Executive Officer", "CEO"]}
@@ -85,7 +85,7 @@
   answer: "The audit lead approves a first extension for medium and low-rated issues; high-rated issues and any second extension need the Chief Auditor, who informs the Audit Committee."
   answer_doc: sop-audit-issue-validation
   persona_domain: internal
-  fictional: false
+  fictional: true
   expect:
     phrases:
       - {any_of: ["audit lead"]}
@@ -106,7 +106,7 @@
   answer: "Helm removes it automatically at the deadline; the access owner can restore it with a new request."
   answer_doc: sop-privileged-access-review
   persona_domain: internal
-  fictional: false
+  fictional: true
   expect:
     phrases:
       - {any_of: ["Helm"]}
@@ -117,7 +117,7 @@
   answer: "Custodians acknowledge within three business days; missing acknowledgements are escalated to the custodian's manager after five business days."
   answer_doc: sop-legal-hold
   persona_domain: internal
-  fictional: false
+  fictional: true
   expect:
     values:
       - {value: 3, unit: days}

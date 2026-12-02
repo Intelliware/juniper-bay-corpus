@@ -112,7 +112,7 @@
   answer: "An active breach arises from a new trade or desk decision; a passive breach is caused by market movement, a methodology change or data. Temporary increases need written approval from the Head of Market Risk, or the Group Head, Capital Markets above the delegated amount in the policy's limits schedule."
   answer_doc: sop-limit-breach-escalation
   persona_domain: internal
-  fictional: false
+  fictional: true
   expect:
     phrases:
       - {any_of: ["market movement", "market moves", "market move"]}

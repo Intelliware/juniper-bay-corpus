@@ -103,7 +103,7 @@
   answer: "The Retail Credit Underwriter reviews it within one business day."
   answer_doc: sop-newcomer-account-opening
   persona_domain: retail
-  fictional: false
+  fictional: true
   expect:
     values:
       - {value: 1, unit: days}

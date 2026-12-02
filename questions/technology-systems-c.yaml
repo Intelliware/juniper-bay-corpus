@@ -33,8 +33,8 @@
       - {value: 14}
 - id: technology-systems-c-04
   kind: lookup
-  question: Did the last Clearpoint recovery test meet its objective?
-  answer: No. Recovery took 71 minutes against an objective of 67 minutes.
+  question: "How long did the last Clearpoint recovery test take, and what is Clearpoint's recovery time objective?"
+  answer: "71 minutes, against an objective of 67 minutes, so the test missed it."
   answer_doc: clearpoint-recovery-plan
   persona_domain: technology
   reader_doc: clearpoint-runbook

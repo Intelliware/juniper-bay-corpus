@@ -124,3 +124,5 @@
   expect:
     values:
       - {value: 20, unit: "%"}
+    phrases:
+      - {any_of: ["no withholding", "not withheld", "nothing is withheld", "no tax is withheld", "not subject to withholding", "isn't withheld", "free of withholding", "without withholding"]}

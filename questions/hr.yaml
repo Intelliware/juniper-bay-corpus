@@ -109,7 +109,7 @@
   answer: "Within one business day to acknowledge, and contact within two business days."
   answer_doc: hr-inclusion-and-accessibility-procedure
   persona_domain: internal
-  fictional: false
+  fictional: true
   expect:
     values:
       - {value: 1, unit: days}

@@ -110,7 +110,7 @@
 - id: treasury-and-risk-policy-11
   kind: lookup
   question: "What 5-year term liquidity premium did ALCO approve in January 2026?"
-  answer: "94 basis points (the 1-year was 38 and the 3-year 71 basis points)."
+  answer: "94 basis points."
   answer_doc: alco-minutes-2026-01
   persona_domain: treasury
   fictional: true

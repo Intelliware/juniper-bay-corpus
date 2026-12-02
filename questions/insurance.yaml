@@ -122,6 +122,7 @@
   question: "At what complaint rate does the Insurance Risk and Conduct Committee's escalation trigger apply, and did Insurance breach it in FY2026?"
   answer: "The trigger is 5.2 complaints per 10,000 in-force policies; it was breached in FY2026 Q3 at 5.3 per 10,000."
   answer_doc: insurance-risk-committee-minutes-2026-01
+  support_docs: [insurance-quarterly-review-fy2026-q3]
   persona_domain: insurance
   fictional: true
   expect:

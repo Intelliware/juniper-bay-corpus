@@ -66,8 +66,8 @@
       - {value: 64, unit: minutes}
 - id: technology-systems-b-07
   kind: lookup
-  question: "Did Anchor, the general ledger, meet its recovery time objective in its last recovery test?"
-  answer: "No. Recovery took 120 minutes against an Anchor RTO of 115 minutes."
+  question: "How long did Anchor, the general ledger, take to recover in its last recovery test, and what is its recovery time objective?"
+  answer: "120 minutes, against an RTO of 115 minutes, so the test missed it."
   answer_doc: anchor-recovery-plan
   persona_domain: technology
   reader_doc: anchor-runbook
@@ -115,8 +115,8 @@
   answer: "The Chief Anti-Money Laundering Officer is the business owner. Mariner KYC holds client due diligence records: identification, beneficial ownership, risk ratings and periodic review dates."
   answer_doc: kyc-hub-system-overview
   persona_domain: internal
-  fictional: false
+  fictional: true
   expect:
     phrases:
       - {any_of: ["Chief Anti-Money Laundering Officer", "CAMLO"]}
-      - {any_of: ["beneficial ownership", "due diligence", "KYC"]}
+      - {any_of: ["beneficial ownership", "due diligence"]}
