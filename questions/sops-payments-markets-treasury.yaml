@@ -1,7 +1,7 @@
 - id: sops-pmt-01
   kind: lookup
   question: "How quickly must a held Real-Time Rail payment be decided by Fraud Operations, and how soon must it first be touched?"
-  answer: "A held Real-Time Rail fraud alert must be first touched within 9 minutes and decided within 16 minutes of the hold."
+  answer: "A held Real-Time Rail fraud alert must be first touched within 9 minutes and decided within 22 minutes of the hold."
   answer_doc: sop-fraud-alert-triage
   persona_domain: payments
   reader_doc: sop-real-time-rail-operations
@@ -9,7 +9,7 @@
   expect:
     values:
       - {value: 9, unit: minutes}
-      - {value: 16, unit: minutes}
+      - {value: 22, unit: minutes}
 - id: sops-pmt-02
   kind: lookup
   question: "At what LCR does Treasury declare Stage 2 of the contingency funding plan, and how soon must the crisis group be convened?"
