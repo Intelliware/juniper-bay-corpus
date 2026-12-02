@@ -14,153 +14,151 @@
     tolerance: 0.001
 - id: methods-hr-02
   kind: calculation
-  question: "A Material Risk Taker receives a CAD 420,000 variable award and the grant price is CAD 62.50. How many share units are granted, and how much of the award is paid now?"
-  answer: "2,143.68 share units are granted and CAD 176,400 is paid now."
+  question: "A Material Risk Taker receives a CAD 365,000 variable award and the grant price is CAD 58.40. How many share units are granted, and how much of the award is paid now?"
+  answer: "1,993.75 share units are granted and CAD 153,300 is paid now."
   answer_doc: deferred-compensation-vesting-parameters
   support_docs: [deferred-compensation-vesting, compensation-policy-limits-schedule]
   persona_domain: hr
   reader_doc: deferred-compensation-vesting
-  working: "Material Risk Takers defer 58 percent (limits schedule): 420,000 × 0.58 = 243,600 deferred; paid now = 420,000 − 243,600 = 176,400. Share-unit proportion 55 percent of the deferred amount: 243,600 × 0.55 = 133,980. Units = 133,980 ÷ 62.50 = 2,143.68."
+  working: "Material Risk Takers defer 58 percent (limits schedule): 365,000 × 0.58 = 211,700 deferred; paid now = 365,000 − 211,700 = 153,300. Share-unit proportion 55 percent of the deferred amount: 211,700 × 0.55 = 116,435. Units = 116,435 ÷ 58.40 = 1,993.75."
   fictional: true
   expect:
     values:
-      - {value: 2143.68}
-      - {value: 176400, unit: CAD}
+      - {value: 1993.75}
+      - {value: 153300, unit: CAD}
     tolerance: 0.001
 - id: methods-hr-03
   kind: calculation
-  question: "An employee with 12 completed years of service and a base salary of CAD 104,000 leaves with 11 unused vacation days. How many days accrue each pay period, and what is the payout?"
-  answer: "0.9615 days (7.21 hours) accrue per biweekly pay period, and the payout is CAD 4,400.00."
+  question: "A full-time employee with 21 completed years of service and a base salary of CAD 91,000 carried in 2 vacation days, has taken 10 days this year and leaves after 20 biweekly pay periods. How many hours of vacation accrue each pay period, and what is the payout?"
+  answer: "8.65 hours accrue per pay period (1.1538 days), and the payout is CAD 5,276.92."
   answer_doc: vacation-and-leave-accrual-parameters
   support_docs: [vacation-and-leave-accrual]
   persona_domain: hr
   reader_doc: vacation-and-leave-accrual
-  working: "Enhanced entitlement at 12 completed years is 25 days (statutory 20). Accrual = 25 ÷ 26 = 0.9615 days; × 7.5 hours = 7.21 hours. Daily rate = 104,000 ÷ 260 = 400.00. Payout = 11 × 400.00 = 4,400.00."
+  working: "Enhanced entitlement at 20 or more completed years is 30 days (statutory 20). Accrual = 30 ÷ 26 = 1.1538 days; × 7.5 hours = 8.65 hours. Accrued this year = 20 × 30 ÷ 26 = 23.0769 days. Unused = 2 + 23.0769 − 10 = 15.0769 days. Daily rate = 91,000 ÷ 260 = 350.00. Payout = 15.0769 × 350.00 = 5,276.92. The current-year part (13.0769 × 350 = 4,576.92) is above the statutory floor (8% × 70,000 − 10 × 350 = 2,100), so the enhanced value governs."
   fictional: true
   expect:
     values:
-      - {value: 0.9615, unit: days}
-      - {value: 4400.0, unit: CAD}
+      - {value: 8.6538, unit: hours}
+      - {value: 5276.92, unit: CAD}
     tolerance: 0.001
 - id: methods-hr-04
   kind: calculation
-  question: "A defined benefit plan member has 31 years of credited service, final average earnings of CAD 128,000 and an average YMPE of CAD 71,000, and retires at age 60. What is the annual pension?"
-  answer: "CAD 57,161.15 a year."
+  question: "A defined benefit plan member has 27 years of credited service, final average earnings of CAD 112,000 and an average YMPE of CAD 69,500, and retires at age 58. What is the annual pension?"
+  answer: "CAD 38,739.17 a year."
   answer_doc: pension-benefit-calculation-parameters
   support_docs: [pension-benefit-calculation]
   persona_domain: hr
   reader_doc: pension-benefit-calculation
-  working: "Accrual 1.35 percent up to the average YMPE and 1.85 percent above. Per year of service = 0.0135 × 71,000 + 0.0185 × (128,000 − 71,000) = 958.50 + 1,054.50 = 2,013.00. Unreduced pension = 2,013.00 × 31 = 62,403.00. Unreduced from age 62, so 2 years early at 4.2 percent per year = 8.4 percent. 62,403.00 × (1 − 0.084) = 57,161.148, or 57,161.15."
+  working: "Accrual 1.35 percent up to the average YMPE and 1.85 percent above. Per year of service = 0.0135 × 69,500 + 0.0185 × (112,000 − 69,500) = 938.25 + 786.25 = 1,724.50, below the CAD 3,932.22 limit. Unreduced pension = 1,724.50 × 27 = 46,561.50. Unreduced from age 62, so 4 years early at 4.2 percent per year = 16.8 percent. 46,561.50 × (1 − 0.168) = 38,739.168, or 38,739.17."
   fictional: true
   expect:
     values:
-      - {value: 57161.15, unit: CAD}
+      - {value: 38739.17, unit: CAD}
     tolerance: 0.001
 - id: methods-hr-05
   kind: calculation
-  question: "A job class is rated 620 for skill, 410 for effort, 540 for responsibility and 300 for working conditions, each out of 1,000. What are its job value points under the current factor weights?"
-  answer: "519.5 points."
+  question: "A job class is rated 710 for skill, 380 for effort, 650 for responsibility and 240 for working conditions, each out of 1,000. What are its job value points under the current factor weights?"
+  answer: "577.7 points."
   answer_doc: pay-equity-and-gap-analysis-parameters
   support_docs: [pay-equity-and-gap-analysis]
   persona_domain: hr
   reader_doc: pay-equity-and-gap-analysis
-  working: "Weights: skill 38 percent, effort 17, responsibility 33, working conditions 12. Points = 0.38 × 620 + 0.17 × 410 + 0.33 × 540 + 0.12 × 300 = 235.6 + 69.7 + 178.2 + 36.0 = 519.5."
+  working: "Weights: skill 38 percent, effort 17, responsibility 33, working conditions 12. Points = 0.38 × 710 + 0.17 × 380 + 0.33 × 650 + 0.12 × 240 = 269.8 + 64.6 + 214.5 + 28.8 = 577.7."
   fictional: true
   expect:
     phrases:
-      - {any_of: ["519.5"]}
+      - {any_of: ["577.7"]}
     tolerance: 0.001
 - id: methods-tech-06
   kind: calculation
-  question: "In a 30-day window a tier 1 service has an 8-minute full outage and a 14-minute degraded period. What share of its error budget is consumed, and is non-urgent change frozen?"
-  answer: "87.4 percent of the error budget is consumed (13.6 weighted minutes against 15.552), which is above the 85 percent freeze threshold, so non-urgent change is frozen."
+  question: "In a 30-day window a tier 2 service has a 12-minute full outage and a 35-minute degraded period. To two decimal places, what share of its error budget is consumed, and how many more weighted minutes of downtime would take it to the change-freeze threshold?"
+  answer: "66.87 percent of the error budget is consumed, and 7.05 more weighted minutes would reach the change-freeze threshold."
   answer_doc: service-availability-and-slo-parameters
   support_docs: [service-availability-and-slo]
   persona_domain: technology
   reader_doc: service-availability-and-slo
-  working: "Tier 1 SLO 99.964 percent; window 43,200 minutes; budget = 0.00036 × 43,200 = 15.552. Degraded weight 0.4: weighted downtime = 8 × 1.0 + 14 × 0.4 = 13.6. Consumed = 13.6 ÷ 15.552 = 0.8745. Freeze at 85 percent of the budget (13.22 minutes)."
+  working: "Tier 2 SLO 99.91 percent; window 43,200 minutes; budget = 0.0009 × 43,200 = 38.88. Degraded weight 0.4: weighted downtime = 12 × 1.0 + 35 × 0.4 = 26.0. Consumed = 26.0 ÷ 38.88 = 66.87 percent (past the 60 percent review threshold). Freeze at 85 percent of the budget = 33.048 minutes; 33.048 − 26.0 = 7.048, or 7.05 minutes."
   fictional: true
   expect:
     values:
-      - {value: 87.4, unit: "%"}
-    phrases:
-      - {any_of: ["frozen"]}
+      - {value: 66.87, unit: "%"}
+      - {value: 7.048, unit: minutes}
     tolerance: 0.001
 - id: methods-tech-07
   kind: calculation
-  question: "A vulnerability on a tier 2, internet-facing system has a base score of 6.0, public exploit code and no compensating control, and is discovered on 2 November 2026. What is its rating and due date?"
-  answer: "Adjusted score 8.3, rated high, due 2 December 2026."
+  question: "A vulnerability on a tier 1 system reachable only from the internal network has a base score of 7.2, public exploit code and no compensating control, is not exploited in the wild, and is discovered on 14 October 2026. What is its adjusted score and due date?"
+  answer: "Adjusted score 9.1, rated critical, due 29 October 2026."
   answer_doc: vulnerability-risk-scoring-parameters
   support_docs: [vulnerability-risk-scoring, vuln-mgmt-standard]
   persona_domain: technology
   reader_doc: vulnerability-risk-scoring
-  working: "Adjusted = 6.0 × 1.15 (exploit code) × 1.20 (internet-facing) × 1.00 (tier 2) × 1.00 = 8.28, rounded 8.3. High band is 6.8 to 8.5. High findings are remediated within 30 days (Vulnerability Management Standard): 2 November + 30 days = 2 December 2026."
+  working: "Adjusted = 7.2 × 1.15 (exploit code) × 1.00 (internal) × 1.10 (tier 1) × 1.00 = 9.108, rounded 9.1. Critical band is 8.6 or higher. Critical findings are remediated within 15 days (Vulnerability Management Standard); the 72-hour rule applies only to internet-facing systems. 14 October + 15 days = 29 October 2026."
   fictional: true
   expect:
     values:
-      - {value: 8.3}
+      - {value: 9.1}
     phrases:
-      - {any_of: ["high"]}
-      - {any_of: ["2 December 2026", "December 2, 2026", "2026-12-02", "2 Dec 2026", "Dec 2, 2026"]}
+      - {any_of: ["29 October 2026", "October 29, 2026", "2026-10-29", "29 Oct 2026", "Oct 29, 2026"]}
     tolerance: 0.001
 - id: methods-tech-08
   kind: calculation
-  question: "At FY2027 rates, what is the monthly charge for an application using 96 vCPU, 384 GB of memory, 8,000 GB of block storage, 2,000 GB of object storage and 15 TB of network egress, all tagged?"
-  answer: "CAD 8,507.43."
+  question: "At FY2027 rates, what is the monthly charge for an application using 72 vCPU, 288 GB of memory, 5,000 GB of block storage, 12,000 GB of object storage and 9 TB of network egress, where the object storage is untagged and everything else is tagged?"
+  answer: "CAD 6,609.94."
   answer_doc: cloud-cost-chargeback-parameters
   support_docs: [cloud-cost-chargeback]
   persona_domain: technology
   reader_doc: cloud-cost-chargeback
-  working: "Direct = 96 × 38.40 + 384 × 4.70 + 8,000 × 0.186 + 2,000 × 0.047 + 15 × 61.00 = 3,686.40 + 1,804.80 + 1,488.00 + 94.00 + 915.00 = 7,988.20. Overhead 6.5 percent = 519.23. Total = 8,507.43."
+  working: "Compute 72 × 38.40 = 2,764.80; memory 288 × 4.70 = 1,353.60; block 5,000 × 0.186 = 930.00; object 12,000 × 0.047 = 564.00 plus the 8 percent untagged surcharge of 45.12 = 609.12; egress 9 × 61.00 = 549.00. Direct = 6,206.52. Overhead 6.5 percent = 403.42. Total = 6,609.94."
   fictional: true
   expect:
     values:
-      - {value: 8507.43, unit: CAD}
+      - {value: 6609.94, unit: CAD}
     tolerance: 0.001
 - id: methods-tech-09
   kind: calculation
-  question: "A private cloud cluster has 4,000 vCPU of usable capacity, a peak of 2,700 vCPU today and growth of 45 vCPU a month. In which month does headroom first fall below the amber threshold, and what is it then?"
-  answer: "Month 6, when headroom is 25.75 percent against the amber threshold of 26.5 percent."
+  question: "A private cloud cluster has 5,000 vCPU of usable capacity, a peak of 3,150 vCPU today and growth of 40 vCPU a month. After how many months does headroom first fall below the amber threshold, and what is the headroom then?"
+  answer: "After 14 months, when headroom is 25.8 percent."
   answer_doc: capacity-planning-parameters
   support_docs: [capacity-planning]
   persona_domain: technology
   reader_doc: capacity-planning
-  working: "Private cloud amber is below 26.5 percent headroom, so the peak limit is 4,000 × (1 − 0.265) = 2,940. Month 5 peak = 2,700 + 45 × 5 = 2,925 (headroom 26.875 percent); month 6 peak = 2,970 (headroom (4,000 − 2,970) ÷ 4,000 = 25.75 percent)."
+  working: "Private cloud amber is below 26.5 percent headroom, so the peak limit is 5,000 × (1 − 0.265) = 3,675. Month 13 peak = 3,150 + 40 × 13 = 3,670 (headroom 26.6 percent); month 14 peak = 3,710 (headroom (5,000 − 3,710) ÷ 5,000 = 25.8 percent)."
   fictional: true
   expect:
     values:
-      - {value: 6}
-      - {value: 25.75, unit: "%"}
+      - {value: 14, unit: months}
+      - {value: 25.8, unit: "%"}
     tolerance: 0.001
 - id: methods-corp-10
   kind: calculation
-  question: "An entity scores 4, 5, 3, 4, 2 and 4 on financial materiality, regulatory exposure, process complexity, rate of change, fraud susceptibility and technology dependency, has an effective control environment and was last audited on 15 September 2025. What is its residual score and when is its next audit due?"
-  answer: "Residual score 3.51, an 18-month cycle, next audit due by 15 March 2027."
+  question: "An entity scores 4, 3, 3, 5, 2 and 4 on financial materiality, regulatory exposure, process complexity, rate of change, fraud susceptibility and technology dependency, has a control environment not yet rated and was last audited on 20 January 2026. What is its residual score and when is its next audit due?"
+  answer: "Residual score 3.98, an annual cycle, next audit due by 20 January 2027."
   answer_doc: audit-risk-assessment-parameters
   support_docs: [audit-risk-assessment]
   persona_domain: corporate
   reader_doc: audit-risk-assessment
-  working: "Weights 24, 21, 13, 14, 9, 19 percent: inherent = 0.96 + 1.05 + 0.39 + 0.56 + 0.18 + 0.76 = 3.90. Effective control factor 0.90: residual = 3.51. Band 3.20 to 3.89 has an 18-month cycle. 15 September 2025 + 18 months = 15 March 2027."
+  working: "Weights 24, 21, 13, 14, 9, 19 percent: inherent = 0.96 + 0.63 + 0.39 + 0.70 + 0.18 + 0.76 = 3.62. Not-yet-rated control factor 1.10: residual = 3.982, shown as 3.98. Band 1 (3.90 or above) has an annual cycle. 20 January 2026 + 12 months = 20 January 2027."
   fictional: true
   expect:
     values:
-      - {value: 3.51}
+      - {value: 3.98}
     phrases:
-      - {any_of: ["15 March 2027", "March 15, 2027", "2027-03-15", "15 Mar 2027", "Mar 15, 2027"]}
+      - {any_of: ["20 January 2027", "January 20, 2027", "2027-01-20", "20 Jan 2027", "Jan 20, 2027"]}
     tolerance: 0.001
 - id: methods-corp-11
   kind: calculation
-  question: "An Ontario site burns 380,000 cubic metres of natural gas and uses 5,000,000 kWh of electricity, of which 2,000,000 kWh are covered by retired certificates. What are its Scope 1 plus market-based Scope 2 emissions?"
-  answer: "853.74 tCO2e."
+  question: "An Ontario site burns 265,000 cubic metres of natural gas and uses 3,600,000 kWh of electricity, of which 1,500,000 kWh are covered by retired certificates. What are its Scope 1 plus market-based Scope 2 emissions?"
+  answer: "595.7 tCO2e."
   answer_doc: operational-emissions-parameters
   support_docs: [operational-emissions]
   persona_domain: corporate
   reader_doc: operational-emissions
-  working: "Scope 1 = 380,000 × 1.923 ÷ 1,000 = 730.74. Market-based Scope 2 = (5,000,000 − 2,000,000) × 0.041 ÷ 1,000 + 2,000,000 × 0 = 123.00. Total = 853.74."
+  working: "Scope 1 = 265,000 × 1.923 ÷ 1,000 = 509.595. Market-based Scope 2 = (3,600,000 − 1,500,000) × 0.041 ÷ 1,000 + 1,500,000 × 0 = 86.10. Total = 595.695, or 595.7."
   fictional: true
   expect:
     values:
-      - {value: 853.74}
+      - {value: 595.695}
     tolerance: 0.001
 - id: methods-hr-12
   kind: lookup

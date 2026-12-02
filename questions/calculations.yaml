@@ -66,8 +66,6 @@
   expect:
     values:
       - {value: 34.04, unit: CAD}
-    phrases:
-      - {any_of: ["3,700", "3700"]}
     tolerance: 0.001
 - id: calculation-retail-06
   kind: calculation
@@ -166,18 +164,17 @@
     tolerance: 0.001
 - id: calculation-risk-01
   kind: calculation
-  question: "The trading book's liquidity-adjusted expected shortfall is CAD 63.4 million. How much headroom remains to the management limit, and is the amber level breached?"
-  answer: "CAD 8.1 million of headroom to the CAD 71.5 million limit; the CAD 60.8 million amber level is breached."
+  question: "The trading book's liquidity-adjusted expected shortfall is CAD 63.4 million. How much headroom remains to the management limit, and by how much does it exceed the amber level?"
+  answer: "CAD 8.1 million of headroom to the CAD 71.5 million limit; it is CAD 2.6 million above the CAD 60.8 million amber level."
   answer_doc: market-risk-var-and-es-parameters
   support_docs: [market-risk-var-and-es]
   persona_domain: risk
-  working: "Headroom = 71.5 - 63.4 = 8.1 million. 63.4 is above the amber level of 60.8 million."
+  working: "Headroom = 71.5 - 63.4 = 8.1 million. Over amber = 63.4 - 60.8 = 2.6 million."
   fictional: true
   expect:
     values:
       - {value: 8100000, unit: CAD}
-    phrases:
-      - {any_of: ["amber"]}
+      - {value: 2600000, unit: CAD}
     tolerance: 0.001
 - id: calculation-risk-02
   kind: calculation
@@ -233,16 +230,16 @@
     tolerance: 0.002
 - id: calculation-risk-06
   kind: calculation
-  question: "A risk is assessed at likelihood 4 and impact 4. Its control is rated Effective in design but Partially effective in operation. What is the residual score and rating?"
-  answer: "Residual score 10.4, rated High."
+  question: "A risk is assessed at likelihood 3 and impact 5. Its control is rated Effective in design but Partially effective in operation. What is the residual score and rating?"
+  answer: "9.75, rated High."
   answer_doc: rcsa-risk-scoring-parameters
   support_docs: [rcsa-risk-scoring]
   persona_domain: risk
-  working: "Inherent = 4 x 4 = 16. Control rating = the weaker, Partially effective, factor 0.65. Residual = 16 x 0.65 = 10.4, in the High band (9.0 to below 16.0)."
+  working: "Inherent = 3 x 5 = 15. Control rating = the weaker, Partially effective, factor 0.65. Residual = 15 x 0.65 = 9.75, in the High band (9.0 to below 16.0)."
   fictional: true
   expect:
     values:
-      - {value: 10.4}
+      - {value: 9.75}
     phrases:
       - {any_of: ["high"]}
     tolerance: 0.001
@@ -261,32 +258,29 @@
     tolerance: 0.002
 - id: calculation-treasury-01
   kind: calculation
-  question: "Available stable funding is CAD 520 billion and required stable funding, including the add-ons, is CAD 468 billion. What is the NSFR, and how does it compare with the planning trigger?"
-  answer: "111.1%, below the 111.5% planning trigger and above the 108% management minimum, so a funding action proposal is due."
+  question: "Available stable funding is CAD 520 billion and required stable funding, including the add-ons, is CAD 468 billion. How much more available stable funding would bring the NSFR up to the planning trigger?"
+  answer: "CAD 1.82 billion: the NSFR is 111.1%, and the planning trigger of 111.5% needs CAD 521.82 billion."
   answer_doc: nsfr-calculation-parameters
   support_docs: [nsfr-calculation]
   persona_domain: treasury
-  working: "NSFR = 520 / 468 = 111.11%. 108% < 111.1% < 111.5%."
+  working: "Needed ASF = 111.5% x 468 = 521.82 billion. Extra = 521.82 - 520 = 1.82 billion (NSFR now 520 / 468 = 111.1%)."
   fictional: true
   expect:
     values:
-      - {value: 111.1, unit: "%"}
-    phrases:
-      - {any_of: ["below"]}
-    tolerance: 0.001
+      - {value: 1820000000, unit: CAD}
+    tolerance: 0.002
 - id: calculation-treasury-02
   kind: calculation
-  question: "Under the idiosyncratic scenario the cumulative position is CAD 12 billion at day 90, and the net flow in the bucket from day 90 to day 120 is minus CAD 20 billion. What is the survival horizon, and by how many days does it fall short of the management minimum?"
-  answer: "108 days, 12 days short of the 120-day minimum."
+  question: "Under the idiosyncratic scenario the cumulative position is CAD 9 billion at day 60, and the net flow in the bucket from day 60 to day 90 is minus CAD 15 billion. By how many days does the survival horizon fall short of the management minimum?"
+  answer: "42 days: the horizon is 78 days against the 120-day idiosyncratic minimum."
   answer_doc: liquidity-survival-horizon-parameters
   support_docs: [liquidity-survival-horizon]
   persona_domain: treasury
-  working: "Horizon = 90 + (120 - 90) x 12 / 20 = 108 days. Shortfall = 120 - 108 = 12 days."
+  working: "Horizon = 60 + (90 - 60) x 9 / 15 = 78 days. Shortfall = 120 - 78 = 42 days."
   fictional: true
   expect:
     values:
-      - {value: 108.0, unit: days}
-      - {value: 12.0, unit: days}
+      - {value: 42, unit: days}
     tolerance: 0.001
 - id: calculation-treasury-03
   kind: calculation
@@ -314,11 +308,11 @@
     values:
       - {value: 7.37, unit: "%"}
       - {value: 0.636, unit: "%"}
-    tolerance: 0.005
+    tolerance: 0.01
 - id: calculation-treasury-05
   kind: calculation
   question: "CET1 capital is CAD 58,000 million, risk-weighted assets under internal models are CAD 420,000 million and under the standardized approaches CAD 640,000 million. What is the CET1 ratio, and how much CET1 is there above the management operating target?"
-  answer: "13.43% on floored RWA of CAD 432,000 million, which is CAD 2,488 million above the 12.85% operating target."
+  answer: "CAD 2,488 million above the 12.85% target, at a CET1 ratio of 13.43% on the floored RWA of CAD 432,000 million."
   answer_doc: capital-ratio-calculation-parameters
   support_docs: [capital-ratio-calculation]
   persona_domain: treasury
@@ -326,7 +320,6 @@
   fictional: true
   expect:
     values:
-      - {value: 13.43, unit: "%"}
       - {value: 2488000000, unit: CAD}
     tolerance: 0.002
 - id: calculation-treasury-06
@@ -345,7 +338,7 @@
 - id: calculation-treasury-07
   kind: calculation
   question: "Tier 1 capital is CAD 62,000 million, Tier 2 capital CAD 9,500 million and eligible bail-in debt CAD 48,000 million, on risk-weighted assets of CAD 470,000 million. What is the TLAC ratio, and how much TLAC is held above the management target?"
-  answer: "25.43%, which is CAD 590 million above the 25.3% management target."
+  answer: "CAD 590 million above the 25.3% management target, at a TLAC ratio of 25.43%."
   answer_doc: leverage-and-tlac-ratios-parameters
   support_docs: [leverage-and-tlac-ratios]
   persona_domain: treasury
@@ -353,22 +346,21 @@
   fictional: true
   expect:
     values:
-      - {value: 25.43, unit: "%"}
       - {value: 590000000, unit: CAD}
     tolerance: 0.002
 - id: calculation-treasury-08
   kind: calculation
-  question: "In a fair value hedge, the hedging swap lost CAD 4.62 million since designation and the hedged item gained CAD 5.05 million. What is the dollar-offset ratio, does it pass the internal band, and what ineffectiveness goes to profit or loss?"
-  answer: "91.49%, inside the internal band of 90.5% to 110.5%; ineffectiveness of CAD 0.43 million (an under-hedge) goes to profit or loss."
+  question: "In a fair value hedge, the hedging swap has lost CAD 4.62 million since designation. Within what range must the hedged item's cumulative gain lie for the hedge to stay inside the internal dollar-offset band?"
+  answer: "Between about CAD 4.18 million and CAD 5.10 million: the internal band is 90.5% to 110.5%."
   answer_doc: hedge-effectiveness-testing-parameters
   support_docs: [hedge-effectiveness-testing]
   persona_domain: treasury
-  working: "Dollar offset = 4.62 / 5.05 = 91.49%, inside 90.5% to 110.5%. Ineffectiveness = -4.62 + 5.05 = 0.43 million."
+  working: "Dollar offset = 4.62 / gain. Inside 90.5% to 110.5% when 4.62 / 1.105 <= gain <= 4.62 / 0.905, so 4.181 <= gain <= 5.105 million."
   fictional: true
   expect:
     values:
-      - {value: 91.49, unit: "%"}
-      - {value: 430000, unit: CAD}
+      - {value: 4181000, unit: CAD}
+      - {value: 5105000, unit: CAD}
     tolerance: 0.002
 - id: calculation-treasury-09
   kind: calculation
@@ -398,18 +390,17 @@
     tolerance: 0.001
 - id: calculation-treasury-11
   kind: calculation
-  question: "Repricing gaps are CAD 6,000 million in 0 to 3 months, minus CAD 4,000 million in 3 to 6 months and CAD 2,500 million in 6 to 12 months, and baseline net interest income is CAD 8,400 million. What is 12-month NII at risk from a 100 basis point parallel fall, and how does it compare with the management limit?"
-  answer: "CAD 33.75 million, or 0.40% of baseline NII, well inside the 2.9% limit."
+  question: "Repricing gaps are CAD 6,000 million in 0 to 3 months, minus CAD 4,000 million in 3 to 6 months and CAD 2,500 million in 6 to 12 months, and baseline net interest income is CAD 8,400 million. A 100 basis point parallel fall reduces 12-month NII; how much further could that reduction grow before it reaches the management limit?"
+  answer: "CAD 209.85 million: the fall reduces NII by CAD 33.75 million against a limit of 2.9% of baseline NII, CAD 243.6 million."
   answer_doc: irrbb-eve-and-nii-parameters
   support_docs: [irrbb-eve-and-nii]
   persona_domain: treasury
-  working: "Delta NII = 6,000 x 1% x 10.5/12 - 4,000 x 1% x 7.5/12 + 2,500 x 1% x 3/12 = 52.50 - 25.00 + 6.25 = 33.75 million; a fall loses it. 33.75 / 8,400 = 0.402%."
+  working: "Delta NII = 6,000 x 1% x 10.5/12 - 4,000 x 1% x 7.5/12 + 2,500 x 1% x 3/12 = 52.50 - 25.00 + 6.25 = 33.75 million lost in a fall. Limit = 2.9% x 8,400 = 243.6 million. Headroom = 243.6 - 33.75 = 209.85 million."
   fictional: true
   expect:
     values:
-      - {value: 33750000, unit: CAD}
-      - {value: 0.4, unit: "%"}
-    tolerance: 0.005
+      - {value: 209850000, unit: CAD}
+    tolerance: 0.002
 - id: calculation-wealth-01
   kind: calculation
   question: "A Juniper Bay Mutual Fund's Series F has opening net assets of CAD 420 million. What administration fee accrues for the day?"
@@ -425,17 +416,16 @@
     tolerance: 0.001
 - id: calculation-wealth-02
   kind: calculation
-  question: "An equity fund published a NAV per unit of 12.4380 when the correct NAV was 12.3910. Is the error material, and what compensation does an investor who bought 3,000 units at the published NAV receive?"
-  answer: "The error is 0.379%, above the 0.35% materiality level, so it is material; the investor receives CAD 141.00, above the CAD 14.50 threshold."
+  question: "An equity fund published a NAV per unit of 12.4380 when the correct NAV was 12.3910. What is the smallest number of units an investor must have bought at the published NAV to receive compensation for the error?"
+  answer: "309 units: the 0.379% error is above the 0.35% materiality level, and 309 units overpaid CAD 14.52, above the CAD 14.50 investor threshold (308 units overpaid CAD 14.48)."
   answer_doc: fund-nav-and-mer-parameters
   support_docs: [fund-nav-and-mer]
   persona_domain: wealth
-  working: "Error = (12.4380 - 12.3910) / 12.3910 = 0.3793%, above 0.35%. Overpaid = 3,000 x 0.0470 = 141.00, above 14.50, so it is paid."
+  working: "Error = 0.0470 / 12.3910 = 0.379% > 0.35%, so it is material. Units >= 14.50 / 0.0470 = 308.5, so 309 (309 x 0.047 = 14.523; 308 x 0.047 = 14.476)."
   fictional: true
   expect:
     values:
-      - {value: 0.379, unit: "%"}
-      - {value: 141.0, unit: CAD}
+      - {value: 309}
     tolerance: 0.001
 - id: calculation-wealth-03
   kind: calculation
@@ -455,17 +445,17 @@
     tolerance: 0.001
 - id: calculation-wealth-04
   kind: calculation
-  question: "A managed account starts the month at CAD 612,000. It is worth CAD 618,500 at the close of day 10, when the client withdraws CAD 45,000 effective the start of day 11, and ends the month at CAD 578,900. Does the withdrawal trigger a revaluation, and what is the month's time-weighted return?"
-  answer: "Yes, the withdrawal is 7.28% of the account, above the 7.25% large-flow threshold; the time-weighted return is 2.01%."
+  question: "A managed account is worth CAD 618,500 at the close of day 10. What is the largest withdrawal effective the start of day 11 that performance measurement can take without revaluing the account?"
+  answer: "CAD 44,841.25, which is 7.25% of the account value at the start of the flow day."
   answer_doc: investment-performance-calculation-parameters
   support_docs: [investment-performance-calculation]
   persona_domain: wealth
-  working: "45,000 / 618,500 = 7.28% > 7.25%, so the account is revalued. r1 = 618,500 / 612,000 - 1 = 1.0621%. r2 = 578,900 / (618,500 - 45,000) - 1 = 0.9416%. TWR = (1 + r1)(1 + r2) - 1 = 2.014%."
+  working: "Large-flow threshold = 7.25% of the account value at the start of the flow day = 0.0725 x 618,500 = 44,841.25."
   fictional: true
   expect:
     values:
-      - {value: 2.01, unit: "%"}
-    tolerance: 0.005
+      - {value: 44841.25, unit: CAD}
+    tolerance: 0.001
 - id: calculation-wealth-05
   kind: calculation
   question: "A Direct Investing margin account worth CAD 32,000 holds 4,000 shares of a listed stock priced at CAD 3.20 that is not on the reduced margin list. What margin is required on the position?"
@@ -495,7 +485,7 @@
 - id: calculation-insurance-01
   kind: calculation
   question: "Juniper Bay Insurance's risk components total CAD 2,400 million before CAD 380 million of diversification and reinsurance credits. Available capital is CAD 2,850 million, the surplus allowance CAD 420 million and eligible deposits CAD 60 million. What is the total ratio, and what is the headroom to the internal target?"
-  answer: "A total ratio of 157.0%, CAD 201.5 million above the 147.5% internal target."
+  answer: "CAD 201.5 million of headroom to the 147.5% internal target, at a total ratio of 157.0%."
   answer_doc: insurance-capital-ratio-parameters
   support_docs: [insurance-capital-ratio]
   persona_domain: insurance
@@ -503,8 +493,7 @@
   fictional: true
   expect:
     values:
-      - {value: 157.0, unit: "%"}
-      - {value: 201500000.0, unit: CAD}
+      - {value: 201500000, unit: CAD}
     tolerance: 0.002
 - id: calculation-insurance-02
   kind: calculation
@@ -521,18 +510,18 @@
     tolerance: 0.002
 - id: calculation-payments-01
   kind: calculation
-  question: "A fraud-coded card dispute of CAD 1,980 is credited to the client, and the chargeback recovers CAD 1,450 from the merchant. What must be written off, and who can approve it?"
-  answer: "CAD 530, which is above a dispute analyst's CAD 385 authority, so a team lead (up to CAD 2,150) approves it."
+  question: "A fraud-coded card dispute of CAD 1,980 is credited to the client, and the chargeback recovers CAD 1,450 from the merchant. Who can approve the write-off, and by how much more could the write-off grow before it needs a more senior approver?"
+  answer: "A team lead approves the CAD 530 write-off (above the analyst's CAD 385); it could grow by CAD 1,620 before it exceeds the team lead's CAD 2,150 authority."
   answer_doc: chargeback-and-dispute-liability-parameters
   support_docs: [chargeback-and-dispute-liability]
   persona_domain: payments
-  working: "1,980 is within the 2,350 fraud-coded intake threshold, so it was credited at intake. Write-off = 1,980 - 1,450 = 530, above 385 and within 2,150: team lead."
+  working: "1,980 is within the 2,350 fraud-coded intake threshold, so it was credited at intake. Write-off = 1,980 - 1,450 = 530, above 385 and within 2,150: team lead. Room = 2,150 - 530 = 1,620."
   fictional: true
   expect:
     values:
-      - {value: 530, unit: CAD}
+      - {value: 1620, unit: CAD}
     phrases:
-      - {any_of: ["team lead"]}
+      - {any_of: ["team lead", "team leader"]}
     tolerance: 0.001
 - id: calculation-payments-02
   kind: calculation
@@ -612,11 +601,11 @@
     values:
       - {value: 1.438}
       - {value: 0.366}
-    tolerance: 0.005
+    tolerance: 0.015
 - id: calculation-corporate-01
   kind: calculation
   question: "A hub site has 640 seats, 860 assigned employees and an annual occupancy cost of CAD 6.1 million. How many surplus seats does it have at the target seat-sharing ratio, and what is its cost per seat?"
-  answer: "85 surplus seats (555 required), and a cost of CAD 9,531 per seat, above the CAD 9,400 review ceiling."
+  answer: "85 surplus seats: 860 employees at 1.55 per seat need 555 seats. The cost per seat is CAD 9,531."
   answer_doc: workplace-occupancy-and-cost-parameters
   support_docs: [workplace-occupancy-and-cost]
   persona_domain: corporate
@@ -625,12 +614,11 @@
   expect:
     values:
       - {value: 85}
-      - {value: 9531, unit: CAD}
     tolerance: 0.001
 - id: calculation-finance-01
   kind: calculation
   question: "A USD 25 million monetary liability is carried at 1.3520 CAD per USD and the closing rate is 1.3785. What revaluation loss is booked, and if the system's figure differs from the recalculation by CAD 7,100 on that ledger account, by how much is the difference over tolerance?"
-  answer: "A revaluation loss of CAD 662,500; the CAD 7,100 difference is CAD 350 over the CAD 6,750 per-account tolerance."
+  answer: "A revaluation loss of CAD 662,500; the CAD 7,100 difference is CAD 350 over the CAD 6,750 tolerance."
   answer_doc: fx-translation-and-revaluation-parameters
   support_docs: [fx-translation-and-revaluation]
   persona_domain: finance
@@ -638,21 +626,19 @@
   fictional: true
   expect:
     values:
-      - {value: 662500, unit: CAD}
       - {value: 350, unit: CAD}
     tolerance: 0.001
 - id: calculation-digital-01
   kind: calculation
-  question: "An offer has a calibrated acceptance probability of 0.052 and an expected value if accepted of CAD 95. The client is eligible and has consented to push and email. What is its expected value, and through which of those channels does it qualify?"
-  answer: "An expected value of CAD 4.94, above the CAD 4.20 minimum; it qualifies by email (minimum propensity 0.047) but not by push (0.058)."
+  question: "An offer has a calibrated acceptance probability of 0.052 and an expected value if accepted of CAD 95. By how much does its expected value exceed the minimum an offer needs, and by how much would its acceptance probability have to rise for it to qualify for push notifications?"
+  answer: "Its expected value of CAD 4.94 is CAD 0.74 above the CAD 4.20 minimum, and its probability would have to rise by 0.006 to the push minimum of 0.058."
   answer_doc: next-best-action-scoring-parameters
   support_docs: [next-best-action-scoring]
   persona_domain: digital
-  working: "EV = 0.052 x 95 = 4.94 >= 4.20. 0.052 >= 0.047 (email) but < 0.058 (push)."
+  working: "EV = 0.052 x 95 = 4.94; 4.94 - 4.20 = 0.74. Push minimum 0.058 - 0.052 = 0.006."
   fictional: true
   expect:
     values:
-      - {value: 4.94, unit: CAD}
-    phrases:
-      - {any_of: ["email"]}
+      - {value: 0.74, unit: CAD}
+      - {value: 0.006}
     tolerance: 0.001

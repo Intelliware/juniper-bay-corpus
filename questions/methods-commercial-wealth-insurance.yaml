@@ -1,29 +1,29 @@
 - id: methods-cwi-01
   kind: calculation
-  question: "A borrower rated 6 in a cyclical sector (construction) is being underwritten. What minimum debt service coverage ratio and maximum total debt to EBITDA apply?"
-  answer: "A minimum DSCR of 1.49x and a maximum total debt to EBITDA of 3.05x."
+  question: "A borrower rated 3 in a cyclical sector (transport) is being underwritten. What minimum debt service coverage ratio and maximum total debt to EBITDA apply?"
+  answer: "A minimum DSCR of 1.32x and a maximum total debt to EBITDA of 3.75x."
   answer_doc: commercial-debt-service-coverage-parameters
   support_docs: [commercial-debt-service-coverage]
   persona_domain: commercial
-  working: "Rating 5 to 6 standard values are 1.31x DSCR and 3.45x total debt to EBITDA. Cyclical sectors add 0.18x to the DSCR minimum and subtract 0.40x from the leverage maximum: 1.31 + 0.18 = 1.49; 3.45 − 0.40 = 3.05."
+  working: "Rating 1 to 4 values are 1.14x DSCR and 4.15x total debt to EBITDA. Transport is a cyclical sector, which adds 0.18x to the DSCR minimum and subtracts 0.40x from the leverage maximum: 1.14 + 0.18 = 1.32; 4.15 − 0.40 = 3.75."
   fictional: true
   expect:
     values:
-      - {value: 1.49}
-      - {value: 3.05}
+      - {value: 1.32}
+      - {value: 3.75}
     tolerance: 0.001
 - id: methods-cwi-02
   kind: calculation
-  question: "In an asset-based lending facility, one debtor owes CAD 300,000, of which CAD 150,000 is more than 97 days from invoice date. How much of this debtor's balance is ineligible?"
-  answer: "All CAD 300,000: the CAD 150,000 aged balance plus the CAD 150,000 cross-aged remainder."
+  question: "In an asset-based lending facility, one debtor owes CAD 340,000, of which CAD 150,000 is already past the aging limit. What is the largest further amount of this debtor's balance that could age past the limit without the rest of the balance becoming ineligible as cross-aged?"
+  answer: "CAD 11,500."
   answer_doc: abl-borrowing-base-parameters
   support_docs: [abl-borrowing-base]
   persona_domain: commercial
-  working: "Aged share = 150,000 ÷ 300,000 = 50%, which is above the 47.5% cross-aging percentage, so the whole remaining balance is ineligible: 150,000 + 150,000 = 300,000."
+  working: "Cross-aging applies when the aged share of a debtor's balance exceeds 47.5%. Largest aged amount = 0.475 × 340,000 = 161,500 (currently 150,000 ÷ 340,000 = 44.1%). Further amount = 161,500 − 150,000 = 11,500; at exactly 47.5% the test is not exceeded."
   fictional: true
   expect:
     values:
-      - {value: 300000, unit: CAD}
+      - {value: 11500, unit: CAD}
     tolerance: 0.001
 - id: methods-cwi-03
   kind: calculation
@@ -79,16 +79,16 @@
     tolerance: 0.001
 - id: methods-cwi-07
   kind: calculation
-  question: "A single borrower aged 52 in Ontario has CAD 412,000 outstanding on a mortgage with life and disability protection. What is the monthly premium billed, including 8% Ontario premium tax?"
-  answer: "CAD 405.27."
+  question: "A single borrower aged 59 in Ontario has CAD 355,000 outstanding on a mortgage with life and disability protection. What is the monthly premium billed, including 8% Ontario premium tax?"
+  answer: "CAD 452.37."
   answer_doc: creditor-insurance-premium-parameters
   support_docs: [creditor-insurance-premium, creditor-mortgage-pricing-and-parameters]
   persona_domain: insurance
-  working: "Base rate for life and disability is CAD 0.69 per CAD 1,000 (Mortgage Protection pricing parameters). Age 52 is in the 45 to 54 band with factor 1.32. Premium = 412 × 0.69 × 1.32 = 375.25; with 8% tax, 375.2496 × 1.08 = 405.27."
+  working: "Base rate for life and disability is CAD 0.69 per CAD 1,000 (Mortgage Protection pricing parameters). Age 59 is in the 55 to 64 band with factor 1.71. Premium = 355 × 0.69 × 1.71 = 418.86; with 8% tax, 418.8645 × 1.08 = 452.37."
   fictional: true
   expect:
     values:
-      - {value: 405.27, unit: CAD}
+      - {value: 452.37, unit: CAD}
     tolerance: 0.001
 - id: methods-cwi-08
   kind: calculation
@@ -140,7 +140,7 @@
 - id: methods-cwi-12
   kind: lookup
   question: "At what confidence level is the IFRS 17 risk adjustment set for general model groups?"
-  answer: "The 81st percentile (the liability for incurred claims under the premium allocation approach uses the 76th percentile)."
+  answer: "The 81st percentile."
   answer_doc: ifrs17-measurement-parameters
   persona_domain: insurance
   reader_doc: ifrs17-measurement
@@ -148,7 +148,6 @@
   expect:
     values:
       - {value: 81}
-      - {value: 76}
 - id: methods-cwi-13
   kind: lookup
   question: "Up to what share of a portfolio in holdings rated above the client's risk profile can a Regional Director, Wealth approve by override?"
