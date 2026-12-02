@@ -30,4 +30,32 @@ The corpus's facts agree with the showcase packs' (`facts/showcase-packs.yaml`),
 
 ## Evaluation
 
-`questions/*.yaml` holds question-and-answer pairs. Each names the document that answers it (`answer_doc`), the domain a persona needs to see it (`persona_domain`) and, where there is one, the internal document a reader without the role gets instead (`reader_doc`).
+`questions/*.yaml` holds the questions openCG's benchmark asks. Each names the document that answers it (`answer_doc`), any other documents it needs (`support_docs`), the division a persona needs to see them (`persona_domain`) and, where there is one, the internal document a reader without the role gets instead (`reader_doc`). A question's confidential documents always come from its own division.
+
+Every question has a `kind`:
+
+| Kind | What it tests |
+|---|---|
+| `lookup` | One figure or fact from one document |
+| `calculation` | A methodology combined with its confidential parameter schedule; `working` shows the arithmetic |
+| `supersession` | A value that changed: the answering schedule has a superseded version (`superseded_doc`) that states the old value |
+| `synonym` | A system named only by a business description its answering document doesn't use (`system` gives the codename) |
+| `multi_hop` | An answer that needs three or more documents |
+| `unanswerable` | A plausible question whose answer is in no document; `near_doc` is where a reader would look, and `note` says why there is no answer |
+
+Each question also has an answer key, `expect`, that the benchmark scores answers against without a language-model judge:
+
+```yaml
+expect:
+  values:                       # every value must appear in the answer
+    - {value: 410000000, unit: CAD}
+  phrases:                      # one of each any_of list must appear
+    - {any_of: ["collateral and margin"]}
+  superseded_values:            # supersession only: the old value, which a correct answer doesn't state
+    - {value: 13, unit: bps}
+  tolerance: 0.001              # calculations only: relative tolerance
+```
+
+An unanswerable question's key is `{abstain: true, absent_terms: [...]}`: the right answer is to say there is no answer, and `absent_terms` are figures from the near document that a wrong answer would plausibly state. Units are CAD, USD, `%`, `pp` (percentage points), `bps`, days, weeks, months, years, hours and minutes; a value with no unit is a count or a ratio. `fictional: true` marks questions whose answer is Juniper Bay's own figure, which a model can't know without the corpus.
+
+`checks/check.py` checks every answer key's shape, and `generator/build_expect.py` proposes the values for a new question from its answer, for review by hand.

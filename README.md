@@ -1,6 +1,6 @@
 # Juniper Bay corpus
 
-The document library of a fictional Canadian tier 1 bank, Juniper Bay Financial Group: 1,524 policies, standard operating procedures, calculation methodologies, product sheets, system runbooks, recovery plans, committee minutes, strategy papers, audit reports and public disclosures across 14 divisions. It's built to demonstrate and evaluate enterprise AI retrieval, such as [openCG](https://github.com/Intelliware/opencg), at bank scale.
+The document library of a fictional Canadian tier 1 bank, Juniper Bay Financial Group: 1,549 policies, standard operating procedures, calculation methodologies, product sheets, system runbooks, recovery plans, committee minutes, strategy papers, audit reports and public disclosures across 14 divisions. It's built to demonstrate and evaluate enterprise AI retrieval, such as [openCG](https://github.com/Intelliware/opencg), at bank scale.
 
 **Read it online:** https://intelliware.github.io/juniper-bay-corpus/
 
@@ -10,12 +10,12 @@ The document library of a fictional Canadian tier 1 bank, Juniper Bay Financial 
 
 | | |
 |---|---|
-| Documents | 1,524: 101 public, 910 internal, 513 confidential |
+| Documents | 1,549: 101 public, 910 internal, 538 confidential, including 25 superseded versions of parameter schedules |
 | Divisions | Personal Banking, Business and Commercial Banking, Wealth Management, Insurance, Payments, Capital Markets, Corporate Treasury, Digital Banking, Technology and Operations, Risk, Compliance, Finance, Human Resources, Corporate Office |
 | World model | 102 systems, 92 products, 68 policies, 25 committees, 97 calculation methodologies, 167 standard operating procedures, the real regulators and laws documents cite |
 | How the bank calculates | Each methodology is internal: formula, variables, conventions and a worked example. The bank's calibrated values are in 90 confidential parameter schedules |
-| Facts | 1,964 facts (136 mirrored from openCG), with 2,750 leak terms |
-| Questions | 345 question-and-answer pairs. Most are split: the answer is confidential and an internal document refers to it. 52 are calculations that combine a methodology with its confidential parameters |
+| Facts | 2,055 facts (136 mirrored from openCG), with 2,841 leak terms |
+| Questions | 616 benchmark questions, each with an answer key: 293 lookups, 100 calculations that combine a methodology with its confidential parameters, 47 that ask for a value a superseded document gets wrong, 41 that name a system only by a business description, 33 that need three or more documents, and 102 with no answer in the corpus. Most answers are confidential, and an internal document refers to them |
 
 People appear by role only. Systems, vendors and products are fictional or unnamed. Real regulators and laws are named but never quoted.
 
@@ -26,10 +26,11 @@ corpus/<division>/<public|internal|confidential>/<id>.md   the documents (Markdo
 _data/                 the world model: bank, systems, products, policies, committees, regulations
 catalogue/documents.yaml   every document's id, path, classification, type, owner and brief (generated)
 facts/<batch>.yaml     confidential facts and their leak terms; showcase-packs.yaml mirrors openCG's packs
-questions/<batch>.yaml question-and-answer pairs for evaluation
+questions/<batch>.yaml benchmark questions and their answer keys (see Using it with openCG)
 checks/check.py        catalogue, front matter, leak and banned-name checks
 checks/build_release.py  the reproducible release archive
 generator/             build_catalogue.py, WRITING.md (the writing rules), list_batch.py, generate.py,
+                       build_expect.py (proposes answer keys), build_superseded.py (superseded versions),
                        research/ (sourced notes on real Canadian practice the methods are based on)
 *.md, _layouts/        the Jekyll site (just-the-docs theme)
 ```
@@ -43,6 +44,7 @@ Every document in `corpus/<division>/confidential/` is `confidential:<division>`
 ```bash
 uv run --with pyyaml python checks/check.py              # the whole corpus
 uv run --with pyyaml python generator/build_catalogue.py # after changing _data/
+uv run --with pyyaml python generator/build_superseded.py # then, to rewrite the superseded versions
 docker run --rm -p 4000:4000 -v "$PWD":/site -w /site ruby:3.3 \
   bash -c "bundle install && bundle exec jekyll serve --host 0.0.0.0"   # site at localhost:4000/juniper-bay-corpus/
 ```

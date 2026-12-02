@@ -15,7 +15,7 @@ Checks:
 - every question has a `kind` and an `expect` block of the shape its kind needs (the benchmark's answer
   key, see using-with-opencg.md); its confidential documents come from one division, its `persona_domain`;
   an unanswerable question's `absent_terms` appear in its `near_doc`; supersession questions point at a
-  superseded document version.
+  superseded document version; and each kind has at least the benchmark's minimum number of questions.
 """
 
 from __future__ import annotations
@@ -60,6 +60,8 @@ KINDS = ("lookup", "calculation", "unanswerable", "supersession", "synonym", "mu
 # The units the benchmark's scorer reads. A value with no unit is a count, a ratio or a quantity in a
 # unit the scorer doesn't read (seconds, for example), and matches the bare number.
 UNITS = {"CAD", "USD", "%", "pp", "bps", "days", "weeks", "months", "years", "hours", "minutes"}
+# The benchmark's minimum question count per kind (openCG add-benchmark-harness, owner decision 1(a)).
+MINIMUMS = {"unanswerable": 100, "calculation": 100, "supersession": 40, "synonym": 40, "multi_hop": 30}
 EXPECT_KEYS = {
     "answerable": {"values", "phrases", "tolerance"},
     "supersession": {"values", "phrases", "tolerance", "superseded_values"},
@@ -207,6 +209,10 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
                             errors.append(f"{where}: superseded value {v.get('value')} is not in {old}")
                         if isinstance(v, dict) and v.get("value") not in terms:
                             errors.append(f"{where}: superseded value {v.get('value')} is not a fact sourced to {old}")
+    for kind, minimum in MINIMUMS.items():
+        if counts.get(kind, 0) < minimum:
+            errors.append(f"questions: {counts.get(kind, 0)} {kind} questions, minimum {minimum}")
+    print("questions by kind: " + ", ".join(f"{k} {counts.get(k, 0)}" for k in KINDS))
     return errors
 
 

@@ -150,6 +150,8 @@ Write `questions/<your batch>.yaml` with 8 to 12 question-and-answer pairs. At l
   reader_doc: tidewater-system-overview    # optional: the internal document that refers to it without the figure
 ```
 
+Every question also needs a `kind` and an answer key, `expect`, in the shapes described in *Using it with openCG* (`using-with-opencg.md`). Run `generator/build_expect.py` to propose the key from your answers, then review each one: keep only the values the question asks for, add `phrases` for facts that aren't numbers, and set `fictional`.
+
 ## Check your work
 
 ```bash
