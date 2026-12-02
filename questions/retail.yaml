@@ -11,8 +11,8 @@
       - {value: 4520000000, unit: CAD}
 - id: retail-programmes-01
   kind: lookup
-  question: "What is the approved budget for Mortgage Origination Modernization, and is the programme forecast to finish over or under it?"
-  answer: "The approved budget is CAD 86.4 million; the forecast at completion is CAD 91.2 million, which is CAD 4.8 million over budget."
+  question: "What is the approved budget for Mortgage Origination Modernization, and what is its forecast cost at completion?"
+  answer: "The approved budget is CAD 86.4 million and the forecast at completion is CAD 91.2 million, CAD 4.8 million over budget."
   answer_doc: mortgage-origination-modernization-status-report
   persona_domain: retail
   reader_doc: mortgage-origination-modernization-charter
@@ -20,8 +20,7 @@
   expect:
     values:
       - {value: 86400000, unit: CAD}
-    phrases:
-      - {any_of: ["over budget", "over its approved budget", "over the approved budget", "over the budget", "overrun", "exceed", "above the approved budget", "above budget", "above its budget", "over by"]}
+      - {value: 91200000, unit: CAD}
 - id: retail-programmes-02
   kind: lookup
   question: "What is the approved budget for the Branch of the Future programme and how much had been spent by the end of August 2026?"
