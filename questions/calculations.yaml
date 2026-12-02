@@ -1,0 +1,658 @@
+# Calculation questions added for the benchmark (corpus 1.1.0). Each combines a calculation methodology
+# with its confidential parameter schedule; the working was computed in Python.
+
+- id: calculation-retail-01
+  kind: calculation
+  question: "A home equity line client with a bureau score of 680 carries a balance of CAD 120,000 for a 30-day statement period with prime at 4.95%. How much interest is charged for the period?"
+  answer: "CAD 557.26, at a line rate of 5.65% (prime plus the tier 2 spread of 0.70 points)."
+  answer_doc: heloc-interest-and-limit-parameters
+  support_docs: [heloc-interest-and-limit]
+  persona_domain: retail
+  working: "Tier 2 (660 to 699): rate = 4.95% + 0.70% = 5.65%. Interest = 120,000 x 0.0565 / 365 x 30 = 557.26."
+  fictional: true
+  expect:
+    values:
+      - {value: 557.26, unit: CAD}
+    tolerance: 0.001
+- id: calculation-retail-02
+  kind: calculation
+  question: "A home equity line has a limit of CAD 400,000. Up to what balance can the line go before it exceeds the overlimit tolerance?"
+  answer: "CAD 401,450: the tolerance is 0.5% of the limit (CAD 2,000), capped at CAD 1,450."
+  answer_doc: heloc-interest-and-limit-parameters
+  support_docs: [heloc-interest-and-limit]
+  persona_domain: retail
+  working: "Tolerance = min(0.5% x 400,000, 1,450) = min(2,000, 1,450) = 1,450. Maximum balance = 400,000 + 1,450 = 401,450."
+  fictional: true
+  expect:
+    values:
+      - {value: 401450, unit: CAD}
+    tolerance: 0.001
+- id: calculation-retail-03
+  kind: calculation
+  question: "A Travel Rewards Card holder takes a CAD 1,200 cash advance 18 days before the statement date. How much interest does the advance accrue by the statement date, at the current rates?"
+  answer: "CAD 13.61, at the 22.99% cash advance rate from the transaction date, with no grace period."
+  answer_doc: card-interest-and-grace-period-parameters
+  support_docs: [card-interest-and-grace-period]
+  persona_domain: retail
+  working: "Cash advances accrue from the transaction date: 1,200 x 22.99% / 365 x 18 = 13.61."
+  fictional: true
+  expect:
+    values:
+      - {value: 13.61, unit: CAD}
+    tolerance: 0.001
+- id: calculation-retail-04
+  kind: calculation
+  question: "A Cash Back Card holder moves CAD 6,000 to the card under the current promotional balance transfer offer. What transfer fee is charged, and how much interest accrues on the transfer in its first 30 days?"
+  answer: "A fee of CAD 150.00 and interest of CAD 9.81 at the 1.99% promotional rate."
+  answer_doc: card-interest-and-grace-period-parameters
+  support_docs: [card-interest-and-grace-period]
+  persona_domain: retail
+  working: "Fee = 2.50% x 6,000 = 150.00. Interest = 6,000 x 1.99% / 365 x 30 = 9.81."
+  fictional: true
+  expect:
+    values:
+      - {value: 150.0, unit: CAD}
+      - {value: 9.81, unit: CAD}
+    tolerance: 0.001
+- id: calculation-retail-05
+  kind: calculation
+  question: "In one month a Travel Rewards cardholder spends CAD 400 on travel booked through the Rewards portal, CAD 650 on dining and groceries and CAD 1,200 on other purchases. How many points are earned, and what rewards liability does the bank record for them at the current liability per point?"
+  answer: "3,700 points, with a liability of CAD 34.04."
+  answer_doc: rewards-points-accrual-parameters
+  support_docs: [rewards-points-accrual]
+  persona_domain: retail
+  working: "Points = 400 x 3 + 650 x 2 + 1,200 x 1 = 3,700. Liability = 3,700 x 0.92 cents = 34.04."
+  fictional: true
+  expect:
+    values:
+      - {value: 34.04, unit: CAD}
+    phrases:
+      - {any_of: ["3,700", "3700"]}
+    tolerance: 0.001
+- id: calculation-retail-06
+  kind: calculation
+  question: "A personal chequing account is overdrawn by CAD 850 at the end of each day for 12 days. How much overdraft interest accrues at the current rate?"
+  answer: "CAD 5.94, at 21.25% a year."
+  answer_doc: overdraft-and-nsf-charges-parameters
+  support_docs: [overdraft-and-nsf-charges]
+  persona_domain: retail
+  working: "I = 850 x 21.25% / 365 x 12 = 5.94."
+  fictional: true
+  expect:
+    values:
+      - {value: 5.94, unit: CAD}
+    tolerance: 0.001
+- id: calculation-retail-07
+  kind: calculation
+  question: "A client of more than a year deposits a CAD 1,200 cheque in person at a branch. The deposit risk model scores it 22. How much is available immediately, how much is held, and for how many business days?"
+  answer: "CAD 750 is available immediately and CAD 450 is held for 2 business days (low band, in person)."
+  answer_doc: funds-hold-determination-parameters
+  support_docs: [funds-hold-determination]
+  persona_domain: retail
+  working: "Score 22 is the low band (below 30). Immediate release = first 750. Held = 1,200 - 750 = 450. Low band hold for a cheque of 1,500 or less in person = 2 business days. The new-account rule does not apply."
+  fictional: true
+  expect:
+    values:
+      - {value: 750, unit: CAD}
+      - {value: 450, unit: CAD}
+      - {value: 2, unit: days}
+    tolerance: 0.001
+- id: calculation-retail-08
+  kind: calculation
+  question: "A tier B client takes a CAD 20,000 personal loan over 48 months with monthly payments. What is the monthly payment at the current rate grid?"
+  answer: "CAD 494.76 a month, at 8.69%."
+  answer_doc: personal-loan-amortization-and-apr-parameters
+  support_docs: [personal-loan-amortization-and-apr]
+  persona_domain: retail
+  working: "Tier B, 37 to 60 months: 8.69%. r = 0.0869 / 12 = 0.00724167. PMT = 20,000 x r / (1 - (1 + r)^-48) = 494.76."
+  fictional: true
+  expect:
+    values:
+      - {value: 494.76, unit: CAD}
+    tolerance: 0.001
+- id: calculation-retail-09
+  kind: calculation
+  question: "A credit card applicant scores 655 on the application scorecard. What are the odds of a good account at that score, to the nearest whole number, and what is the highest limit the score band allows?"
+  answer: "Odds of about 336 to 1, and a cap of CAD 7,500 for the 650 to 679 band."
+  answer_doc: retail-application-scorecard-parameters
+  support_docs: [retail-application-scorecard]
+  persona_domain: retail
+  working: "Factor = 20 / ln 2 = 28.8539. Offset = 600 - Factor x ln 50 = 487.123. Odds = exp((655 - Offset) / Factor) = 336.4. Band 650 to 679: cap CAD 7,500."
+  fictional: true
+  expect:
+    values:
+      - {value: 336}
+      - {value: 7500, unit: CAD}
+    tolerance: 0.005
+- id: calculation-retail-10
+  kind: calculation
+  question: "Credit card balances of CAD 2,000,000 sit in the 60-days-past-due bucket, and the product of roll rates from that bucket to charge-off is 22%. Using the current planning recovery rate, what is the expected loss on the bucket?"
+  answer: "CAD 367,400."
+  answer_doc: collections-roll-rate-and-treatment-parameters
+  support_docs: [collections-roll-rate-and-treatment]
+  persona_domain: retail
+  working: "Loss = 2,000,000 x 0.22 x (1 - 16.5%) = 367,400."
+  fictional: true
+  expect:
+    values:
+      - {value: 367400, unit: CAD}
+    tolerance: 0.001
+- id: calculation-retail-11
+  kind: calculation
+  question: "A tier 2 branch plans for 6 teller drawers at their limit and CAD 180,000 in its recycler and ATMs, with the vault at its limit at close. What cash is planned on the premises, and how much headroom remains under the insurance test?"
+  answer: "CAD 651,000 planned, leaving CAD 277,000 of headroom under the CAD 928,000 cap (80% of the insured limit)."
+  answer_doc: branch-cash-limits-and-balancing-parameters
+  support_docs: [branch-cash-limits-and-balancing]
+  persona_domain: retail
+  working: "Planned = 345,000 + 6 x 21,000 + 180,000 = 651,000. Cap = 80% x 1,160,000 = 928,000. Headroom = 277,000."
+  fictional: true
+  expect:
+    values:
+      - {value: 651000, unit: CAD}
+      - {value: 277000, unit: CAD}
+    tolerance: 0.001
+- id: calculation-retail-12
+  kind: calculation
+  question: "An ATM is forecast to dispense CAD 42,000, CAD 38,500 and CAD 51,000 over the three days until its next replenishment, and holds CAD 22,000. What replenishment order does the formula give before rounding?"
+  answer: "CAD 149,170."
+  answer_doc: branch-cash-limits-and-balancing-parameters
+  support_docs: [branch-cash-limits-and-balancing]
+  persona_domain: retail
+  working: "Order = (42,000 + 38,500 + 51,000) x 1.18 + 16,000 - 22,000 = 131,500 x 1.18 - 6,000 = 149,170."
+  fictional: true
+  expect:
+    values:
+      - {value: 149170, unit: CAD}
+    tolerance: 0.001
+- id: calculation-risk-01
+  kind: calculation
+  question: "The trading book's liquidity-adjusted expected shortfall is CAD 63.4 million. How much headroom remains to the management limit, and is the amber level breached?"
+  answer: "CAD 8.1 million of headroom to the CAD 71.5 million limit; the CAD 60.8 million amber level is breached."
+  answer_doc: market-risk-var-and-es-parameters
+  support_docs: [market-risk-var-and-es]
+  persona_domain: risk
+  working: "Headroom = 71.5 - 63.4 = 8.1 million. 63.4 is above the amber level of 60.8 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 8100000, unit: CAD}
+    phrases:
+      - {any_of: ["amber"]}
+    tolerance: 0.001
+- id: calculation-risk-02
+  kind: calculation
+  question: "Backtesting is in the amber zone and the one-day 99% VaR is CAD 18.2 million. What management VaR is reported?"
+  answer: "CAD 20.93 million (18.2 x the 1.15 amber multiplier)."
+  answer_doc: market-risk-var-and-es-parameters
+  support_docs: [market-risk-var-and-es]
+  persona_domain: risk
+  working: "Management VaR = 18.2 x 1.15 = 20.93 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 20930000, unit: CAD}
+    tolerance: 0.001
+- id: calculation-risk-03
+  kind: calculation
+  question: "An unmargined netting set has a mark-to-market of CAD 16 million in the bank's favour. The counterparty has posted CAD 10 million of Government of Canada bonds maturing in 3 years and CAD 5 million of investment-grade corporate bonds. What is the replacement cost after the current collateral haircuts?"
+  answer: "CAD 1,535,000; the collateral counts for CAD 14,465,000 after haircuts of 1.6% and 7.5%."
+  answer_doc: counterparty-credit-exposure-parameters
+  support_docs: [counterparty-credit-exposure]
+  persona_domain: risk
+  working: "C = 10,000,000 x (1 - 1.6%) + 5,000,000 x (1 - 7.5%) = 9,840,000 + 4,625,000 = 14,465,000. RC = max(16,000,000 - 14,465,000, 0) = 1,535,000."
+  fictional: true
+  expect:
+    values:
+      - {value: 1535000, unit: CAD}
+    tolerance: 0.001
+- id: calculation-risk-04
+  kind: calculation
+  question: "A counterparty whose exposure has a correlation of 0.52 with its own credit spread has a potential future exposure of CAD 4.2 million. What PFE is used for limits?"
+  answer: "CAD 5.46 million: the counterparty is flagged for general wrong-way risk, so PFE is multiplied by 1.30."
+  answer_doc: counterparty-credit-exposure-parameters
+  support_docs: [counterparty-credit-exposure]
+  persona_domain: risk
+  working: "0.52 is above the 0.45 trigger, so PFE = 4.2 x 1.30 = 5.46 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 5460000, unit: CAD}
+    tolerance: 0.001
+- id: calculation-risk-05
+  kind: calculation
+  question: "The business indicator averages CAD 30,000 million and average annual net operational losses over ten years are CAD 310 million. What is the internal operational risk capital?"
+  answer: "About CAD 4,940 million: regulatory capital of CAD 4,512 million plus the 9.5% internal buffer."
+  answer_doc: operational-risk-capital-parameters
+  support_docs: [operational-risk-capital]
+  persona_domain: risk
+  working: "BIC = 12% x 1,500 + 15% x 28,500 = 4,455. LC = 15 x 310 = 4,650. ILM = ln(e - 1 + (4,650 / 4,455)^0.8) = 1.0127. ORC = 4,511.8. Internal = ORC x 1.095 = 4,940.4 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 4940400000.0, unit: CAD}
+    tolerance: 0.002
+- id: calculation-risk-06
+  kind: calculation
+  question: "A risk is assessed at likelihood 4 and impact 4. Its control is rated Effective in design but Partially effective in operation. What is the residual score and rating?"
+  answer: "Residual score 10.4, rated High."
+  answer_doc: rcsa-risk-scoring-parameters
+  support_docs: [rcsa-risk-scoring]
+  persona_domain: risk
+  working: "Inherent = 4 x 4 = 16. Control rating = the weaker, Partially effective, factor 0.65. Residual = 16 x 0.65 = 10.4, in the High band (9.0 to below 16.0)."
+  fictional: true
+  expect:
+    values:
+      - {value: 10.4}
+    phrases:
+      - {any_of: ["high"]}
+    tolerance: 0.001
+- id: calculation-risk-07
+  kind: calculation
+  question: "A unit has two risks: one with an inherent score of 12 and an Effective control, the other with an inherent score of 20 and an Ineffective control. What is the unit's risk profile score?"
+  answer: "14.075."
+  answer_doc: rcsa-risk-scoring-parameters
+  support_docs: [rcsa-risk-scoring]
+  persona_domain: risk
+  working: "Residuals: 12 x 0.35 = 4.2 and 20 x 1.00 = 20. Profile = (4.2 x 12 + 20 x 20) / (12 + 20) = 14.075."
+  fictional: true
+  expect:
+    values:
+      - {value: 14.075}
+    tolerance: 0.002
+- id: calculation-treasury-01
+  kind: calculation
+  question: "Available stable funding is CAD 520 billion and required stable funding, including the add-ons, is CAD 468 billion. What is the NSFR, and how does it compare with the planning trigger?"
+  answer: "111.1%, below the 111.5% planning trigger and above the 108% management minimum, so a funding action proposal is due."
+  answer_doc: nsfr-calculation-parameters
+  support_docs: [nsfr-calculation]
+  persona_domain: treasury
+  working: "NSFR = 520 / 468 = 111.11%. 108% < 111.1% < 111.5%."
+  fictional: true
+  expect:
+    values:
+      - {value: 111.1, unit: "%"}
+    phrases:
+      - {any_of: ["below"]}
+    tolerance: 0.001
+- id: calculation-treasury-02
+  kind: calculation
+  question: "Under the idiosyncratic scenario the cumulative position is CAD 12 billion at day 90, and the net flow in the bucket from day 90 to day 120 is minus CAD 20 billion. What is the survival horizon, and by how many days does it fall short of the management minimum?"
+  answer: "108 days, 12 days short of the 120-day minimum."
+  answer_doc: liquidity-survival-horizon-parameters
+  support_docs: [liquidity-survival-horizon]
+  persona_domain: treasury
+  working: "Horizon = 90 + (120 - 90) x 12 / 20 = 108 days. Shortfall = 120 - 108 = 12 days."
+  fictional: true
+  expect:
+    values:
+      - {value: 108.0, unit: days}
+      - {value: 12.0, unit: days}
+    tolerance: 0.001
+- id: calculation-treasury-03
+  kind: calculation
+  question: "On a day when the bank sends CAD 104 billion of payments, CAD 41.2 billion has been sent by 12:00 ET. By how much value is it short of the 12:00 throughput target?"
+  answer: "CAD 0.92 billion: the target is 40.5% of CAD 104 billion, or CAD 42.12 billion, and throughput is 39.6%."
+  answer_doc: intraday-liquidity-monitoring-parameters
+  support_docs: [intraday-liquidity-monitoring]
+  persona_domain: treasury
+  working: "Target = 40.5% x 104 = 42.12. Shortfall = 42.12 - 41.2 = 0.92 billion."
+  fictional: true
+  expect:
+    values:
+      - {value: 920000000.0, unit: CAD}
+    tolerance: 0.002
+- id: calculation-treasury-04
+  kind: calculation
+  question: "A cohort of 3-year fixed-rate mortgages is 9 months old, has been in the money for 12 months with a refinance incentive of 0.8 percentage points. What CPR does the model give for July, and what is the single monthly mortality?"
+  answer: "A CPR of 7.37% and an SMM of 0.636%."
+  answer_doc: mortgage-prepayment-model-parameters
+  support_docs: [mortgage-prepayment-model]
+  persona_domain: treasury
+  working: "July seasonal multiplier = 1.05. Incentive = min(exp(0.38 x 0.8), 1.85) = 1.3553. Ramp = min(1, 9/15) = 0.60. Burnout = 1 - 0.18 x min(1, 12/30) = 0.928. CPR = 9.3% x 1.05 x 1.3553 x 0.60 x 0.928 = 7.369%. SMM = 1 - (1 - CPR)^(1/12) = 0.6358%."
+  fictional: true
+  expect:
+    values:
+      - {value: 7.37, unit: "%"}
+      - {value: 0.636, unit: "%"}
+    tolerance: 0.005
+- id: calculation-treasury-05
+  kind: calculation
+  question: "CET1 capital is CAD 58,000 million, risk-weighted assets under internal models are CAD 420,000 million and under the standardized approaches CAD 640,000 million. What is the CET1 ratio, and how much CET1 is there above the management operating target?"
+  answer: "13.43% on floored RWA of CAD 432,000 million, which is CAD 2,488 million above the 12.85% operating target."
+  answer_doc: capital-ratio-calculation-parameters
+  support_docs: [capital-ratio-calculation]
+  persona_domain: treasury
+  working: "Floored RWA = max(420,000, 67.5% x 640,000 = 432,000) = 432,000. CET1 ratio = 58,000 / 432,000 = 13.426%. Headroom = 58,000 - 12.85% x 432,000 = 2,488."
+  fictional: true
+  expect:
+    values:
+      - {value: 13.43, unit: "%"}
+      - {value: 2488000000, unit: CAD}
+    tolerance: 0.002
+- id: calculation-treasury-06
+  kind: calculation
+  question: "Tier 1 capital is CAD 62,000 million and the leverage exposure measure is CAD 1,420,000 million. For the capital plan, Treasury adds the exposure planning contingency. What leverage ratio does the plan show?"
+  answer: "4.29%, on a planning exposure of CAD 1,445,560 million."
+  answer_doc: leverage-and-tlac-ratios-parameters
+  support_docs: [leverage-and-tlac-ratios]
+  persona_domain: treasury
+  working: "Planning exposure = 1,420,000 x 1.018 = 1,445,560. Leverage ratio = 62,000 / 1,445,560 = 4.289%."
+  fictional: true
+  expect:
+    values:
+      - {value: 4.29, unit: "%"}
+    tolerance: 0.002
+- id: calculation-treasury-07
+  kind: calculation
+  question: "Tier 1 capital is CAD 62,000 million, Tier 2 capital CAD 9,500 million and eligible bail-in debt CAD 48,000 million, on risk-weighted assets of CAD 470,000 million. What is the TLAC ratio, and how much TLAC is held above the management target?"
+  answer: "25.43%, which is CAD 590 million above the 25.3% management target."
+  answer_doc: leverage-and-tlac-ratios-parameters
+  support_docs: [leverage-and-tlac-ratios]
+  persona_domain: treasury
+  working: "TLAC = 62,000 + 9,500 + 48,000 = 119,500. Ratio = 119,500 / 470,000 = 25.426%. Surplus = 119,500 - 25.3% x 470,000 = 590."
+  fictional: true
+  expect:
+    values:
+      - {value: 25.43, unit: "%"}
+      - {value: 590000000, unit: CAD}
+    tolerance: 0.002
+- id: calculation-treasury-08
+  kind: calculation
+  question: "In a fair value hedge, the hedging swap lost CAD 4.62 million since designation and the hedged item gained CAD 5.05 million. What is the dollar-offset ratio, does it pass the internal band, and what ineffectiveness goes to profit or loss?"
+  answer: "91.49%, inside the internal band of 90.5% to 110.5%; ineffectiveness of CAD 0.43 million (an under-hedge) goes to profit or loss."
+  answer_doc: hedge-effectiveness-testing-parameters
+  support_docs: [hedge-effectiveness-testing]
+  persona_domain: treasury
+  working: "Dollar offset = 4.62 / 5.05 = 91.49%, inside 90.5% to 110.5%. Ineffectiveness = -4.62 + 5.05 = 0.43 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 91.49, unit: "%"}
+      - {value: 430000, unit: CAD}
+    tolerance: 0.002
+- id: calculation-treasury-09
+  kind: calculation
+  question: "Retail savings balances average CAD 84,000 million with a standard deviation of CAD 6,200 million. What core balance does the non-maturity deposit model use?"
+  answer: "CAD 48,720 million: the statistical core share of 74.2% is above the 58.0% cap, so the cap applies."
+  answer_doc: non-maturity-deposit-model-parameters
+  support_docs: [non-maturity-deposit-model]
+  persona_domain: treasury
+  working: "Core = 84,000 - 1.75 x 6,200 x sqrt(4) = 62,300; share = 74.17%, capped at 58.0%. Core balance = 58.0% x 84,000 = 48,720."
+  fictional: true
+  expect:
+    values:
+      - {value: 48720000000, unit: CAD}
+    tolerance: 0.001
+- id: calculation-treasury-10
+  kind: calculation
+  question: "High-interest savings pays 2.10% when the policy rate rises from 2.75% to 3.50%. What rate does the model expect high-interest savings to pay after the full pass-through?"
+  answer: "2.58%, using the rising-rate beta of 0.64."
+  answer_doc: non-maturity-deposit-model-parameters
+  support_docs: [non-maturity-deposit-model]
+  persona_domain: treasury
+  working: "Change = 0.64 x (3.50 - 2.75) = 0.48 points. New rate = 2.10 + 0.48 = 2.58%."
+  fictional: true
+  expect:
+    values:
+      - {value: 2.58, unit: "%"}
+    tolerance: 0.001
+- id: calculation-treasury-11
+  kind: calculation
+  question: "Repricing gaps are CAD 6,000 million in 0 to 3 months, minus CAD 4,000 million in 3 to 6 months and CAD 2,500 million in 6 to 12 months, and baseline net interest income is CAD 8,400 million. What is 12-month NII at risk from a 100 basis point parallel fall, and how does it compare with the management limit?"
+  answer: "CAD 33.75 million, or 0.40% of baseline NII, well inside the 2.9% limit."
+  answer_doc: irrbb-eve-and-nii-parameters
+  support_docs: [irrbb-eve-and-nii]
+  persona_domain: treasury
+  working: "Delta NII = 6,000 x 1% x 10.5/12 - 4,000 x 1% x 7.5/12 + 2,500 x 1% x 3/12 = 52.50 - 25.00 + 6.25 = 33.75 million; a fall loses it. 33.75 / 8,400 = 0.402%."
+  fictional: true
+  expect:
+    values:
+      - {value: 33750000, unit: CAD}
+      - {value: 0.4, unit: "%"}
+    tolerance: 0.005
+- id: calculation-wealth-01
+  kind: calculation
+  question: "A Juniper Bay Mutual Fund's Series F has opening net assets of CAD 420 million. What administration fee accrues for the day?"
+  answer: "CAD 1,150.68, at the 0.10% fixed administration rate for Series F."
+  answer_doc: fund-nav-and-mer-parameters
+  support_docs: [fund-nav-and-mer]
+  persona_domain: wealth
+  working: "Daily administration fee = 420,000,000 x 0.10% / 365 = 1,150.68."
+  fictional: true
+  expect:
+    values:
+      - {value: 1150.68, unit: CAD}
+    tolerance: 0.001
+- id: calculation-wealth-02
+  kind: calculation
+  question: "An equity fund published a NAV per unit of 12.4380 when the correct NAV was 12.3910. Is the error material, and what compensation does an investor who bought 3,000 units at the published NAV receive?"
+  answer: "The error is 0.379%, above the 0.35% materiality level, so it is material; the investor receives CAD 141.00, above the CAD 14.50 threshold."
+  answer_doc: fund-nav-and-mer-parameters
+  support_docs: [fund-nav-and-mer]
+  persona_domain: wealth
+  working: "Error = (12.4380 - 12.3910) / 12.3910 = 0.3793%, above 0.35%. Overpaid = 3,000 x 0.0470 = 141.00, above 14.50, so it is paid."
+  fictional: true
+  expect:
+    values:
+      - {value: 0.379, unit: "%"}
+      - {value: 141.0, unit: CAD}
+    tolerance: 0.001
+- id: calculation-wealth-03
+  kind: calculation
+  question: "A client with a Medium risk profile has a CAD 500,000 portfolio and holds CAD 95,000 in funds rated one band above the profile. What is the most the client may hold above profile without an override, how much is in excess, and who can approve the override?"
+  answer: "CAD 72,500 (14.5%); the CAD 22,500 excess brings the share to 19.0%, within the Regional Director, Wealth's override authority of 19.5%."
+  answer_doc: kyc-risk-profile-scoring-parameters
+  support_docs: [kyc-risk-profile-scoring]
+  persona_domain: wealth
+  working: "Limit = 14.5% x 500,000 = 72,500. Excess = 95,000 - 72,500 = 22,500. Share = 95,000 / 500,000 = 19.0%, at or below 19.5%, so the Regional Director, Wealth can approve."
+  fictional: true
+  expect:
+    values:
+      - {value: 72500, unit: CAD}
+      - {value: 22500, unit: CAD}
+    phrases:
+      - {any_of: ["Regional Director"]}
+    tolerance: 0.001
+- id: calculation-wealth-04
+  kind: calculation
+  question: "A managed account starts the month at CAD 612,000. It is worth CAD 618,500 at the close of day 10, when the client withdraws CAD 45,000 effective the start of day 11, and ends the month at CAD 578,900. Does the withdrawal trigger a revaluation, and what is the month's time-weighted return?"
+  answer: "Yes, the withdrawal is 7.28% of the account, above the 7.25% large-flow threshold; the time-weighted return is 2.01%."
+  answer_doc: investment-performance-calculation-parameters
+  support_docs: [investment-performance-calculation]
+  persona_domain: wealth
+  working: "45,000 / 618,500 = 7.28% > 7.25%, so the account is revalued. r1 = 618,500 / 612,000 - 1 = 1.0621%. r2 = 578,900 / (618,500 - 45,000) - 1 = 0.9416%. TWR = (1 + r1)(1 + r2) - 1 = 2.014%."
+  fictional: true
+  expect:
+    values:
+      - {value: 2.01, unit: "%"}
+    tolerance: 0.005
+- id: calculation-wealth-05
+  kind: calculation
+  question: "A Direct Investing margin account worth CAD 32,000 holds 4,000 shares of a listed stock priced at CAD 3.20 that is not on the reduced margin list. What margin is required on the position?"
+  answer: "CAD 8,576: the house rate of 55% plus the 12-point concentration add-on, because the position is 40% of the account."
+  answer_doc: margin-requirement-calculation-parameters
+  support_docs: [margin-requirement-calculation]
+  persona_domain: wealth
+  working: "Position = 4,000 x 3.20 = 12,800, which is 40% of 32,000, above the 28.5% trigger. Rate = 55% + 12 = 67%. Margin = 12,800 x 67% = 8,576."
+  fictional: true
+  expect:
+    values:
+      - {value: 8576, unit: CAD}
+    tolerance: 0.001
+- id: calculation-wealth-06
+  kind: calculation
+  question: "A client sells one put contract (100 shares) with a strike of CAD 44 on a stock trading at CAD 48, for a premium of CAD 1.10 a share. What margin is required?"
+  answer: "CAD 838."
+  answer_doc: margin-requirement-calculation-parameters
+  support_docs: [margin-requirement-calculation]
+  persona_domain: wealth
+  working: "Underlying value = 4,800. Out-of-the-money amount = (48 - 44) x 100 = 400. Requirement = max(23.5% x 4,800 - 400 = 728, 11.5% x 4,800 = 552) + premium 110 = 838."
+  fictional: true
+  expect:
+    values:
+      - {value: 838, unit: CAD}
+    tolerance: 0.001
+- id: calculation-insurance-01
+  kind: calculation
+  question: "Juniper Bay Insurance's risk components total CAD 2,400 million before CAD 380 million of diversification and reinsurance credits. Available capital is CAD 2,850 million, the surplus allowance CAD 420 million and eligible deposits CAD 60 million. What is the total ratio, and what is the headroom to the internal target?"
+  answer: "A total ratio of 157.0%, CAD 201.5 million above the 147.5% internal target."
+  answer_doc: insurance-capital-ratio-parameters
+  support_docs: [insurance-capital-ratio]
+  persona_domain: insurance
+  working: "Base solvency buffer = (2,400 - 380) x 1.05 = 2,121.0. Numerator = 2,850 + 420 + 60 = 3,330. Total ratio = 3,330 / 2,121.0 = 157.00%. Headroom = 3,330 - 147.5% x 2,121.0 = 201.52."
+  fictional: true
+  expect:
+    values:
+      - {value: 157.0, unit: "%"}
+      - {value: 201500000.0, unit: CAD}
+    tolerance: 0.002
+- id: calculation-insurance-02
+  kind: calculation
+  question: "For a general model group of term life contracts, the standard deviation of the present value of future outflows is CAD 42 million. Using the normal approximation, what risk adjustment does Juniper Bay Insurance hold?"
+  answer: "About CAD 36.87 million, at the 81st percentile (z = 0.8779)."
+  answer_doc: ifrs17-measurement-parameters
+  support_docs: [ifrs17-measurement]
+  persona_domain: insurance
+  working: "z at the 81st percentile = 0.8779. RA = 0.8779 x 42 = 36.872 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 36870000.0, unit: CAD}
+    tolerance: 0.002
+- id: calculation-payments-01
+  kind: calculation
+  question: "A fraud-coded card dispute of CAD 1,980 is credited to the client, and the chargeback recovers CAD 1,450 from the merchant. What must be written off, and who can approve it?"
+  answer: "CAD 530, which is above a dispute analyst's CAD 385 authority, so a team lead (up to CAD 2,150) approves it."
+  answer_doc: chargeback-and-dispute-liability-parameters
+  support_docs: [chargeback-and-dispute-liability]
+  persona_domain: payments
+  working: "1,980 is within the 2,350 fraud-coded intake threshold, so it was credited at intake. Write-off = 1,980 - 1,450 = 530, above 385 and within 2,150: team lead."
+  fictional: true
+  expect:
+    values:
+      - {value: 530, unit: CAD}
+    phrases:
+      - {any_of: ["team lead"]}
+    tolerance: 0.001
+- id: calculation-payments-02
+  kind: calculation
+  question: "A client buys USD 30,000 online on a Saturday when the mid rate is 1.3720 CAD per USD. How many Canadian dollars does the client pay at the current markups?"
+  answer: "CAD 41,674.50, at a markup of 1.25% (0.90% for the tier plus the 0.35-point weekend widening)."
+  answer_doc: fx-conversion-markup-parameters
+  support_docs: [fx-conversion-markup]
+  persona_domain: payments
+  working: "CAD equivalent at mid = 30,000 x 1.3720 = 41,160.00, in the 25,000 to 99,999.99 tier: 0.90%. Weekend: + 0.35 = 1.25%. Paid = 41,160.00 x 1.0125 = 41,674.50."
+  fictional: true
+  expect:
+    values:
+      - {value: 41674.5, unit: CAD}
+    tolerance: 0.001
+- id: calculation-commercial-01
+  kind: calculation
+  question: "A mid-market term loan is fully drawn at CAD 10 million with no fees. PD is 0.9%, LGD 40%, the risk weight density 70%, the liquidity premium 0.40%, the tax rate 26.5% and the capital benefit rate 3.35%. What required margin over the funds transfer price does commercial loan pricing give?"
+  answer: "2.617% a year."
+  answer_doc: commercial-loan-pricing-parameters
+  support_docs: [commercial-loan-pricing]
+  persona_domain: commercial
+  working: "EL = 0.9% x 40% x 10,000,000 = 36,000. Capital = 70% x 10,000,000 x 10.75% = 752,500. Capital charge = 752,500 x (14.25% / (1 - 26.5%) - 3.35%) = 120,684. Margin = (40,000 + 36,000 + 120,684 + 0.43% x 10,000,000 + 0.22% x 10,000,000) / 10,000,000 = 2.6168%."
+  fictional: true
+  expect:
+    values:
+      - {value: 2.617, unit: "%"}
+    tolerance: 0.002
+- id: calculation-commercial-02
+  kind: calculation
+  question: "A hospital leases CAD 250,000 of laboratory equipment over 60 months, payments in advance, at a nominal rate of 7.0% with the standard residual for its asset class. What is the monthly payment?"
+  answer: "CAD 4,669.89 a month, with a residual of CAD 18,125 (7.25% at 60 months)."
+  answer_doc: equipment-lease-calculation-parameters
+  support_docs: [equipment-lease-calculation]
+  persona_domain: commercial
+  working: "Residual = 7.25% x 250,000 = 18,125. j = 0.07 / 12. Payment = (250,000 - 18,125 / (1 + j)^60) / (1 + (1 - (1 + j)^-59) / j) = 4,669.89."
+  fictional: true
+  expect:
+    values:
+      - {value: 4669.89, unit: CAD}
+    tolerance: 0.001
+- id: calculation-commercial-03
+  kind: calculation
+  question: "A client buys out an equipment lease early on a payment date when the net investment is CAD 142,300. What is the buyout amount?"
+  answer: "CAD 145,501.75, the net investment plus the 2.25% early buyout premium."
+  answer_doc: equipment-lease-calculation-parameters
+  support_docs: [equipment-lease-calculation]
+  persona_domain: commercial
+  working: "Buyout = 142,300 x 1.0225 = 145,501.75."
+  fictional: true
+  expect:
+    values:
+      - {value: 145501.75, unit: CAD}
+    tolerance: 0.001
+- id: calculation-commercial-04
+  kind: calculation
+  question: "An import letter of credit for CAD 800,000 is valid for 120 days, and the beneficiary's bank is in country risk band C. What issuance fee is charged?"
+  answer: "CAD 4,339.73, at the 1.65% annual band C rate, which is above the CAD 395 band C minimum."
+  answer_doc: trade-finance-fees-parameters
+  support_docs: [trade-finance-fees]
+  persona_domain: commercial
+  working: "Fee = max(800,000 x 1.65% x 120 / 365, 395) = 4,339.73."
+  fictional: true
+  expect:
+    values:
+      - {value: 4339.73, unit: CAD}
+    tolerance: 0.001
+- id: calculation-commercial-05
+  kind: calculation
+  question: "A grain farm's net farm income over the last five years was CAD 410,000, 285,000, 520,000, 365,000 and 198,000. It has non-farm income of CAD 40,000, depreciation of CAD 120,000, interest on term debt of CAD 85,000, income taxes paid of CAD 38,000 and the minimum family living withdrawal. Annual principal and interest is CAD 340,000, crop revenue CAD 1.6 million and input costs CAD 900,000. What are the term debt coverage and the stressed coverage, and does the farm meet both minimums?"
+  answer: "Coverage of 1.438x, above the 1.34x minimum, but stressed coverage of only 0.366x, below the 1.06x minimum."
+  answer_doc: agriculture-lending-capacity-parameters
+  support_docs: [agriculture-lending-capacity]
+  persona_domain: commercial
+  working: "Normalized income = (410,000 + 285,000 + 365,000) / 3 = 353,333. Cash available = 353,333 + 40,000 + 120,000 + 85,000 - 71,500 - 38,000 = 488,833. Coverage = 488,833 / 340,000 = 1.438x. Stress: crop revenue x max(14.5%, 18%) = 288,000; inputs x 8.5% = 76,500. Stressed = 124,333; coverage = 0.366x."
+  fictional: true
+  expect:
+    values:
+      - {value: 1.438}
+      - {value: 0.366}
+    tolerance: 0.005
+- id: calculation-corporate-01
+  kind: calculation
+  question: "A hub site has 640 seats, 860 assigned employees and an annual occupancy cost of CAD 6.1 million. How many surplus seats does it have at the target seat-sharing ratio, and what is its cost per seat?"
+  answer: "85 surplus seats (555 required), and a cost of CAD 9,531 per seat, above the CAD 9,400 review ceiling."
+  answer_doc: workplace-occupancy-and-cost-parameters
+  support_docs: [workplace-occupancy-and-cost]
+  persona_domain: corporate
+  working: "Seats required = 860 / 1.55 = 554.8, so 555. Surplus = 640 - 555 = 85. Cost per seat = 6,100,000 / 640 = 9,531.25."
+  fictional: true
+  expect:
+    values:
+      - {value: 85}
+      - {value: 9531, unit: CAD}
+    tolerance: 0.001
+- id: calculation-finance-01
+  kind: calculation
+  question: "A USD 25 million monetary liability is carried at 1.3520 CAD per USD and the closing rate is 1.3785. What revaluation loss is booked, and if the system's figure differs from the recalculation by CAD 7,100 on that ledger account, by how much is the difference over tolerance?"
+  answer: "A revaluation loss of CAD 662,500; the CAD 7,100 difference is CAD 350 over the CAD 6,750 per-account tolerance."
+  answer_doc: fx-translation-and-revaluation-parameters
+  support_docs: [fx-translation-and-revaluation]
+  persona_domain: finance
+  working: "Loss on a liability = 25,000,000 x (1.3785 - 1.3520) = 662,500. 7,100 - 6,750 = 350."
+  fictional: true
+  expect:
+    values:
+      - {value: 662500, unit: CAD}
+      - {value: 350, unit: CAD}
+    tolerance: 0.001
+- id: calculation-digital-01
+  kind: calculation
+  question: "An offer has a calibrated acceptance probability of 0.052 and an expected value if accepted of CAD 95. The client is eligible and has consented to push and email. What is its expected value, and through which of those channels does it qualify?"
+  answer: "An expected value of CAD 4.94, above the CAD 4.20 minimum; it qualifies by email (minimum propensity 0.047) but not by push (0.058)."
+  answer_doc: next-best-action-scoring-parameters
+  support_docs: [next-best-action-scoring]
+  persona_domain: digital
+  working: "EV = 0.052 x 95 = 4.94 >= 4.20. 0.052 >= 0.047 (email) but < 0.058 (push)."
+  fictional: true
+  expect:
+    values:
+      - {value: 4.94, unit: CAD}
+    phrases:
+      - {any_of: ["email"]}
+    tolerance: 0.001
