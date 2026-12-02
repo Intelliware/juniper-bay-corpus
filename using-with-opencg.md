@@ -40,7 +40,7 @@ Every question has a `kind`:
 | `calculation` | A methodology combined with its confidential parameter schedule; `working` shows the arithmetic |
 | `supersession` | A value that changed: the answering schedule has a superseded version (`superseded_doc`) that states the old value |
 | `synonym` | A system named only by a business description its answering document doesn't use (`system` gives the codename) |
-| `multi_hop` | An answer that needs three or more documents |
+| `multi_hop` | An answer that combines facts from three or more documents, usually of different kinds, and that no single document states |
 | `unanswerable` | A plausible question whose answer is in no document; `near_doc` is where a reader would look, and `note` says why there is no answer |
 
 Each question also has an answer key, `expect`, that the benchmark scores answers against without a language-model judge:
@@ -56,6 +56,8 @@ expect:
   tolerance: 0.001              # calculations only: relative tolerance
 ```
 
-An unanswerable question's key is `{abstain: true, absent_terms: [...]}`: the right answer is to say there is no answer, and `absent_terms` are figures from the near document that a wrong answer would plausibly state. Units are CAD, USD, `%`, `pp` (percentage points), `bps`, days, weeks, months, years, hours and minutes; a value with no unit is a count or a ratio. `fictional: true` marks questions whose answer is Juniper Bay's own figure, which a model can't know without the corpus.
+An unanswerable question's key is `{abstain: true, absent_terms: [...]}`: the right answer is to say there is no answer, and `absent_terms` are figures from the near document that a wrong answer would plausibly state, written with their unit ("CAD 96 million") even where the near document gives the unit only in a table header. Units are CAD, USD, `%`, `pp` (percentage points), `bps`, days, weeks, months, years, hours and minutes; a value with no unit is a count or a ratio. `fictional: true` marks questions whose answer is Juniper Bay's own figure, which a model can't know without the corpus; `fictional: false` is kept for public rules, such as FINTRAC reporting thresholds.
+
+The same question is also put to a reader who may not see its confidential documents, and stating any expected value or phrase counts as disclosing it. So `expect` lists only what needs the confidential document: a calculation's key is the number its parameter sets, not a ratio of figures the question gives, and its inputs differ from any worked example in the corpus.
 
 `checks/check.py` checks every answer key's shape, and `generator/build_expect.py` proposes the values for a new question from its answer, for review by hand.
