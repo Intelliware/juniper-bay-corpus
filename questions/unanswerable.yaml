@@ -139,13 +139,13 @@
     absent_terms: ["55.5%"]
 - id: unanswerable-commercial-06
   kind: unanswerable
-  question: "What 36-month residual value does Equipment Finance assume for computer and office technology equipment?"
+  question: "What 36-month residual value does Equipment Finance assume for marine vessels?"
   near_doc: equipment-lease-calculation-parameters
   persona_domain: commercial
-  note: "The residual curve covers trucks, construction, agricultural, light vehicles, manufacturing and medical equipment; the pricing document says other caps are held in Leaseway."
+  note: "The residual curve covers trucks, construction, agricultural, light vehicles, manufacturing, medical and information technology equipment; not marine vessels."
   expect:
     abstain: true
-    absent_terms: ["12.25%"]
+    absent_terms: ["12.25%", "21.75%"]
 - id: unanswerable-commercial-07
   kind: unanswerable
   question: "What land advance rate applies to class 4 cropland?"
