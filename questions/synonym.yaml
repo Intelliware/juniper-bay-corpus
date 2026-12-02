@@ -1,9 +1,11 @@
 # Synonym and codename questions for the benchmark. Each names a system only by a business description
-# that its answering document doesn't use; `system` gives the codename for the reviewer.
+# that its answering document doesn't use: at most a third of the question's content words appear in the
+# answer_doc. `system` gives the codename for the reviewer. Twenty ask for a recovery objective; the rest ask
+# for a parameter, service level, incident figure or assessment result, from documents across all divisions.
 
 - id: synonym-technology-01
   kind: synonym
-  question: "What recovery time objective has been set for the mortgage application and underwriting system?"
+  question: "What recovery time objective has been set for the system where home-loan requests are taken in and credit-approved?"
   answer: "127 minutes."
   answer_doc: bayline-recovery-plan
   persona_domain: technology
@@ -15,7 +17,7 @@
       - {value: 127, unit: minutes}
 - id: synonym-technology-02
   kind: synonym
-  question: "What recovery point objective has been set for the platform that collects mortgage payments and processes renewals?"
+  question: "What recovery point objective has been set for the platform that bills house-loan instalments and handles term rollovers?"
   answer: "29 seconds."
   answer_doc: mooring-servicing-recovery-plan
   persona_domain: technology
@@ -27,7 +29,7 @@
       - {value: 29}
 - id: synonym-technology-03
   kind: synonym
-  question: "What recovery time objective has been set for the retail credit adjudication engine?"
+  question: "What recovery time objective has been set for the engine that decides consumer borrowing requests automatically?"
   answer: "83 minutes."
   answer_doc: pilot-recovery-plan
   persona_domain: technology
@@ -39,7 +41,7 @@
       - {value: 83, unit: minutes}
 - id: synonym-technology-04
   kind: synonym
-  question: "What recovery time objective has been set for the delinquency management system?"
+  question: "What recovery time objective has been set for the workflow used to chase overdue consumer balances?"
   answer: "233 minutes."
   answer_doc: salvage-recovery-plan
   persona_domain: technology
@@ -51,7 +53,7 @@
       - {value: 233, unit: minutes}
 - id: synonym-technology-05
   kind: synonym
-  question: "What recovery point objective has been set for the client relationship desktop for branch and contact-centre staff?"
+  question: "What recovery point objective has been set for the customer-profile screen that front-line employees consult?"
   answer: "22 minutes."
   answer_doc: lighthouse-recovery-plan
   persona_domain: technology
@@ -63,7 +65,7 @@
       - {value: 22, unit: minutes}
 - id: synonym-technology-06
   kind: synonym
-  question: "What recovery point objective has been set for the system tellers use for counter transactions?"
+  question: "What recovery point objective has been set for the system staff use to serve walk-in customers at the counter?"
   answer: "47 seconds."
   answer_doc: teller-one-recovery-plan
   persona_domain: technology
@@ -73,93 +75,9 @@
   expect:
     values:
       - {value: 47}
-- id: synonym-technology-07
-  kind: synonym
-  question: "What recovery time objective has been set for the branch cash ordering system?"
-  answer: "223 minutes."
-  answer_doc: vaultline-recovery-plan
-  persona_domain: technology
-  reader_doc: vaultline-system-overview
-  system: Vaultline
-  fictional: true
-  expect:
-    values:
-      - {value: 223, unit: minutes}
-- id: synonym-technology-08
-  kind: synonym
-  question: "What recovery time objective has been set for the software that runs the bank's cash machines?"
-  answer: "109 minutes."
-  answer_doc: atm-fleet-recovery-plan
-  persona_domain: technology
-  reader_doc: atm-fleet-system-overview
-  system: Shoreline ATM
-  fictional: true
-  expect:
-    values:
-      - {value: 109, unit: minutes}
-- id: synonym-technology-09
-  kind: synonym
-  question: "What recovery time objective has been set for the lien and PPSA registration system?"
-  answer: "281 minutes."
-  answer_doc: sextant-recovery-plan
-  persona_domain: technology
-  reader_doc: sextant-system-overview
-  system: Sextant
-  fictional: true
-  expect:
-    values:
-      - {value: 281, unit: minutes}
-- id: synonym-technology-10
-  kind: synonym
-  question: "What recovery point objective has been set for the commercial loan servicing platform?"
-  answer: "67 seconds."
-  answer_doc: bollard-recovery-plan
-  persona_domain: technology
-  reader_doc: bollard-system-overview
-  system: Bollard
-  fictional: true
-  expect:
-    values:
-      - {value: 67}
-- id: synonym-technology-11
-  kind: synonym
-  question: "What recovery time objective has been set for the commercial borrower rating system?"
-  answer: "307 minutes."
-  answer_doc: riskrate-recovery-plan
-  persona_domain: technology
-  reader_doc: riskrate-system-overview
-  system: RiskRate
-  fictional: true
-  expect:
-    values:
-      - {value: 307, unit: minutes}
-- id: synonym-technology-12
-  kind: synonym
-  question: "What recovery time objective has been set for the trade finance platform?"
-  answer: "269 minutes."
-  answer_doc: tradewind-recovery-plan
-  persona_domain: technology
-  reader_doc: tradewind-system-overview
-  system: Tradewind
-  fictional: true
-  expect:
-    values:
-      - {value: 269, unit: minutes}
-- id: synonym-technology-13
-  kind: synonym
-  question: "What recovery time objective has been set for the wealth advisors' planning and suitability workstation?"
-  answer: "241 minutes."
-  answer_doc: compass-recovery-plan
-  persona_domain: technology
-  reader_doc: compass-system-overview
-  system: Compass
-  fictional: true
-  expect:
-    values:
-      - {value: 241, unit: minutes}
 - id: synonym-technology-14
   kind: synonym
-  question: "What recovery point objective has been set for the wealth books-and-records system?"
+  question: "What recovery point objective has been set for the investment dealer's bookkeeping and settlement system?"
   answer: "71 seconds."
   answer_doc: ballast-recovery-plan
   persona_domain: technology
@@ -169,21 +87,9 @@
   expect:
     values:
       - {value: 71}
-- id: synonym-technology-15
-  kind: synonym
-  question: "What recovery time objective has been set for the managed-portfolio rebalancing system?"
-  answer: "211 minutes."
-  answer_doc: tiller-recovery-plan
-  persona_domain: technology
-  reader_doc: tiller-system-overview
-  system: Tiller
-  fictional: true
-  expect:
-    values:
-      - {value: 211, unit: minutes}
 - id: synonym-technology-16
   kind: synonym
-  question: "What recovery time objective has been set for the asset management order management system?"
+  question: "What recovery time objective has been set for the system the fund-management arm uses to place and pre-check trades?"
   answer: "251 minutes."
   answer_doc: galleon-recovery-plan
   persona_domain: technology
@@ -195,7 +101,7 @@
       - {value: 251, unit: minutes}
 - id: synonym-technology-17
   kind: synonym
-  question: "What recovery time objective has been set for the mutual fund unitholder recordkeeping system?"
+  question: "What recovery time objective has been set for the system that keeps the register of who owns units in the bank's funds?"
   answer: "293 minutes."
   answer_doc: fund-admin-recovery-plan
   persona_domain: technology
@@ -205,33 +111,9 @@
   expect:
     values:
       - {value: 293, unit: minutes}
-- id: synonym-technology-18
-  kind: synonym
-  question: "What recovery point objective has been set for the corporate actions and depository settlement system?"
-  answer: "83 seconds."
-  answer_doc: custody-hub-recovery-plan
-  persona_domain: technology
-  reader_doc: custody-hub-system-overview
-  system: Custody Hub
-  fictional: true
-  expect:
-    values:
-      - {value: 83}
-- id: synonym-technology-19
-  kind: synonym
-  question: "What recovery time objective has been set for the insurance policy administration system?"
-  answer: "317 minutes."
-  answer_doc: lifeline-recovery-plan
-  persona_domain: technology
-  reader_doc: lifeline-system-overview
-  system: Lifeline
-  fictional: true
-  expect:
-    values:
-      - {value: 317, unit: minutes}
 - id: synonym-technology-20
   kind: synonym
-  question: "What recovery time objective has been set for the insurance claims system?"
+  question: "What recovery time objective has been set for the system where policyholders' losses are assessed and paid?"
   answer: "331 minutes."
   answer_doc: claimsdesk-recovery-plan
   persona_domain: technology
@@ -243,7 +125,7 @@
       - {value: 331, unit: minutes}
 - id: synonym-technology-21
   kind: synonym
-  question: "What recovery time objective has been set for the bank's real-time payments connection?"
+  question: "What recovery time objective has been set for the bank's link to the national instant-payment rail?"
   answer: "31 minutes."
   answer_doc: rtr-gateway-recovery-plan
   persona_domain: technology
@@ -255,7 +137,7 @@
       - {value: 31, unit: minutes}
 - id: synonym-technology-22
   kind: synonym
-  question: "What recovery point objective has been set for the EFT and cheque clearing connection?"
+  question: "What recovery point objective has been set for the link to the domestic batch exchange for direct deposits and cheques?"
   answer: "92 seconds."
   answer_doc: acss-gateway-recovery-plan
   persona_domain: technology
@@ -265,33 +147,9 @@
   expect:
     values:
       - {value: 92}
-- id: synonym-technology-23
-  kind: synonym
-  question: "What recovery time objective has been set for the international wire messaging gateway?"
-  answer: "123 minutes."
-  answer_doc: swift-gateway-recovery-plan
-  persona_domain: technology
-  reader_doc: swift-gateway-system-overview
-  system: SWIFT Gateway
-  fictional: true
-  expect:
-    values:
-      - {value: 123, unit: minutes}
-- id: synonym-technology-24
-  kind: synonym
-  question: "What recovery time objective has been set for the remote deposit capture system?"
-  answer: "188 minutes."
-  answer_doc: image-clearing-recovery-plan
-  persona_domain: technology
-  reader_doc: image-clearing-system-overview
-  system: Cheque Image Exchange
-  fictional: true
-  expect:
-    values:
-      - {value: 188, unit: minutes}
 - id: synonym-technology-25
   kind: synonym
-  question: "What recovery point objective has been set for the debit and credit card authorization switch?"
+  question: "What recovery point objective has been set for the system that approves or declines debit and credit card purchases in real time?"
   answer: "8 seconds."
   answer_doc: switchyard-recovery-plan
   persona_domain: technology
@@ -303,7 +161,7 @@
       - {value: 8}
 - id: synonym-technology-26
   kind: synonym
-  question: "What recovery time objective has been set for the merchant acquiring platform?"
+  question: "What recovery time objective has been set for the platform that processes card sales for the bank's business customers' shops?"
   answer: "100 minutes."
   answer_doc: acquirer-host-recovery-plan
   persona_domain: technology
@@ -313,66 +171,6 @@
   expect:
     values:
       - {value: 100, unit: minutes}
-- id: synonym-technology-27
-  kind: synonym
-  question: "What recovery time objective has been set for the AML transaction monitoring system?"
-  answer: "163 minutes."
-  answer_doc: undertow-recovery-plan
-  persona_domain: technology
-  reader_doc: undertow-system-overview
-  system: Undertow
-  fictional: true
-  expect:
-    values:
-      - {value: 163, unit: minutes}
-- id: synonym-technology-28
-  kind: synonym
-  question: "What recovery time objective has been set for the client due diligence records system?"
-  answer: "178 minutes."
-  answer_doc: kyc-hub-recovery-plan
-  persona_domain: technology
-  reader_doc: kyc-hub-system-overview
-  system: Mariner KYC
-  fictional: true
-  expect:
-    values:
-      - {value: 178, unit: minutes}
-- id: synonym-digital-01
-  kind: synonym
-  question: "What recovery time objective has been set for the online and mobile account application flow?"
-  answer: "206 minutes."
-  answer_doc: onboard-recovery-plan
-  persona_domain: digital
-  reader_doc: onboard-system-overview
-  system: Gangway
-  fictional: true
-  expect:
-    values:
-      - {value: 206, unit: minutes}
-- id: synonym-technology-29
-  kind: synonym
-  question: "What recovery time objective has been set for the workforce single sign-on platform?"
-  answer: "104 minutes."
-  answer_doc: helm-iam-recovery-plan
-  persona_domain: technology
-  reader_doc: helm-iam-system-overview
-  system: Helm
-  fictional: true
-  expect:
-    values:
-      - {value: 104, unit: minutes}
-- id: synonym-technology-30
-  kind: synonym
-  question: "What recovery point objective has been set for the security operations centre's SIEM?"
-  answer: "56 seconds."
-  answer_doc: lookout-recovery-plan
-  persona_domain: technology
-  reader_doc: lookout-system-overview
-  system: Lookout
-  fictional: true
-  expect:
-    values:
-      - {value: 56}
 - id: synonym-technology-31
   kind: synonym
   question: "What recovery time objective has been set for the machine-learning platform?"
@@ -387,7 +185,7 @@
       - {value: 210, unit: minutes}
 - id: synonym-technology-32
   kind: synonym
-  question: "What recovery time objective has been set for the IT service management tool?"
+  question: "What recovery time objective has been set for the helpdesk ticketing tool?"
   answer: "152 minutes."
   answer_doc: service-desk-recovery-plan
   persona_domain: technology
@@ -421,21 +219,9 @@
   expect:
     values:
       - {value: 25, unit: minutes}
-- id: synonym-technology-35
-  kind: synonym
-  question: "What recovery time objective has been set for the CI/CD pipeline platform?"
-  answer: "168 minutes."
-  answer_doc: devops-recovery-plan
-  persona_domain: technology
-  reader_doc: devops-system-overview
-  system: Shipwright
-  fictional: true
-  expect:
-    values:
-      - {value: 168, unit: minutes}
 - id: synonym-technology-36
   kind: synonym
-  question: "What recovery time objective has been set for the payroll system?"
+  question: "What recovery time objective has been set for the system that pays employees' wages?"
   answer: "191 minutes."
   answer_doc: payroll-recovery-plan
   persona_domain: technology
@@ -447,7 +233,7 @@
       - {value: 191, unit: minutes}
 - id: synonym-technology-37
   kind: synonym
-  question: "What recovery time objective has been set for the financial close and regulatory reporting system?"
+  question: "What recovery time objective has been set for the month-end books and supervisory returns system?"
   answer: "199 minutes."
   answer_doc: ledgerline-recovery-plan
   persona_domain: technology
@@ -457,39 +243,279 @@
   expect:
     values:
       - {value: 199, unit: minutes}
-- id: synonym-technology-38
+- id: synonym-payments-51
   kind: synonym
-  question: "What recovery time objective has been set for the IFRS 9 expected credit loss engine?"
-  answer: "227 minutes."
-  answer_doc: ifrs9-engine-recovery-plan
-  persona_domain: technology
-  reader_doc: ifrs9-engine-system-overview
-  system: Provision
+  question: "What total compensation did the bank hand out after its outsourced card-acceptance host for shops ran behind on paying them in autumn 2026?"
+  answer: "CAD 27,400 in goodwill interest."
+  answer_doc: payments-incident-review-06
+  persona_domain: payments
+  reader_doc: acquirer-host-system-overview
+  system: Wharf
   fictional: true
   expect:
     values:
-      - {value: 227, unit: minutes}
-- id: synonym-technology-39
+      - {value: 27400, unit: CAD}
+- id: synonym-technology-51
   kind: synonym
-  question: "What recovery time objective has been set for the Control Room's watch list and pre-clearance tooling?"
-  answer: "167 minutes."
-  answer_doc: controlroom-recovery-plan
+  question: "How soon after a government blocked-persons roster is released must the bank's embargo name-checking engine have loaded it before engineers are alerted?"
+  answer: "60 minutes."
+  answer_doc: breakwater-runbook
   persona_domain: technology
-  reader_doc: controlroom-system-overview
-  system: Watchkeeper
+  reader_doc: breakwater-system-overview
+  system: Breakwater
   fictional: true
   expect:
     values:
-      - {value: 167, unit: minutes}
-- id: synonym-technology-40
+      - {value: 60, unit: minutes}
+- id: synonym-compliance-51
   kind: synonym
-  question: "What recovery time objective has been set for the VaR and FRTB capital calculator?"
-  answer: "347 minutes."
-  answer_doc: meridian-risk-recovery-plan
-  persona_domain: technology
-  reader_doc: meridian-risk-system-overview
-  system: Meridian
+  question: "What share of automatically dismissed alarms from the bank's money-laundering surveillance engine is pulled for a quality spot-check each month?"
+  answer: "4.5% a month."
+  answer_doc: transaction-monitoring-scoring-parameters
+  persona_domain: compliance
+  reader_doc: undertow-system-overview
+  system: Undertow
   fictional: true
   expect:
     values:
-      - {value: 347, unit: minutes}
+      - {value: 4.5, unit: "%"}
+- id: synonym-compliance-52
+  kind: synonym
+  question: "How often does the bank's in-house register of customer identification and beneficial-ownership checks re-examine foreign politically exposed clients?"
+  answer: "Every 6 months."
+  answer_doc: aml-customer-risk-rating-parameters
+  persona_domain: compliance
+  reader_doc: kyc-hub-system-overview
+  system: Mariner KYC
+  fictional: true
+  expect:
+    values:
+      - {value: 6, unit: months}
+- id: synonym-technology-52
+  kind: synonym
+  question: "About how many service requests had to be noted on paper and spreadsheets while the bank's subscription-based helpdesk and change-approval tool was offline?"
+  answer: "About 1,100 tickets."
+  answer_doc: technology-incident-review-12
+  persona_domain: technology
+  reader_doc: service-desk-system-overview
+  system: Deckhand
+  fictional: true
+  expect:
+    values:
+      - {value: 1100}
+- id: synonym-risk-51
+  kind: synonym
+  question: "How many months would it take to replace the outside supplier that checks new customers' photo ID and selfies?"
+  answer: "11 months."
+  answer_doc: third-party-assessment-11
+  persona_domain: risk
+  reader_doc: verity-system-overview
+  system: Verity
+  fictional: true
+  expect:
+    values:
+      - {value: 11, unit: months}
+- id: synonym-risk-52
+  kind: synonym
+  question: "What mark out of a hundred did the outside supplier of the bank's staff login and permissions-recertification platform earn in its outsourcing review?"
+  answer: "80 out of 100."
+  answer_doc: third-party-assessment-13
+  persona_domain: risk
+  reader_doc: helm-iam-system-overview
+  system: Helm
+  fictional: true
+  expect:
+    values:
+      - {value: 80}
+- id: synonym-corporate-51
+  kind: synonym
+  question: "When the bank's corporate file-retention repository lists items past their keep-until date, how many working days do the owning teams get to sign off?"
+  answer: "20 business days."
+  answer_doc: sop-records-disposition
+  persona_domain: corporate
+  reader_doc: records-system-overview
+  system: Archive Bay
+  fictional: true
+  expect:
+    values:
+      - {value: 20, unit: days}
+- id: synonym-corporate-52
+  kind: synonym
+  question: "For how many market sessions were trader phone calls absent on one desk, in the audit of the bank's hosted tool that archives and monitors licensed employees' conversations?"
+  answer: "9 trading days."
+  answer_doc: internal-audit-report-12
+  persona_domain: corporate
+  reader_doc: comms-surveillance-system-overview
+  system: Earshot
+  fictional: true
+  expect:
+    values:
+      - {value: 9, unit: days}
+- id: synonym-finance-51
+  kind: synonym
+  question: "Above what single-item amount will the bank's staff out-of-pocket reimbursement software block a submission that lacks proof of purchase?"
+  answer: "CAD 27.50."
+  answer_doc: expense-policy-limits-schedule
+  persona_domain: finance
+  reader_doc: expense-system-overview
+  system: Tally
+  fictional: true
+  expect:
+    values:
+      - {value: 27.5, unit: CAD}
+- id: synonym-hr-51
+  kind: synonym
+  question: "In the final quarter of FY2026, what share of salary disbursements from the bank's outsourced wage-processing service for Canadian and American staff went out with no fix needed?"
+  answer: "99.87 percent."
+  answer_doc: hr-quarterly-review-fy2026-q4
+  persona_domain: hr
+  reader_doc: payroll-system-overview
+  system: Payline
+  fictional: true
+  expect:
+    values:
+      - {value: 99.87, unit: "%"}
+- id: synonym-wealth-51
+  kind: synonym
+  question: "What is the lowest yearly charge for an ongoing trust run on the bank's hosted platform for settling deceased clients' affairs and paying heirs?"
+  answer: "CAD 2,850."
+  answer_doc: trust-fee-calculation-parameters
+  persona_domain: wealth
+  reader_doc: estatewise-system-overview
+  system: Estatewise
+  fictional: true
+  expect:
+    values:
+      - {value: 2850, unit: CAD}
+- id: synonym-wealth-52
+  kind: synonym
+  question: "What sizeable cash movement in or out, as a share of one portfolio's worth that day, makes the bank's in-house discretionary-mandate software revalue mid-month?"
+  answer: "7.25% of the account value at the start of the flow day."
+  answer_doc: investment-performance-calculation-parameters
+  persona_domain: wealth
+  reader_doc: tiller-system-overview
+  system: Tiller
+  fictional: true
+  expect:
+    values:
+      - {value: 7.25, unit: "%"}
+- id: synonym-insurance-51
+  kind: synonym
+  question: "How many entries did the in-house feed that signs borrowers up for loan-protection cover, and passes on their charges from the lending and card books, turn away in January?"
+  answer: "1,870 records."
+  answer_doc: insurance-quarterly-review-fy2026-q1
+  persona_domain: insurance
+  reader_doc: creditor-link-system-overview
+  system: Creditor Link
+  fictional: true
+  expect:
+    values:
+      - {value: 1870}
+- id: synonym-insurance-52
+  kind: synonym
+  question: "Past what price must a lone tooth-care plan be cleared beforehand in the bank's hosted platform that adjudicates and pays out policyholders' requests?"
+  answer: "CAD 3,000."
+  answer_doc: health-dental-pricing-and-parameters
+  persona_domain: insurance
+  reader_doc: claimsdesk-system-overview
+  system: ClaimsDesk
+  fictional: true
+  expect:
+    values:
+      - {value: 3000, unit: CAD}
+- id: synonym-treasury-51
+  kind: synonym
+  question: "How large was the March mismatch between the bank's vendor package for intraday cash positioning, high-value clearing balances and nostro accounts, and the safekeeping books?"
+  answer: "CAD 207 million."
+  answer_doc: treasury-quarterly-review-fy2026-q2
+  persona_domain: treasury
+  reader_doc: treasury-ops-system-overview
+  system: Sounding Line
+  fictional: true
+  expect:
+    values:
+      - {value: 207000000, unit: CAD}
+- id: synonym-treasury-52
+  kind: synonym
+  question: "How big a one-month swing in common-equity tier-one, as computed by the bank's in-house prudential solvency engine, must be justified on paper?"
+  answer: "More than 0.3 percentage points of CET1."
+  answer_doc: capital-management-policy-limits-schedule
+  persona_domain: treasury
+  reader_doc: capital-calc-system-overview
+  system: Plimsoll
+  fictional: true
+  expect:
+    values:
+      - {value: 0.3, unit: pp}
+- id: synonym-capital-markets-51
+  kind: synonym
+  question: "How many milliseconds old can a customer's rate get before the bank's home-built currency dealing channel for corporates throws it out?"
+  answer: "340 milliseconds."
+  answer_doc: fx-services-pricing-and-parameters
+  persona_domain: capital-markets
+  reader_doc: flux-fx-system-overview
+  system: Flux
+  fictional: true
+  expect:
+    values:
+      - {value: 340}
+- id: synonym-commercial-51
+  kind: synonym
+  question: "What surcharge, as a share of the outstanding balance, does the bank's hosted machinery financing and rental-contract platform add when a client pays off ahead of schedule?"
+  answer: "2.25% of net investment."
+  answer_doc: equipment-lease-calculation-parameters
+  persona_domain: commercial
+  reader_doc: leaseway-system-overview
+  system: Leaseway
+  fictional: true
+  expect:
+    values:
+      - {value: 2.25, unit: "%"}
+- id: synonym-digital-51
+  kind: synonym
+  question: "Roughly how many self-serve sign-ups for new chequing and savings customers were cut off when the bank's web and app enrolment journey hung in spring 2026?"
+  answer: "About 5,870 applications."
+  answer_doc: digital-incident-review-03
+  persona_domain: digital
+  reader_doc: onboard-system-overview
+  system: Gangway
+  fictional: true
+  expect:
+    values:
+      - {value: 5870}
+- id: synonym-digital-52
+  kind: synonym
+  question: "How long before an encryption credential lapses does the bank's single front door for app, browser and partner traffic into back-end services flag it?"
+  answer: "14 days."
+  answer_doc: api-gateway-runbook
+  persona_domain: digital
+  reader_doc: api-gateway-system-overview
+  system: Causeway
+  fictional: true
+  expect:
+    values:
+      - {value: 14, unit: days}
+- id: synonym-retail-51
+  kind: synonym
+  question: "At what remaining payoff horizon does the bank's home-loan instalment collection and renewals platform reset a floating-rate borrower's fixed instalment?"
+  answer: "37 years."
+  answer_doc: variable-mortgage-pricing-and-parameters
+  persona_domain: retail
+  reader_doc: mooring-servicing-system-overview
+  system: Mooring Servicing
+  fictional: true
+  expect:
+    values:
+      - {value: 37, unit: years}
+- id: synonym-retail-52
+  kind: synonym
+  question: "After how many punctual instalments in a row does the bank's automated consumer lending scorecard and limit-setting engine consider moving a deposit-backed cardholder to an unsecured card?"
+  answer: "11 consecutive on-time payments."
+  answer_doc: secured-card-pricing-and-parameters
+  persona_domain: retail
+  reader_doc: pilot-system-overview
+  system: Pilot
+  fictional: true
+  expect:
+    values:
+      - {value: 11}
