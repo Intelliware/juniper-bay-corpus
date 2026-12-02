@@ -1,0 +1,411 @@
+# Multi-document questions for the benchmark: each needs three or more of a division's programme status
+# reports. Totals are stated in no document (checked).
+
+- id: multi-hop-capital-markets-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Capital Markets' three transformation programmes?"
+  answer: "CAD 187.3 million across Electronic FX Expansion, FRTB Implementation and Trade Lifecycle Automation."
+  answer_doc: electronic-fx-expansion-status-report
+  support_docs: [frtb-implementation-status-report, trade-lifecycle-automation-status-report]
+  persona_domain: capital-markets
+  working: "Electronic FX Expansion 38.2 + FRTB Implementation 96.4 + Trade Lifecycle Automation 52.7 = 187.3 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 187300000, unit: CAD}
+- id: multi-hop-capital-markets-02
+  kind: multi_hop
+  question: "How much had Capital Markets' three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 125.8 million."
+  answer_doc: electronic-fx-expansion-status-report
+  support_docs: [frtb-implementation-status-report, trade-lifecycle-automation-status-report]
+  persona_domain: capital-markets
+  working: "Electronic FX Expansion 24.7 + FRTB Implementation 71.8 + Trade Lifecycle Automation 29.3 = 125.8 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 125800000, unit: CAD}
+- id: multi-hop-capital-markets-03
+  kind: multi_hop
+  question: "Which of Capital Markets' three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  answer: "Trade Lifecycle Automation, forecast CAD 5.4 million over its approved budget of CAD 52.7 million."
+  answer_doc: electronic-fx-expansion-status-report
+  support_docs: [frtb-implementation-status-report, trade-lifecycle-automation-status-report]
+  persona_domain: capital-markets
+  working: "Electronic FX Expansion: 39.6 - 38.2 = 1.4; FRTB Implementation: 101.3 - 96.4 = 4.9; Trade Lifecycle Automation: 58.1 - 52.7 = 5.4."
+  fictional: true
+  expect:
+    values:
+      - {value: 5400000, unit: CAD}
+    phrases:
+      - {any_of: ["Trade Lifecycle Automation"]}
+- id: multi-hop-commercial-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Business and Commercial Banking's three transformation programmes?"
+  answer: "CAD 135.4 million across Cash Management Portal Replatform, Commercial Lending Digitization and Trade Finance Automation."
+  answer_doc: cash-management-portal-replatform-status-report
+  support_docs: [commercial-lending-digitization-status-report, trade-finance-automation-status-report]
+  persona_domain: commercial
+  working: "Cash Management Portal Replatform 48.9 + Commercial Lending Digitization 62.4 + Trade Finance Automation 24.1 = 135.4 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 135400000, unit: CAD}
+- id: multi-hop-commercial-02
+  kind: multi_hop
+  question: "How much had Business and Commercial Banking's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 86.1 million."
+  answer_doc: cash-management-portal-replatform-status-report
+  support_docs: [commercial-lending-digitization-status-report, trade-finance-automation-status-report]
+  persona_domain: commercial
+  working: "Cash Management Portal Replatform 29.6 + Commercial Lending Digitization 41.9 + Trade Finance Automation 14.6 = 86.1 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 86100000, unit: CAD}
+- id: multi-hop-commercial-03
+  kind: multi_hop
+  question: "Which of Business and Commercial Banking's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  answer: "Commercial Lending Digitization, forecast CAD 3.7 million over its approved budget of CAD 62.4 million."
+  answer_doc: cash-management-portal-replatform-status-report
+  support_docs: [commercial-lending-digitization-status-report, trade-finance-automation-status-report]
+  persona_domain: commercial
+  working: "Cash Management Portal Replatform: 49.4 - 48.9 = 0.5; Commercial Lending Digitization: 66.1 - 62.4 = 3.7; Trade Finance Automation: 24.1 - 24.1 = 0."
+  fictional: true
+  expect:
+    values:
+      - {value: 3700000, unit: CAD}
+    phrases:
+      - {any_of: ["Commercial Lending Digitization"]}
+- id: multi-hop-compliance-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Compliance's three transformation programmes?"
+  answer: "CAD 66.5 million across AML Transformation, Privacy Law 25 Readiness and Regulatory Change Management Tooling."
+  answer_doc: aml-transformation-status-report
+  support_docs: [privacy-law-25-readiness-status-report, regulatory-change-management-tooling-status-report]
+  persona_domain: compliance
+  working: "AML Transformation 46.3 + Privacy Law 25 Readiness 12.8 + Regulatory Change Management Tooling 7.4 = 66.5 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 66500000, unit: CAD}
+- id: multi-hop-compliance-02
+  kind: multi_hop
+  question: "How much had Compliance's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 41.7 million."
+  answer_doc: aml-transformation-status-report
+  support_docs: [privacy-law-25-readiness-status-report, regulatory-change-management-tooling-status-report]
+  persona_domain: compliance
+  working: "AML Transformation 27.8 + Privacy Law 25 Readiness 10.6 + Regulatory Change Management Tooling 3.3 = 41.7 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 41700000, unit: CAD}
+- id: multi-hop-corporate-01
+  kind: multi_hop
+  question: "How much had Corporate Office's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 99.8 million."
+  answer_doc: enterprise-records-modernization-status-report
+  support_docs: [integrity-and-security-programme-status-report, workplace-consolidation-status-report]
+  persona_domain: corporate
+  working: "Enterprise Records Modernization 31.6 + Integrity and Security Programme 29.3 + Workplace Consolidation 38.9 = 99.8 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 99800000, unit: CAD}
+- id: multi-hop-digital-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Digital Banking's three transformation programmes?"
+  answer: "CAD 155.65 million across Digital Identity and Passkeys, Mobile App Platform Rebuild and Open Banking Launch."
+  answer_doc: digital-identity-and-passkeys-status-report
+  support_docs: [mobile-app-platform-rebuild-status-report, open-banking-launch-status-report]
+  persona_domain: digital
+  working: "Digital Identity and Passkeys 32.45 + Mobile App Platform Rebuild 84.5 + Open Banking Launch 38.7 = 155.65 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 155650000, unit: CAD}
+- id: multi-hop-digital-02
+  kind: multi_hop
+  question: "How much had Digital Banking's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 100.9 million."
+  answer_doc: digital-identity-and-passkeys-status-report
+  support_docs: [mobile-app-platform-rebuild-status-report, open-banking-launch-status-report]
+  persona_domain: digital
+  working: "Digital Identity and Passkeys 14.2 + Mobile App Platform Rebuild 57.3 + Open Banking Launch 29.4 = 100.9 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 100900000, unit: CAD}
+- id: multi-hop-digital-03
+  kind: multi_hop
+  question: "Which of Digital Banking's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  answer: "Mobile App Platform Rebuild, forecast CAD 3.6 million over its approved budget of CAD 84.5 million."
+  answer_doc: digital-identity-and-passkeys-status-report
+  support_docs: [mobile-app-platform-rebuild-status-report, open-banking-launch-status-report]
+  persona_domain: digital
+  working: "Digital Identity and Passkeys: 32.45 - 32.45 = 0; Mobile App Platform Rebuild: 88.1 - 84.5 = 3.6; Open Banking Launch: 40.2 - 38.7 = 1.5."
+  fictional: true
+  expect:
+    values:
+      - {value: 3600000, unit: CAD}
+    phrases:
+      - {any_of: ["Mobile App Platform Rebuild"]}
+- id: multi-hop-finance-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Finance's three transformation programmes?"
+  answer: "CAD 229.9 million across Faster Close, Finance Data Modernization and Procure-to-Pay Simplification."
+  answer_doc: faster-close-status-report
+  support_docs: [finance-data-modernization-status-report, procure-to-pay-simplification-status-report]
+  persona_domain: finance
+  working: "Faster Close 64.2 + Finance Data Modernization 118.4 + Procure-to-Pay Simplification 47.3 = 229.9 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 229900000, unit: CAD}
+- id: multi-hop-finance-02
+  kind: multi_hop
+  question: "How much had Finance's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 110.3 million."
+  answer_doc: faster-close-status-report
+  support_docs: [finance-data-modernization-status-report, procure-to-pay-simplification-status-report]
+  persona_domain: finance
+  working: "Faster Close 28.1 + Finance Data Modernization 61.7 + Procure-to-Pay Simplification 20.5 = 110.3 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 110300000, unit: CAD}
+- id: multi-hop-hr-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Human Resources' three transformation programmes?"
+  answer: "CAD 28.12 million across HR Service Delivery Redesign, Inclusive Hiring and Skills-Based Workforce Planning."
+  answer_doc: hr-service-delivery-redesign-status-report
+  support_docs: [inclusive-hiring-status-report, skills-based-workforce-planning-status-report]
+  persona_domain: hr
+  working: "HR Service Delivery Redesign 14.55 + Inclusive Hiring 3.72 + Skills-Based Workforce Planning 9.85 = 28.12 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 28120000, unit: CAD}
+- id: multi-hop-hr-02
+  kind: multi_hop
+  question: "How much had Human Resources' three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 17.26 million."
+  answer_doc: hr-service-delivery-redesign-status-report
+  support_docs: [inclusive-hiring-status-report, skills-based-workforce-planning-status-report]
+  persona_domain: hr
+  working: "HR Service Delivery Redesign 8.7 + Inclusive Hiring 2.41 + Skills-Based Workforce Planning 6.15 = 17.26 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 17260000, unit: CAD}
+- id: multi-hop-insurance-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Insurance's three transformation programmes?"
+  answer: "CAD 32.9 million across Creditor Insurance Fair Treatment Review, Digital Claims Intake and IFRS 17 Sustainment and Automation."
+  answer_doc: creditor-insurance-fair-treatment-review-status-report
+  support_docs: [digital-claims-intake-status-report, ifrs-17-sustainment-and-automation-status-report]
+  persona_domain: insurance
+  working: "Creditor Insurance Fair Treatment Review 6.9 + Digital Claims Intake 11.2 + IFRS 17 Sustainment and Automation 14.8 = 32.9 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 32900000, unit: CAD}
+- id: multi-hop-insurance-02
+  kind: multi_hop
+  question: "How much had Insurance's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 20.8 million."
+  answer_doc: creditor-insurance-fair-treatment-review-status-report
+  support_docs: [digital-claims-intake-status-report, ifrs-17-sustainment-and-automation-status-report]
+  persona_domain: insurance
+  working: "Creditor Insurance Fair Treatment Review 5.3 + Digital Claims Intake 6.2 + IFRS 17 Sustainment and Automation 9.3 = 20.8 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 20800000, unit: CAD}
+- id: multi-hop-insurance-03
+  kind: multi_hop
+  question: "Which of Insurance's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  answer: "IFRS 17 Sustainment and Automation, forecast CAD 0.5 million over its approved budget of CAD 14.8 million."
+  answer_doc: creditor-insurance-fair-treatment-review-status-report
+  support_docs: [digital-claims-intake-status-report, ifrs-17-sustainment-and-automation-status-report]
+  persona_domain: insurance
+  working: "Creditor Insurance Fair Treatment Review: 6.6 - 6.9 = -0.3; Digital Claims Intake: 11.6 - 11.2 = 0.4; IFRS 17 Sustainment and Automation: 15.3 - 14.8 = 0.5."
+  fictional: true
+  expect:
+    values:
+      - {value: 500000, unit: CAD}
+    phrases:
+      - {any_of: ["IFRS 17 Sustainment and Automation"]}
+- id: multi-hop-payments-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Payments' three transformation programmes?"
+  answer: "CAD 85.7 million across Fraud Model Refresh, ISO 20022 Migration Completion and Real-Time Rail Launch."
+  answer_doc: fraud-model-refresh-status-report
+  support_docs: [iso-20022-migration-completion-status-report, real-time-rail-launch-status-report]
+  persona_domain: payments
+  working: "Fraud Model Refresh 19.4 + ISO 20022 Migration Completion 24.8 + Real-Time Rail Launch 41.5 = 85.7 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 85700000, unit: CAD}
+- id: multi-hop-payments-02
+  kind: multi_hop
+  question: "How much had Payments' three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 68.5 million."
+  answer_doc: fraud-model-refresh-status-report
+  support_docs: [iso-20022-migration-completion-status-report, real-time-rail-launch-status-report]
+  persona_domain: payments
+  working: "Fraud Model Refresh 12.1 + ISO 20022 Migration Completion 19.6 + Real-Time Rail Launch 36.8 = 68.5 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 68500000, unit: CAD}
+- id: multi-hop-retail-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Personal Banking's three transformation programmes?"
+  answer: "CAD 257.5 million across Branch of the Future, Collections Digital Self-Serve and Mortgage Origination Modernization."
+  answer_doc: branch-of-the-future-status-report
+  support_docs: [collections-digital-self-serve-status-report, mortgage-origination-modernization-status-report]
+  persona_domain: retail
+  working: "Branch of the Future 148.5 + Collections Digital Self-Serve 22.6 + Mortgage Origination Modernization 86.4 = 257.5 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 257500000, unit: CAD}
+- id: multi-hop-retail-02
+  kind: multi_hop
+  question: "How much had Personal Banking's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 163.1 million."
+  answer_doc: branch-of-the-future-status-report
+  support_docs: [collections-digital-self-serve-status-report, mortgage-origination-modernization-status-report]
+  persona_domain: retail
+  working: "Branch of the Future 97.3 + Collections Digital Self-Serve 13.9 + Mortgage Origination Modernization 51.9 = 163.1 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 163100000, unit: CAD}
+- id: multi-hop-retail-03
+  kind: multi_hop
+  question: "Which of Personal Banking's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  answer: "Mortgage Origination Modernization, forecast CAD 4.8 million over its approved budget of CAD 86.4 million."
+  answer_doc: branch-of-the-future-status-report
+  support_docs: [collections-digital-self-serve-status-report, mortgage-origination-modernization-status-report]
+  persona_domain: retail
+  working: "Branch of the Future: 146.9 - 148.5 = -1.6; Collections Digital Self-Serve: 23.9 - 22.6 = 1.3; Mortgage Origination Modernization: 91.2 - 86.4 = 4.8."
+  fictional: true
+  expect:
+    values:
+      - {value: 4800000, unit: CAD}
+    phrases:
+      - {any_of: ["Mortgage Origination Modernization"]}
+- id: multi-hop-risk-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Risk Management's three transformation programmes?"
+  answer: "CAD 39.85 million across Climate Scenario Analysis, Model Risk (E-23) Uplift and Operational Resilience (E-21) Programme."
+  answer_doc: climate-scenario-analysis-status-report
+  support_docs: [model-risk-e-23-uplift-status-report, operational-resilience-e-21-programme-status-report]
+  persona_domain: risk
+  working: "Climate Scenario Analysis 6.35 + Model Risk (E-23) Uplift 9.7 + Operational Resilience (E-21) Programme 23.8 = 39.85 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 39850000, unit: CAD}
+- id: multi-hop-risk-02
+  kind: multi_hop
+  question: "How much had Risk Management's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 28.2 million."
+  answer_doc: climate-scenario-analysis-status-report
+  support_docs: [model-risk-e-23-uplift-status-report, operational-resilience-e-21-programme-status-report]
+  persona_domain: risk
+  working: "Climate Scenario Analysis 4.12 + Model Risk (E-23) Uplift 6.88 + Operational Resilience (E-21) Programme 17.2 = 28.2 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 28200000, unit: CAD}
+- id: multi-hop-technology-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Technology and Operations' four transformation programmes?"
+  answer: "CAD 753.5 million across Cloud Migration Wave 3, Generative AI Platform, Mainframe Modernization and Zero Trust Security."
+  answer_doc: cloud-migration-wave-3-status-report
+  support_docs: [generative-ai-platform-status-report, mainframe-modernization-status-report, zero-trust-security-status-report]
+  persona_domain: technology
+  working: "Cloud Migration Wave 3 187 + Generative AI Platform 58.5 + Mainframe Modernization 412 + Zero Trust Security 96 = 753.5 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 753500000, unit: CAD}
+- id: multi-hop-technology-02
+  kind: multi_hop
+  question: "How much had Technology and Operations' four transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 307.7 million."
+  answer_doc: cloud-migration-wave-3-status-report
+  support_docs: [generative-ai-platform-status-report, mainframe-modernization-status-report, zero-trust-security-status-report]
+  persona_domain: technology
+  working: "Cloud Migration Wave 3 98.2 + Generative AI Platform 21.3 + Mainframe Modernization 126.5 + Zero Trust Security 61.7 = 307.7 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 307700000, unit: CAD}
+- id: multi-hop-treasury-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Corporate Treasury's three transformation programmes?"
+  answer: "CAD 29.1 million across Collateral Optimization, IRRBB Model Replacement and Intraday Liquidity Monitoring."
+  answer_doc: collateral-optimization-status-report
+  support_docs: [irrbb-model-replacement-status-report, intraday-liquidity-monitoring-status-report]
+  persona_domain: treasury
+  working: "Collateral Optimization 7.3 + IRRBB Model Replacement 12.4 + Intraday Liquidity Monitoring 9.4 = 29.1 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 29100000, unit: CAD}
+- id: multi-hop-treasury-02
+  kind: multi_hop
+  question: "How much had Corporate Treasury's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 16.9 million."
+  answer_doc: collateral-optimization-status-report
+  support_docs: [irrbb-model-replacement-status-report, intraday-liquidity-monitoring-status-report]
+  persona_domain: treasury
+  working: "Collateral Optimization 2.9 + IRRBB Model Replacement 8.1 + Intraday Liquidity Monitoring 5.9 = 16.9 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 16900000, unit: CAD}
+- id: multi-hop-wealth-01
+  kind: multi_hop
+  question: "What is the combined approved budget of Wealth Management's three transformation programmes?"
+  answer: "CAD 75.3 million across Advisor Desktop Consolidation, Client Focused Reforms Sustainment and Direct Investing Mobile Rebuild."
+  answer_doc: advisor-desktop-consolidation-status-report
+  support_docs: [client-focused-reforms-sustainment-status-report, direct-investing-mobile-rebuild-status-report]
+  persona_domain: wealth
+  working: "Advisor Desktop Consolidation 38.6 + Client Focused Reforms Sustainment 9.8 + Direct Investing Mobile Rebuild 26.9 = 75.3 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 75300000, unit: CAD}
+- id: multi-hop-wealth-02
+  kind: multi_hop
+  question: "How much had Wealth Management's three transformation programmes spent in total at their latest steering committee reports?"
+  answer: "CAD 47.9 million."
+  answer_doc: advisor-desktop-consolidation-status-report
+  support_docs: [client-focused-reforms-sustainment-status-report, direct-investing-mobile-rebuild-status-report]
+  persona_domain: wealth
+  working: "Advisor Desktop Consolidation 22.9 + Client Focused Reforms Sustainment 7.2 + Direct Investing Mobile Rebuild 17.8 = 47.9 million."
+  fictional: true
+  expect:
+    values:
+      - {value: 47900000, unit: CAD}
+- id: multi-hop-wealth-03
+  kind: multi_hop
+  question: "Which of Wealth Management's three transformation programmes is forecast furthest over its approved budget, and by how much?"
+  answer: "Advisor Desktop Consolidation, forecast CAD 3.4 million over its approved budget of CAD 38.6 million."
+  answer_doc: advisor-desktop-consolidation-status-report
+  support_docs: [client-focused-reforms-sustainment-status-report, direct-investing-mobile-rebuild-status-report]
+  persona_domain: wealth
+  working: "Advisor Desktop Consolidation: 42 - 38.6 = 3.4; Client Focused Reforms Sustainment: 9.6 - 9.8 = -0.2; Direct Investing Mobile Rebuild: 26.9 - 26.9 = 0."
+  fictional: true
+  expect:
+    values:
+      - {value: 3400000, unit: CAD}
+    phrases:
+      - {any_of: ["Advisor Desktop Consolidation"]}
