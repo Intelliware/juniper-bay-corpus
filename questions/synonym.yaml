@@ -1,6 +1,6 @@
 # Synonym and codename questions for the benchmark. Each names a system only by a business description
 # that its answering document doesn't use: at most a third of the question's content words appear in the
-# answer_doc. `system` gives the codename for the reviewer. Twenty ask for a recovery objective; the rest ask
+# answer_doc. `system` gives the codename for the reviewer. Fourteen ask for a recovery objective; the rest ask
 # for a parameter, service level, incident figure or assessment result, from documents across all divisions.
 
 - id: synonym-technology-01
@@ -135,18 +135,6 @@
   expect:
     values:
       - {value: 31, unit: minutes}
-- id: synonym-technology-22
-  kind: synonym
-  question: "What recovery point objective has been set for the link to the domestic batch exchange for direct deposits and cheques?"
-  answer: "92 seconds."
-  answer_doc: acss-gateway-recovery-plan
-  persona_domain: technology
-  reader_doc: acss-gateway-system-overview
-  system: ACSS Gateway
-  fictional: true
-  expect:
-    values:
-      - {value: 92}
 - id: synonym-technology-25
   kind: synonym
   question: "What recovery point objective has been set for the system that approves or declines debit and credit card purchases in real time?"
@@ -171,54 +159,6 @@
   expect:
     values:
       - {value: 100, unit: minutes}
-- id: synonym-technology-31
-  kind: synonym
-  question: "What recovery time objective has been set for the machine-learning platform?"
-  answer: "210 minutes."
-  answer_doc: estuary-recovery-plan
-  persona_domain: technology
-  reader_doc: estuary-system-overview
-  system: Estuary
-  fictional: true
-  expect:
-    values:
-      - {value: 210, unit: minutes}
-- id: synonym-technology-32
-  kind: synonym
-  question: "What recovery time objective has been set for the helpdesk ticketing tool?"
-  answer: "152 minutes."
-  answer_doc: service-desk-recovery-plan
-  persona_domain: technology
-  reader_doc: service-desk-system-overview
-  system: Deckhand
-  fictional: true
-  expect:
-    values:
-      - {value: 152, unit: minutes}
-- id: synonym-technology-33
-  kind: synonym
-  question: "What recovery point objective has been set for the public-cloud landing zone?"
-  answer: "36 seconds."
-  answer_doc: cloud-platform-recovery-plan
-  persona_domain: technology
-  reader_doc: cloud-platform-system-overview
-  system: Skyward
-  fictional: true
-  expect:
-    values:
-      - {value: 36}
-- id: synonym-technology-34
-  kind: synonym
-  question: "What recovery time objective has been set for the enterprise network?"
-  answer: "25 minutes."
-  answer_doc: network-recovery-plan
-  persona_domain: technology
-  reader_doc: network-system-overview
-  system: Tideline Network
-  fictional: true
-  expect:
-    values:
-      - {value: 25, unit: minutes}
 - id: synonym-technology-36
   kind: synonym
   question: "What recovery time objective has been set for the system that pays employees' wages?"
@@ -231,18 +171,6 @@
   expect:
     values:
       - {value: 191, unit: minutes}
-- id: synonym-technology-37
-  kind: synonym
-  question: "What recovery time objective has been set for the month-end books and supervisory returns system?"
-  answer: "199 minutes."
-  answer_doc: ledgerline-recovery-plan
-  persona_domain: technology
-  reader_doc: ledgerline-system-overview
-  system: Ledgerline
-  fictional: true
-  expect:
-    values:
-      - {value: 199, unit: minutes}
 - id: synonym-payments-51
   kind: synonym
   question: "What total compensation did the bank hand out after its outsourced card-acceptance host for shops ran behind on paying them in autumn 2026?"
@@ -519,3 +447,75 @@
   expect:
     values:
       - {value: 11}
+- id: synonym-payments-61
+  kind: synonym
+  question: "What is the biggest frozen outgoing sum a first-line reviewer can unblock without a supervisor, after the customer vouches for it, under the bank's live anti-scam engine that rates debit, credit, telegraphic and instant transactions?"
+  answer: "CAD 22,750."
+  answer_doc: sop-fraud-alert-triage
+  persona_domain: payments
+  reader_doc: beacon-system-overview
+  system: Beacon
+  fictional: true
+  expect:
+    values:
+      - {value: 22750, unit: CAD}
+- id: synonym-payments-62
+  kind: synonym
+  question: "In the December 2025 outage on the bank's link to the national large-value interbank settlement network, for how long were outgoing transfers halted?"
+  answer: "74 minutes."
+  answer_doc: payments-incident-review-01
+  persona_domain: payments
+  reader_doc: lynx-gateway-system-overview
+  system: Lynx Gateway
+  fictional: true
+  expect:
+    values:
+      - {value: 74, unit: minutes}
+- id: synonym-finance-61
+  kind: synonym
+  question: "At the end of Q3 FY2026, what fraction of vendor bills cleared with no manual handling in the bank's buy-side sourcing, ordering and accounts-payable application?"
+  answer: "62.3%."
+  answer_doc: procure-to-pay-simplification-status-report
+  persona_domain: finance
+  reader_doc: procure-system-overview
+  system: Provisioner
+  fictional: true
+  expect:
+    values:
+      - {value: 62.3, unit: "%"}
+- id: synonym-hr-61
+  kind: synonym
+  question: "Which executive handles departures from the pay rules that get logged, with the reason and approver, in the bank's people-records and org-chart software?"
+  answer: "The Chief Human Resources Officer, who reports each one to the Human Resources Committee."
+  answer_doc: compensation-policy-limits-schedule
+  persona_domain: hr
+  reader_doc: crewlist-system-overview
+  system: Crewlist
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["Chief Human Resources Officer", "CHRO"]}
+- id: synonym-capital-markets-61
+  kind: synonym
+  question: "Above what ticket size does the bank's stock-dealing execution software, which handles smart routing and algos for institutional desks, refuse a lone instruction outright?"
+  answer: "CAD 41 million."
+  answer_doc: equity-trading-pricing-and-parameters
+  persona_domain: capital-markets
+  reader_doc: equities-oms-system-overview
+  system: Spinnaker
+  fictional: true
+  expect:
+    values:
+      - {value: 41000000, unit: CAD}
+- id: synonym-commercial-61
+  kind: synonym
+  question: "What is the most the bank will bill for handling an exporter's shipping papers sent for payment, before couriers, in its software for import credits, guarantees and supplier financing?"
+  answer: "CAD 1,985."
+  answer_doc: trade-finance-fees-parameters
+  persona_domain: commercial
+  reader_doc: tradewind-system-overview
+  system: Tradewind
+  fictional: true
+  expect:
+    values:
+      - {value: 1985, unit: CAD}
