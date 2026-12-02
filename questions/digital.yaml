@@ -30,7 +30,7 @@
   fictional: true
   expect:
     values:
-      - {value: 11, unit: seconds}
+      - {value: 11}
 - id: digital-a-04
   kind: lookup
   question: "What recovery time objective applies to the Openwater consumer-driven banking platform?"

@@ -126,7 +126,7 @@
   expect:
     values:
       - {value: 80, unit: "%"}
-      - {value: 30, unit: seconds}
+      - {value: 30}
 - id: methods-retail-11
   kind: lookup
   question: "A card account first becomes past due with a behaviour score below 575. Which collections segment is it in, and on what day past due is the first call made?"

@@ -55,8 +55,9 @@ def load_yaml(path: Path):
 
 # Questions ------------------------------------------------------------------------------------------
 KINDS = ("lookup", "calculation", "unanswerable", "supersession", "synonym", "multi_hop")
-# The units the benchmark's scorer reads; a value with no unit is a count or a ratio.
-UNITS = {"CAD", "USD", "%", "pp", "bps", "days", "weeks", "months", "years", "hours", "minutes", "seconds"}
+# The units the benchmark's scorer reads. A value with no unit is a count, a ratio or a quantity in a
+# unit the scorer doesn't read (seconds, for example), and matches the bare number.
+UNITS = {"CAD", "USD", "%", "pp", "bps", "days", "weeks", "months", "years", "hours", "minutes"}
 EXPECT_KEYS = {
     "answerable": {"values", "phrases", "tolerance"},
     "supersession": {"values", "phrases", "tolerance", "superseded_values"},

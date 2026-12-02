@@ -6,8 +6,8 @@
 For every question with no `expect` block, it:
 - sets `kind: lookup` when the question has no kind;
 - generates `expect.values` from every number in the answer, with its unit, as the benchmark's
-  scorer reads units (CAD, USD, %, pp, bps, days, weeks, months, years, hours, minutes, seconds,
-  or none for a count);
+  scorer reads units (CAD, USD, %, pp, bps, days, weeks, months, years, hours, minutes,
+  or none for a count or a unit the scorer doesn't read, such as seconds);
 - gives calculations a relative tolerance of 0.001.
 
 The proposal is a starting point, not the answer key. Review every question by hand afterwards:
@@ -43,7 +43,6 @@ UNITS = [
     (r"years?\b", "years"),
     (r"hours?\b", "hours"),
     (r"minutes?\b|-minute\b", "minutes"),
-    (r"seconds?\b|-second\b", "seconds"),
     (r"CAD\b", "CAD"),
     (r"USD\b", "USD"),
 ]

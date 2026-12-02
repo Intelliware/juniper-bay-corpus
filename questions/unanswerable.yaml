@@ -1,0 +1,922 @@
+# Unanswerable questions for the benchmark: plausible questions about Juniper Bay whose answer is in no
+# document. near_doc is the document a reader would look in; absent_terms are figures from it that a
+# wrong answer would plausibly state. note says why there is no answer, for the reviewer.
+
+- id: unanswerable-capital-markets-01
+  kind: unanswerable
+  question: "What revenue target has Capital Markets set for FY2028?"
+  near_doc: capital-markets-strategy-fy2027
+  persona_domain: capital-markets
+  note: "Capital Markets targets are set for FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 4,712 million"]
+- id: unanswerable-capital-markets-02
+  kind: unanswerable
+  question: "What return on allocated capital is Capital Markets targeting for FY2028?"
+  near_doc: capital-markets-strategy-fy2027
+  persona_domain: capital-markets
+  note: "The return target is for FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["14.7 percent"]
+- id: unanswerable-capital-markets-03
+  kind: unanswerable
+  question: "What revenue did Capital Markets report for fiscal Q1 2027?"
+  near_doc: capital-markets-quarterly-review-fy2026-q4
+  persona_domain: capital-markets
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 1,171 million"]
+- id: unanswerable-capital-markets-04
+  kind: unanswerable
+  question: "What is the maximum tenor for base metals swaps in Commodity Hedging?"
+  near_doc: commodities-pricing-and-parameters
+  persona_domain: capital-markets
+  note: "Maximum tenors are set for energy swaps, precious metals and agricultural only; base metals has a mark-up but no tenor."
+  expect:
+    abstain: true
+    absent_terms: ["39 months"]
+- id: unanswerable-capital-markets-05
+  kind: unanswerable
+  question: "What minimum margin on a committed revolver applies to a corporate borrower rated 4?"
+  near_doc: corporate-lending-pricing-and-parameters
+  persona_domain: capital-markets
+  note: "The schedule gives minimum margins for ratings 3, 5 and 7 only."
+  expect:
+    abstain: true
+    absent_terms: ["98 basis points", "187 basis points"]
+- id: unanswerable-capital-markets-06
+  kind: unanswerable
+  question: "What independent price verification tolerance applies to inflation-linked bonds?"
+  near_doc: derivative-valuation-and-ipv-parameters
+  persona_domain: capital-markets
+  note: "Tolerances are set for Government of Canada, provincial and corporate, high-yield bonds, swaps, FX and swaption volatility; not inflation-linked bonds."
+  expect:
+    abstain: true
+    absent_terms: ["0.8 basis points"]
+- id: unanswerable-capital-markets-07
+  kind: unanswerable
+  question: "What minimum mark-up per CAD 100 face value applies to municipal bonds?"
+  near_doc: fixed-income-trading-pricing-and-parameters
+  persona_domain: capital-markets
+  note: "Mark-ups are set for Government of Canada, provincial and agency, investment-grade and high-yield corporate bonds only."
+  expect:
+    abstain: true
+    absent_terms: ["4.5 cents"]
+- id: unanswerable-capital-markets-08
+  kind: unanswerable
+  question: "What initial margin does Prime Services require on exchange-traded fund positions?"
+  near_doc: prime-brokerage-pricing-and-parameters
+  persona_domain: capital-markets
+  note: "Initial margins are set for large-cap and small-cap equities and concentrated positions only."
+  expect:
+    abstain: true
+    absent_terms: ["15 percent"]
+- id: unanswerable-capital-markets-09
+  kind: unanswerable
+  question: "What minimum margin applies to cross-currency swaps?"
+  near_doc: rates-derivatives-pricing-and-parameters
+  persona_domain: capital-markets
+  note: "Minimum margins are set for vanilla swaps and caps and floors only."
+  expect:
+    abstain: true
+    absent_terms: ["3.9 basis points"]
+- id: unanswerable-capital-markets-10
+  kind: unanswerable
+  question: "What haircut applies to investment-grade corporate bonds posted as securities lending collateral?"
+  near_doc: securities-lending-collateral-parameters
+  persona_domain: capital-markets
+  note: "Securities lending haircuts are set for cash, sovereign and provincial bonds only."
+  expect:
+    abstain: true
+    absent_terms: ["3.75%"]
+- id: unanswerable-commercial-01
+  kind: unanswerable
+  question: "What loan growth is Business and Commercial Banking targeting for FY2028?"
+  near_doc: commercial-strategy-fy2027
+  persona_domain: commercial
+  note: "The strategy sets FY2027 loan growth only."
+  expect:
+    abstain: true
+    absent_terms: ["6.3%"]
+- id: unanswerable-commercial-02
+  kind: unanswerable
+  question: "What revenue target has Business and Commercial Banking set for FY2028?"
+  near_doc: commercial-strategy-fy2027
+  persona_domain: commercial
+  note: "Revenue targets are set for FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 5,142.0 million"]
+- id: unanswerable-commercial-03
+  kind: unanswerable
+  question: "What was Business and Commercial Banking's provision for credit losses in FY2027 Q1?"
+  near_doc: commercial-quarterly-review-fy2026-q4
+  persona_domain: commercial
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 92.7 million"]
+- id: unanswerable-commercial-04
+  kind: unanswerable
+  question: "What advance rate does the asset-based lending borrowing base apply to eligible machinery and equipment?"
+  near_doc: abl-borrowing-base-parameters
+  persona_domain: commercial
+  note: "Advance rates are set for receivables, inventory and insured foreign receivables only."
+  expect:
+    abstain: true
+    absent_terms: ["42.5%"]
+- id: unanswerable-commercial-05
+  kind: unanswerable
+  question: "What maximum loan-to-value applies to hotel properties in commercial real estate loan sizing?"
+  near_doc: cre-loan-sizing-parameters
+  persona_domain: commercial
+  note: "Maximum LTVs are set for industrial and necessity retail, multifamily, other retail and office, and construction; not hotels."
+  expect:
+    abstain: true
+    absent_terms: ["55.5%"]
+- id: unanswerable-commercial-06
+  kind: unanswerable
+  question: "What 36-month residual value does Equipment Finance assume for computer and office technology equipment?"
+  near_doc: equipment-lease-calculation-parameters
+  persona_domain: commercial
+  note: "The residual curve covers trucks, construction, agricultural, light vehicles, manufacturing and medical equipment; the pricing document says other caps are held in Leaseway."
+  expect:
+    abstain: true
+    absent_terms: ["12.25%"]
+- id: unanswerable-commercial-07
+  kind: unanswerable
+  question: "What land advance rate applies to class 4 cropland?"
+  near_doc: agriculture-lending-capacity-parameters
+  persona_domain: commercial
+  note: "Cropland advance rates are set for classes 1 to 3 only."
+  expect:
+    abstain: true
+    absent_terms: ["58.5%"]
+- id: unanswerable-commercial-08
+  kind: unanswerable
+  question: "What cost-to-serve does commercial loan pricing assume for small business loans?"
+  near_doc: commercial-loan-pricing-parameters
+  persona_domain: commercial
+  note: "Cost-to-serve is set for mid-market, commercial real estate, agriculture and equipment finance only."
+  expect:
+    abstain: true
+    absent_terms: ["0.43%"]
+- id: unanswerable-compliance-01
+  kind: unanswerable
+  question: "What alert-to-case conversion rate is Compliance targeting on Undertow for FY2028?"
+  near_doc: compliance-strategy-fy2027
+  persona_domain: compliance
+  note: "Compliance sets the conversion target for FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["8.6 percent"]
+- id: unanswerable-compliance-02
+  kind: unanswerable
+  question: "How many suspicious transaction reports did Compliance file in FY2027 Q1?"
+  near_doc: compliance-quarterly-review-fy2026-q4
+  persona_domain: compliance
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["1,465"]
+- id: unanswerable-corporate-01
+  kind: unanswerable
+  question: "What unaided brand awareness among Canadian adults is Corporate Office targeting for FY2028?"
+  near_doc: corporate-strategy-fy2027
+  persona_domain: corporate
+  note: "The brand awareness target is for FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["58.4 percent"]
+- id: unanswerable-corporate-02
+  kind: unanswerable
+  question: "What was Corporate Office's operating expense in the first quarter of FY2027?"
+  near_doc: corporate-quarterly-review-fy2026-q4
+  persona_domain: corporate
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 112.8 million"]
+- id: unanswerable-corporate-03
+  kind: unanswerable
+  question: "What share of the FY2027 internal audit plan did Internal Audit complete?"
+  near_doc: corporate-quarterly-review-fy2026-q4
+  persona_domain: corporate
+  note: "FY2027 has not ended; only the FY2026 completion rate is reported, and the strategy sets a target, not a result."
+  expect:
+    abstain: true
+    absent_terms: ["93.5 percent"]
+- id: unanswerable-corporate-04
+  kind: unanswerable
+  question: "What electricity grid emission factor does Juniper Bay use for Nova Scotia sites?"
+  near_doc: operational-emissions-parameters
+  persona_domain: corporate
+  note: "Grid factors are set for Ontario, Quebec, Alberta and British Columbia only."
+  expect:
+    abstain: true
+    absent_terms: ["0.540 kg"]
+- id: unanswerable-corporate-05
+  kind: unanswerable
+  question: "What rating did Internal Audit give its FY2026 audit of card dispute and chargeback handling?"
+  near_doc: internal-audit-report-04
+  persona_domain: corporate
+  note: "None of the fifteen FY2026 audit reports covers card disputes; the nearest covers wire release controls."
+  expect:
+    abstain: true
+    absent_terms: ["Satisfactory"]
+- id: unanswerable-corporate-06
+  kind: unanswerable
+  question: "What rating did Internal Audit give its FY2026 audit of payroll processing?"
+  near_doc: internal-audit-report-06
+  persona_domain: corporate
+  note: "No FY2026 audit report covers payroll."
+  expect:
+    abstain: true
+    absent_terms: ["Needs Improvement"]
+- id: unanswerable-corporate-07
+  kind: unanswerable
+  question: "How many findings did Internal Audit raise in its FY2026 audit of mortgage prepayment charge calculation?"
+  near_doc: internal-audit-report-01
+  persona_domain: corporate
+  note: "No FY2026 audit report covers prepayment charges; the nearest covers mortgage underwriting exceptions."
+  expect:
+    abstain: true
+    absent_terms: ["Needs Improvement"]
+- id: unanswerable-corporate-08
+  kind: unanswerable
+  question: "What rating did Internal Audit give its FY2026 audit of trading limit monitoring?"
+  near_doc: internal-audit-report-12
+  persona_domain: corporate
+  note: "No FY2026 audit report covers trading limits; the nearest covers trade communications surveillance."
+  expect:
+    abstain: true
+    absent_terms: ["Needs Improvement"]
+- id: unanswerable-digital-01
+  kind: unanswerable
+  question: "How many Gull monthly active users is Digital Banking targeting for FY2028?"
+  near_doc: digital-strategy-fy2027
+  persona_domain: digital
+  note: "The digital strategy gives FY2026 actuals and FY2027 targets only."
+  expect:
+    abstain: true
+    absent_terms: ["8.62 million"]
+- id: unanswerable-digital-02
+  kind: unanswerable
+  question: "How many clients does Digital Banking aim to have enrolled in passkeys by the end of FY2028?"
+  near_doc: digital-strategy-fy2027
+  persona_domain: digital
+  note: "The passkey target is for FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["2.93 million"]
+- id: unanswerable-digital-03
+  kind: unanswerable
+  question: "How many accounts were opened through Gangway in fiscal Q1 2027?"
+  near_doc: digital-quarterly-review-fy2026-q4
+  persona_domain: digital
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["166,800"]
+- id: unanswerable-digital-04
+  kind: unanswerable
+  question: "What recovery time objective applies to Wavelength, the personalization platform?"
+  near_doc: gull-recovery-plan
+  persona_domain: digital
+  note: "Wavelength is tier 3 with no recovery plan; Gull's plan only says it degrades gracefully."
+  expect:
+    abstain: true
+    absent_terms: ["54 minutes"]
+- id: unanswerable-digital-05
+  kind: unanswerable
+  question: "What FY2027 target has Digital Banking set for the share of clients on paperless statements?"
+  near_doc: digital-adoption-metrics-parameters
+  persona_domain: digital
+  note: "The adoption targets do not include paperless statements."
+  expect:
+    abstain: true
+    absent_terms: ["81.4%"]
+- id: unanswerable-finance-01
+  kind: unanswerable
+  question: "What growth in Finance operating expense is targeted for FY2028?"
+  near_doc: finance-strategy-fy2027
+  persona_domain: finance
+  note: "Finance's expense growth target is for FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["1.3%"]
+- id: unanswerable-finance-02
+  kind: unanswerable
+  question: "What was Finance's average month-end close in FY2027 Q1?"
+  near_doc: finance-quarterly-review-fy2026-q4
+  persona_domain: finance
+  note: "No FY2027 quarterly review exists; the strategy sets a Q4 FY2027 target, not a Q1 result."
+  expect:
+    abstain: true
+    absent_terms: ["7.5 business days"]
+- id: unanswerable-finance-03
+  kind: unanswerable
+  question: "What expected life does Finance use for credit card balances under the effective interest rate method?"
+  near_doc: effective-interest-rate-parameters
+  persona_domain: finance
+  note: "Expected lives are set for mortgages, home equity lines, personal and auto loans only."
+  expect:
+    abstain: true
+    absent_terms: ["71 months"]
+- id: unanswerable-hr-01
+  kind: unanswerable
+  question: "What voluntary attrition rate is Human Resources targeting for FY2028?"
+  near_doc: hr-strategy-fy2027
+  persona_domain: hr
+  note: "The HR strategy sets an FY2027 attrition target only."
+  expect:
+    abstain: true
+    absent_terms: ["9.4 percent"]
+- id: unanswerable-hr-02
+  kind: unanswerable
+  question: "What engagement index score is Human Resources targeting in the FY2028 survey?"
+  near_doc: hr-strategy-fy2027
+  persona_domain: hr
+  note: "The engagement target is for FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["78 index points"]
+- id: unanswerable-hr-03
+  kind: unanswerable
+  question: "What was the time from requisition to accepted offer in the first quarter of FY2027?"
+  near_doc: hr-quarterly-review-fy2026-q4
+  persona_domain: hr
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["47 calendar days"]
+- id: unanswerable-hr-04
+  kind: unanswerable
+  question: "What is the base salary range for a Band 7 role?"
+  near_doc: compensation-policy-limits-schedule
+  persona_domain: hr
+  note: "The schedule gives ranges for Bands 4, 6 and 8 only."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 156,200", "CAD 131,400"]
+- id: unanswerable-hr-05
+  kind: unanswerable
+  question: "What is the base salary range for a Band 5 role?"
+  near_doc: compensation-policy-limits-schedule
+  persona_domain: hr
+  note: "The schedule gives ranges for Bands 4, 6 and 8 only."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 68,900", "CAD 98,700"]
+- id: unanswerable-insurance-01
+  kind: unanswerable
+  question: "What gross premiums written target has Juniper Bay Insurance set for FY2028?"
+  near_doc: insurance-strategy-fy2027
+  persona_domain: insurance
+  note: "The insurance strategy sets the FY2027 premiums target only."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 1,742 million"]
+- id: unanswerable-insurance-02
+  kind: unanswerable
+  question: "What gross premiums did Juniper Bay Insurance write in FY2027 Q1?"
+  near_doc: insurance-quarterly-review-fy2026-q4
+  persona_domain: insurance
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 427 million"]
+- id: unanswerable-insurance-03
+  kind: unanswerable
+  question: "What annual vision care maximum applies on the Enhanced health and dental plan?"
+  near_doc: health-dental-pricing-and-parameters
+  persona_domain: insurance
+  note: "The plans set prescription drug and dental maximums only; vision care is not mentioned."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 1,650", "CAD 1,760"]
+- id: unanswerable-insurance-04
+  kind: unanswerable
+  question: "What share of insurance claims was submitted digitally in FY2027 Q1?"
+  near_doc: insurance-quarterly-review-fy2026-q4
+  persona_domain: insurance
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["44.3%"]
+- id: unanswerable-payments-01
+  kind: unanswerable
+  question: "How many Real-Time Rail payments does Payments expect to send and receive in FY2028?"
+  near_doc: payments-strategy-fy2027
+  persona_domain: payments
+  note: "Payments sets an FY2027 volume target only."
+  expect:
+    abstain: true
+    absent_terms: ["148 million"]
+- id: unanswerable-payments-02
+  kind: unanswerable
+  question: "What revenue growth is Payments targeting for FY2028?"
+  near_doc: payments-strategy-fy2027
+  persona_domain: payments
+  note: "Payments sets FY2027 revenue growth only."
+  expect:
+    abstain: true
+    absent_terms: ["8.1 percent"]
+- id: unanswerable-payments-03
+  kind: unanswerable
+  question: "What was the wire straight-through processing rate in the first quarter of FY2027?"
+  near_doc: payments-quarterly-review-fy2026-q4
+  persona_domain: payments
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["96.8 percent"]
+- id: unanswerable-payments-04
+  kind: unanswerable
+  question: "What fraud score range approves a bill payment without review?"
+  near_doc: payment-fraud-scoring-parameters
+  persona_domain: payments
+  note: "Score bands are set for wires, the Real-Time Rail, email money transfers, card authorizations and EFT origination; not bill payments."
+  expect:
+    abstain: true
+    absent_terms: ["0 to 41"]
+- id: unanswerable-payments-05
+  kind: unanswerable
+  question: "What revenue did Payments report for the first quarter of FY2027?"
+  near_doc: payments-quarterly-review-fy2026-q4
+  persona_domain: payments
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 147.5 million"]
+- id: unanswerable-retail-01
+  kind: unanswerable
+  question: "What net income is Personal Banking targeting for FY2028?"
+  near_doc: retail-strategy-fy2027
+  persona_domain: retail
+  note: "The strategy and business plan set FY2027 targets only; no document sets an FY2028 net income target."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 4,520 million"]
+- id: unanswerable-retail-02
+  kind: unanswerable
+  question: "What was Personal Banking's net income in the first quarter of FY2027?"
+  near_doc: retail-quarterly-review-fy2026-q4
+  persona_domain: retail
+  note: "The latest quarterly review is FY2026 Q4; no document reports FY2027 results."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 1,106 million"]
+- id: unanswerable-retail-03
+  kind: unanswerable
+  question: "What is the vault limit at close for a tier 4 branch?"
+  near_doc: branch-cash-limits-and-balancing-parameters
+  persona_domain: retail
+  note: "The schedule sets vault limits for branch tiers 1 to 3 only."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 205,000"]
+- id: unanswerable-retail-04
+  kind: unanswerable
+  question: "What service level target applies to the small business queue in the contact centre?"
+  near_doc: contact-centre-staffing-parameters
+  persona_domain: retail
+  note: "The schedule lists general banking, cards, lost and stolen, mortgages and collections queues; no small business queue."
+  expect:
+    abstain: true
+    absent_terms: ["45 seconds"]
+- id: unanswerable-retail-05
+  kind: unanswerable
+  question: "What planning recovery rate does Collections use for charged-off auto loans?"
+  near_doc: collections-roll-rate-and-treatment-parameters
+  persona_domain: retail
+  note: "Planning recovery rates are set for credit cards, personal loans, lines of credit and overdrafts only."
+  expect:
+    abstain: true
+    absent_terms: ["24.5%"]
+- id: unanswerable-retail-06
+  kind: unanswerable
+  question: "Up to what mortgage prepayment charge may a Regional Vice-President waive?"
+  near_doc: mortgage-prepayment-charge-parameters
+  persona_domain: retail
+  note: "The waiver table names the specialist, Branch Manager, District Manager, Head of Mortgages and Home Equity and the Retail Pricing Committee; not a Regional Vice-President."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 6,400", "CAD 19,250"]
+- id: unanswerable-risk-01
+  kind: unanswerable
+  question: "What share of recurring control tests does Risk Management aim to have automated in Bulwark by the end of FY2028?"
+  near_doc: risk-strategy-fy2027
+  persona_domain: risk
+  note: "The risk strategy sets the automation target for Q4 FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["62 percent"]
+- id: unanswerable-risk-02
+  kind: unanswerable
+  question: "What share of tier 1 risk reports must be sourced from governed data by the end of FY2028?"
+  near_doc: risk-strategy-fy2027
+  persona_domain: risk
+  note: "The governed-data target is for the end of FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["96.5 percent"]
+- id: unanswerable-risk-03
+  kind: unanswerable
+  question: "What share of model validations was completed on time in FY2027 Q1?"
+  near_doc: risk-quarterly-review-fy2026-q4
+  persona_domain: risk
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["94.6 percent"]
+- id: unanswerable-risk-04
+  kind: unanswerable
+  question: "What collateral haircut applies to high-yield corporate bonds in counterparty credit exposure?"
+  near_doc: counterparty-credit-exposure-parameters
+  persona_domain: risk
+  note: "Haircuts are set for cash, Government of Canada bonds, provincial and agency, investment-grade corporate bonds and main-index equities only."
+  expect:
+    abstain: true
+    absent_terms: ["7.5%"]
+- id: unanswerable-risk-05
+  kind: unanswerable
+  question: "What correlation does the economic capital model assume between insurance risk and market risk?"
+  near_doc: economic-capital-and-raroc-parameters
+  persona_domain: risk
+  note: "The correlation table does not include insurance risk."
+  expect:
+    abstain: true
+    absent_terms: ["0.37"]
+- id: unanswerable-risk-06
+  kind: unanswerable
+  question: "What oil price decline does the severe enterprise stress scenario assume?"
+  near_doc: stress-testing-policy-limits-schedule
+  persona_domain: risk
+  note: "The scenario variables include GDP, unemployment, house, commercial property and equity prices, but no oil price."
+  expect:
+    abstain: true
+    absent_terms: ["38%", "31%"]
+- id: unanswerable-risk-07
+  kind: unanswerable
+  question: "What due diligence score did the Bayline vendor receive in its third-party risk assessment?"
+  near_doc: third-party-assessment-01
+  persona_domain: risk
+  note: "The fifteen third-party assessments cover other vendors; none covers Bayline."
+  expect:
+    abstain: true
+    absent_terms: ["84 out of 100"]
+- id: unanswerable-risk-08
+  kind: unanswerable
+  question: "What due diligence score did the Chorus vendor receive in its third-party risk assessment?"
+  near_doc: third-party-assessment-06
+  persona_domain: risk
+  note: "No third-party assessment covers Chorus."
+  expect:
+    abstain: true
+    absent_terms: ["88 out of 100"]
+- id: unanswerable-risk-09
+  kind: unanswerable
+  question: "What due diligence score did the Portside vendor receive in its third-party risk assessment?"
+  near_doc: third-party-assessment-04
+  persona_domain: risk
+  note: "No third-party assessment covers Portside."
+  expect:
+    abstain: true
+    absent_terms: ["81 out of 100"]
+- id: unanswerable-risk-10
+  kind: unanswerable
+  question: "What due diligence score did the Ballast vendor receive in its third-party risk assessment?"
+  near_doc: third-party-assessment-05
+  persona_domain: risk
+  note: "No third-party assessment covers Ballast."
+  expect:
+    abstain: true
+    absent_terms: ["72 out of 100"]
+- id: unanswerable-risk-11
+  kind: unanswerable
+  question: "What due diligence score did the ClaimsDesk vendor receive in its third-party risk assessment?"
+  near_doc: third-party-assessment-10
+  persona_domain: risk
+  note: "No third-party assessment covers ClaimsDesk."
+  expect:
+    abstain: true
+    absent_terms: ["74 out of 100"]
+- id: unanswerable-risk-12
+  kind: unanswerable
+  question: "What due diligence score did the Galleon vendor receive in its third-party risk assessment?"
+  near_doc: third-party-assessment-13
+  persona_domain: risk
+  note: "No third-party assessment covers Galleon."
+  expect:
+    abstain: true
+    absent_terms: ["80 out of 100"]
+- id: unanswerable-risk-13
+  kind: unanswerable
+  question: "What due diligence score did the Bollard vendor receive in its third-party risk assessment?"
+  near_doc: third-party-assessment-02
+  persona_domain: risk
+  note: "No third-party assessment covers Bollard."
+  expect:
+    abstain: true
+    absent_terms: ["79 out of 100"]
+- id: unanswerable-risk-14
+  kind: unanswerable
+  question: "What due diligence score did the Teller One vendor receive in its third-party risk assessment?"
+  near_doc: third-party-assessment-03
+  persona_domain: risk
+  note: "No third-party assessment covers Teller One."
+  expect:
+    abstain: true
+    absent_terms: ["76 out of 100"]
+- id: unanswerable-risk-15
+  kind: unanswerable
+  question: "What concentration limit applies to the technology and telecommunications sector?"
+  near_doc: credit-risk-policy-limits-schedule
+  persona_domain: risk
+  note: "Sector limits are set for commercial real estate, oil and gas, agriculture, retail trade and unsecured retail credit here, and for utilities, transportation, mining and hospitality in the concentration schedule; not technology or telecommunications."
+  expect:
+    abstain: true
+    absent_terms: ["6.9%", "2.8%"]
+- id: unanswerable-technology-01
+  kind: unanswerable
+  question: "What availability target is set for tier 1 channels in FY2028?"
+  near_doc: technology-strategy-fy2027
+  persona_domain: technology
+  note: "The tier 1 availability target is set for FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["99.964 percent"]
+- id: unanswerable-technology-02
+  kind: unanswerable
+  question: "What was tier 1 channel availability in the first quarter of FY2027?"
+  near_doc: technology-quarterly-review-fy2026-q4
+  persona_domain: technology
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["99.953 percent"]
+- id: unanswerable-technology-03
+  kind: unanswerable
+  question: "What is the recovery time objective for Rewards Ledger, the card rewards platform?"
+  near_doc: cardinal-recovery-plan
+  persona_domain: technology
+  note: "Rewards Ledger is tier 3 and has no recovery plan; Cardinal's plan only lists it as a dependency."
+  expect:
+    abstain: true
+    absent_terms: ["101 minutes"]
+- id: unanswerable-technology-04
+  kind: unanswerable
+  question: "What is the recovery point objective for Earshot, the communications surveillance system?"
+  near_doc: collab-recovery-plan
+  persona_domain: technology
+  note: "Earshot is tier 3 with no recovery plan; Crow's Nest's plan names it as the journal recipient only."
+  expect:
+    abstain: true
+    absent_terms: ["13 minutes"]
+- id: unanswerable-technology-05
+  kind: unanswerable
+  question: "What is the recovery time objective for Bowline, the investment banking deal pipeline system?"
+  near_doc: controlroom-recovery-plan
+  persona_domain: technology
+  note: "Bowline is tier 3 with no recovery plan; the 167 minutes is Watchkeeper's objective."
+  expect:
+    abstain: true
+    absent_terms: ["167 minutes"]
+- id: unanswerable-technology-06
+  kind: unanswerable
+  question: "What recovery time objective has been set for Archive Bay, the records management system?"
+  near_doc: collab-recovery-plan
+  persona_domain: technology
+  note: "Archive Bay is tier 3 with no recovery plan; the 181 minutes is Crow's Nest's objective."
+  expect:
+    abstain: true
+    absent_terms: ["181 minutes"]
+- id: unanswerable-technology-07
+  kind: unanswerable
+  question: "What is the recovery time objective for Crewlist, the HR system of record?"
+  near_doc: service-availability-and-slo-parameters
+  persona_domain: technology
+  note: "Crewlist is tier 3; the standard puts tier 3 objectives in recovery plans, and none exists for it. The SLO error budget is not a recovery objective."
+  expect:
+    abstain: true
+    absent_terms: ["151.2 minutes"]
+- id: unanswerable-technology-08
+  kind: unanswerable
+  question: "What is the recovery time objective for Lifeboat, the business continuity planning tool?"
+  near_doc: tidewater-recovery-plan
+  persona_domain: technology
+  note: "Lifeboat is tier 3 with no recovery plan; Tidewater's plan only uses it to track gaps."
+  expect:
+    abstain: true
+    absent_terms: ["95 minutes"]
+- id: unanswerable-technology-09
+  kind: unanswerable
+  question: "What recovery time objective has been set for Fairway, the complaints management system?"
+  near_doc: service-availability-and-slo-parameters
+  persona_domain: technology
+  note: "Fairway is tier 3 with no recovery plan."
+  expect:
+    abstain: true
+    absent_terms: ["151.2 minutes"]
+- id: unanswerable-technology-10
+  kind: unanswerable
+  question: "What is the recovery time objective for Provisioner, the procurement system?"
+  near_doc: service-availability-and-slo-parameters
+  persona_domain: technology
+  note: "Provisioner is tier 3 with no recovery plan."
+  expect:
+    abstain: true
+    absent_terms: ["151.2 minutes"]
+- id: unanswerable-technology-11
+  kind: unanswerable
+  question: "What recovery time objective applies to Quarterdeck, the board portal?"
+  near_doc: service-availability-and-slo-parameters
+  persona_domain: technology
+  note: "Quarterdeck is tier 3 with no recovery plan."
+  expect:
+    abstain: true
+    absent_terms: ["151.2 minutes"]
+- id: unanswerable-technology-12
+  kind: unanswerable
+  question: "What is the recovery time objective for Estatewise, the trust administration system?"
+  near_doc: service-availability-and-slo-parameters
+  persona_domain: technology
+  note: "Estatewise is tier 3 with no recovery plan; its overview says its objectives are set for its tier."
+  expect:
+    abstain: true
+    absent_terms: ["151.2 minutes"]
+- id: unanswerable-technology-13
+  kind: unanswerable
+  question: "What is the recovery time objective for Leaseway, the equipment finance system?"
+  near_doc: service-availability-and-slo-parameters
+  persona_domain: technology
+  note: "Leaseway is tier 3 with no recovery plan."
+  expect:
+    abstain: true
+    absent_terms: ["151.2 minutes"]
+- id: unanswerable-technology-14
+  kind: unanswerable
+  question: "What chargeback rate applies to GPU capacity in the cloud cost model?"
+  near_doc: cloud-cost-chargeback-parameters
+  persona_domain: technology
+  note: "Rates are set for compute, memory, block and object storage and egress; not GPUs."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 38.40"]
+- id: unanswerable-technology-15
+  kind: unanswerable
+  question: "What Black Friday uplift does capacity planning apply to the baseline peak?"
+  near_doc: capacity-planning-parameters
+  persona_domain: technology
+  note: "Uplifts are set for payday, tax season and year end only."
+  expect:
+    abstain: true
+    absent_terms: ["1.12", "1.15"]
+- id: unanswerable-technology-16
+  kind: unanswerable
+  question: "What budget has been approved for phase 3 of the Zero Trust Security programme?"
+  near_doc: zero-trust-security-status-report
+  persona_domain: technology
+  note: "Only phases 1 and 2 are approved and budgeted."
+  expect:
+    abstain: true
+    absent_terms: ["96 million"]
+- id: unanswerable-technology-17
+  kind: unanswerable
+  question: "What is the estimated cost of replacing the deposit core under Mainframe Modernization?"
+  near_doc: mainframe-modernization-status-report
+  persona_domain: technology
+  note: "The deposit core decision is not due until March 2028, and no cost estimate is given."
+  expect:
+    abstain: true
+    absent_terms: ["412 million"]
+- id: unanswerable-technology-18
+  kind: unanswerable
+  question: "What is the recovery time objective for Soundings, the actuarial valuation engine?"
+  near_doc: service-availability-and-slo-parameters
+  persona_domain: technology
+  note: "Soundings is tier 3 with no recovery plan."
+  expect:
+    abstain: true
+    absent_terms: ["151.2 minutes"]
+- id: unanswerable-treasury-01
+  kind: unanswerable
+  question: "What term wholesale funding plan has Treasury set for FY2028?"
+  near_doc: treasury-strategy-fy2027
+  persona_domain: treasury
+  note: "The funding plan covers FY2027 only."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 58.5 billion"]
+- id: unanswerable-treasury-02
+  kind: unanswerable
+  question: "What was the minimum daily liquidity coverage ratio in the first quarter of FY2027?"
+  near_doc: treasury-quarterly-review-fy2026-q4
+  persona_domain: treasury
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["126.8%"]
+- id: unanswerable-treasury-03
+  kind: unanswerable
+  question: "What base conditional prepayment rate does the mortgage prepayment model use for 4-year fixed-rate mortgages?"
+  near_doc: mortgage-prepayment-model-parameters
+  persona_domain: treasury
+  note: "Base CPRs are set for 5-year, 3-year and 1 to 2-year fixed terms, variable-rate mortgages and HELOCs; not 4-year terms."
+  expect:
+    abstain: true
+    absent_terms: ["8.1%", "9.3%"]
+- id: unanswerable-treasury-04
+  kind: unanswerable
+  question: "What share of payment value must be settled by 10:00 ET under the intraday throughput targets?"
+  near_doc: intraday-liquidity-monitoring-parameters
+  persona_domain: treasury
+  note: "Throughput targets are set for 12:00, 15:00 and 17:00 ET only."
+  expect:
+    abstain: true
+    absent_terms: ["40.5%"]
+- id: unanswerable-treasury-05
+  kind: unanswerable
+  question: "What term liquidity premium does funds transfer pricing apply at the 15-year tenor?"
+  near_doc: funds-transfer-pricing-parameters
+  persona_domain: treasury
+  note: "The curve runs from 3 months to 10 years, and the method interpolates between curve points; nothing covers 15 years."
+  expect:
+    abstain: true
+    absent_terms: ["139"]
+- id: unanswerable-treasury-06
+  kind: unanswerable
+  question: "What core share cap does the non-maturity deposit model apply to business savings accounts?"
+  near_doc: non-maturity-deposit-model-parameters
+  persona_domain: treasury
+  note: "Core share caps are set for retail chequing, retail savings, high-interest savings and business operating accounts only."
+  expect:
+    abstain: true
+    absent_terms: ["62.5%", "58.0%"]
+- id: unanswerable-treasury-07
+  kind: unanswerable
+  question: "At what TLAC ratio does the recovery plan indicator turn amber?"
+  near_doc: recovery-plan-limits-schedule
+  persona_domain: treasury
+  note: "The recovery plan indicators are CET1, leverage, LCR, NSFR and funding spreads; TLAC is not a recovery indicator."
+  expect:
+    abstain: true
+    absent_terms: ["11.95%", "109%"]
+- id: unanswerable-wealth-01
+  kind: unanswerable
+  question: "What net new assets target does Wealth Management have for FY2028?"
+  near_doc: wealth-strategy-fy2027
+  persona_domain: wealth
+  note: "Wealth Management sets a net new assets target for FY2027 only; the business plan's sensitivity mentions FY2028 revenue, not a target."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 11.6 billion"]
+- id: unanswerable-wealth-02
+  kind: unanswerable
+  question: "What were Wealth Management's net new assets in fiscal Q1 2027?"
+  near_doc: wealth-quarterly-review-fy2026-q4
+  persona_domain: wealth
+  note: "No FY2027 quarterly review exists."
+  expect:
+    abstain: true
+    absent_terms: ["CAD 3.07 billion"]
+- id: unanswerable-wealth-03
+  kind: unanswerable
+  question: "What annual management fee applies to Juniper Bay ESG ETFs?"
+  near_doc: jb-etfs-pricing-and-parameters
+  persona_domain: wealth
+  note: "ETF fees are set for core index, factor and smart-beta and fixed income index families; there is no ESG family."
+  expect:
+    abstain: true
+    absent_terms: ["0.29%"]
+- id: unanswerable-wealth-04
+  kind: unanswerable
+  question: "What executor compensation rate does Juniper Bay Trust Company charge on revenue disbursements?"
+  near_doc: trust-fee-calculation-parameters
+  persona_domain: wealth
+  note: "The schedule sets rates on capital receipts, capital disbursements and revenue receipts only."
+  expect:
+    abstain: true
+    absent_terms: ["4.75%"]
+- id: unanswerable-wealth-05
+  kind: unanswerable
+  question: "What fixed administration rate applies to Series I units of Juniper Bay Mutual Funds?"
+  near_doc: fund-nav-and-mer-parameters
+  persona_domain: wealth
+  note: "Fixed administration rates are set for Series A and Series F only."
+  expect:
+    abstain: true
+    absent_terms: ["0.10%", "0.13%"]
+- id: unanswerable-wealth-06
+  kind: unanswerable
+  question: "What return assumption do Juniper Bay planners use for real estate holdings in a financial plan?"
+  near_doc: financial-planning-pricing-and-parameters
+  persona_domain: wealth
+  note: "The planning assumptions include inflation and nominal equity returns, but no real estate return."
+  expect:
+    abstain: true
+    absent_terms: ["6.4%"]

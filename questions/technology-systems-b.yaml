@@ -19,7 +19,7 @@
   fictional: true
   expect:
     values:
-      - {value: 10, unit: seconds}
+      - {value: 10}
 - id: technology-systems-b-03
   kind: lookup
   question: "Did Beacon, the fraud detection platform, meet its recovery time objective in its last recovery test, and how long did recovery take?"
@@ -97,7 +97,7 @@
   fictional: true
   expect:
     values:
-      - {value: 24, unit: seconds}
+      - {value: 24}
 - id: technology-systems-b-10
   kind: lookup
   question: "What recovery time objective applies to Breakwater, the sanctions screening engine?"

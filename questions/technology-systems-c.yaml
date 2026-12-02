@@ -30,7 +30,7 @@
   fictional: true
   expect:
     values:
-      - {value: 14, unit: seconds}
+      - {value: 14}
 - id: technology-systems-c-04
   kind: lookup
   question: Did the last Clearpoint recovery test meet its objective?
@@ -76,7 +76,7 @@
   fictional: true
   expect:
     values:
-      - {value: 21, unit: seconds}
+      - {value: 21}
 - id: technology-systems-c-08
   kind: lookup
   question: What is the recovery time objective for Plimsoll, the regulatory capital calculation engine?
