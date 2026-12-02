@@ -40,13 +40,13 @@
     absent_terms: ["39 months"]
 - id: unanswerable-capital-markets-05
   kind: unanswerable
-  question: "What minimum margin on a committed revolver applies to a corporate borrower rated 4?"
+  question: "What minimum annual agency fee does Corporate Banking charge when it acts as agent on a syndicated facility?"
   near_doc: corporate-lending-pricing-and-parameters
   persona_domain: capital-markets
-  note: "The schedule gives minimum margins for ratings 3, 5 and 7 only."
+  note: "The schedule sets fee floors for the standby fee and for upfront and arrangement fees on bilateral facilities only; the agency SOP says agency fees are billed as agreed, and no document gives an amount."
   expect:
     abstain: true
-    absent_terms: ["98 basis points", "187 basis points"]
+    absent_terms: ["22.5 basis points", "18 basis points"]
 - id: unanswerable-capital-markets-06
   kind: unanswerable
   question: "What independent price verification tolerance applies to inflation-linked bonds?"
@@ -85,13 +85,13 @@
     absent_terms: ["3.9 basis points"]
 - id: unanswerable-capital-markets-10
   kind: unanswerable
-  question: "What haircut applies to investment-grade corporate bonds posted as securities lending collateral?"
+  question: "What is the maximum maturity at which Prime Services may reinvest cash collateral received in securities lending?"
   near_doc: securities-lending-collateral-parameters
   persona_domain: capital-markets
-  note: "Securities lending haircuts are set for cash, sovereign and provincial bonds only."
+  note: "The schedule sets the bank's share of net reinvestment revenue but no reinvestment maturity or duration limit, and neither the methodology nor any other document sets one."
   expect:
     abstain: true
-    absent_terms: ["3.75%"]
+    absent_terms: ["30.5%"]
 - id: unanswerable-commercial-01
   kind: unanswerable
   question: "What loan growth is Business and Commercial Banking targeting for FY2028?"
@@ -217,7 +217,7 @@
   note: "Grid factors are set for Ontario, Quebec, Alberta and British Columbia only."
   expect:
     abstain: true
-    absent_terms: ["0.540 kg"]
+    absent_terms: ["0.540 kg", "0.54 kg"]
 - id: unanswerable-corporate-05
   kind: unanswerable
   question: "What rating did Internal Audit give its FY2026 audit of card dispute and chargeback handling?"
@@ -244,7 +244,7 @@
   note: "No FY2026 audit report covers prepayment charges; the nearest covers mortgage underwriting exceptions."
   expect:
     abstain: true
-    absent_terms: ["Needs Improvement"]
+    absent_terms: ["1 High, 3 Medium, 1 Low", "1 High", "3 Medium"]
 - id: unanswerable-corporate-08
   kind: unanswerable
   question: "What rating did Internal Audit give its FY2026 audit of trading limit monitoring?"
@@ -343,7 +343,7 @@
   note: "The engagement target is for FY2027 only."
   expect:
     abstain: true
-    absent_terms: ["78 index points"]
+    absent_terms: ["78 index points", "78 points"]
 - id: unanswerable-hr-03
   kind: unanswerable
   question: "What was the time from requisition to accepted offer in the first quarter of FY2027?"
@@ -563,21 +563,21 @@
 - id: unanswerable-risk-07
   kind: unanswerable
   question: "What due diligence score did the Bayline vendor receive in its third-party risk assessment?"
-  near_doc: third-party-assessment-01
+  near_doc: third-party-assessment-03
   persona_domain: risk
-  note: "The fifteen third-party assessments cover other vendors; none covers Bayline."
+  note: "The fifteen third-party assessments cover other vendors, and none covers Bayline; the nearest assessment covers Pilot, the credit decision engine Bayline calls."
   expect:
     abstain: true
-    absent_terms: ["84 out of 100"]
+    absent_terms: ["76 out of 100"]
 - id: unanswerable-risk-08
   kind: unanswerable
   question: "What due diligence score did the Chorus vendor receive in its third-party risk assessment?"
-  near_doc: third-party-assessment-06
+  near_doc: third-party-assessment-10
   persona_domain: risk
-  note: "No third-party assessment covers Chorus."
+  note: "No third-party assessment covers Chorus; the nearest assessment covers Lighthouse, the CRM Chorus feeds."
   expect:
     abstain: true
-    absent_terms: ["88 out of 100"]
+    absent_terms: ["74 out of 100"]
 - id: unanswerable-risk-09
   kind: unanswerable
   question: "What due diligence score did the Portside vendor receive in its third-party risk assessment?"
@@ -599,39 +599,39 @@
 - id: unanswerable-risk-11
   kind: unanswerable
   question: "What due diligence score did the ClaimsDesk vendor receive in its third-party risk assessment?"
-  near_doc: third-party-assessment-10
+  near_doc: third-party-assessment-15
   persona_domain: risk
-  note: "No third-party assessment covers ClaimsDesk."
+  note: "No third-party assessment covers ClaimsDesk; the nearest assessment covers Lifeline, the insurance policy administration system."
   expect:
     abstain: true
-    absent_terms: ["74 out of 100"]
+    absent_terms: ["73 out of 100"]
 - id: unanswerable-risk-12
   kind: unanswerable
   question: "What due diligence score did the Galleon vendor receive in its third-party risk assessment?"
-  near_doc: third-party-assessment-13
+  near_doc: third-party-assessment-05
   persona_domain: risk
-  note: "No third-party assessment covers Galleon."
+  note: "No third-party assessment covers Galleon; the nearest assessment covers Compass, the wealth advisor desktop."
   expect:
     abstain: true
-    absent_terms: ["80 out of 100"]
+    absent_terms: ["72 out of 100"]
 - id: unanswerable-risk-13
   kind: unanswerable
   question: "What due diligence score did the Bollard vendor receive in its third-party risk assessment?"
-  near_doc: third-party-assessment-02
+  near_doc: third-party-assessment-04
   persona_domain: risk
-  note: "No third-party assessment covers Bollard."
+  note: "No third-party assessment covers Bollard; the nearest assessment covers Fathom, the commercial origination system Bollard is boarded from."
   expect:
     abstain: true
-    absent_terms: ["79 out of 100"]
+    absent_terms: ["81 out of 100"]
 - id: unanswerable-risk-14
   kind: unanswerable
   question: "What due diligence score did the Teller One vendor receive in its third-party risk assessment?"
-  near_doc: third-party-assessment-03
+  near_doc: third-party-assessment-01
   persona_domain: risk
-  note: "No third-party assessment covers Teller One."
+  note: "No third-party assessment covers Teller One; the nearest assessment covers Tidewater, the core deposit platform Teller One posts to."
   expect:
     abstain: true
-    absent_terms: ["76 out of 100"]
+    absent_terms: ["84 out of 100"]
 - id: unanswerable-risk-15
   kind: unanswerable
   question: "What concentration limit applies to the technology and telecommunications sector?"
@@ -698,12 +698,12 @@
 - id: unanswerable-technology-07
   kind: unanswerable
   question: "What is the recovery time objective for Crewlist, the HR system of record?"
-  near_doc: service-availability-and-slo-parameters
+  near_doc: crewlist-system-overview
   persona_domain: technology
-  note: "Crewlist is tier 3; the standard puts tier 3 objectives in recovery plans, and none exists for it. The SLO error budget is not a recovery objective."
+  note: "Crewlist is tier 3. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
   expect:
     abstain: true
-    absent_terms: ["151.2 minutes"]
+    absent_terms: ["tier 3"]
 - id: unanswerable-technology-08
   kind: unanswerable
   question: "What is the recovery time objective for Lifeboat, the business continuity planning tool?"
@@ -716,48 +716,48 @@
 - id: unanswerable-technology-09
   kind: unanswerable
   question: "What recovery time objective has been set for Fairway, the complaints management system?"
-  near_doc: service-availability-and-slo-parameters
+  near_doc: complaints-system-overview
   persona_domain: technology
-  note: "Fairway is tier 3 with no recovery plan."
+  note: "Fairway is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
   expect:
     abstain: true
-    absent_terms: ["151.2 minutes"]
+    absent_terms: ["tier 3"]
 - id: unanswerable-technology-10
   kind: unanswerable
   question: "What is the recovery time objective for Provisioner, the procurement system?"
-  near_doc: service-availability-and-slo-parameters
+  near_doc: procure-system-overview
   persona_domain: technology
-  note: "Provisioner is tier 3 with no recovery plan."
+  note: "Provisioner is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
   expect:
     abstain: true
-    absent_terms: ["151.2 minutes"]
+    absent_terms: ["tier 3"]
 - id: unanswerable-technology-11
   kind: unanswerable
   question: "What recovery time objective applies to Quarterdeck, the board portal?"
-  near_doc: service-availability-and-slo-parameters
+  near_doc: board-portal-system-overview
   persona_domain: technology
-  note: "Quarterdeck is tier 3 with no recovery plan."
+  note: "Quarterdeck is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
   expect:
     abstain: true
-    absent_terms: ["151.2 minutes"]
+    absent_terms: ["tier 3"]
 - id: unanswerable-technology-12
   kind: unanswerable
   question: "What is the recovery time objective for Estatewise, the trust administration system?"
-  near_doc: service-availability-and-slo-parameters
+  near_doc: estatewise-system-overview
   persona_domain: technology
-  note: "Estatewise is tier 3 with no recovery plan; its overview says its objectives are set for its tier."
+  note: "Estatewise is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
   expect:
     abstain: true
-    absent_terms: ["151.2 minutes"]
+    absent_terms: ["tier 3"]
 - id: unanswerable-technology-13
   kind: unanswerable
   question: "What is the recovery time objective for Leaseway, the equipment finance system?"
-  near_doc: service-availability-and-slo-parameters
+  near_doc: leaseway-system-overview
   persona_domain: technology
-  note: "Leaseway is tier 3 with no recovery plan."
+  note: "Leaseway is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
   expect:
     abstain: true
-    absent_terms: ["151.2 minutes"]
+    absent_terms: ["tier 3"]
 - id: unanswerable-technology-14
   kind: unanswerable
   question: "What chargeback rate applies to GPU capacity in the cloud cost model?"
@@ -784,7 +784,7 @@
   note: "Only phases 1 and 2 are approved and budgeted."
   expect:
     abstain: true
-    absent_terms: ["96 million"]
+    absent_terms: ["CAD 96 million"]
 - id: unanswerable-technology-17
   kind: unanswerable
   question: "What is the estimated cost of replacing the deposit core under Mainframe Modernization?"
@@ -793,16 +793,16 @@
   note: "The deposit core decision is not due until March 2028, and no cost estimate is given."
   expect:
     abstain: true
-    absent_terms: ["412 million"]
+    absent_terms: ["CAD 412 million"]
 - id: unanswerable-technology-18
   kind: unanswerable
   question: "What is the recovery time objective for Soundings, the actuarial valuation engine?"
-  near_doc: service-availability-and-slo-parameters
+  near_doc: actuarial-engine-system-overview
   persona_domain: technology
-  note: "Soundings is tier 3 with no recovery plan."
+  note: "Soundings is tier 3 with no recovery plan. The Business Continuity and Disaster Recovery Standard puts recovery objectives only in a system's recovery plan, and none exists for this system."
   expect:
     abstain: true
-    absent_terms: ["151.2 minutes"]
+    absent_terms: ["tier 3"]
 - id: unanswerable-treasury-01
   kind: unanswerable
   question: "What term wholesale funding plan has Treasury set for FY2028?"
@@ -847,7 +847,7 @@
   note: "The curve runs from 3 months to 10 years, and the method interpolates between curve points; nothing covers 15 years."
   expect:
     abstain: true
-    absent_terms: ["139"]
+    absent_terms: ["139 basis points"]
 - id: unanswerable-treasury-06
   kind: unanswerable
   question: "What core share cap does the non-maturity deposit model apply to business savings accounts?"

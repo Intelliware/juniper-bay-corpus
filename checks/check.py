@@ -181,8 +181,14 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
                 if q.get("persona_domain") not in divisions:
                     errors.append(f"{where}: an unanswerable question's persona_domain must be a division")
                 near = text_of(q["near_doc"]) if q.get("near_doc") in by_id else ""
+                near_values = {n["value"] for n in answer_values(near)}
                 for t in (q.get("expect") or {}).get("absent_terms") or []:
-                    if near and not term_regex(str(t)).search(near):
+                    # A quantity term carries the unit the scorer needs ("CAD 96 million"), which the
+                    # near document may state only in a table header; its number is enough there.
+                    term_values = answer_values(str(t))
+                    stated = term_regex(str(t)).search(near) or (
+                        len(term_values) == 1 and term_values[0]["value"] in near_values)
+                    if near and not stated:
                         errors.append(f"{where}: absent term {t!r} is not in near_doc {q['near_doc']}")
             if kind == "multi_hop" and len({q.get("answer_doc"), *(q.get("support_docs") or [])} - {None}) < 3:
                 errors.append(f"{where}: a multi_hop question needs three or more documents")
