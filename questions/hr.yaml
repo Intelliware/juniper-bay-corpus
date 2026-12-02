@@ -1,64 +1,127 @@
 - id: hr-a-01
+  kind: lookup
   question: "What is the base salary range for a Band 6 manager role?"
   answer: "CAD 98,700 to CAD 131,400."
   answer_doc: compensation-policy-limits-schedule
   persona_domain: hr
   reader_doc: hr-total-rewards-compensation-and-benefits-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 98700, unit: CAD}
+      - {value: 131400, unit: CAD}
 - id: hr-a-02
+  kind: lookup
   question: "Up to what amount can the Chief Human Resources Officer approve a sign-on award before the Human Resources Committee of the Board must approve it?"
   answer: "CAD 86,250."
   answer_doc: compensation-policy-limits-schedule
   persona_domain: hr
   reader_doc: compensation-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 86250, unit: CAD}
 - id: hr-a-03
+  kind: lookup
   question: "What is the maximum severance under the guideline for non-union employees, and what was it before the Committee changed it in May 2026?"
   answer: "78 weeks, raised from 65 weeks."
   answer_doc: hr-committee-minutes-2026-05
   persona_domain: hr
   reader_doc: hr-employee-relations-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 78, unit: weeks}
+      - {value: 65, unit: weeks}
 - id: hr-a-04
+  kind: lookup
   question: "What is the FY2027 Human Resources expense budget and planned HR headcount?"
   answer: "CAD 418.45 million and 2,430 FTE."
   answer_doc: hr-business-plan-fy2027
   persona_domain: hr
   reader_doc: hr-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 418450000, unit: CAD}
+      - {value: 2430}
 - id: hr-a-05
+  kind: lookup
   question: "What is the FY2027 target for time from requisition to accepted offer, and what was the FY2026 result?"
   answer: "38 calendar days, against 47 calendar days in FY2026."
   answer_doc: hr-strategy-fy2027
   persona_domain: hr
   reader_doc: hr-talent-acquisition-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 38, unit: days}
+      - {value: 47, unit: days}
 - id: hr-a-06
+  kind: lookup
   question: "What is the approved budget of the Skills-Based Workforce Planning programme and how much had been spent by September 2026?"
   answer: "A budget of CAD 9.85 million, with CAD 6.15 million spent."
   answer_doc: skills-based-workforce-planning-status-report
   persona_domain: hr
   reader_doc: skills-based-workforce-planning-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 9850000, unit: CAD}
+      - {value: 6150000, unit: CAD}
 - id: hr-a-07
+  kind: lookup
   question: "How much additional contingency did the Human Resources Committee of the Board approve for HR Service Delivery Redesign in September 2026?"
   answer: "CAD 1.35 million."
   answer_doc: hr-committee-minutes-2026-09
   persona_domain: hr
   reader_doc: hr-service-delivery-redesign-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 1350000, unit: CAD}
 - id: hr-a-08
+  kind: lookup
   question: "What is the Inclusive Hiring programme budget, and how much of it was spent by September 2026?"
   answer: "A budget of CAD 3.72 million, of which CAD 2.41 million had been spent."
   answer_doc: inclusive-hiring-status-report
   persona_domain: hr
   reader_doc: inclusive-hiring-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 3720000, unit: CAD}
+      - {value: 2410000, unit: CAD}
 - id: hr-a-09
+  kind: lookup
   question: "How many new employee relations cases were opened in FY2026 Q3?"
   answer: "412 new cases."
   answer_doc: hr-quarterly-review-fy2026-q3
   persona_domain: hr
   reader_doc: hr-employee-relations-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 412}
 - id: hr-a-10
+  kind: lookup
   question: "How quickly must Accommodation services acknowledge a workplace accommodation request, and when must an advisor contact the requester?"
   answer: "Within one business day to acknowledge, and contact within two business days."
   answer_doc: hr-inclusion-and-accessibility-procedure
   persona_domain: internal
+  fictional: false
+  expect:
+    values:
+      - {value: 1, unit: days}
+      - {value: 2, unit: days}
 - id: hr-a-11
+  kind: lookup
   question: "How often does the Human Resources Committee of the Board meet and what is its quorum?"
   answer: "Quarterly, and a majority of members is a quorum."
   answer_doc: hr-committee-terms-of-reference
   persona_domain: internal
+  fictional: false
+  expect:
+    phrases:
+      - {any_of: ["quarterly", "four times a year"]}
+      - {any_of: ["majority"]}

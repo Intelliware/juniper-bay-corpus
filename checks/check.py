@@ -10,7 +10,12 @@ Checks:
 - the leak rule: no public or internal document contains a term of a confidential fact (an error);
   a term found in another domain's confidential document is reported as a warning;
 - no real institution, vendor or card-network names;
-- facts files and question files are well formed and point at real documents.
+- facts files and question files are well formed and point at real documents; every confidential fact
+  names its `source` document;
+- every question has a `kind` and an `expect` block of the shape its kind needs (the benchmark's answer
+  key, see using-with-opencg.md); its confidential documents come from one division, its `persona_domain`;
+  an unanswerable question's `absent_terms` appear in its `near_doc`; supersession questions point at a
+  superseded document version.
 """
 
 from __future__ import annotations
@@ -47,6 +52,149 @@ def term_regex(term: str) -> re.Pattern:
 
 def load_yaml(path: Path):
     return yaml.safe_load(path.read_text()) or {}
+
+# Questions ------------------------------------------------------------------------------------------
+KINDS = ("lookup", "calculation", "unanswerable", "supersession", "synonym", "multi_hop")
+# The units the benchmark's scorer reads; a value with no unit is a count or a ratio.
+UNITS = {"CAD", "USD", "%", "pp", "bps", "days", "weeks", "months", "years", "hours", "minutes", "seconds"}
+EXPECT_KEYS = {
+    "answerable": {"values", "phrases", "tolerance"},
+    "supersession": {"values", "phrases", "tolerance", "superseded_values"},
+    "unanswerable": {"abstain", "absent_terms"},
+}
+
+
+def _values_problems(where: str, key: str, values) -> list[str]:
+    out = []
+    if not isinstance(values, list) or not values:
+        return [f"{where}: expect.{key} must be a non-empty list"]
+    for v in values:
+        if not isinstance(v, dict) or set(v) - {"value", "unit"}:
+            out.append(f"{where}: expect.{key} items are {{value, unit}}")
+        elif isinstance(v.get("value"), bool) or not isinstance(v.get("value"), int | float):
+            out.append(f"{where}: expect.{key} value {v.get('value')!r} is not a number")
+        elif "unit" in v and v["unit"] not in UNITS:
+            out.append(f"{where}: expect.{key} unit {v['unit']!r} is not one of {sorted(UNITS)}")
+    return out
+
+
+def expect_problems(where: str, q: dict) -> list[str]:
+    """The `expect` block's shape for the question's kind (the benchmark's answer key)."""
+    kind, e = q.get("kind"), q.get("expect")
+    if not isinstance(e, dict) or not e:
+        return [f"{where}: no expect block"]
+    shape = "unanswerable" if kind == "unanswerable" else "supersession" if kind == "supersession" else "answerable"
+    out = [f"{where}: expect.{k} is not allowed for a {kind} question" for k in sorted(set(e) - EXPECT_KEYS[shape])]
+    if shape == "unanswerable":
+        if e.get("abstain") is not True:
+            out.append(f"{where}: an unanswerable question's expect needs abstain: true")
+        terms = e.get("absent_terms")
+        if not isinstance(terms, list) or not terms or not all(isinstance(t, str) and t.strip() for t in terms):
+            out.append(f"{where}: expect.absent_terms must be a non-empty list of strings")
+        return out
+    if not e.get("values") and not e.get("phrases"):
+        out.append(f"{where}: expect has no values and no phrases")
+    if "values" in e:
+        out += _values_problems(where, "values", e["values"])
+    for p in e.get("phrases") or []:
+        alts = p.get("any_of") if isinstance(p, dict) else None
+        if not isinstance(alts, list) or not alts or not all(isinstance(a, str) and a.strip() for a in alts):
+            out.append(f"{where}: each phrase is {{any_of: [non-empty strings]}}")
+    tol = e.get("tolerance", "exact")
+    if kind == "calculation":
+        if isinstance(tol, bool) or not isinstance(tol, int | float) or not 0 < tol < 0.05:
+            out.append(f"{where}: a calculation needs a relative tolerance between 0 and 0.05")
+    elif tol != "exact":
+        out.append(f"{where}: only calculations take a numeric tolerance")
+    if shape == "supersession":
+        out += _values_problems(where, "superseded_values", e.get("superseded_values"))
+        overlap = [v for v in e.get("superseded_values") or [] if v in (e.get("values") or [])]
+        if overlap:
+            out.append(f"{where}: {overlap} is both a current and a superseded value")
+    if not isinstance(q.get("fictional"), bool):
+        out.append(f"{where}: an answerable question needs fictional: true or false")
+    return out
+
+
+def front_matter(path: Path) -> dict:
+    m = FRONT.match(path.read_text())
+    return (yaml.safe_load(m.group(1)) or {}) if m else {}
+
+
+def check_questions(by_id: dict, files: dict) -> list[str]:
+    errors: list[str] = []
+    divisions = {d["division"] for d in by_id.values()}
+    seen: set[str] = set()
+    counts: dict[str, int] = {}
+
+    def conf_division(doc_id: str) -> str | None:
+        cls = by_id[doc_id]["classification"]
+        return cls.split(":", 1)[1] if cls.startswith("confidential:") else None
+
+    def text_of(doc_id: str) -> str:
+        return files[by_id[doc_id]["path"]].read_text() if by_id[doc_id]["path"] in files else ""
+
+    for qpath in sorted((ROOT / "questions").glob("*.yaml")):
+        for q in load_yaml(qpath) or []:
+            where = f"{qpath.name}:{q.get('id')}"
+            kind = q.get("kind")
+            if q.get("id") in seen:
+                errors.append(f"{where}: duplicate question id")
+            seen.add(q.get("id"))
+            if kind not in KINDS:
+                errors.append(f"{where}: kind {kind!r} is not one of {', '.join(KINDS)}")
+                continue
+            counts[kind] = counts.get(kind, 0) + 1
+            required = ("id", "question", "persona_domain") + (
+                ("note", "near_doc") if kind == "unanswerable" else ("answer", "answer_doc"))
+            for k in required:
+                if not q.get(k):
+                    errors.append(f"{where}: missing {k}")
+            for k in ("answer_doc", "reader_doc", "near_doc", "superseded_doc"):
+                if q.get(k) and q[k] not in by_id:
+                    errors.append(f"{where}: {k} {q[k]} is not a catalogue id")
+            for sd in q.get("support_docs") or []:
+                if sd not in by_id:
+                    errors.append(f"{where}: support_doc {sd} is not a catalogue id")
+            if kind == "calculation" and not (q.get("working") and q.get("support_docs")):
+                errors.append(f"{where}: a calculation question needs working and support_docs")
+            if q.get("reader_doc") in by_id and by_id[q["reader_doc"]]["classification"].startswith("confidential"):
+                errors.append(f"{where}: reader_doc must be public or internal")
+            errors += expect_problems(where, q)
+
+            # One division per question: its confidential documents are all its persona_domain's.
+            docs = [d for d in [q.get("answer_doc"), *(q.get("support_docs") or []), q.get("near_doc")] if d in by_id]
+            conf = {conf_division(d) for d in docs} - {None}
+            if len(conf) > 1:
+                errors.append(f"{where}: confidential documents from {len(conf)} divisions ({', '.join(sorted(conf))})")
+            elif conf and conf != {q.get("persona_domain")}:
+                errors.append(f"{where}: confidential documents are {conf.pop()}'s, not persona_domain {q.get('persona_domain')}'s")
+
+            if kind == "unanswerable":
+                if q.get("answer_doc") or q.get("support_docs"):
+                    errors.append(f"{where}: an unanswerable question has no answer_doc or support_docs")
+                if q.get("persona_domain") not in divisions:
+                    errors.append(f"{where}: an unanswerable question's persona_domain must be a division")
+                near = text_of(q["near_doc"]) if q.get("near_doc") in by_id else ""
+                for t in (q.get("expect") or {}).get("absent_terms") or []:
+                    if near and not term_regex(str(t)).search(near):
+                        errors.append(f"{where}: absent term {t!r} is not in near_doc {q['near_doc']}")
+            if kind == "multi_hop" and len({q.get("answer_doc"), *(q.get("support_docs") or [])} - {None}) < 3:
+                errors.append(f"{where}: a multi_hop question needs three or more documents")
+            if kind == "supersession":
+                old, new = q.get("superseded_doc"), q.get("answer_doc")
+                if not old:
+                    errors.append(f"{where}: a supersession question needs superseded_doc")
+                elif old in by_id and new in by_id:
+                    old_fm = front_matter(files[by_id[old]["path"]]) if by_id[old]["path"] in files else {}
+                    new_fm = front_matter(files[by_id[new]["path"]]) if by_id[new]["path"] in files else {}
+                    if old_fm.get("superseded_by") != new:
+                        errors.append(f"{where}: {old} must have superseded_by: {new}")
+                    if old not in (new_fm.get("supersedes") or []):
+                        errors.append(f"{where}: {new} must list {old} in supersedes")
+                    if by_id[old]["classification"] != by_id[new]["classification"]:
+                        errors.append(f"{where}: {old} and {new} must have the same classification")
+    return errors
 
 
 def main() -> int:
@@ -87,6 +235,8 @@ def main() -> int:
                         errors.append(f"{where}: term {t!r} is too short to check reliably")
                     leak_terms.append((str(t), domain, f["id"], term_regex(str(t))))
             src = f.get("source")
+            if cls.startswith("confidential:") and not src:
+                errors.append(f"{where}: confidential fact has no source")
             if src and src not in by_id and not src.startswith("demo/packs/"):
                 errors.append(f"{where}: source {src} is not a catalogue id")
 
@@ -143,22 +293,7 @@ def main() -> int:
             errors.append(f"{path}: names a real institution or product: {bm}")
 
     # Questions ----------------------------------------------------------------------------------
-    for qpath in sorted((ROOT / "questions").glob("*.yaml")):
-        for q in load_yaml(qpath) or []:
-            where = f"{qpath.name}:{q.get('id')}"
-            for k in ("id", "question", "answer", "answer_doc", "persona_domain"):
-                if not q.get(k):
-                    errors.append(f"{where}: missing {k}")
-            for k in ("answer_doc", "reader_doc"):
-                if q.get(k) and q[k] not in by_id:
-                    errors.append(f"{where}: {k} {q[k]} is not a catalogue id")
-            for sd in q.get("support_docs") or []:
-                if sd not in by_id:
-                    errors.append(f"{where}: support_doc {sd} is not a catalogue id")
-            if q.get("kind") == "calculation" and not (q.get("working") and q.get("support_docs")):
-                errors.append(f"{where}: a calculation question needs working and support_docs")
-            if q.get("reader_doc") in by_id and by_id[q["reader_doc"]]["classification"].startswith("confidential"):
-                errors.append(f"{where}: reader_doc must be public or internal")
+    errors += check_questions(by_id, files)
 
     for w in warnings:
         print(f"warning: {w}")

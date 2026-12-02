@@ -8,6 +8,11 @@
   persona_domain: payments
   reader_doc: fx-conversion-markup
   working: "CAD equivalent at mid = 9,000 x 1.3850 = 12,465.00, which is in the CAD 5,000 to 24,999.99 tier with a 1.35% markup. Client rate = 1.3850 x 1.0135 = 1.403698. CAD paid = 9,000 x 1.403698 = 12,633.28."
+  fictional: true
+  expect:
+    values:
+      - {value: 12633.28, unit: CAD}
+    tolerance: 0.001
 - id: methods-pfd-02
   kind: calculation
   question: "A business client sells USD 400,000 through cash management at a mid rate of 1.3850 CAD per USD. What does the client receive at the current commercial conversion markup?"
@@ -17,6 +22,11 @@
   persona_domain: payments
   reader_doc: fx-conversion-markup
   working: "CAD equivalent at mid = 400,000 x 1.3850 = 554,000, which is above CAD 250,000, so the markup is 0.31%. The client is selling, so the rate = 1.3850 x (1 - 0.0031) = 1.380707. CAD received = 400,000 x 1.380707 = 552,282.80."
+  fictional: true
+  expect:
+    values:
+      - {value: 552282.8, unit: CAD}
+    tolerance: 0.001
 - id: methods-pfd-03
   kind: calculation
   question: "A small merchant (annual card volume CAD 250,000 to 1,999,999) has a month of CAD 162,000 card-present credit in 3,200 transactions, CAD 60,000 card-not-present credit in 1,000 transactions and CAD 28,000 debit in 1,800 transactions. Interchange is 1.45% on card-present and 1.55% on card-not-present credit, assessments are 0.12% on credit, and debit costs CAD 0.07 per transaction in total. At current acquirer pricing, what are the merchant's total fees for the month before any chargebacks?"
@@ -26,6 +36,11 @@
   persona_domain: payments
   reader_doc: merchant-discount-rate
   working: "Interchange = 162,000 x 1.45% + 60,000 x 1.55% = 2,349.00 + 930.00 = 3,279.00. Assessments = 222,000 x 0.12% = 266.40. Margin = 222,000 x 0.36% = 799.20. Card-not-present uplift = 60,000 x 0.19% = 114.00. Per-item = 4,200 x 0.07 = 294.00. Debit = 1,800 x 0.07 = 126.00. Total = 4,878.60; 4,878.60 / 250,000 = 1.951%."
+  fictional: true
+  expect:
+    values:
+      - {value: 4878.6, unit: CAD}
+    tolerance: 0.001
 - id: methods-pfd-04
   kind: calculation
   question: "A Real-Time Rail payment has a calibrated fraud probability of 1.12% and the channel's base fraud rate is 0.03%. The payee was added 7 hours ago and the amount is 4.0 times the client's 90-day average. Using the current multiple K, rule points and bands, what is the final score and what happens to the payment?"
@@ -35,6 +50,13 @@
   persona_domain: payments
   reader_doc: payment-fraud-scoring
   working: "Odds = 0.0112 / 0.9888 = 0.011327. Base odds = 0.0003 / 0.9997 = 0.00030009; reference odds = 24 x 0.00030009 = 0.0072022. Model score = 50 + 10 x log2(0.011327 / 0.0072022) = 56.53, rounded to 57. New payee within 24 hours adds 15; 4.0 times is above 3.4 times, so 8 more. 57 + 15 + 8 = 80, in the 65 to 84 hold band."
+  fictional: true
+  expect:
+    values:
+      - {value: 80}
+    phrases:
+      - {any_of: ["hold", "held"]}
+    tolerance: 0.001
 - id: methods-pfd-05
   kind: calculation
   question: "A premium-plan client wants to send CAD 7,250 by email money transfer to a recipient added three days ago. Released email money transfers are CAD 3,800 in the last 24 hours, CAD 9,900 in 7 days and CAD 20,100 in 30 days. What is the most the client can send now?"
@@ -44,6 +66,11 @@
   persona_domain: payments
   reader_doc: payment-limits-and-cutoffs
   working: "Premium limits: 7,250 per transaction, 9,500 per 24 hours, 18,500 per 7 days, 33,000 per 30 days. Available = 7,250; 9,500 - 3,800 = 5,700; 18,500 - 9,900 = 8,600; 33,000 - 20,100 = 12,900. The minimum is 5,700."
+  fictional: true
+  expect:
+    values:
+      - {value: 5700, unit: CAD}
+    tolerance: 0.001
 - id: methods-pfd-06
   kind: calculation
   question: "A CAD 400,000 fixed-rate mortgage (4.80% compounded semi-annually, 25-year amortization, payment CAD 2,281.09) has a broker commission of CAD 2,640 and an origination fee of CAD 600. Using the current expected life for fixed-rate mortgages, what is the interest income recognised in month 1, and is it above or below the cash interest of CAD 1,584.23?"
@@ -53,6 +80,13 @@
   persona_domain: finance
   reader_doc: effective-interest-rate
   working: "Expected life 43 months. Carrying amount = 400,000 - 600 + 2,640 = 402,040. Contract monthly rate = (1.024)^(1/6) - 1 = 0.396058%; balance after 43 payments = 367,402.39. Solving for the monthly rate with 43 payments of 2,281.09 plus that balance gives 0.382670%. Month 1 income = 402,040 x 0.3826704% = 1,538.48; cash interest = 400,000 x 0.396058% = 1,584.23; difference = -45.75."
+  fictional: true
+  expect:
+    values:
+      - {value: 1538.48, unit: CAD}
+    phrases:
+      - {any_of: ["below", "lower than", "less than"]}
+    tolerance: 0.001
 - id: methods-pfd-07
   kind: calculation
   question: "For FY2027 Business and Commercial Banking occupies 1,950,000 square feet, averages 14,200 FTE, raises 1,120,000 support tickets and processes 880 million transactions. At the current driver rates, how much do these four services allocate to the segment?"
@@ -62,6 +96,11 @@
   persona_domain: finance
   reader_doc: cost-allocation
   working: "Premises 1,950,000 x 61.40 = 119,730,000; human resources 14,200 x 5,120 = 72,704,000; application support 1,120,000 x 58.75 = 65,800,000; operations 880,000,000 x 0.214 = 188,320,000. Total = 446,554,000."
+  fictional: true
+  expect:
+    values:
+      - {value: 446554000, unit: CAD}
+    tolerance: 0.001
 - id: methods-pfd-08
   kind: calculation
   question: "A Personal Banking segment has quarterly net revenue of CAD 4,000 million, a provision for credit losses of CAD 210 million, non-interest expense of CAD 2,000 million, allocated preferred dividends of CAD 12 million, average RWA of CAD 92,000 million and goodwill of CAD 1,500 million. At the current attribution rate and segment tax rate, what is the return on attributed equity?"
@@ -71,6 +110,11 @@
   persona_domain: finance
   reader_doc: segment-profitability
   working: "Pre-tax income = 4,000 - 210 - 2,000 = 1,790. Tax at 26.4% = 472.56; net income = 1,317.44; available to common = 1,305.44. Attributed equity = 92,000 x 11.65% + 1,500 = 12,218. Return = 1,305.44 / 12,218 = 10.68%."
+  fictional: true
+  expect:
+    values:
+      - {value: 10.68, unit: "%"}
+    tolerance: 0.001
 - id: methods-pfd-09
   kind: calculation
   question: "Digital Banking has 11,200,000 eligible personal clients, of whom 8,960,000 were digitally active in the last 90 days. How many more digitally active clients are needed to reach the FY2027 digitally active target?"
@@ -80,6 +124,11 @@
   persona_domain: digital
   reader_doc: digital-adoption-metrics
   working: "Target = 81.4% x 11,200,000 = 9,116,800. Needed = 9,116,800 - 8,960,000 = 156,800. Current rate = 8,960,000 / 11,200,000 = 80.0%, which is 1.4 points below target."
+  fictional: true
+  expect:
+    values:
+      - {value: 156800}
+    tolerance: 0.001
 - id: methods-pfd-10
   kind: calculation
   question: "Projected CET1 capital is CAD 57,009.8 million on closing RWA of CAD 433,200 million, and Finance uses a management level of 12.60% for illustration. At the current headroom and tranche share, how much can be repurchased in the quarter?"
@@ -89,27 +138,53 @@
   persona_domain: finance
   reader_doc: dividend-capacity
   working: "Headroom is 0.55 percentage points, so the required level is 13.15% of RWA = 0.1315 x 433,200 = 56,965.8. Distribution capacity = 57,009.8 - 56,965.8 = 44.0. The tranche share is 32.5%, so the repurchase is 44.0 x 0.325 = 14.3."
+  fictional: true
+  expect:
+    values:
+      - {value: 14300000, unit: CAD}
+    tolerance: 0.001
 - id: methods-pfd-11
+  kind: lookup
   question: "At what fraud score does a held Real-Time Rail payment move from step-up to hold?"
   answer: "At a score of 65: scores of 40 to 64 step up and 65 to 84 hold."
   answer_doc: payment-fraud-scoring-parameters
   persona_domain: payments
   reader_doc: payment-fraud-scoring
+  fictional: true
+  expect:
+    values:
+      - {value: 65}
 - id: methods-pfd-12
+  kind: lookup
   question: "Up to what amount is a fraud-coded card dispute credited to the client at intake, without waiting for evidence review?"
   answer: "CAD 2,350. Other disputes are credited at intake up to CAD 465, and larger amounts follow evidence review within 4 business days."
   answer_doc: chargeback-and-dispute-liability-parameters
   persona_domain: payments
   reader_doc: chargeback-and-dispute-liability
+  fictional: true
+  expect:
+    values:
+      - {value: 2350, unit: CAD}
 - id: methods-pfd-13
+  kind: lookup
   question: "How many marketing contacts can one client receive in a rolling 7 days under next-best-action scoring, and what is the push notification cap?"
   answer: "4 marketing contacts overall in a rolling 7 days, with a cap of 2 push notifications."
   answer_doc: next-best-action-scoring-parameters
   persona_domain: digital
   reader_doc: next-best-action-scoring
+  fictional: true
+  expect:
+    values:
+      - {value: 4}
+      - {value: 2}
 - id: methods-pfd-14
+  kind: lookup
   question: "What planning payout ceiling does Finance use on the reported basis when it tests a dividend?"
   answer: "73.5% of net income available to common shareholders."
   answer_doc: dividend-capacity-parameters
   persona_domain: finance
   reader_doc: dividend-capacity
+  fictional: true
+  expect:
+    values:
+      - {value: 73.5, unit: "%"}

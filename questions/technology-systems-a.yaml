@@ -1,58 +1,109 @@
 - id: technology-systems-a-01
+  kind: lookup
   question: "What is the recovery time objective for Tidewater, the core deposit platform?"
   answer: "95 minutes."
   answer_doc: tidewater-recovery-plan
   persona_domain: technology
   reader_doc: tidewater-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 95, unit: minutes}
 - id: technology-systems-a-02
+  kind: lookup
   question: "What recovery point objective has been set for Keelson, the consumer lending servicing platform?"
   answer: "37 seconds."
   answer_doc: keelson-recovery-plan
   persona_domain: technology
   reader_doc: keelson-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 37, unit: seconds}
 - id: technology-systems-a-03
+  kind: lookup
   question: "Did Keelson meet its recovery time objective in its last recovery test, and how long did recovery take?"
   answer: "No. Recovery took 121 minutes against a Keelson RTO of 113 minutes."
   answer_doc: keelson-recovery-plan
   persona_domain: technology
   reader_doc: keelson-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 121, unit: minutes}
 - id: technology-systems-a-04
+  kind: lookup
   question: "What is the recovery time objective for the Cardinal credit card platform?"
   answer: "101 minutes."
   answer_doc: cardinal-recovery-plan
   persona_domain: technology
   reader_doc: cardinal-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 101, unit: minutes}
 - id: technology-systems-a-05
+  kind: lookup
   question: "What recovery time objective applies to the Chorus contact-centre platform?"
   answer: "71 minutes."
   answer_doc: chorus-recovery-plan
   persona_domain: technology
   reader_doc: chorus-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 71, unit: minutes}
 - id: technology-systems-a-06
+  kind: lookup
   question: "How much data can Portside, the business online banking portal, lose in a recovery, according to its recovery point objective?"
   answer: "73 seconds."
   answer_doc: portside-recovery-plan
   persona_domain: technology
   reader_doc: portside-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 73, unit: seconds}
 - id: technology-systems-a-07
+  kind: lookup
   question: "How long did Quay take to recover in its last recovery test?"
   answer: "69 minutes, inside the Quay RTO of 73 minutes."
   answer_doc: quay-recovery-plan
   persona_domain: technology
   reader_doc: quay-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 69, unit: minutes}
 - id: technology-systems-a-08
+  kind: lookup
   question: "What is the recovery point objective for Fathom, the commercial loan origination platform?"
   answer: "41 seconds."
   answer_doc: fathom-recovery-plan
   persona_domain: technology
   reader_doc: fathom-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 41, unit: seconds}
 - id: technology-systems-a-09
+  kind: lookup
   question: "Which mainframe environment do Tidewater, Keelson and Mooring Servicing run on, and who operates it?"
   answer: "Bedrock, operated by Infrastructure and Cloud in the two primary data centres."
   answer_doc: keelson-system-overview
   persona_domain: internal
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["Bedrock"]}
+      - {any_of: ["Infrastructure and Cloud"]}
 - id: technology-systems-a-10
+  kind: lookup
   question: "Where is the Quay direct investing platform hosted?"
   answer: "On Skyward, the public-cloud landing zone, in two Canadian regions."
   answer_doc: quay-system-overview
   persona_domain: internal
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["Skyward"]}

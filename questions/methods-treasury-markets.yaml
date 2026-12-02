@@ -6,6 +6,11 @@
   support_docs: [lcr-calculation]
   persona_domain: treasury
   working: "LCR = HQLA / net cash outflows = 137.0 / 112.4 = 1.2189 = 121.9%. Levels from the parameter schedule: management minimum 118%, stage 1 trigger 120%, early warning 124%. 118 < 120 < 121.9 < 124."
+  fictional: true
+  expect:
+    values:
+      - {value: 121.9, unit: "%"}
+    tolerance: 0.001
 - id: methods-treasury-markets-02
   kind: calculation
   question: "A corporate client rated 5 buys USD 120,000 forward against Canadian dollars, 273 days after spot, with no collateral arrangement. Spot is 1.3745, the CAD rate is 2.25% (actual/365), the USD rate is 3.60% (actual/360), and the spot mark-up for this ticket is 13.5 basis points. What all-in forward rate is quoted to the client, to four decimals?"
@@ -14,6 +19,11 @@
   support_docs: [fx-forward-pricing, fx-services-pricing-and-parameters]
   persona_domain: capital-markets
   working: "F_mid = 1.3745 × (1 + 0.0225 × 273/365) / (1 + 0.0360 × 273/360) = 1.360490. Spot mark-up = 13.5 bp × 1.3745 = 18.56 pips. Corporate forward-point charge for 6 to 12 months = 2.15 pips, size factor 1.00 (ticket below USD 150,000). Credit add-on for ratings 4 to 6 = 0.31 pips per 30 days × 273/30 = 2.82 pips. Total = 18.56 + 2.15 + 2.82 = 23.53 pips = 0.002353. Client rate = 1.360490 + 0.002353 = 1.362842, quoted as 1.3628."
+  fictional: true
+  expect:
+    values:
+      - {value: 1.3628}
+    tolerance: 0.001
 - id: methods-treasury-markets-03
   kind: calculation
   question: "Prime Services lends CAD 24,000,000 of large-capitalization equities and the borrower posts provincial bonds. What market value of collateral is required?"
@@ -22,6 +32,11 @@
   support_docs: [securities-lending-collateral]
   persona_domain: capital-markets
   working: "Collateral other than cash or Level 1 sovereign bonds carries a margin of 105%; the haircut on provincial bonds is 3.75%. Required collateral = loan value × margin / (1 − haircut) = 24,000,000 × 1.05 / (1 − 0.0375) = 25,200,000 / 0.9625 = 26,181,818.18."
+  fictional: true
+  expect:
+    values:
+      - {value: 26181818.18, unit: CAD}
+    tolerance: 0.001
 - id: methods-treasury-markets-04
   kind: calculation
   question: "Juniper Bay is lead bookrunner on a CAD 600,000,000 marketed follow-on equity offering priced at the target gross spread. It has a 55% commitment, a 60% role share of the management fee and placed 52% of the securities. How much does Juniper Bay earn, and how much of it is credited to Corporate Banking if Corporate Banking owns the issuer relationship?"
@@ -30,6 +45,12 @@
   support_docs: [underwriting-fee-allocation]
   persona_domain: capital-markets
   working: "Target spread for a marketed follow-on is 4.15%: gross spread = 600,000,000 × 0.0415 = 24,900,000. Equity split is 17.5% management, 22.5% underwriting, 60% selling concession: 4,357,500, 5,602,500 and 14,940,000. Juniper Bay = 4,357,500 × 0.60 + 5,602,500 × 0.55 + 14,940,000 × 0.52 = 2,614,500 + 3,081,375 + 7,768,800 = 13,464,675. Corporate Banking credit on equity offerings is 20.5%: 13,464,675 × 0.205 = 2,760,258."
+  fictional: true
+  expect:
+    values:
+      - {value: 13464675, unit: CAD}
+      - {value: 2760258, unit: CAD}
+    tolerance: 0.001
 - id: methods-treasury-markets-05
   kind: calculation
   question: "What is the funds transfer pricing rate for a 5-year fixed-rate uninsured mortgage whose principal-weighted average life is 4.7254 years, when the base rate at that tenor is 2.96%?"
@@ -38,6 +59,11 @@
   support_docs: [funds-transfer-pricing]
   persona_domain: treasury
   working: "The premium is interpolated between the 3-year point (71 bp) and the 5-year point (101 bp): 71 + (4.7254 − 3)/(5 − 3) × 30 = 71 + 25.88 = 96.88 bp. Option cost for a 5-year fixed-rate mortgage is 7.5 bp. FTP = 2.9600% + 0.9688% + 0.0750% = 4.0038%."
+  fictional: true
+  expect:
+    values:
+      - {value: 4.0038, unit: "%"}
+    tolerance: 0.001
 - id: methods-treasury-markets-06
   kind: calculation
   question: "The covered bond cover pool has a true balance of CAD 7,200 million, all performing and below the LTV cap, the programme accounts hold CAD 55 million of cash, and CAD 6,100 million of covered bonds are outstanding. What is the most that can be added in a new issuance while still meeting the target over-collateralization?"
@@ -46,6 +72,11 @@
   support_docs: [covered-bond-asset-coverage]
   persona_domain: treasury
   working: "Target over-collateralization is 9.6%, so maximum bonds = 7,200 / 1.096 = 6,569.3. The asset coverage test would allow more: asset percentage 92.75% gives A = 0.9275 × 7,200 = 6,678.0 and AAA = 6,678.0 + 55.0 = 6,733.0. The binding limit is the target: 6,569.3 − 6,100 = 469.3."
+  fictional: true
+  expect:
+    values:
+      - {value: 469300000, unit: CAD}
+    tolerance: 0.001
 - id: methods-treasury-markets-07
   kind: calculation
   question: "A five-year CAD 100,000,000 receiver swap is marked by the desk at a par rate of 2.9882% and the independent consensus is 2.9757%. DV01 is CAD 45,978, and other breached positions on the same desk total CAD 214,600 of variance. Is this a breach, what is its variance, and does the desk's aggregate require same-day escalation?"
@@ -54,39 +85,82 @@
   support_docs: [derivative-valuation-and-ipv]
   persona_domain: capital-markets
   working: "Difference = 2.9882 − 2.9757 = 0.0125 percentage points = 1.25 bp > 1.15 bp tolerance. Variance = 1.25 × 45,978 = 57,472.5, about 57,473. Single-position threshold CAD 95,000 is not reached. Aggregate = 57,473 + 214,600 = 272,073 > 268,500."
+  fictional: true
+  expect:
+    values:
+      - {value: 57473, unit: CAD}
+      - {value: 272073, unit: CAD}
+    tolerance: 0.001
 - id: methods-treasury-markets-08
+  kind: lookup
   question: "At what NSFR level does the planning trigger start a funding action proposal, and within how many business days is that proposal due?"
   answer: "At 111.5%, with the proposal due within 10 business days."
   answer_doc: nsfr-calculation-parameters
   persona_domain: treasury
   reader_doc: nsfr-calculation
+  fictional: true
+  expect:
+    values:
+      - {value: 111.5, unit: "%"}
+      - {value: 10, unit: days}
 - id: methods-treasury-markets-09
+  kind: lookup
   question: "What is the minimum survival horizon for the idiosyncratic liquidity stress scenario?"
   answer: "120 days."
   answer_doc: liquidity-survival-horizon-parameters
   persona_domain: treasury
   reader_doc: liquidity-survival-horizon
+  fictional: true
+  expect:
+    values:
+      - {value: 120, unit: days}
 - id: methods-treasury-markets-10
+  kind: lookup
   question: "Within what dollar-offset band does a hedge pass Juniper Bay's internal effectiveness test, and how many consecutive quarterly tests outside it trigger a rebalancing review?"
   answer: "90.5% to 110.5%; two consecutive quarterly tests outside the band trigger a rebalancing review."
   answer_doc: hedge-effectiveness-testing-parameters
   persona_domain: treasury
   reader_doc: hedge-effectiveness-testing
+  fictional: true
+  expect:
+    values:
+      - {value: 90.5, unit: "%"}
+      - {value: 110.5, unit: "%"}
+    phrases:
+      - {any_of: ["two consecutive", "2 consecutive"]}
 - id: methods-treasury-markets-11
+  kind: lookup
   question: "What asset percentage does the covered bond asset coverage test apply to the cover pool?"
   answer: "92.75%."
   answer_doc: covered-bond-asset-coverage-parameters
   persona_domain: treasury
   reader_doc: covered-bond-asset-coverage
+  fictional: true
+  expect:
+    values:
+      - {value: 92.75, unit: "%"}
 - id: methods-treasury-markets-12
+  kind: lookup
   question: "What base conditional prepayment rate does the mortgage prepayment model use for 3-year fixed-rate mortgages, and what is the base rate for variable-rate mortgages?"
   answer: "9.3% for 3-year fixed-rate mortgages and 12.4% for variable-rate mortgages."
   answer_doc: mortgage-prepayment-model-parameters
   persona_domain: treasury
   reader_doc: mortgage-prepayment-model
+  fictional: true
+  expect:
+    values:
+      - {value: 9.3, unit: "%"}
+      - {value: 12.4, unit: "%"}
 - id: methods-treasury-markets-13
+  kind: lookup
   question: "What core share cap applies to retail chequing balances in the non-maturity deposit model, and what are the rising-rate and falling-rate deposit betas for retail chequing?"
   answer: "A core share cap of 76.5%, with a rising-rate beta of 0.07 and a falling-rate beta of 0.05."
   answer_doc: non-maturity-deposit-model-parameters
   persona_domain: treasury
   reader_doc: non-maturity-deposit-model
+  fictional: true
+  expect:
+    values:
+      - {value: 76.5, unit: "%"}
+      - {value: 0.07}
+      - {value: 0.05}

@@ -1,69 +1,132 @@
 - id: digital-a-01
+  kind: lookup
   question: "What is the recovery time objective for the Gull mobile app platform?"
   answer: "54 minutes."
   answer_doc: gull-recovery-plan
   persona_domain: digital
   reader_doc: gull-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 54, unit: minutes}
 - id: digital-a-02
+  kind: lookup
   question: "How long did the last recovery test of Shorefront online banking take, and did it meet the objective?"
   answer: "It took 68 minutes, which missed the 57-minute objective."
   answer_doc: webbank-recovery-plan
   persona_domain: digital
   reader_doc: webbank-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 68, unit: minutes}
 - id: digital-a-03
+  kind: lookup
   question: "What is the recovery point objective for the Causeway API gateway?"
   answer: "11 seconds."
   answer_doc: api-gateway-recovery-plan
   persona_domain: digital
   reader_doc: api-gateway-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 11, unit: seconds}
 - id: digital-a-04
+  kind: lookup
   question: "What recovery time objective applies to the Openwater consumer-driven banking platform?"
   answer: "187 minutes."
   answer_doc: open-banking-recovery-plan
   persona_domain: digital
   reader_doc: open-banking-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 187, unit: minutes}
 - id: digital-a-05
+  kind: lookup
   question: "What recovery time objective does the bank require of the Verity identity verification service?"
   answer: "239 minutes."
   answer_doc: verity-recovery-plan
   persona_domain: digital
   reader_doc: verity-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 239, unit: minutes}
 - id: digital-a-06
+  kind: lookup
   question: "What is the recovery time objective for Signal Flag client notifications?"
   answer: "164 minutes."
   answer_doc: notify-recovery-plan
   persona_domain: digital
   reader_doc: notify-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 164, unit: minutes}
 - id: digital-a-07
+  kind: lookup
   question: "How many clients is Digital Banking targeting to have enrolled in passkeys in FY2027?"
   answer: "2.93 million clients."
   answer_doc: digital-strategy-fy2027
   persona_domain: digital
   reader_doc: digital-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 2930000}
 - id: digital-a-08
+  kind: lookup
   question: "What is the forecast cost at completion of the Mobile App Platform Rebuild, and by how much does it exceed the approved budget?"
   answer: "CAD 88.1 million, an overrun of CAD 3.6 million against the approved CAD 84.5 million."
   answer_doc: mobile-app-platform-rebuild-status-report
   persona_domain: digital
   reader_doc: mobile-app-platform-rebuild-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 88100000, unit: CAD}
+      - {value: 3600000, unit: CAD}
 - id: digital-a-09
+  kind: lookup
   question: "What year-end headcount does the FY2027 Digital Banking plan assume?"
   answer: "2,184 FTE."
   answer_doc: digital-business-plan-fy2027
   persona_domain: digital
   reader_doc: digital-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 2184}
 - id: digital-a-10
+  kind: lookup
   question: "How long did the June 2026 Causeway rate limit incident last, and how many client sessions were affected?"
   answer: "82 minutes, affecting about 286,000 client sessions."
   answer_doc: digital-incident-review-04
   persona_domain: digital
+  fictional: true
+  expect:
+    values:
+      - {value: 82, unit: minutes}
+      - {value: 286000}
 - id: digital-a-11
+  kind: lookup
   question: "What was Digital Banking's operating expense in fiscal Q3 2026 against plan?"
   answer: "CAD 181.5 million against a plan of CAD 183.0 million."
   answer_doc: digital-quarterly-review-fy2026-q3
   persona_domain: digital
+  fictional: true
+  expect:
+    values:
+      - {value: 181500000, unit: CAD}
+      - {value: 183000000, unit: CAD}
 - id: digital-a-12
+  kind: lookup
   question: "How many active users does the Juniper Bay mobile app have?"
   answer: "7.8 million."
   answer_doc: mobile-app-product-sheet
   persona_domain: public
+  fictional: true
+  expect:
+    values:
+      - {value: 7800000}

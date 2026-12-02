@@ -1,64 +1,120 @@
 - id: retail-products-a-01
+  kind: lookup
   question: "What auto-decline cut-off on the bureau score does Pilot apply to Overdraft Protection applications?"
   answer: "575; branch staff cannot override a decline at that level."
   answer_doc: overdraft-protection-pricing-and-parameters
   persona_domain: retail
   reader_doc: overdraft-protection-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 575}
 - id: retail-products-a-02
+  kind: lookup
   question: "What is the planning cost to serve for a Premium Chequing account per month?"
   answer: "CAD 31.80 per account per month, which is above the CAD 25 monthly fee."
   answer_doc: premium-chequing-pricing-and-parameters
   persona_domain: retail
   reader_doc: premium-chequing-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 31.8, unit: CAD}
 - id: retail-products-a-03
+  kind: lookup
   question: "How long is the grace period after a student's last enrolment date before Student Chequing converts to Everyday Chequing?"
   answer: "11 months."
   answer_doc: student-chequing-pricing-and-parameters
   persona_domain: retail
   reader_doc: student-chequing-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 11, unit: months}
 - id: retail-products-a-04
+  kind: lookup
   question: "Up to what starting limit may Retail Credit Underwriting approve on the Newcomer Banking Package card for a client with no bureau file?"
   answer: "CAD 2,750."
   answer_doc: newcomer-package-pricing-and-parameters
   persona_domain: retail
   reader_doc: newcomer-package-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 2750, unit: CAD}
 - id: retail-products-a-05
+  kind: lookup
   question: "What is the weekly cap on total personal GIC sales across all terms?"
   answer: "CAD 85 million a week; when it is reached the product closes in Tidewater for the rest of the week."
   answer_doc: gic-pricing-and-parameters
   persona_domain: retail
   reader_doc: gic-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 85000000, unit: CAD}
 - id: retail-products-a-06
+  kind: lookup
   question: "What are the minimum and maximum deposits for the Secured Card?"
   answer: "A minimum of CAD 350 and a maximum of CAD 8,000, with the credit limit equal to the deposit."
   answer_doc: secured-card-pricing-and-parameters
   persona_domain: retail
   reader_doc: secured-card-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 350, unit: CAD}
+      - {value: 8000, unit: CAD}
 - id: retail-products-a-07
+  kind: lookup
   question: "At what remaining amortization does Mooring Servicing reset the payment on a Variable-Rate Mortgage?"
   answer: "When the remaining amortization reaches 37 years."
   answer_doc: variable-mortgage-pricing-and-parameters
   persona_domain: retail
   reader_doc: variable-mortgage-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 37, unit: years}
 - id: retail-products-a-08
+  kind: lookup
   question: "What is the auto-decline bureau score cut-off for a personal loan, and can branch staff override it?"
   answer: "560; branch staff cannot override a decline at this level."
   answer_doc: personal-loan-pricing-and-parameters
   persona_domain: retail
   reader_doc: personal-loan-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 560}
 - id: retail-products-a-09
+  kind: lookup
   question: "What verified minimum personal income does Pilot require for the Travel Rewards Card?"
   answer: "CAD 64,500."
   answer_doc: travel-rewards-card-pricing-and-parameters
   persona_domain: retail
   reader_doc: travel-rewards-card-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 64500, unit: CAD}
 - id: retail-products-a-10
+  kind: lookup
   question: "What is the annual fee on the Low Rate Card?"
   answer: "CAD 29."
   answer_doc: low-rate-card-product-sheet
   persona_domain: public
+  fictional: true
+  expect:
+    values:
+      - {value: 29, unit: CAD}
 - id: retail-products-a-11
+  kind: lookup
   question: "How much of the original principal can a client prepay each year on a Fixed-Rate Mortgage without a charge?"
   answer: "Up to 15% of the original principal."
   answer_doc: fixed-mortgage-product-sheet
   persona_domain: public
+  fictional: false
+  expect:
+    values:
+      - {value: 15, unit: "%"}

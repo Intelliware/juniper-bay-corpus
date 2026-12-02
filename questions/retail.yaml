@@ -1,62 +1,123 @@
 - id: retail-strategy-01
+  kind: lookup
   question: "What net income is Personal Banking targeting for FY2027?"
   answer: "CAD 4,520 million, growth of 6.0% on FY2026."
   answer_doc: retail-strategy-fy2027
   persona_domain: retail
   reader_doc: retail-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 4520000000, unit: CAD}
 - id: retail-programmes-01
+  kind: lookup
   question: "What is the approved budget for Mortgage Origination Modernization, and is the programme forecast to finish over or under it?"
   answer: "The approved budget is CAD 86.4 million; the forecast at completion is CAD 91.2 million, which is CAD 4.8 million over budget."
   answer_doc: mortgage-origination-modernization-status-report
   persona_domain: retail
   reader_doc: mortgage-origination-modernization-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 86400000, unit: CAD}
+    phrases:
+      - {any_of: ["over budget", "over its approved budget", "over the approved budget", "over the budget", "overrun", "exceed", "above the approved budget", "above budget", "above its budget", "over by"]}
 - id: retail-programmes-02
+  kind: lookup
   question: "What is the approved budget for the Branch of the Future programme and how much had been spent by the end of August 2026?"
   answer: "The approved budget is CAD 148.5 million and spend to the end of August 2026 was CAD 97.3 million."
   answer_doc: branch-of-the-future-status-report
   persona_domain: retail
   reader_doc: branch-of-the-future-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 148500000, unit: CAD}
+      - {value: 97300000, unit: CAD}
 - id: retail-programmes-03
+  kind: lookup
   question: "What share of early-stage collections contacts did the Collections Digital Self-Serve pilot resolve digitally?"
   answer: "22.4%, against a target of 35% by the end of FY2027."
   answer_doc: collections-digital-self-serve-status-report
   persona_domain: retail
   reader_doc: collections-digital-self-serve-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 22.4, unit: "%"}
 - id: retail-pricing-01
+  kind: lookup
   question: "What average discretionary discount cap did the Retail Pricing Committee set for five-year fixed mortgage originations and renewals in FY2027?"
   answer: "0.19 percentage points."
   answer_doc: retail-pricing-committee-minutes-2026-09
   persona_domain: retail
   reader_doc: retail-pricing-committee-terms-of-reference
+  fictional: true
+  expect:
+    values:
+      - {value: 0.19, unit: pp}
 - id: retail-pricing-02
+  kind: lookup
   question: "What discount cap applied to five-year fixed mortgage originations over the summer of 2026?"
   answer: "An average discretionary discount cap of 0.22 percentage points, from 1 June to 31 August 2026."
   answer_doc: retail-pricing-committee-minutes-2026-05
   persona_domain: retail
   reader_doc: retail-pricing-committee-terms-of-reference
+  fictional: true
+  expect:
+    values:
+      - {value: 0.22, unit: pp}
 - id: retail-plan-01
+  kind: lookup
   question: "What non-interest expense and year-end headcount does the Personal Banking FY2027 plan assume?"
   answer: "Non-interest expense of CAD 7,456 million and a year-end headcount of 28,640 FTE."
   answer_doc: retail-business-plan-fy2027
   persona_domain: retail
   reader_doc: retail-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 7456000000, unit: CAD}
+      - {value: 28640}
 - id: retail-review-01
+  kind: lookup
   question: "How many accounts were contacted outside permitted hours because of the Salvage change released on 18 June 2026?"
   answer: "2,306 accounts."
   answer_doc: retail-quarterly-review-fy2026-q3
   persona_domain: retail
+  fictional: true
+  expect:
+    values:
+      - {value: 2306}
 - id: retail-review-02
+  kind: lookup
   question: "What was Personal Banking's net income for the full year FY2026 and what was the plan?"
   answer: "Net income was CAD 4,263 million against a plan of CAD 4,180 million."
   answer_doc: retail-quarterly-review-fy2026-q4
   persona_domain: retail
+  fictional: true
+  expect:
+    values:
+      - {value: 4263000000, unit: CAD}
+      - {value: 4180000000, unit: CAD}
 - id: retail-review-03
+  kind: lookup
   question: "What was the annualized credit card net write-off rate in the fourth quarter of FY2026?"
   answer: "2.66%."
   answer_doc: retail-quarterly-review-fy2026-q4
   persona_domain: retail
+  fictional: true
+  expect:
+    values:
+      - {value: 2.66, unit: "%"}
 - id: retail-public-01
+  kind: lookup
   question: "What is the monthly fee for Premium Chequing and how can it be waived?"
   answer: "CAD 25 a month, waived with a combined balance of CAD 25,000 across Juniper Bay Bank accounts."
   answer_doc: personal-fee-guide
   persona_domain: public
+  fictional: true
+  expect:
+    values:
+      - {value: 25, unit: CAD}
+      - {value: 25000, unit: CAD}

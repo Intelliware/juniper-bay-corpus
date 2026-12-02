@@ -1,70 +1,137 @@
 - id: wealth-fsb-a-01
+  kind: lookup
   question: "What is the minimum household assets with Juniper Bay Wealth needed to open a fee-based Full-Service Brokerage account?"
   answer: "CAD 135,000."
   answer_doc: full-service-brokerage-pricing-and-parameters
   persona_domain: wealth
   reader_doc: full-service-brokerage-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 135000, unit: CAD}
 - id: wealth-di-a-02
+  kind: lookup
   question: "How many trades in a quarter move a Direct Investing client to active-trader pricing, and what is the rate per trade?"
   answer: "At least 93 trades in a quarter moves the client to CAD 3.95 per stock or ETF trade."
   answer_doc: direct-investing-pricing-and-parameters
   persona_domain: wealth
   reader_doc: direct-investing-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 93}
+      - {value: 3.95, unit: CAD}
 - id: wealth-pb-a-03
+  kind: lookup
   question: "What credit authority does a Private Banker have per client, and who approves above it?"
   answer: "A Private Banker can approve up to CAD 1,350,000 per client; the Head of Private Banking approves up to CAD 4,800,000 and the Senior Credit Committee above that."
   answer_doc: private-banking-pricing-and-parameters
   persona_domain: wealth
   reader_doc: private-banking-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 1350000, unit: CAD}
+    phrases:
+      - {any_of: ["Head of Private Banking"]}
 - id: wealth-mf-a-04
+  kind: lookup
   question: "What short-term trading fee applies to Juniper Bay Mutual Funds and within what period?"
   answer: "1.75% of the redeemed value for units redeemed within 45 days of purchase (non-money-market funds)."
   answer_doc: jb-mutual-funds-pricing-and-parameters
   persona_domain: wealth
   reader_doc: jb-mutual-funds-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 1.75, unit: "%"}
+      - {value: 45, unit: days}
 - id: wealth-etf-a-05
+  kind: lookup
   question: "What annual tracking error budget must Juniper Bay index ETFs stay within?"
   answer: "35 basis points."
   answer_doc: jb-etfs-pricing-and-parameters
   persona_domain: wealth
   reader_doc: jb-etfs-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 35, unit: bps}
 - id: wealth-fp-a-06
+  kind: lookup
   question: "What inflation assumption and planning horizon do planners use in standard financial plan projections?"
   answer: "Inflation of 2.15% a year and a planning horizon to age 96."
   answer_doc: financial-planning-pricing-and-parameters
   persona_domain: wealth
   reader_doc: financial-planning-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 2.15, unit: "%"}
+      - {value: 96}
 - id: wealth-prog-a-07
+  kind: lookup
   question: "What is the approved budget of the Advisor Desktop Consolidation programme and what is the forecast at completion?"
   answer: "The approved budget is CAD 38.6 million and the forecast at completion is CAD 42.0 million, an overrun of CAD 3.4 million."
   answer_doc: advisor-desktop-consolidation-status-report
   persona_domain: wealth
   reader_doc: advisor-desktop-consolidation-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 38600000, unit: CAD}
+      - {value: 42000000, unit: CAD}
 - id: wealth-prog-a-08
+  kind: lookup
   question: "What is the planned general release date of the rebuilt Direct Investing mobile app?"
   answer: "2027-03-22."
   answer_doc: direct-investing-mobile-rebuild-status-report
   persona_domain: wealth
   reader_doc: direct-investing-mobile-rebuild-charter
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["22 March 2027", "March 22, 2027", "2027-03-22", "22 Mar 2027", "Mar 22, 2027"]}
 - id: wealth-strategy-a-09
+  kind: lookup
   question: "What net new assets target does Wealth Management have for FY2027?"
   answer: "CAD 11.6 billion."
   answer_doc: wealth-strategy-fy2027
   persona_domain: wealth
   reader_doc: wealth-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 11600000000, unit: CAD}
 - id: wealth-cfr-a-10
+  kind: lookup
   question: "How many open control gaps did the Client Focused Reforms Sustainment programme have at 30 September 2026?"
   answer: "14, down from 31 at the start of the year."
   answer_doc: client-focused-reforms-sustainment-status-report
   persona_domain: wealth
   reader_doc: client-focused-reforms-sustainment-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 14}
 - id: wealth-qbr-a-11
+  kind: lookup
   question: "What was Wealth Management's full-year FY2026 revenue and net new assets?"
   answer: "Revenue of CAD 3,196 million and net new assets of CAD 10.04 billion."
   answer_doc: wealth-quarterly-review-fy2026-q4
   persona_domain: wealth
+  fictional: true
+  expect:
+    values:
+      - {value: 3196000000, unit: CAD}
+      - {value: 10040000000, unit: CAD}
 - id: wealth-ic-a-12
+  kind: lookup
   question: "What combined seed capital did the Wealth Investment Committee approve in principle for the two factor ETFs in September 2026?"
   answer: "CAD 25,000,000."
   answer_doc: wealth-investment-committee-minutes-2026-09
   persona_domain: wealth
+  fictional: true
+  expect:
+    values:
+      - {value: 25000000, unit: CAD}

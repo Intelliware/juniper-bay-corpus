@@ -1,69 +1,141 @@
 - id: insurance-creditor-a-01
+  kind: lookup
   question: "Up to what total insured mortgage balance per person is Mortgage Protection Insurance accepted on the health declaration alone, without full medical underwriting?"
   answer: "CAD 487,500; above that, full medical underwriting applies."
   answer_doc: creditor-mortgage-pricing-and-parameters
   persona_domain: insurance
   reader_doc: creditor-mortgage-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 487500, unit: CAD}
 - id: insurance-creditor-a-02
+  kind: lookup
   question: "What is the maximum total insured balance per client across all Juniper Bay loans and lines under Loan and Line Protection, and what is the cap on a single loan or line?"
   answer: "CAD 412,000 per client across all loans and lines, and CAD 265,000 on any one loan or line."
   answer_doc: creditor-loc-pricing-and-parameters
   persona_domain: insurance
   reader_doc: creditor-loc-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 412000, unit: CAD}
+      - {value: 265000, unit: CAD}
 - id: insurance-creditor-a-03
+  kind: lookup
   question: "How is Card Balance Protection charged, and what is the most it will pay off per cardholder on death?"
   answer: "0.89% of the month-end statement balance; the maximum balance covered per cardholder is CAD 15,500."
   answer_doc: card-balance-protection-pricing-and-parameters
   persona_domain: insurance
   reader_doc: card-balance-protection-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 0.89, unit: "%"}
+      - {value: 15500, unit: CAD}
 - id: insurance-life-a-04
+  kind: lookup
   question: "How much of a life can Juniper Bay Insurance retain on a term life policy before ceding the excess to the reinsurer?"
   answer: "CAD 1,500,000 per life."
   answer_doc: term-life-pricing-and-parameters
   persona_domain: insurance
   reader_doc: term-life-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 1500000, unit: CAD}
 - id: insurance-life-a-05
+  kind: lookup
   question: "At what renewal increase does an individual health and dental renewal need approval from the Head of Life and health Products, and when does it go to the Insurance Risk and Conduct Committee?"
   answer: "Increases above 12.5% need the Head of Life and health Products; above 18.0% they go to the committee."
   answer_doc: health-dental-pricing-and-parameters
   persona_domain: insurance
   reader_doc: health-dental-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 12.5, unit: "%"}
+      - {value: 18.0, unit: "%"}
 - id: insurance-travel-a-06
+  kind: lookup
   question: "What is a travel Claims Adjudicator's pre-authorization authority per emergency medical case, and who approves above it?"
   answer: "CAD 17,800 per case; the Senior Adjudicator approves up to CAD 68,000 and the Medical Director above that."
   answer_doc: travel-medical-pricing-and-parameters
   persona_domain: insurance
   reader_doc: insurance-travel-insurance-procedure
+  fictional: true
+  expect:
+    values:
+      - {value: 17800, unit: CAD}
+    phrases:
+      - {any_of: ["Senior Adjudicator"]}
 - id: insurance-claims-a-07
+  kind: lookup
   question: "What payment authority does a Claims Adjudicator have on creditor claims, and when did it take effect?"
   answer: "CAD 27,500 per claim, effective 1 July 2026, as approved by the Insurance Risk and Conduct Committee in May 2026."
   answer_doc: insurance-risk-committee-minutes-2026-05
   persona_domain: insurance
   reader_doc: insurance-claims-procedure
+  fictional: true
+  expect:
+    values:
+      - {value: 27500, unit: CAD}
+    phrases:
+      - {any_of: ["1 July 2026", "July 1, 2026", "2026-07-01", "1 Jul 2026", "Jul 1, 2026"]}
 - id: insurance-programmes-a-08
+  kind: lookup
   question: "How many customers did the Creditor Insurance Fair Treatment Review find were charged premiums after their loan was discharged, and how much was refunded?"
   answer: "3,412 customers, with refunds including interest of CAD 2.8 million."
   answer_doc: creditor-insurance-fair-treatment-review-status-report
   persona_domain: insurance
   reader_doc: creditor-insurance-fair-treatment-review-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 3412}
+      - {value: 2800000, unit: CAD}
 - id: insurance-programmes-a-09
+  kind: lookup
   question: "What is the approved budget for the IFRS 17 Sustainment and Automation programme and what is the forecast at completion?"
   answer: "An approved budget of CAD 14.8 million and a forecast at completion of CAD 15.3 million."
   answer_doc: ifrs-17-sustainment-and-automation-status-report
   persona_domain: insurance
   reader_doc: ifrs-17-sustainment-and-automation-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 14800000, unit: CAD}
+      - {value: 15300000, unit: CAD}
 - id: insurance-strategy-a-10
+  kind: lookup
   question: "What is the FY2027 gross premiums written target for Juniper Bay Insurance, and what creditor insurance take-up target on new mortgages goes with it?"
   answer: "CAD 1,742 million of premiums written, with take-up on new mortgages rising from 28.9% to 31.4%."
   answer_doc: insurance-strategy-fy2027
   persona_domain: insurance
+  fictional: true
+  expect:
+    values:
+      - {value: 1742000000, unit: CAD}
+      - {value: 31.4, unit: "%"}
 - id: insurance-committee-a-11
+  kind: lookup
   question: "At what complaint rate does the Insurance Risk and Conduct Committee's escalation trigger apply, and did Insurance breach it in FY2026?"
   answer: "The trigger is 5.2 complaints per 10,000 in-force policies; it was breached in FY2026 Q3 at 5.3 per 10,000."
   answer_doc: insurance-risk-committee-minutes-2026-01
   persona_domain: insurance
+  fictional: true
+  expect:
+    values:
+      - {value: 5.2}
+      - {value: 5.3}
 - id: insurance-quarterly-a-12
+  kind: lookup
   question: "What was the travel medical loss ratio in FY2026 Q3 and what pricing assumption did it exceed?"
   answer: "74.2%, against a pricing assumption of 68.5%."
   answer_doc: insurance-quarterly-review-fy2026-q3
   persona_domain: insurance
+  fictional: true
+  expect:
+    values:
+      - {value: 74.2, unit: "%"}
+      - {value: 68.5, unit: "%"}

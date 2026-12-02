@@ -6,6 +6,11 @@
   support_docs: [irb-risk-weighted-assets]
   persona_domain: risk
   working: "Current segment values: PD 0.37%, LGD 14.8%. Residential mortgage correlation R = 0.15, no maturity adjustment. K = LGD × N[(G(PD) + √R × G(0.999)) / √(1 − R)] − PD × LGD = 0.007451. RWA = K × 12.5 × EAD = 0.007451 × 12.5 × 300,000 = 27,941 (27,940.6 before rounding)."
+  fictional: true
+  expect:
+    values:
+      - {value: 27941, unit: CAD}
+    tolerance: 0.001
 - id: methods-risk-compliance-02
   kind: calculation
   question: "A mid-market borrower scores 652 on its scorecard. Using the current calibration, what master-scale notch, notch PD and reporting grade does the borrower get?"
@@ -14,6 +19,13 @@
   support_docs: [risk-rating-master-scale]
   persona_domain: risk
   working: "Mid-market scorecard: base score 600 at odds 40:1, 24 points to double the odds. odds = 40 × 2^((652 − 600) / 24) = 40 × 4.4898 = 179.59; PD_raw = 1 / (1 + 179.59) = 0.5537%. That lies in the notch 11 band (0.380% to 0.617%); notch PD = √(0.380% × 0.617%) = 0.484%. Notch 11 maps to reporting grade 7 (notches 11 and 12)."
+  fictional: true
+  expect:
+    values:
+      - {value: 11}
+      - {value: 0.484, unit: "%"}
+      - {value: 7}
+    tolerance: 0.001
 - id: methods-risk-compliance-03
   kind: calculation
   question: "A stage 2 wholesale loan has a three-year life, marginal PDs of 1.2%, 1.6% and 1.9%, LGD 38%, an effective interest rate of 5.5% and expected EADs of CAD 1,200,000, 900,000 and 600,000. What is its probability-weighted lifetime ECL at the current scenario weights and PD scalars?"
@@ -22,6 +34,11 @@
   support_docs: [ifrs9-expected-credit-loss]
   persona_domain: risk
   working: "Weights and scalars: base 52% and 1.00, upside 11% and 0.82, downside 29% and 1.46, severe downside 8% and 2.35. Scenario ECL = Σ over years of scalar × mPD × 38% × EAD × 1.055^(−t). Base 13,792.25; upside 11,309.65; downside 20,136.69; severe 32,411.79. Weighted = 0.52 × 13,792.25 + 0.11 × 11,309.65 + 0.29 × 20,136.69 + 0.08 × 32,411.79 = 7,171.97 + 1,244.06 + 5,839.64 + 2,592.94 = 16,848.61."
+  fictional: true
+  expect:
+    values:
+      - {value: 16848.61, unit: CAD}
+    tolerance: 0.001
 - id: methods-risk-compliance-04
   kind: calculation
   question: "A segment has economic capital of CAD 1,000 million, revenue of CAD 380 million, expenses of CAD 215 million and expected loss of CAD 28 million. At the current parameters and a 26.5% tax rate, what is its RAROC and is it above the hurdle rate?"
@@ -30,6 +47,13 @@
   support_docs: [economic-capital-and-raroc]
   persona_domain: risk
   working: "Capital benefit rate 3.35%, hurdle 10.6%. Pre-tax result = 380 − 215 − 28 = 137; taxes = 137 × 0.265 = 36.305; capital benefit = 1,000 × 0.0335 = 33.5. RAROC = (137 − 36.305 + 33.5) / 1,000 = 13.4195%, rounded to 13.42%. Spread over the hurdle = 13.42 − 10.6 = 2.82 percentage points."
+  fictional: true
+  expect:
+    values:
+      - {value: 13.42, unit: "%"}
+    phrases:
+      - {any_of: ["above"]}
+    tolerance: 0.001
 - id: methods-risk-compliance-05
   kind: calculation
   question: "A client has factor points of geography 50, product 100, delivery channel 50, occupation 100, client type 50, PEP and HIO 0 and adverse media 0. Using the current factor weights, what is the client risk score and rating band, and how often is the client reviewed?"
@@ -38,6 +62,14 @@
   support_docs: [aml-customer-risk-rating, kyc-standard]
   persona_domain: compliance
   working: "Weights: geography 0.21, product 0.16, channel 0.12, occupation 0.17, client type 0.14, PEP and HIO 0.11, adverse media 0.09. Score = 0.21 × 50 + 0.16 × 100 + 0.12 × 50 + 0.17 × 100 + 0.14 × 50 = 10.5 + 16 + 6 + 17 + 7 = 56.5. Bands: Low below 36, Medium 36 to below 68, High 68 or above, so Medium, with a 24-month review cycle."
+  fictional: true
+  expect:
+    values:
+      - {value: 56.5}
+      - {value: 24, unit: months}
+    phrases:
+      - {any_of: ["medium"]}
+    tolerance: 0.001
 - id: methods-risk-compliance-06
   kind: calculation
   question: "A client rated high deposits CAD 13,700 in cash over 4 business days and moves CAD 38,000 out of a CAD 40,000 credit within 40 hours. Using the current scenario thresholds, base scores, severity multipliers and uplifts, what is the alert score and where does the alert go?"
@@ -46,6 +78,13 @@
   support_docs: [transaction-monitoring-scoring, aml-atf-policy-limits-schedule]
   persona_domain: compliance
   working: "Thresholds: structuring CAD 8,570 over 4 days; rapid movement 87% within 52 hours. Structuring r = 13,700 / 8,570 = 1.60, severity 1.25, points 36 × 1.25 = 45.0. Rapid movement 38,000 / 40,000 = 95%, r = 95 / 87 = 1.09, severity 1.00, points 32. Score = (45.0 + 32.0) × 1.22 (client rated high) = 93.94, rounded to 93.9. No network link. The Level 2 band starts at 65."
+  fictional: true
+  expect:
+    values:
+      - {value: 93.9}
+    phrases:
+      - {any_of: ["level 2"]}
+    tolerance: 0.001
 - id: methods-risk-compliance-07
   kind: calculation
   question: "An individual screened at onboarding against the Canadian autonomous sanctions list has a name score of 72.5, an exact date of birth match and a matching country. Using the current adjustments, what is the final score, and does it alert and at which level?"
@@ -54,6 +93,13 @@
   support_docs: [sanctions-name-matching]
   persona_domain: compliance
   working: "Exact date of birth +9 and country match +5: 72.5 + 9 + 5 = 86.5. Onboarding threshold for the Canadian autonomous list is 78, so 86.5 alerts. The Level 2 margin is 10 points above the threshold, so 88; 86.5 is below that, so Level 1."
+  fictional: true
+  expect:
+    values:
+      - {value: 86.5}
+    phrases:
+      - {any_of: ["level 1"]}
+    tolerance: 0.001
 - id: methods-risk-compliance-08
   kind: calculation
   question: "A requirement has impact 4 and likelihood 4, and its control is Effective by design but Partially effective in operation. At the current compliance multipliers, bands and testing matrix, what is the residual rating and how often is the requirement tested?"
@@ -62,6 +108,14 @@
   support_docs: [compliance-risk-assessment]
   persona_domain: compliance
   working: "Inherent = 4 × 4 = 16. Control rating is the weaker of design and operating, so Partially effective, multiplier 0.80. Residual = 16 × 0.80 = 12.8, in the High band (9.5 to below 15.0). Inherent 16 is 15 or more, so the High row in the right-hand column of the matrix applies: 4 months."
+  fictional: true
+  expect:
+    values:
+      - {value: 12.8}
+      - {value: 4, unit: months}
+    phrases:
+      - {any_of: ["high"]}
+    tolerance: 0.001
 - id: methods-risk-compliance-09
   kind: calculation
   question: "Using the current concentration limits, what is the Herfindahl-Hirschman index for a wholesale book with sector shares of 27%, 21%, 16%, 13%, 10%, 7% and 6%, and what state is it in?"
@@ -70,33 +124,67 @@
   support_docs: [credit-concentration-limits]
   persona_domain: risk
   working: "HHI = (0.27² + 0.21² + 0.16² + 0.13² + 0.10² + 0.07² + 0.06²) × 10,000 = (0.0729 + 0.0441 + 0.0256 + 0.0169 + 0.0100 + 0.0049 + 0.0036) × 10,000 = 0.1780 × 10,000 = 1,780. Amber trigger 1,720 and red trigger 2,050, so 1,780 is amber."
+  fictional: true
+  expect:
+    values:
+      - {value: 1780}
+    phrases:
+      - {any_of: ["amber"]}
+    tolerance: 0.001
 - id: methods-risk-compliance-10
+  kind: lookup
   question: "What is the upper PD boundary of notch 10, the last investment-grade notch, on the borrower risk rating master scale?"
   answer: "0.380%."
   answer_doc: risk-rating-master-scale-parameters
   persona_domain: risk
   reader_doc: risk-rating-master-scale
+  fictional: true
+  expect:
+    values:
+      - {value: 0.38, unit: "%"}
 - id: methods-risk-compliance-11
+  kind: lookup
   question: "By what factor is the potential future exposure of a counterparty flagged for general wrong-way risk multiplied, and what correlation triggers the flag?"
   answer: "PFE is multiplied by 1.30 when the correlation of exposure with the counterparty's credit spread is above 0.45."
   answer_doc: counterparty-credit-exposure-parameters
   persona_domain: risk
   reader_doc: counterparty-credit-exposure
+  fictional: true
+  expect:
+    values:
+      - {value: 1.3}
+      - {value: 0.45}
 - id: methods-risk-compliance-12
+  kind: lookup
   question: "By what percentage does the internal operational risk capital buffer exceed regulatory operational risk capital?"
   answer: "9.5% above the regulatory requirement."
   answer_doc: operational-risk-capital-parameters
   persona_domain: risk
   reader_doc: operational-risk-capital
+  fictional: true
+  expect:
+    values:
+      - {value: 9.5, unit: "%"}
 - id: methods-risk-compliance-13
+  kind: lookup
   question: "What alert threshold applies to onboarding screening against the Canadian autonomous sanctions list, and from what score does an alert go straight to Level 2?"
   answer: "An alert is raised at a final score of 78 and goes to Level 2 from 88 (the threshold plus 10)."
   answer_doc: sanctions-name-matching-parameters
   persona_domain: compliance
   reader_doc: sanctions-name-matching
+  fictional: true
+  expect:
+    values:
+      - {value: 78}
+      - {value: 88}
 - id: methods-risk-compliance-14
+  kind: lookup
   question: "How often are foreign politically exposed person clients and correspondent banking relationships reviewed?"
   answer: "Every 6 months."
   answer_doc: aml-customer-risk-rating-parameters
   persona_domain: compliance
   reader_doc: aml-customer-risk-rating
+  fictional: true
+  expect:
+    values:
+      - {value: 6, unit: months}

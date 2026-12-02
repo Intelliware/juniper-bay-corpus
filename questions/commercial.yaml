@@ -1,71 +1,135 @@
 - id: commercial-lending-a-01
+  kind: lookup
   question: "How much can a Small Business Advisor approve in unsecured Small Business Loan credit for one client?"
   answer: "CAD 87,500 per client."
   answer_doc: small-business-loan-pricing-and-parameters
   persona_domain: commercial
   reader_doc: small-business-loan-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 87500, unit: CAD}
 - id: commercial-lending-a-02
+  kind: lookup
   question: "What advance rate applies to eligible receivables under an Operating Line of Credit?"
   answer: "77.5% of eligible receivables."
   answer_doc: operating-line-pricing-and-parameters
   persona_domain: commercial
   reader_doc: operating-line-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 77.5, unit: "%"}
 - id: commercial-lending-a-03
+  kind: lookup
   question: "What is the minimum debt service coverage ratio for a Commercial Term Loan, and the maximum total debt to EBITDA?"
   answer: "Minimum debt service coverage of 1.31x and maximum total debt to EBITDA of 3.45x."
   answer_doc: commercial-term-loan-pricing-and-parameters
   persona_domain: commercial
   reader_doc: commercial-term-loan-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 1.31}
+      - {value: 3.45}
 - id: commercial-lending-a-04
+  kind: lookup
   question: "What is the rate floor on commercial real estate construction loans, and what was it before June 2026?"
   answer: "CORRA plus 2.45%, raised from CORRA plus 2.25% by the Commercial Credit Forum in May 2026."
   answer_doc: commercial-credit-forum-minutes-2026-05
   persona_domain: commercial
   reader_doc: cre-lending-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 2.45, unit: "%"}
+      - {value: 2.25, unit: "%"}
 - id: commercial-deposits-a-05
+  kind: lookup
   question: "At what single-client balance on the Business Investment Account is Treasury notified?"
   answer: "Balances above CAD 14,500,000."
   answer_doc: business-savings-pricing-and-parameters
   persona_domain: commercial
   reader_doc: business-savings-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 14500000, unit: CAD}
 - id: commercial-trade-a-06
+  kind: lookup
   question: "What is the minimum issuance fee for a letter of credit, and what cash margin applies to applicants without a facility?"
   answer: "A minimum issuance fee of CAD 275 and a 105% cash margin."
   answer_doc: letters-of-credit-pricing-and-parameters
   persona_domain: commercial
   reader_doc: letters-of-credit-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 275, unit: CAD}
+      - {value: 105, unit: "%"}
 - id: commercial-cash-a-07
+  kind: lookup
   question: "What is the default daily EFT origination limit for a new Portside client?"
   answer: "CAD 475,000 per day."
   answer_doc: cash-management-pricing-and-parameters
   persona_domain: commercial
   reader_doc: cash-management-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 475000, unit: CAD}
 - id: commercial-programme-a-08
+  kind: lookup
   question: "What is the approved budget of the Commercial Lending Digitization programme and how much had been spent by September 2026?"
   answer: "An approved budget of CAD 62.4 million, with CAD 41.9 million spent to September 2026."
   answer_doc: commercial-lending-digitization-status-report
   persona_domain: commercial
   reader_doc: commercial-lending-digitization-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 62400000, unit: CAD}
+      - {value: 41900000, unit: CAD}
 - id: commercial-programme-a-09
+  kind: lookup
   question: "What is the forecast at completion for the Cash Management Portal Replatform?"
   answer: "CAD 49.4 million, against an approved budget of CAD 48.9 million."
   answer_doc: cash-management-portal-replatform-status-report
   persona_domain: commercial
   reader_doc: cash-management-portal-replatform-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 49400000, unit: CAD}
 - id: commercial-strategy-a-10
+  kind: lookup
   question: "What is the FY2027 revenue target for Business and Commercial Banking?"
   answer: "CAD 5,142.0 million."
   answer_doc: commercial-strategy-fy2027
   persona_domain: commercial
   reader_doc: commercial-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 5142000000, unit: CAD}
 - id: commercial-governance-a-11
+  kind: lookup
   question: "How many months of weather deferral did the Commercial Credit Forum allow for the 2026 season in September 2026?"
   answer: "Up to 7 months, extended from 5 months."
   answer_doc: commercial-credit-forum-minutes-2026-09
   persona_domain: commercial
   reader_doc: commercial-credit-forum-terms-of-reference
+  fictional: true
+  expect:
+    values:
+      - {value: 7, unit: months}
 - id: commercial-results-a-12
+  kind: lookup
   question: "What was Business and Commercial Banking revenue in FY2026 Q3?"
   answer: "CAD 1,226.3 million."
   answer_doc: commercial-quarterly-review-fy2026-q3
   persona_domain: commercial
+  fictional: true
+  expect:
+    values:
+      - {value: 1226300000, unit: CAD}
