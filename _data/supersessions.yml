@@ -1,0 +1,33 @@
+# Superseded versions of parameter schedules, for supersession questions in the benchmark.
+# Each entry makes <id>-v1: the version of the schedule in force before `until`. Rows of the current
+# schedule whose effective date is on or after `until` take their recorded previous value; the others
+# keep their value. `until: all` reverts every row with a previous value (for schedules without dates).
+# Both versions stay live: the old one gains `superseded_by`, the current one `supersedes`.
+# generator/build_catalogue.py adds the catalogue entries; generator/build_superseded.py writes the
+# documents and registers the superseded values as facts in facts/supersessions.yaml.
+
+- {id: collections-roll-rate-and-treatment-parameters, until: 2026-09-01}
+- {id: heloc-interest-and-limit-parameters, until: 2026-03-02}
+- {id: mortgage-debt-service-qualification-parameters, until: 2026-09-01}
+- {id: cash-management-account-analysis-parameters, until: 2026-02-23}
+- {id: commercial-loan-pricing-parameters, until: 2026-01-12}
+- {id: fund-nav-and-mer-parameters, until: 2026-03-09}
+- {id: kyc-risk-profile-scoring-parameters, until: 2026-01-26}
+- {id: ifrs17-measurement-parameters, until: 2026-02-16}
+- {id: insurance-capital-ratio-parameters, until: 2026-02-23}
+- {id: fx-conversion-markup-parameters, until: 2026-06-01}
+- {id: chargeback-and-dispute-liability-parameters, until: 2026-04-15}
+- {id: securities-lending-collateral-parameters, until: 2026-02-16}
+- {id: underwriting-fee-allocation-parameters, until: 2026-03-09}
+- {id: derivative-valuation-and-ipv-parameters, until: 2026-05-04}
+- {id: leverage-and-tlac-ratios-parameters, until: 2026-02-01}
+- {id: non-maturity-deposit-model-parameters, until: 2026-04-01}
+- {id: next-best-action-scoring-parameters, until: 2026-06-15}
+- {id: service-availability-and-slo-parameters, until: 2026-06-01}
+- {id: capacity-planning-parameters, until: 2026-05-15}
+- {id: economic-capital-and-raroc-parameters, until: 2026-04-01}
+- {id: transaction-monitoring-scoring-parameters, until: all, effective: 2025-09-15}
+- {id: effective-interest-rate-parameters, until: 2026-02-01}
+- {id: fx-translation-and-revaluation-parameters, until: 2026-01-15}
+- {id: pension-benefit-calculation-parameters, until: 2026-05-01}
+- {id: workplace-occupancy-and-cost-parameters, until: 2026-04-01}

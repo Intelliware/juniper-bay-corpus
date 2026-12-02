@@ -13,6 +13,7 @@ systems: [compass]
 policies: [suitability-standard]
 refers_to: [kyc-risk-profile-scoring]
 related: [suitability-standard, full-service-brokerage-pricing-and-parameters, wealth-investment-committee-minutes-2026-05]
+supersedes: [kyc-risk-profile-scoring-parameters-v1]
 ---
 
 # Client Risk Profile Scoring: Parameter Schedule

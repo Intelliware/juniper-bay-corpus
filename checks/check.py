@@ -28,6 +28,8 @@ from pathlib import Path
 import yaml
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "generator"))
+from build_expect import answer_values  # noqa: E402  (the numbers in a text, as the answer key reads them)
 MIN_WORDS = 250
 REQUIRED = ["title", "id", "division", "classification", "doc_type", "owner", "version", "effective", "summary"]
 
@@ -122,7 +124,7 @@ def front_matter(path: Path) -> dict:
     return (yaml.safe_load(m.group(1)) or {}) if m else {}
 
 
-def check_questions(by_id: dict, files: dict) -> list[str]:
+def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -> list[str]:
     errors: list[str] = []
     divisions = {d["division"] for d in by_id.values()}
     seen: set[str] = set()
@@ -195,6 +197,16 @@ def check_questions(by_id: dict, files: dict) -> list[str]:
                         errors.append(f"{where}: {new} must list {old} in supersedes")
                     if by_id[old]["classification"] != by_id[new]["classification"]:
                         errors.append(f"{where}: {old} and {new} must have the same classification")
+                    # Each superseded value is stated by the old version and registered as a fact sourced to it.
+                    old_numbers = [n["value"] for n in answer_values(files[by_id[old]["path"]].read_text())] \
+                        if by_id[old]["path"] in files else []
+                    terms = [n["value"] for f in facts or [] if f.get("source") == old
+                             for t in f.get("terms") or [] for n in answer_values(str(t))]
+                    for v in (q.get("expect") or {}).get("superseded_values") or []:
+                        if isinstance(v, dict) and v.get("value") not in old_numbers:
+                            errors.append(f"{where}: superseded value {v.get('value')} is not in {old}")
+                        if isinstance(v, dict) and v.get("value") not in terms:
+                            errors.append(f"{where}: superseded value {v.get('value')} is not a fact sourced to {old}")
     return errors
 
 
@@ -294,7 +306,8 @@ def main() -> int:
             errors.append(f"{path}: names a real institution or product: {bm}")
 
     # Questions ----------------------------------------------------------------------------------
-    errors += check_questions(by_id, files)
+    all_facts = [f for p in sorted((ROOT / "facts").glob("*.yaml")) for f in load_yaml(p).get("facts", []) or []]
+    errors += check_questions(by_id, files, all_facts)
 
     for w in warnings:
         print(f"warning: {w}")

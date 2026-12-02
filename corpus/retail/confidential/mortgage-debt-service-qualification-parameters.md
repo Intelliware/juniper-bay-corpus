@@ -12,6 +12,7 @@ summary: "Current heating allowance, debt payment assumptions, retail auto-appro
 systems: [pilot, bayline]
 refers_to: [mortgage-debt-service-qualification, residential-mortgage-underwriting-limits-schedule]
 related: [residential-mortgage-underwriting-limits-schedule, sop-mortgage-underwriting-debt-service, sop-loan-to-income-monitoring, retail-credit-policy-limits-schedule]
+supersedes: [mortgage-debt-service-qualification-parameters-v1]
 ---
 
 # Mortgage Debt Service Ratios and Qualifying Rate: Parameter Schedule

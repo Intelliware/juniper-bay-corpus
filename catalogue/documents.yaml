@@ -19757,3 +19757,377 @@
   systems:
   - facilities
   - lookout
+- id: collections-roll-rate-and-treatment-parameters-v1
+  title: 'Collections Roll Rates and Treatment Strategy: Parameter Schedule (superseded)'
+  path: corpus/retail/confidential/collections-roll-rate-and-treatment-parameters-v1.md
+  division: retail
+  classification: confidential:retail
+  doc_type: parameter-schedule
+  owner: Head of Collections and Recoveries
+  batch: supersessions
+  brief: 'Superseded version of the Collections Roll Rates and Treatment Strategy: Parameter Schedule: the values in force
+    before 2026-09-01. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - salvage
+  - keelson
+  - cardinal
+  refers_to:
+  - collections-roll-rate-and-treatment-parameters
+- id: heloc-interest-and-limit-parameters-v1
+  title: 'Home Equity Line Interest and Readvanceable Limit: Parameter Schedule (superseded)'
+  path: corpus/retail/confidential/heloc-interest-and-limit-parameters-v1.md
+  division: retail
+  classification: confidential:retail
+  doc_type: parameter-schedule
+  owner: Head of Mortgages and Home Equity
+  batch: supersessions
+  brief: 'Superseded version of the Home Equity Line Interest and Readvanceable Limit: Parameter Schedule: the values in force
+    before 2026-03-02. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - keelson
+  - mooring-servicing
+  refers_to:
+  - heloc-interest-and-limit-parameters
+- id: mortgage-debt-service-qualification-parameters-v1
+  title: 'Mortgage Debt Service Ratios and Qualifying Rate: Parameter Schedule (superseded)'
+  path: corpus/retail/confidential/mortgage-debt-service-qualification-parameters-v1.md
+  division: retail
+  classification: confidential:retail
+  doc_type: parameter-schedule
+  owner: Head of Retail Credit Risk Strategy
+  batch: supersessions
+  brief: 'Superseded version of the Mortgage Debt Service Ratios and Qualifying Rate: Parameter Schedule: the values in force
+    before 2026-09-01. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - pilot
+  - bayline
+  refers_to:
+  - mortgage-debt-service-qualification-parameters
+- id: cash-management-account-analysis-parameters-v1
+  title: 'Business Account Analysis and Earnings Credit: Parameter Schedule (superseded)'
+  path: corpus/commercial/confidential/cash-management-account-analysis-parameters-v1.md
+  division: commercial
+  classification: confidential:commercial
+  doc_type: parameter-schedule
+  owner: Head of Cash Management Services
+  batch: supersessions
+  brief: 'Superseded version of the Business Account Analysis and Earnings Credit: Parameter Schedule: the values in force
+    before 2026-02-23. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - portside
+  - tidewater
+  refers_to:
+  - cash-management-account-analysis-parameters
+- id: commercial-loan-pricing-parameters-v1
+  title: 'Commercial Loan Risk-Based Pricing: Parameter Schedule (superseded)'
+  path: corpus/commercial/confidential/commercial-loan-pricing-parameters-v1.md
+  division: commercial
+  classification: confidential:commercial
+  doc_type: parameter-schedule
+  owner: Head of Commercial Banking (mid-market)
+  batch: supersessions
+  brief: 'Superseded version of the Commercial Loan Risk-Based Pricing: Parameter Schedule: the values in force before 2026-01-12.
+    Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - fathom
+  - riskrate
+  - keystone-alm
+  refers_to:
+  - commercial-loan-pricing-parameters
+- id: fund-nav-and-mer-parameters-v1
+  title: 'Fund Net Asset Value and Management Expense Ratio: Parameter Schedule (superseded)'
+  path: corpus/wealth/confidential/fund-nav-and-mer-parameters-v1.md
+  division: wealth
+  classification: confidential:wealth
+  doc_type: parameter-schedule
+  owner: Head of Juniper Bay Asset Management
+  batch: supersessions
+  brief: 'Superseded version of the Fund Net Asset Value and Management Expense Ratio: Parameter Schedule: the values in force
+    before 2026-03-09. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - fund-admin
+  - galleon
+  refers_to:
+  - fund-nav-and-mer-parameters
+- id: kyc-risk-profile-scoring-parameters-v1
+  title: 'Client Risk Profile Scoring: Parameter Schedule (superseded)'
+  path: corpus/wealth/confidential/kyc-risk-profile-scoring-parameters-v1.md
+  division: wealth
+  classification: confidential:wealth
+  doc_type: parameter-schedule
+  owner: Head of Wealth Compliance
+  batch: supersessions
+  brief: 'Superseded version of the Client Risk Profile Scoring: Parameter Schedule: the values in force before 2026-01-26.
+    Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - compass
+  refers_to:
+  - kyc-risk-profile-scoring-parameters
+- id: ifrs17-measurement-parameters-v1
+  title: 'IFRS 17 Insurance Contract Measurement: Parameter Schedule (superseded)'
+  path: corpus/insurance/confidential/ifrs17-measurement-parameters-v1.md
+  division: insurance
+  classification: confidential:insurance
+  doc_type: parameter-schedule
+  owner: Head of Actuarial and Appointed Actuary
+  batch: supersessions
+  brief: 'Superseded version of the IFRS 17 Insurance Contract Measurement: Parameter Schedule: the values in force before
+    2026-02-16. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - actuarial-engine
+  - anchor
+  refers_to:
+  - ifrs17-measurement-parameters
+- id: insurance-capital-ratio-parameters-v1
+  title: 'Insurance Subsidiary Capital Ratio: Parameter Schedule (superseded)'
+  path: corpus/insurance/confidential/insurance-capital-ratio-parameters-v1.md
+  division: insurance
+  classification: confidential:insurance
+  doc_type: parameter-schedule
+  owner: Head of Actuarial and Appointed Actuary
+  batch: supersessions
+  brief: 'Superseded version of the Insurance Subsidiary Capital Ratio: Parameter Schedule: the values in force before 2026-02-23.
+    Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - actuarial-engine
+  refers_to:
+  - insurance-capital-ratio-parameters
+- id: fx-conversion-markup-parameters-v1
+  title: 'Foreign Exchange Conversion Rate and Markup: Parameter Schedule (superseded)'
+  path: corpus/payments/confidential/fx-conversion-markup-parameters-v1.md
+  division: payments
+  classification: confidential:payments
+  doc_type: parameter-schedule
+  owner: Head of Payments Operations
+  batch: supersessions
+  brief: 'Superseded version of the Foreign Exchange Conversion Rate and Markup: Parameter Schedule: the values in force before
+    2026-06-01. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - flux-fx
+  - current
+  - cardinal
+  refers_to:
+  - fx-conversion-markup-parameters
+- id: chargeback-and-dispute-liability-parameters-v1
+  title: 'Card Dispute and Chargeback Liability: Parameter Schedule (superseded)'
+  path: corpus/payments/confidential/chargeback-and-dispute-liability-parameters-v1.md
+  division: payments
+  classification: confidential:payments
+  doc_type: parameter-schedule
+  owner: Head of Card Issuing Processing
+  batch: supersessions
+  brief: 'Superseded version of the Card Dispute and Chargeback Liability: Parameter Schedule: the values in force before
+    2026-04-15. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - cardinal
+  - switchyard
+  refers_to:
+  - chargeback-and-dispute-liability-parameters
+- id: securities-lending-collateral-parameters-v1
+  title: 'Securities Lending Fees and Collateral Haircuts: Parameter Schedule (superseded)'
+  path: corpus/capital-markets/confidential/securities-lending-collateral-parameters-v1.md
+  division: capital-markets
+  classification: confidential:capital-markets
+  doc_type: parameter-schedule
+  owner: Head of Prime Services and Securities Lending
+  batch: supersessions
+  brief: 'Superseded version of the Securities Lending Fees and Collateral Haircuts: Parameter Schedule: the values in force
+    before 2026-02-16. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - collateral-mgmt
+  - custody-hub
+  refers_to:
+  - securities-lending-collateral-parameters
+- id: underwriting-fee-allocation-parameters-v1
+  title: 'Underwriting Fee and Syndicate Economics: Parameter Schedule (superseded)'
+  path: corpus/capital-markets/confidential/underwriting-fee-allocation-parameters-v1.md
+  division: capital-markets
+  classification: confidential:capital-markets
+  doc_type: parameter-schedule
+  owner: Head of Investment Banking (M&A, ECM, DCM)
+  batch: supersessions
+  brief: 'Superseded version of the Underwriting Fee and Syndicate Economics: Parameter Schedule: the values in force before
+    2026-03-09. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - deal-pipeline
+  refers_to:
+  - underwriting-fee-allocation-parameters
+- id: derivative-valuation-and-ipv-parameters-v1
+  title: 'Derivative Valuation and Independent Price Verification: Parameter Schedule (superseded)'
+  path: corpus/capital-markets/confidential/derivative-valuation-and-ipv-parameters-v1.md
+  division: capital-markets
+  classification: confidential:capital-markets
+  doc_type: parameter-schedule
+  owner: Head of Capital Markets Middle Office
+  batch: supersessions
+  brief: 'Superseded version of the Derivative Valuation and Independent Price Verification: Parameter Schedule: the values
+    in force before 2026-05-04. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - crestline
+  - market-data-hub
+  refers_to:
+  - derivative-valuation-and-ipv-parameters
+- id: leverage-and-tlac-ratios-parameters-v1
+  title: 'Leverage and TLAC Ratio Calculation: Parameter Schedule (superseded)'
+  path: corpus/treasury/confidential/leverage-and-tlac-ratios-parameters-v1.md
+  division: treasury
+  classification: confidential:treasury
+  doc_type: parameter-schedule
+  owner: Head of Capital Management
+  batch: supersessions
+  brief: 'Superseded version of the Leverage and TLAC Ratio Calculation: Parameter Schedule: the values in force before 2026-02-01.
+    Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - capital-calc
+  refers_to:
+  - leverage-and-tlac-ratios-parameters
+- id: non-maturity-deposit-model-parameters-v1
+  title: 'Non-Maturity Deposit Replicating Portfolio: Parameter Schedule (superseded)'
+  path: corpus/treasury/confidential/non-maturity-deposit-model-parameters-v1.md
+  division: treasury
+  classification: confidential:treasury
+  doc_type: parameter-schedule
+  owner: Head of Asset-Liability Management
+  batch: supersessions
+  brief: 'Superseded version of the Non-Maturity Deposit Replicating Portfolio: Parameter Schedule: the values in force before
+    2026-04-01. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - keystone-alm
+  - tidewater
+  refers_to:
+  - non-maturity-deposit-model-parameters
+- id: next-best-action-scoring-parameters-v1
+  title: 'Next-Best-Action Scoring: Parameter Schedule (superseded)'
+  path: corpus/digital/confidential/next-best-action-scoring-parameters-v1.md
+  division: digital
+  classification: confidential:digital
+  doc_type: parameter-schedule
+  owner: Head of Personalization and Digital Marketing
+  batch: supersessions
+  brief: 'Superseded version of the Next-Best-Action Scoring: Parameter Schedule: the values in force before 2026-06-15. Written
+    by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - wavelength
+  - estuary
+  refers_to:
+  - next-best-action-scoring-parameters
+- id: service-availability-and-slo-parameters-v1
+  title: 'Service Availability, SLOs and Error Budgets: Parameter Schedule (superseded)'
+  path: corpus/technology/confidential/service-availability-and-slo-parameters-v1.md
+  division: technology
+  classification: confidential:technology
+  doc_type: parameter-schedule
+  owner: Head of IT Service Management
+  batch: supersessions
+  brief: 'Superseded version of the Service Availability, SLOs and Error Budgets: Parameter Schedule: the values in force
+    before 2026-06-01. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - service-desk
+  - lookout
+  refers_to:
+  - service-availability-and-slo-parameters
+- id: capacity-planning-parameters-v1
+  title: 'Infrastructure Capacity Planning: Parameter Schedule (superseded)'
+  path: corpus/technology/confidential/capacity-planning-parameters-v1.md
+  division: technology
+  classification: confidential:technology
+  doc_type: parameter-schedule
+  owner: Head of Infrastructure and Cloud
+  batch: supersessions
+  brief: 'Superseded version of the Infrastructure Capacity Planning: Parameter Schedule: the values in force before 2026-05-15.
+    Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - mainframe
+  - private-cloud
+  - cloud-platform
+  refers_to:
+  - capacity-planning-parameters
+- id: economic-capital-and-raroc-parameters-v1
+  title: 'Economic Capital and Risk-Adjusted Return: Parameter Schedule (superseded)'
+  path: corpus/risk/confidential/economic-capital-and-raroc-parameters-v1.md
+  division: risk
+  classification: confidential:risk
+  doc_type: parameter-schedule
+  owner: Head of Enterprise Risk and Risk Appetite
+  batch: supersessions
+  brief: 'Superseded version of the Economic Capital and Risk-Adjusted Return: Parameter Schedule: the values in force before
+    2026-04-01. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - meridian-risk
+  - capital-calc
+  refers_to:
+  - economic-capital-and-raroc-parameters
+- id: transaction-monitoring-scoring-parameters-v1
+  title: 'Transaction Monitoring Scenarios and Alert Scoring: Parameter Schedule (superseded)'
+  path: corpus/compliance/confidential/transaction-monitoring-scoring-parameters-v1.md
+  division: compliance
+  classification: confidential:compliance
+  doc_type: parameter-schedule
+  owner: Chief Anti-Money Laundering Officer
+  batch: supersessions
+  brief: 'Superseded version of the Transaction Monitoring Scenarios and Alert Scoring: Parameter Schedule: the values in
+    force before the current version. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - undertow
+  - tributary
+  refers_to:
+  - transaction-monitoring-scoring-parameters
+- id: effective-interest-rate-parameters-v1
+  title: 'Effective Interest Rate Method for Loan Fees and Costs: Parameter Schedule (superseded)'
+  path: corpus/finance/confidential/effective-interest-rate-parameters-v1.md
+  division: finance
+  classification: confidential:finance
+  doc_type: parameter-schedule
+  owner: Head of Accounting Policy
+  batch: supersessions
+  brief: 'Superseded version of the Effective Interest Rate Method for Loan Fees and Costs: Parameter Schedule: the values
+    in force before 2026-02-01. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - anchor
+  - keelson
+  - mooring-servicing
+  refers_to:
+  - effective-interest-rate-parameters
+- id: fx-translation-and-revaluation-parameters-v1
+  title: 'Foreign Currency Translation and Revaluation: Parameter Schedule (superseded)'
+  path: corpus/finance/confidential/fx-translation-and-revaluation-parameters-v1.md
+  division: finance
+  classification: confidential:finance
+  doc_type: parameter-schedule
+  owner: Head of Financial Reporting
+  batch: supersessions
+  brief: 'Superseded version of the Foreign Currency Translation and Revaluation: Parameter Schedule: the values in force
+    before 2026-01-15. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - anchor
+  - market-data-hub
+  refers_to:
+  - fx-translation-and-revaluation-parameters
+- id: pension-benefit-calculation-parameters-v1
+  title: 'Pension Benefit Calculation: Parameter Schedule (superseded)'
+  path: corpus/hr/confidential/pension-benefit-calculation-parameters-v1.md
+  division: hr
+  classification: confidential:hr
+  doc_type: parameter-schedule
+  owner: Head of Total Rewards (Compensation and Benefits)
+  batch: supersessions
+  brief: 'Superseded version of the Pension Benefit Calculation: Parameter Schedule: the values in force before 2026-05-01.
+    Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - crewlist
+  refers_to:
+  - pension-benefit-calculation-parameters
+- id: workplace-occupancy-and-cost-parameters-v1
+  title: 'Workplace Occupancy and Cost per Seat: Parameter Schedule (superseded)'
+  path: corpus/corporate/confidential/workplace-occupancy-and-cost-parameters-v1.md
+  division: corporate
+  classification: confidential:corporate
+  doc_type: parameter-schedule
+  owner: Head of Real Estate and Facilities
+  batch: supersessions
+  brief: 'Superseded version of the Workplace Occupancy and Cost per Seat: Parameter Schedule: the values in force before
+    2026-04-01. Written by generator/build_superseded.py; do not edit by hand.'
+  systems:
+  - facilities
+  refers_to:
+  - workplace-occupancy-and-cost-parameters
