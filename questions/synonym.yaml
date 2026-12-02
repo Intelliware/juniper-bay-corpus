@@ -197,8 +197,8 @@
       - {value: 60, unit: minutes}
 - id: synonym-compliance-51
   kind: synonym
-  question: "What share of automatically dismissed alarms from the bank's money-laundering surveillance engine is pulled for a quality spot-check each month?"
-  answer: "4.5% a month."
+  question: "How many working days does a first-tier analyst get to clear a case raised by the bank's money-laundering surveillance engine?"
+  answer: "10 business days."
   answer_doc: transaction-monitoring-scoring-parameters
   persona_domain: compliance
   reader_doc: undertow-system-overview
@@ -206,7 +206,7 @@
   fictional: true
   expect:
     values:
-      - {value: 4.5, unit: "%"}
+      - {value: 10, unit: days}
 - id: synonym-compliance-52
   kind: synonym
   question: "How often does the bank's in-house register of customer identification and beneficial-ownership checks re-examine foreign politically exposed clients?"

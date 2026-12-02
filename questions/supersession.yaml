@@ -342,19 +342,18 @@
       - {value: 8, unit: bps}
 - id: supersession-capital-markets-06
   kind: supersession
-  question: "What independent price verification tolerance currently applies to swaption volatility?"
-  answer: "0.75 volatility points."
+  question: "What single-position variance threshold does independent price verification currently apply?"
+  answer: "CAD 95,000 for a single position (it was CAD 120,000)."
   answer_doc: derivative-valuation-and-ipv-parameters
   superseded_doc: derivative-valuation-and-ipv-parameters-v1
   persona_domain: capital-markets
   reader_doc: derivative-valuation-and-ipv
   fictional: true
   expect:
+    values:
+      - {value: 95000, unit: CAD}
     superseded_values:
-      - {value: 1.0}
-      - {value: 1.0, unit: pp}
-    phrases:
-      - {any_of: ["0.75 volatility point", "0.75 vol point", "0.75 points", "0.75 of a volatility point"]}
+      - {value: 120000, unit: CAD}
 - id: supersession-treasury-01
   kind: supersession
   question: "What maturity ladder limit currently applies to TLAC-eligible debt falling below 365 days in any 12-month window?"
@@ -427,18 +426,18 @@
       - {value: 42.0, unit: "%"}
 - id: supersession-digital-01
   kind: supersession
-  question: "How many marketing emails can one client currently receive from next-best-action offers in a rolling 7 days?"
-  answer: "2 per client in a rolling 7 days."
+  question: "How long does next-best-action currently wait after a client declines an offer before it can show that offer again?"
+  answer: "28 days (it was 21 days)."
   answer_doc: next-best-action-scoring-parameters
   superseded_doc: next-best-action-scoring-parameters-v1
   persona_domain: digital
   reader_doc: next-best-action-scoring
   fictional: true
   expect:
+    values:
+      - {value: 28, unit: days}
     superseded_values:
-      - {value: 3}
-    phrases:
-      - {any_of: ["2 per client", "two per client", "2 marketing emails", "two marketing emails", "2 emails", "two emails"]}
+      - {value: 21, unit: days}
 - id: supersession-digital-02
   kind: supersession
   question: "What minimum expected value must a next-best-action offer currently have?"
@@ -553,19 +552,18 @@
       - {value: 5, unit: "%"}
 - id: supersession-compliance-02
   kind: supersession
-  question: "How many points does a link to a suspicious transaction report subject currently add to a transaction monitoring alert score?"
-  answer: "12 points."
+  question: "What uplift does a transaction monitoring alert score currently get when the client is a politically exposed person?"
+  answer: "+28% on the alert score (it was +25%); it doesn't stack with the uplift for a high-risk client, and the larger applies."
   answer_doc: transaction-monitoring-scoring-parameters
   superseded_doc: transaction-monitoring-scoring-parameters-v1
   persona_domain: compliance
   reader_doc: transaction-monitoring-scoring
   fictional: true
   expect:
+    values:
+      - {value: 28, unit: "%"}
     superseded_values:
-      - {value: 10, unit: pp}
-      - {value: 10}
-    phrases:
-      - {any_of: ["12 points", "12 score points", "12-point"]}
+      - {value: 25, unit: "%"}
 - id: supersession-finance-01
   kind: supersession
   question: "What expected life does Finance currently use for fixed-rate mortgages under the effective interest rate method?"
