@@ -1,67 +1,128 @@
 - id: corporate-strategy-a-01
-  question: "By when does Corporate Office plan to retire the 38 legacy records repositories, and what is the first-listed FY2027 priority they belong to?"
-  answer: "By the end of Q3 FY2027, as part of completing the move from legacy records stores to Archive Bay."
+  kind: lookup
+  question: "By when does Corporate Office plan to retire the 38 legacy records repositories?"
+  answer: "By the end of Q3 FY2027."
   answer_doc: corporate-strategy-fy2027
   persona_domain: corporate
   reader_doc: corporate-operating-model
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["Q3 FY2027", "Q3 of FY2027", "third quarter of FY2027", "third quarter of fiscal 2027", "Q3 2027", "Q3 fiscal 2027", "fiscal Q3 2027"]}
 - id: corporate-plan-a-01
+  kind: lookup
   question: "What is Corporate Office's operating expense budget for FY2027?"
   answer: "CAD 487.3 million."
   answer_doc: corporate-business-plan-fy2027
   persona_domain: corporate
   reader_doc: corporate-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 487300000, unit: CAD}
 - id: corporate-programmes-a-01
+  kind: lookup
   question: "What is the approved budget for the Workplace Consolidation programme?"
   answer: "CAD 63.4 million, with a forecast at completion of CAD 66.8 million."
   answer_doc: workplace-consolidation-status-report
   persona_domain: corporate
   reader_doc: workplace-consolidation-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 63400000, unit: CAD}
 - id: corporate-programmes-a-02
+  kind: lookup
   question: "What is the forecast cost at completion for Enterprise Records Modernization?"
   answer: "CAD 55.9 million, against an approved budget of CAD 52.8 million."
   answer_doc: enterprise-records-modernization-status-report
   persona_domain: corporate
   reader_doc: enterprise-records-modernization-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 55900000, unit: CAD}
 - id: corporate-programmes-a-03
+  kind: lookup
   question: "How many roles does the sensitive role register in Crewlist hold for the Integrity and Security Programme?"
   answer: "3,870 roles."
   answer_doc: integrity-and-security-programme-status-report
   persona_domain: corporate
   reader_doc: integrity-and-security-programme-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 3870}
 - id: corporate-audit-a-01
+  kind: lookup
   question: "In the records retention and disposition audit, how many of the sampled disposition runs were approved without a documented legal hold check?"
   answer: "5 of 17 sampled disposition runs; the report was rated Unsatisfactory."
   answer_doc: internal-audit-report-08
   persona_domain: corporate
   reader_doc: corporate-internal-audit-overview
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["5 of 17", "five of 17", "5 of the 17", "five of the 17", "5 out of 17", "five out of 17"]}
 - id: corporate-audit-a-02
+  kind: lookup
   question: "How many sampled files in the mortgage underwriting exceptions audit had an exception without the required documented approval?"
   answer: "7 of 62 files."
   answer_doc: internal-audit-report-01
   persona_domain: corporate
   reader_doc: corporate-internal-audit-overview
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["7 of 62", "seven of 62", "7 of the 62", "seven of the 62", "7 out of 62", "seven out of 62"]}
 - id: corporate-governance-a-01
+  kind: lookup
   question: "How many engagements were in the FY2026 internal audit plan approved by the Audit Committee in January 2026?"
   answer: "142 engagements."
   answer_doc: audit-committee-minutes-2026-01
   persona_domain: corporate
+  fictional: true
+  expect:
+    values:
+      - {value: 142}
 - id: corporate-governance-a-02
+  kind: lookup
   question: "What overall envelope did the Board approve in January 2026 for the three Corporate Office programmes?"
   answer: "CAD 163.7 million."
   answer_doc: board-minutes-2026-01
   persona_domain: corporate
+  fictional: true
+  expect:
+    values:
+      - {value: 163700000, unit: CAD}
 - id: corporate-governance-a-03
+  kind: lookup
   question: "What overall score did the 2026 Board effectiveness review produce?"
   answer: "4.3 out of 5."
   answer_doc: governance-committee-minutes-2026-05
   persona_domain: corporate
+  fictional: true
+  expect:
+    values:
+      - {value: 4.3}
 - id: corporate-performance-a-01
+  kind: lookup
   question: "What was Corporate Office's full-year FY2026 operating expense compared with its budget?"
   answer: "CAD 468.2 million against a budget of CAD 471.8 million."
   answer_doc: corporate-quarterly-review-fy2026-q4
   persona_domain: corporate
+  fictional: true
+  expect:
+    values:
+      - {value: 468200000, unit: CAD}
+      - {value: 471800000, unit: CAD}
 - id: corporate-governance-a-04
+  kind: lookup
   question: "How many contractor roles on Enterprise Records Modernization did the Executive Committee approve converting to permanent positions in May 2026?"
   answer: "46 contractor roles."
   answer_doc: exec-committee-minutes-2026-05
   persona_domain: corporate
+  fictional: true
+  expect:
+    values:
+      - {value: 46}

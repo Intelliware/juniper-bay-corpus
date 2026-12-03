@@ -1,69 +1,129 @@
 - id: treasury-and-risk-policy-01
+  kind: lookup
   question: "What is the management minimum for the liquidity coverage ratio (LCR) under the liquidity limits schedule?"
   answer: "118%, with an early-warning level of 124%."
   answer_doc: liquidity-risk-policy-limits-schedule
   persona_domain: treasury
   reader_doc: liquidity-risk-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 118, unit: "%"}
 - id: treasury-and-risk-policy-02
+  kind: lookup
   question: "What is the Board's CET1 floor in the risk appetite limits?"
   answer: "12.18% of risk-weighted assets."
   answer_doc: risk-appetite-framework-limits-schedule
   persona_domain: risk
   reader_doc: risk-appetite-framework
+  fictional: true
+  expect:
+    values:
+      - {value: 12.18, unit: "%"}
 - id: treasury-and-risk-policy-03
+  kind: lookup
   question: "What CET1 operating target does management use for capital planning?"
   answer: "12.85% of risk-weighted assets, with an action trigger at 12.45%."
   answer_doc: capital-management-policy-limits-schedule
   persona_domain: treasury
   reader_doc: capital-management-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 12.85, unit: "%"}
 - id: treasury-and-risk-policy-04
+  kind: lookup
   question: "How much notional can the Head of Asset-Liability Management hedge in a day without escalating?"
   answer: "Up to CAD 6 billion notional per day; the Group Treasurer can approve up to CAD 15 billion."
   answer_doc: irrbb-policy-limits-schedule
   persona_domain: treasury
   reader_doc: irrbb-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 6000000000, unit: CAD}
 - id: treasury-and-risk-policy-05
+  kind: lookup
   question: "What is the maximum gross debt service (GDS) ratio in the internal mortgage underwriting overlays?"
   answer: "38%."
   answer_doc: residential-mortgage-underwriting-limits-schedule
   persona_domain: risk
   reader_doc: residential-mortgage-underwriting
+  fictional: true
+  expect:
+    values:
+      - {value: 38, unit: "%"}
 - id: treasury-and-risk-policy-06
+  kind: lookup
   question: "Up to what amount per borrower group can the Senior Credit Committee approve credit?"
   answer: "Up to CAD 92 million; the Chief Risk Officer can approve up to CAD 240 million."
   answer_doc: credit-risk-policy-limits-schedule
   persona_domain: risk
   reader_doc: credit-risk-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 92000000, unit: CAD}
 - id: treasury-and-risk-policy-07
+  kind: lookup
   question: "What is the 1-day 99% VaR sub-limit for the Global Markets Rates desk?"
   answer: "CAD 21 million."
   answer_doc: market-risk-policy-limits-schedule
   persona_domain: risk
   reader_doc: market-risk-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 21000000, unit: CAD}
 - id: treasury-and-risk-policy-08
+  kind: lookup
   question: "What inherent risk score makes a third-party arrangement Tier 1 (critical)?"
   answer: "A score of 78 or higher."
   answer_doc: third-party-risk-policy-limits-schedule
   persona_domain: risk
   reader_doc: third-party-risk-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 78}
 - id: treasury-and-risk-policy-09
+  kind: lookup
   question: "At what CET1 ratio does the recovery plan indicator turn red?"
   answer: "11.65% (amber is 11.95%)."
   answer_doc: recovery-plan-limits-schedule
   persona_domain: treasury
   reader_doc: recovery-plan
+  fictional: true
+  expect:
+    values:
+      - {value: 11.65, unit: "%"}
 - id: treasury-and-risk-policy-10
+  kind: lookup
   question: "What term wholesale funding plan is set for FY2027?"
   answer: "CAD 58.5 billion, with wholesale funding at 25.8% of total funding by year end."
   answer_doc: treasury-strategy-fy2027
   persona_domain: treasury
+  fictional: true
+  expect:
+    values:
+      - {value: 58500000000, unit: CAD}
 - id: treasury-and-risk-policy-11
+  kind: lookup
   question: "What 5-year term liquidity premium did ALCO approve in January 2026?"
-  answer: "94 basis points (the 1-year was 38 and the 3-year 71 basis points)."
+  answer: "94 basis points."
   answer_doc: alco-minutes-2026-01
   persona_domain: treasury
+  fictional: true
+  expect:
+    values:
+      - {value: 94, unit: bps}
 - id: treasury-and-risk-policy-12
+  kind: lookup
   question: "What CET1 ratio did Juniper Bay report publicly?"
   answer: "13.2%."
   answer_doc: treasury-overview
   persona_domain: public
+  fictional: true
+  expect:
+    values:
+      - {value: 13.2, unit: "%"}

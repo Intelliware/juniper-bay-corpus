@@ -13,6 +13,7 @@ systems: [actuarial-engine, anchor]
 policies: [accounting-policy-manual]
 refers_to: [ifrs17-measurement]
 related: [insurance-risk-committee-minutes-2026-01, ifrs-17-sustainment-and-automation-status-report, term-life-pricing-and-parameters]
+supersedes: [ifrs17-measurement-parameters-v1]
 ---
 
 # IFRS 17 Insurance Contract Measurement: Parameter Schedule

@@ -12,6 +12,7 @@ summary: "Current target gross spreads by deal type, fee component splits and th
 systems: [deal-pipeline]
 refers_to: [underwriting-fee-allocation]
 related: [ecm-operating-guide, dcm-operating-guide, capital-markets-business-plan-fy2027, capital-markets-quarterly-review-fy2026-q4]
+supersedes: [underwriting-fee-allocation-parameters-v1]
 ---
 
 # Underwriting Fee and Syndicate Economics: Parameter Schedule

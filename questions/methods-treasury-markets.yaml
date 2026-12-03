@@ -1,92 +1,168 @@
 - id: methods-treasury-markets-01
   kind: calculation
-  question: "On a given day the Liquidity Coverage Ratio is calculated with HQLA of CAD 137.0 billion and net cash outflows of CAD 112.4 billion. What is the ratio, and where does it sit against the management minimum, the contingency funding plan stage 1 trigger and the early-warning level?"
-  answer: "121.9%. It is above the management minimum of 118% and the stage 1 trigger of 120%, but below the early-warning level of 124%, so the Head of Liquidity Management is notified."
+  question: "On a given day HQLA is CAD 141.2 billion and regulatory net cash outflows are CAD 113.6 billion, including rate-sensitive retail deposits of CAD 42.0 billion at the regulatory 20% run-off. What is the management-view LCR, and how much more HQLA, in CAD millions, would bring the management-view LCR up to the early-warning level?"
+  answer: "The management-view LCR is 122.7%; about CAD 1,487 million more HQLA would bring it to the early-warning level."
   answer_doc: lcr-calculation-parameters
   support_docs: [lcr-calculation]
   persona_domain: treasury
-  working: "LCR = HQLA / net cash outflows = 137.0 / 112.4 = 1.2189 = 121.9%. Levels from the parameter schedule: management minimum 118%, stage 1 trigger 120%, early warning 124%. 118 < 120 < 121.9 < 124."
+  working: "The management overlay adds 3.5 percentage points to the rate-sensitive run-off: extra outflow = 42.0 × 3.5% = 1.47, so management net cash outflows = 113.6 + 1.47 = 115.07. Management LCR = 141.2 / 115.07 = 122.7%. The early-warning level is 124%: HQLA needed = 1.24 × 115.07 = 142.687, so 142.687 − 141.2 = CAD 1.487 billion (1,486.8 million) more."
+  fictional: true
+  expect:
+    values:
+      - {value: 122.7, unit: "%"}
+      - {value: 1486800000, unit: CAD}
+    tolerance: 0.003
 - id: methods-treasury-markets-02
   kind: calculation
-  question: "A corporate client rated 5 buys USD 120,000 forward against Canadian dollars, 273 days after spot, with no collateral arrangement. Spot is 1.3745, the CAD rate is 2.25% (actual/365), the USD rate is 3.60% (actual/360), and the spot mark-up for this ticket is 13.5 basis points. What all-in forward rate is quoted to the client, to four decimals?"
-  answer: "1.3628."
+  question: "A corporate client rated 7 buys USD 95,000 forward against Canadian dollars, 150 days after spot, with no collateral arrangement. Spot is 1.3912, the CAD rate is 2.40% (actual/365) and the USD rate is 3.85% (actual/360). At the standard spot mark-up and the current forward-point charge and credit add-on, what all-in forward rate is quoted to the client, to four decimals?"
+  answer: "1.3851."
   answer_doc: fx-forward-pricing-parameters
   support_docs: [fx-forward-pricing, fx-services-pricing-and-parameters]
   persona_domain: capital-markets
-  working: "F_mid = 1.3745 × (1 + 0.0225 × 273/365) / (1 + 0.0360 × 273/360) = 1.360490. Spot mark-up = 13.5 bp × 1.3745 = 18.56 pips. Corporate forward-point charge for 6 to 12 months = 2.15 pips, size factor 1.00 (ticket below USD 150,000). Credit add-on for ratings 4 to 6 = 0.31 pips per 30 days × 273/30 = 2.82 pips. Total = 18.56 + 2.15 + 2.82 = 23.53 pips = 0.002353. Client rate = 1.360490 + 0.002353 = 1.362842, quoted as 1.3628."
+  working: "F_mid = 1.3912 × (1 + 0.0240 × 150/365) / (1 + 0.0385 × 150/360) = 1.382740. Spot mark-up for a corporate USD/CAD ticket below USD 150,000 = 13.5 bp × 1.3912 = 18.78 pips. Corporate forward-point charge for over 3 and up to 6 months (150 days) = 1.35 pips, size factor 1.00. Credit add-on for ratings 7 and 8 = 0.62 pips per 30 days × 150/30 = 3.10 pips. Total = 18.78 + 1.35 + 3.10 = 23.23 pips = 0.002323. Client rate = 1.382740 + 0.002323 = 1.385063, quoted as 1.3851."
+  fictional: true
+  expect:
+    values:
+      - {value: 1.3851}
+    tolerance: 0.00004
 - id: methods-treasury-markets-03
   kind: calculation
-  question: "Prime Services lends CAD 24,000,000 of large-capitalization equities and the borrower posts provincial bonds. What market value of collateral is required?"
-  answer: "CAD 26,181,818.18."
+  question: "Prime Services lends CAD 17,400,000 of large-capitalization equities and the borrower posts investment-grade corporate bonds, currently worth CAD 19,300,000. What market value of collateral is required, and what margin call is issued?"
+  answer: "CAD 19,751,351.35 is required, so a margin call of CAD 460,000 is issued."
   answer_doc: securities-lending-collateral-parameters
   support_docs: [securities-lending-collateral]
   persona_domain: capital-markets
-  working: "Collateral other than cash or Level 1 sovereign bonds carries a margin of 105%; the haircut on provincial bonds is 3.75%. Required collateral = loan value × margin / (1 − haircut) = 24,000,000 × 1.05 / (1 − 0.0375) = 25,200,000 / 0.9625 = 26,181,818.18."
+  working: "Collateral other than cash or Level 1 sovereign bonds carries a margin of 105%; the haircut on investment-grade corporate bonds is 7.5%. Required collateral = 17,400,000 × 1.05 / (1 − 0.075) = 18,270,000 / 0.925 = 19,751,351.35. Shortfall = 19,751,351.35 − 19,300,000 = 451,351.35, above the CAD 275,000 minimum transfer amount, so the call is rounded up to the CAD 10,000 increment: 460,000."
+  fictional: true
+  expect:
+    values:
+      - {value: 19751351.35, unit: CAD}
+      - {value: 460000, unit: CAD}
+    tolerance: 0.001
 - id: methods-treasury-markets-04
   kind: calculation
-  question: "Juniper Bay is lead bookrunner on a CAD 600,000,000 marketed follow-on equity offering priced at the target gross spread. It has a 55% commitment, a 60% role share of the management fee and placed 52% of the securities. How much does Juniper Bay earn, and how much of it is credited to Corporate Banking if Corporate Banking owns the issuer relationship?"
-  answer: "CAD 13,464,675 in total, of which CAD 2,760,258 is credited to Corporate Banking."
+  question: "Juniper Bay is a co-lead on a CAD 750,000,000 investment-grade corporate bond with a 10-year term, priced at the target gross spread. It has a 30% commitment, a 35% role share of the management fee and placed 28% of the bonds. How much does Juniper Bay earn, and how much of it is credited to Corporate Banking if Corporate Banking owns the issuer relationship?"
+  answer: "CAD 1,162,547 in total, of which CAD 366,202 is credited to Corporate Banking."
   answer_doc: underwriting-fee-allocation-parameters
   support_docs: [underwriting-fee-allocation]
   persona_domain: capital-markets
-  working: "Target spread for a marketed follow-on is 4.15%: gross spread = 600,000,000 × 0.0415 = 24,900,000. Equity split is 17.5% management, 22.5% underwriting, 60% selling concession: 4,357,500, 5,602,500 and 14,940,000. Juniper Bay = 4,357,500 × 0.60 + 5,602,500 × 0.55 + 14,940,000 × 0.52 = 2,614,500 + 3,081,375 + 7,768,800 = 13,464,675. Corporate Banking credit on equity offerings is 20.5%: 13,464,675 × 0.205 = 2,760,258."
+  working: "Target spread for an investment-grade corporate bond over 5 years is 0.525%: gross spread = 750,000,000 × 0.00525 = 3,937,500. Debt split is 12.5% management, 32.5% underwriting, 55% selling concession: 492,187.50, 1,279,687.50 and 2,165,625. Juniper Bay = 492,187.50 × 0.35 + 1,279,687.50 × 0.30 + 2,165,625 × 0.28 = 172,265.63 + 383,906.25 + 606,375 = 1,162,546.88, rounded to 1,162,547. Corporate Banking credit on debt offerings is 31.5%: 1,162,547 × 0.315 = 366,202."
+  fictional: true
+  expect:
+    values:
+      - {value: 1162547, unit: CAD}
+      - {value: 366202, unit: CAD}
+    tolerance: 0.001
 - id: methods-treasury-markets-05
   kind: calculation
-  question: "What is the funds transfer pricing rate for a 5-year fixed-rate uninsured mortgage whose principal-weighted average life is 4.7254 years, when the base rate at that tenor is 2.96%?"
-  answer: "4.0038%, made up of the 2.96% base rate, a term liquidity premium of 96.9 basis points and a prepayment option cost of 7.5 basis points."
+  question: "What is the funds transfer pricing rate for a 3-year fixed-rate insured mortgage funded through securitization, whose principal-weighted average life is 2.8460 years, when the base rate at that tenor is 2.71%?"
+  answer: "3.2088%."
   answer_doc: funds-transfer-pricing-parameters
   support_docs: [funds-transfer-pricing]
   persona_domain: treasury
-  working: "The premium is interpolated between the 3-year point (71 bp) and the 5-year point (101 bp): 71 + (4.7254 − 3)/(5 − 3) × 30 = 71 + 25.88 = 96.88 bp. Option cost for a 5-year fixed-rate mortgage is 7.5 bp. FTP = 2.9600% + 0.9688% + 0.0750% = 4.0038%."
+  working: "The premium is interpolated between the 2-year point (54 bp) and the 3-year point (71 bp): 54 + (2.8460 − 2)/(3 − 2) × 17 = 68.38 bp. The securitization funding advantage for insured mortgages takes 24 bp off: 44.38 bp. Option cost for a 3-year fixed-rate mortgage is 5.5 bp. FTP = 2.7100% + 0.4438% + 0.0550% = 3.2088%."
+  fictional: true
+  expect:
+    values:
+      - {value: 3.2088, unit: "%"}
+    tolerance: 0.001
 - id: methods-treasury-markets-06
   kind: calculation
-  question: "The covered bond cover pool has a true balance of CAD 7,200 million, all performing and below the LTV cap, the programme accounts hold CAD 55 million of cash, and CAD 6,100 million of covered bonds are outstanding. What is the most that can be added in a new issuance while still meeting the target over-collateralization?"
-  answer: "About CAD 469.3 million."
+  question: "The covered bond cover pool has a true balance of CAD 8,000 million, all performing and below the LTV cap, the programme accounts hold CAD 90 million of cash, and CAD 6,850 million of covered bonds are outstanding. What is the most that can be added in a new issuance while still meeting the target over-collateralization and the issuance planning headroom?"
+  answer: "About CAD 449.3 million."
   answer_doc: covered-bond-asset-coverage-parameters
   support_docs: [covered-bond-asset-coverage]
   persona_domain: treasury
-  working: "Target over-collateralization is 9.6%, so maximum bonds = 7,200 / 1.096 = 6,569.3. The asset coverage test would allow more: asset percentage 92.75% gives A = 0.9275 × 7,200 = 6,678.0 and AAA = 6,678.0 + 55.0 = 6,733.0. The binding limit is the target: 6,569.3 − 6,100 = 469.3."
+  working: "Target over-collateralization is 9.6%, so maximum bonds = 8,000 / 1.096 = 7,299.3. The asset coverage test allows more: asset percentage 92.75% gives A = 0.9275 × 8,000 = 7,420.0 and AAA = 7,420.0 + 90.0 = 7,510.0, and the 2.5% planning headroom allows bonds up to 7,510.0 / 1.025 = 7,326.8. The binding limit is the target: 7,299.3 − 6,850 = 449.3."
+  fictional: true
+  expect:
+    values:
+      - {value: 449300000, unit: CAD}
+    tolerance: 0.001
 - id: methods-treasury-markets-07
   kind: calculation
-  question: "A five-year CAD 100,000,000 receiver swap is marked by the desk at a par rate of 2.9882% and the independent consensus is 2.9757%. DV01 is CAD 45,978, and other breached positions on the same desk total CAD 214,600 of variance. Is this a breach, what is its variance, and does the desk's aggregate require same-day escalation?"
-  answer: "Yes, it is a breach: the difference of 1.25 basis points exceeds the 1.15 basis point tolerance for vanilla swaps. The variance is about CAD 57,473, and the desk aggregate of about CAD 272,073 is above the CAD 268,500 threshold, so it is reported the same day to the Head of Capital Markets Middle Office and the Head of Market Risk."
+  question: "A seven-year CAD 150,000,000 receiver swap is marked by the desk at a par rate of 3.1426% and the independent consensus is 3.1294%; its DV01 is CAD 91,350. A second swap on the same desk, with DV01 CAD 38,200, is marked 1.08 basis points away from consensus, and the desk's other breached positions total CAD 183,400 of variance. By how much does the first swap's variance exceed the single-position threshold, and by how much is the desk's aggregate variance of breaches above the same-day escalation threshold?"
+  answer: "The first swap's variance exceeds the single-position threshold by CAD 25,582, and the desk aggregate of breaches is CAD 35,482 above the same-day escalation threshold; the second swap is within tolerance and is not counted."
   answer_doc: derivative-valuation-and-ipv-parameters
   support_docs: [derivative-valuation-and-ipv]
   persona_domain: capital-markets
-  working: "Difference = 2.9882 − 2.9757 = 0.0125 percentage points = 1.25 bp > 1.15 bp tolerance. Variance = 1.25 × 45,978 = 57,472.5, about 57,473. Single-position threshold CAD 95,000 is not reached. Aggregate = 57,473 + 214,600 = 272,073 > 268,500."
+  working: "First swap: difference = 3.1426 − 3.1294 = 0.0132 percentage points = 1.32 bp, above the 1.15 bp tolerance for vanilla swaps, so a breach. Variance = 1.32 × 91,350 = 120,582, which is 120,582 − 95,000 = 25,582 above the CAD 95,000 single-position threshold. Second swap: 1.08 bp is within the 1.15 bp tolerance, so its 1.08 × 38,200 = 41,256 is not added. Aggregate = 120,582 + 183,400 = 303,982, which is 303,982 − 268,500 = 35,482 above the CAD 268,500 same-day threshold."
+  fictional: true
+  expect:
+    values:
+      - {value: 25582, unit: CAD}
+      - {value: 35482, unit: CAD}
+    tolerance: 0.001
 - id: methods-treasury-markets-08
+  kind: lookup
   question: "At what NSFR level does the planning trigger start a funding action proposal, and within how many business days is that proposal due?"
   answer: "At 111.5%, with the proposal due within 10 business days."
   answer_doc: nsfr-calculation-parameters
   persona_domain: treasury
   reader_doc: nsfr-calculation
+  fictional: true
+  expect:
+    values:
+      - {value: 111.5, unit: "%"}
+      - {value: 10, unit: days}
 - id: methods-treasury-markets-09
+  kind: lookup
   question: "What is the minimum survival horizon for the idiosyncratic liquidity stress scenario?"
   answer: "120 days."
   answer_doc: liquidity-survival-horizon-parameters
   persona_domain: treasury
   reader_doc: liquidity-survival-horizon
+  fictional: true
+  expect:
+    values:
+      - {value: 120, unit: days}
 - id: methods-treasury-markets-10
+  kind: lookup
   question: "Within what dollar-offset band does a hedge pass Juniper Bay's internal effectiveness test, and how many consecutive quarterly tests outside it trigger a rebalancing review?"
   answer: "90.5% to 110.5%; two consecutive quarterly tests outside the band trigger a rebalancing review."
   answer_doc: hedge-effectiveness-testing-parameters
   persona_domain: treasury
   reader_doc: hedge-effectiveness-testing
+  fictional: true
+  expect:
+    values:
+      - {value: 90.5, unit: "%"}
+      - {value: 110.5, unit: "%"}
+    phrases:
+      - {any_of: ["two consecutive", "2 consecutive"]}
 - id: methods-treasury-markets-11
+  kind: lookup
   question: "What asset percentage does the covered bond asset coverage test apply to the cover pool?"
   answer: "92.75%."
   answer_doc: covered-bond-asset-coverage-parameters
   persona_domain: treasury
   reader_doc: covered-bond-asset-coverage
+  fictional: true
+  expect:
+    values:
+      - {value: 92.75, unit: "%"}
 - id: methods-treasury-markets-12
+  kind: lookup
   question: "What base conditional prepayment rate does the mortgage prepayment model use for 3-year fixed-rate mortgages, and what is the base rate for variable-rate mortgages?"
   answer: "9.3% for 3-year fixed-rate mortgages and 12.4% for variable-rate mortgages."
   answer_doc: mortgage-prepayment-model-parameters
   persona_domain: treasury
   reader_doc: mortgage-prepayment-model
+  fictional: true
+  expect:
+    values:
+      - {value: 9.3, unit: "%"}
+      - {value: 12.4, unit: "%"}
 - id: methods-treasury-markets-13
+  kind: lookup
   question: "What core share cap applies to retail chequing balances in the non-maturity deposit model, and what are the rising-rate and falling-rate deposit betas for retail chequing?"
   answer: "A core share cap of 76.5%, with a rising-rate beta of 0.07 and a falling-rate beta of 0.05."
   answer_doc: non-maturity-deposit-model-parameters
   persona_domain: treasury
   reader_doc: non-maturity-deposit-model
+  fictional: true
+  expect:
+    values:
+      - {value: 76.5, unit: "%"}
+      - {value: 0.07}
+      - {value: 0.05}

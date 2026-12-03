@@ -1,63 +1,124 @@
 - id: sops-cwi-01
-  question: "Which system does the Credit Analyst use to rate a commercial borrower under the credit application procedure, and what is the total exposure a Relationship Director may approve on a Commercial Term Loan?"
-  answer: "The borrower and facility ratings are run in RiskRate; a Relationship Director may approve up to CAD 3,750,000 total exposure on a Commercial Term Loan."
+  kind: lookup
+  question: "What total exposure may a Relationship Director approve on a Commercial Term Loan under the credit application procedure?"
+  answer: "Up to CAD 3,750,000 total exposure."
   answer_doc: commercial-term-loan-pricing-and-parameters
   persona_domain: commercial
   reader_doc: sop-commercial-credit-application
+  fictional: true
+  expect:
+    values:
+      - {value: 3750000, unit: CAD}
 - id: sops-cwi-02
+  kind: lookup
   question: "What share of units must be presold before the first advance on a condominium construction loan?"
   answer: "68% of units presold."
   answer_doc: cre-lending-pricing-and-parameters
   persona_domain: commercial
   reader_doc: sop-cre-construction-draws
+  fictional: true
+  expect:
+    values:
+      - {value: 68, unit: "%"}
 - id: sops-cwi-03
+  kind: lookup
   question: "What minimum account equity does a Direct Investing margin account require?"
   answer: "CAD 11,500."
   answer_doc: direct-investing-pricing-and-parameters
   persona_domain: wealth
   reader_doc: sop-margin-calls-and-liquidation
+  fictional: true
+  expect:
+    values:
+      - {value: 11500, unit: CAD}
 - id: sops-cwi-04
+  kind: lookup
   question: "How much treatment can a Travel Claims Adjudicator pre-authorize per case, and how much can a Senior Adjudicator?"
   answer: "A Travel Claims Adjudicator can pre-authorize CAD 17,800 per case and a Senior Adjudicator CAD 68,000."
   answer_doc: travel-medical-pricing-and-parameters
   persona_domain: insurance
   reader_doc: sop-travel-emergency-claims
+  fictional: true
+  expect:
+    values:
+      - {value: 17800, unit: CAD}
+      - {value: 68000, unit: CAD}
 - id: sops-cwi-05
+  kind: lookup
   question: "Up to what amount of term life insurance can an applicant aged 40 be underwritten without a medical exam?"
   answer: "Up to CAD 685,000, the non-medical limit for ages 18 to 45."
   answer_doc: term-life-pricing-and-parameters
   persona_domain: insurance
   reader_doc: sop-medical-underwriting
+  fictional: true
+  expect:
+    values:
+      - {value: 685000, unit: CAD}
 - id: sops-cwi-06
+  kind: lookup
   question: "How many months of Card Balance Protection premium may a contact centre team lead refund, and how many may a Creditor Insurance team lead refund?"
   answer: "A contact centre team lead may refund up to 2 months of premium and a Creditor Insurance team lead up to 6 months."
   answer_doc: card-balance-protection-pricing-and-parameters
   persona_domain: insurance
   reader_doc: sop-creditor-insurance-cancellation-refund
+  fictional: true
+  expect:
+    values:
+      - {value: 2, unit: months}
+      - {value: 6, unit: months}
 - id: sops-cwi-07
+  kind: lookup
   question: "What payment authority does a Claims Adjudicator have on a creditor claim since May 2026?"
   answer: "CAD 27,500 per claim."
   answer_doc: insurance-risk-committee-minutes-2026-05
   persona_domain: insurance
   reader_doc: sop-claims-adjudication
+  fictional: true
+  expect:
+    values:
+      - {value: 27500, unit: CAD}
 - id: sops-cwi-08
-  question: "What credit can a Private Banker approve for one client, and who approves above the Head of Private Banking's limit?"
-  answer: "A Private Banker has CAD 1,350,000 per client and the Head of Private Banking CAD 4,800,000; above that the request goes to the Senior Credit Committee."
+  kind: lookup
+  question: "Up to what amount may the Head of Private Banking approve credit for one client?"
+  answer: "CAD 4,800,000; above that the request goes to the Senior Credit Committee."
   answer_doc: private-banking-pricing-and-parameters
   persona_domain: wealth
   reader_doc: sop-private-banking-credit
+  fictional: true
+  expect:
+    values:
+      - {value: 4800000, unit: CAD}
 - id: sops-cwi-09
+  kind: lookup
   question: "How long does Trade Operations have to examine documents presented under a letter of credit, and who must review each examination result before release?"
   answer: "Within five banking days following the day of presentation; the Trade Checker reviews every examination."
   answer_doc: sop-letter-of-credit-issuance
   persona_domain: internal
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["five banking days", "5 banking days"]}
+      - {any_of: ["Trade Checker"]}
 - id: sops-cwi-10
+  kind: lookup
   question: "By what time is the margin deficiency report reviewed each morning, and who must sign a liquidation order?"
   answer: "The Margin Analyst reviews the Ballast report by 07:30 ET, before the market opens; a Margin Supervisor signs any liquidation order."
   answer_doc: sop-margin-calls-and-liquidation
   persona_domain: internal
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["07:30", "7:30"]}
+      - {any_of: ["Margin Supervisor"]}
 - id: sops-cwi-11
+  kind: lookup
   question: "A client outside Quebec withdraws a RRIF amount that exceeds the annual minimum by CAD 12,000. What withholding rate applies to the excess, and is tax withheld on the minimum payment itself?"
   answer: "The excess falls in the band above CAD 5,000 up to CAD 15,000, so 20% is withheld; the minimum payment carries no withholding."
   answer_doc: sop-rrif-conversion
   persona_domain: internal
+  fictional: false
+  expect:
+    values:
+      - {value: 20, unit: "%"}
+    phrases:
+      - {any_of: ["no withholding", "not withheld", "nothing is withheld", "no tax is withheld", "not subject to withholding", "isn't withheld", "free of withholding", "without withholding"]}

@@ -13,6 +13,7 @@ systems: [portside, tidewater]
 products: [cash-management]
 refers_to: [cash-management-account-analysis]
 related: [cash-management-pricing-and-parameters, business-fee-guide, cash-management-operating-guide]
+supersedes: [cash-management-account-analysis-parameters-v1]
 ---
 
 # Business Account Analysis and Earnings Credit: Parameter Schedule

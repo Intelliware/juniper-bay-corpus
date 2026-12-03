@@ -238,7 +238,7 @@ facts:
     statement: "The promotional balance transfer rate is 1.99% for 6 months."
     classification: "confidential:retail"
     domain: retail
-    terms: ["1.99% for 6 months"]
+    terms: ["1.99% for 6 months", "1.99%"]
     source: card-interest-and-grace-period-parameters
   - id: card-bt-fee
     statement: "The balance transfer fee on the Cash Back Card and Travel Rewards Card is 2.50% of the amount transferred."
@@ -310,7 +310,7 @@ facts:
     statement: "The Everyday Savings tier 1 rate corridor is 0.05% to 0.15%."
     classification: "confidential:retail"
     domain: retail
-    terms: ["0.05% to 0.15%"]
+    terms: ["0.05% to 0.15%", "0.05%"]
     source: deposit-interest-accrual-parameters
   - id: deposit-es-tier2-corridor
     statement: "The Everyday Savings tier 2 rate corridor is 0.10% to 0.30%."
@@ -636,3 +636,5 @@ facts:
     domain: retail
     terms: ["CAD 40 per replenishment"]
     source: branch-cash-limits-and-balancing-parameters
+  - {"id": "key-methods-retail-11-3", "statement": "Collections makes the first call on a Segment 3 (high-risk) account at 3 days past due.", "classification": "confidential:retail", "domain": "retail", "terms": ["3 days past due"], "source": "collections-roll-rate-and-treatment-parameters"}
+  - {"id": "key-supersession-retail-03-0-5", "statement": "The home equity line overlimit tolerance is 0.5% of the limit, to a maximum of CAD 1,450.", "classification": "confidential:retail", "domain": "retail", "terms": ["0.5% of the limit"], "source": "heloc-interest-and-limit-parameters"}

@@ -1,71 +1,142 @@
 - id: finance-01
+  kind: lookup
   question: "What is the nightly hotel cap for business travel in Toronto, Vancouver, Montréal and Calgary?"
   answer: "CAD 342 per night (CAD 287 in other Canadian cities)."
   answer_doc: expense-policy-limits-schedule
   persona_domain: finance
   reader_doc: expense-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 342, unit: CAD}
 - id: finance-02
+  kind: lookup
   question: "How much can an employee spend on client entertainment per person, and what is the annual gift limit per recipient?"
   answer: "CAD 187 per person for entertainment and CAD 143 per recipient per calendar year for gifts."
   answer_doc: expense-policy-limits-schedule
   persona_domain: finance
   reader_doc: expense-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 187, unit: CAD}
+      - {value: 143, unit: CAD}
 - id: finance-03
+  kind: lookup
   question: "What is the Chief Financial Officer's single commitment limit under the signing authorities schedule?"
   answer: "CAD 62.5 million; commitments above CAD 150 million need Board approval."
   answer_doc: signing-authorities-limits-schedule
   persona_domain: finance
   reader_doc: signing-authorities
+  fictional: true
+  expect:
+    values:
+      - {value: 62500000, unit: CAD}
 - id: finance-04
+  kind: lookup
   question: "At what purchase value does Procurement require a formal request for proposal?"
   answer: "Above CAD 1.45 million (a competitive process in Provisioner is required above CAD 312,000)."
   answer_doc: signing-authorities-limits-schedule
   persona_domain: finance
   reader_doc: procurement-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 1450000, unit: CAD}
 - id: finance-05
+  kind: lookup
   question: "What unadjusted misstatement amounts must be escalated to the Disclosure Committee before an earnings release?"
   answer: "An individual item of CAD 18.7 million pre-tax or more, or an aggregate of CAD 46.2 million pre-tax or more."
   answer_doc: disclosure-committee-minutes-2026-01
   persona_domain: finance
   reader_doc: disclosure-committee-terms-of-reference
+  fictional: true
+  expect:
+    values:
+      - {value: 18700000, unit: CAD}
+      - {value: 46200000, unit: CAD}
 - id: finance-06
+  kind: lookup
   question: "What is Finance's FY2027 operating budget and planned year-end headcount?"
   answer: "CAD 872.4 million and 4,386 people, against FY2026 expense of CAD 861.3 million."
   answer_doc: finance-business-plan-fy2027
   persona_domain: finance
   reader_doc: finance-financial-planning-and-analysis-procedure
+  fictional: true
+  expect:
+    values:
+      - {value: 872400000, unit: CAD}
+      - {value: 4386}
 - id: finance-07
+  kind: lookup
   question: "What month-end close time is the Faster Close programme aiming for at programme end, and what was the baseline?"
   answer: "4.5 business days at programme end, from a baseline of 8.4 business days."
   answer_doc: faster-close-status-report
   persona_domain: finance
   reader_doc: faster-close-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 4.5, unit: days}
+      - {value: 8.4, unit: days}
 - id: finance-08
+  kind: lookup
   question: "What is the total approved budget for Finance Data Modernization and how much had been spent by September 2026?"
   answer: "CAD 118.4 million approved; CAD 61.7 million spent to September 2026."
   answer_doc: finance-data-modernization-status-report
   persona_domain: finance
   reader_doc: finance-data-modernization-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 118400000, unit: CAD}
+      - {value: 61700000, unit: CAD}
 - id: finance-09
+  kind: lookup
   question: "What touchless invoice rate is Procure-to-Pay Simplification targeting, and where did it start?"
   answer: "83% by programme end, from a baseline of 52.4%."
   answer_doc: procure-to-pay-simplification-status-report
   persona_domain: finance
   reader_doc: procure-to-pay-simplification-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 83, unit: "%"}
+      - {value: 52.4, unit: "%"}
 - id: finance-10
+  kind: lookup
   question: "How large was the post-model overlay in the expected credit loss allowance at the end of the second quarter of FY2026, and what scenario weights applied?"
   answer: "CAD 436 million, with scenario weights of 54% baseline, 14% upside and 32% downside."
   answer_doc: disclosure-committee-minutes-2026-05
   persona_domain: finance
   reader_doc: ifrs-compliance-mapping
+  fictional: true
+  expect:
+    values:
+      - {value: 436000000, unit: CAD}
+      - {value: 54, unit: "%"}
+      - {value: 14, unit: "%"}
+      - {value: 32, unit: "%"}
 - id: finance-11
+  kind: lookup
   question: "How much tax and interest is in the open reassessment of the fiscal 2019 to 2021 cross-border financing, and what is the reserve held?"
   answer: "CAD 227 million assessed, with an uncertain tax position reserve of CAD 188 million."
   answer_doc: disclosure-committee-minutes-2026-09
   persona_domain: finance
   reader_doc: tax-risk-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 227000000, unit: CAD}
+      - {value: 188000000, unit: CAD}
 - id: finance-12
+  kind: lookup
   question: "What was Juniper Bay's net income and diluted earnings per share for fiscal 2026?"
   answer: "Net income of CAD 8,385 million and diluted earnings per share of CAD 5.73."
   answer_doc: fy2026-annual-report-highlights
   persona_domain: public
+  fictional: true
+  expect:
+    values:
+      - {value: 8385000000, unit: CAD}
+      - {value: 5.73, unit: CAD}

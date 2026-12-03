@@ -1,0 +1,664 @@
+# Supersession questions for the benchmark. Each asks for a value in force now; the answering schedule
+# has a superseded version (superseded_doc) that states the old value, listed in superseded_values.
+
+- id: supersession-retail-01
+  kind: supersession
+  question: "What planning recovery rate does Collections currently use for charged-off credit card balances?"
+  answer: "16.5% of the charged-off balance."
+  answer_doc: collections-roll-rate-and-treatment-parameters
+  superseded_doc: collections-roll-rate-and-treatment-parameters-v1
+  persona_domain: retail
+  reader_doc: collections-roll-rate-and-treatment
+  fictional: true
+  expect:
+    values:
+      - {value: 16.5, unit: "%"}
+    superseded_values:
+      - {value: 15.0, unit: "%"}
+- id: supersession-retail-02
+  kind: supersession
+  question: "What planning recovery rate does Collections currently use for charged-off personal loans?"
+  answer: "24.5%."
+  answer_doc: collections-roll-rate-and-treatment-parameters
+  superseded_doc: collections-roll-rate-and-treatment-parameters-v1
+  persona_domain: retail
+  reader_doc: collections-roll-rate-and-treatment
+  fictional: true
+  expect:
+    values:
+      - {value: 24.5, unit: "%"}
+    superseded_values:
+      - {value: 23.0, unit: "%"}
+- id: supersession-retail-03
+  kind: supersession
+  question: "What overlimit tolerance currently applies to a home equity line?"
+  answer: "0.5% of the limit, to a maximum of CAD 1,450."
+  answer_doc: heloc-interest-and-limit-parameters
+  superseded_doc: heloc-interest-and-limit-parameters-v1
+  persona_domain: retail
+  reader_doc: heloc-interest-and-limit
+  fictional: true
+  expect:
+    values:
+      - {value: 1450, unit: CAD}
+    superseded_values:
+      - {value: 1.0, unit: "%"}
+      - {value: 2500, unit: CAD}
+    phrases:
+      - {any_of: ["0.5% of the limit", "0.5 percent of the limit", "0.5% of the credit limit", "0.50% of the limit", "half a percent of the limit", "0.5% of the line limit"]}
+- id: supersession-retail-04
+  kind: supersession
+  question: "What standard heating allowance is currently used in the mortgage debt service calculation?"
+  answer: "CAD 142 a month."
+  answer_doc: mortgage-debt-service-qualification-parameters
+  superseded_doc: mortgage-debt-service-qualification-parameters-v1
+  persona_domain: retail
+  reader_doc: mortgage-debt-service-qualification
+  fictional: true
+  expect:
+    values:
+      - {value: 142, unit: CAD}
+    superseded_values:
+      - {value: 128, unit: CAD}
+- id: supersession-retail-05
+  kind: supersession
+  question: "What monthly payment does mortgage qualification currently assume on a credit card or unsecured line balance?"
+  answer: "3.25% of the reported balance."
+  answer_doc: mortgage-debt-service-qualification-parameters
+  superseded_doc: mortgage-debt-service-qualification-parameters-v1
+  persona_domain: retail
+  reader_doc: mortgage-debt-service-qualification
+  fictional: true
+  expect:
+    values:
+      - {value: 3.25, unit: "%"}
+    superseded_values:
+      - {value: 3.0, unit: "%"}
+- id: supersession-commercial-01
+  kind: supersession
+  question: "What monthly account maintenance charge does account analysis currently apply per account?"
+  answer: "CAD 37.50 per account per month."
+  answer_doc: cash-management-account-analysis-parameters
+  superseded_doc: cash-management-account-analysis-parameters-v1
+  persona_domain: commercial
+  reader_doc: cash-management-account-analysis
+  fictional: true
+  expect:
+    values:
+      - {value: 37.5, unit: CAD}
+    superseded_values:
+      - {value: 35.0, unit: CAD}
+- id: supersession-commercial-02
+  kind: supersession
+  question: "What unit price does account analysis currently charge per cheque paid?"
+  answer: "CAD 0.41."
+  answer_doc: cash-management-account-analysis-parameters
+  superseded_doc: cash-management-account-analysis-parameters-v1
+  persona_domain: commercial
+  reader_doc: cash-management-account-analysis
+  fictional: true
+  expect:
+    values:
+      - {value: 0.41, unit: CAD}
+    superseded_values:
+      - {value: 0.39, unit: CAD}
+- id: supersession-commercial-03
+  kind: supersession
+  question: "What after-tax RAROC hurdle rate does commercial loan pricing currently use?"
+  answer: "14.25%."
+  answer_doc: commercial-loan-pricing-parameters
+  superseded_doc: commercial-loan-pricing-parameters-v1
+  persona_domain: commercial
+  reader_doc: commercial-loan-pricing
+  fictional: true
+  expect:
+    values:
+      - {value: 14.25, unit: "%"}
+    superseded_values:
+      - {value: 14.75, unit: "%"}
+- id: supersession-commercial-04
+  kind: supersession
+  question: "What target margin does commercial loan pricing currently add to the drawn balance?"
+  answer: "0.22% of the drawn balance."
+  answer_doc: commercial-loan-pricing-parameters
+  superseded_doc: commercial-loan-pricing-parameters-v1
+  persona_domain: commercial
+  reader_doc: commercial-loan-pricing
+  fictional: true
+  expect:
+    values:
+      - {value: 0.22, unit: "%"}
+    superseded_values:
+      - {value: 0.25, unit: "%"}
+- id: supersession-commercial-05
+  kind: supersession
+  question: "What cost-to-serve does commercial loan pricing currently assume for equipment finance?"
+  answer: "0.64% of the average drawn balance."
+  answer_doc: commercial-loan-pricing-parameters
+  superseded_doc: commercial-loan-pricing-parameters-v1
+  persona_domain: commercial
+  reader_doc: commercial-loan-pricing
+  fictional: true
+  expect:
+    values:
+      - {value: 0.64, unit: "%"}
+    superseded_values:
+      - {value: 0.6, unit: "%"}
+- id: supersession-wealth-01
+  kind: supersession
+  question: "What fixed administration rate currently applies to Series F units of Juniper Bay Mutual Funds?"
+  answer: "0.10% a year."
+  answer_doc: fund-nav-and-mer-parameters
+  superseded_doc: fund-nav-and-mer-parameters-v1
+  persona_domain: wealth
+  reader_doc: fund-nav-and-mer
+  fictional: true
+  expect:
+    values:
+      - {value: 0.1, unit: "%"}
+    superseded_values:
+      - {value: 0.12, unit: "%"}
+- id: supersession-wealth-02
+  kind: supersession
+  question: "Above what amount per investor per transaction is a NAV error currently compensated at the investor level?"
+  answer: "CAD 14.50 per investor per transaction."
+  answer_doc: fund-nav-and-mer-parameters
+  superseded_doc: fund-nav-and-mer-parameters-v1
+  persona_domain: wealth
+  reader_doc: fund-nav-and-mer
+  fictional: true
+  expect:
+    values:
+      - {value: 14.5, unit: CAD}
+    superseded_values:
+      - {value: 10, unit: CAD}
+- id: supersession-wealth-03
+  kind: supersession
+  question: "What single issuer limit currently applies to a wealth client's portfolio, excluding government and index funds?"
+  answer: "18.5% of the portfolio."
+  answer_doc: kyc-risk-profile-scoring-parameters
+  superseded_doc: kyc-risk-profile-scoring-parameters-v1
+  persona_domain: wealth
+  reader_doc: kyc-risk-profile-scoring
+  fictional: true
+  expect:
+    values:
+      - {value: 18.5, unit: "%"}
+    superseded_values:
+      - {value: 20, unit: "%"}
+- id: supersession-wealth-04
+  kind: supersession
+  question: "What concentration limit currently applies to holdings one band above a wealth client's risk profile?"
+  answer: "14.5% of the portfolio."
+  answer_doc: kyc-risk-profile-scoring-parameters
+  superseded_doc: kyc-risk-profile-scoring-parameters-v1
+  persona_domain: wealth
+  reader_doc: kyc-risk-profile-scoring
+  fictional: true
+  expect:
+    values:
+      - {value: 14.5, unit: "%"}
+    superseded_values:
+      - {value: 20, unit: "%"}
+- id: supersession-insurance-01
+  kind: supersession
+  question: "What illiquidity premium is currently used for Loan and Line Protection under IFRS 17?"
+  answer: "21 basis points."
+  answer_doc: ifrs17-measurement-parameters
+  superseded_doc: ifrs17-measurement-parameters-v1
+  persona_domain: insurance
+  reader_doc: ifrs17-measurement
+  fictional: true
+  expect:
+    values:
+      - {value: 21, unit: bps}
+    superseded_values:
+      - {value: 25, unit: bps}
+- id: supersession-payments-01
+  kind: supersession
+  question: "What retail exchange markup currently applies to a conversion worth less than CAD 5,000?"
+  answer: "1.95%."
+  answer_doc: fx-conversion-markup-parameters
+  superseded_doc: fx-conversion-markup-parameters-v1
+  persona_domain: payments
+  reader_doc: fx-conversion-markup
+  fictional: true
+  expect:
+    values:
+      - {value: 1.95, unit: "%"}
+    superseded_values:
+      - {value: 2.1, unit: "%"}
+- id: supersession-payments-02
+  kind: supersession
+  question: "What commercial conversion markup currently applies to a conversion of CAD 250,000 or more?"
+  answer: "0.31%."
+  answer_doc: fx-conversion-markup-parameters
+  superseded_doc: fx-conversion-markup-parameters-v1
+  persona_domain: payments
+  reader_doc: fx-conversion-markup
+  fictional: true
+  expect:
+    values:
+      - {value: 0.31, unit: "%"}
+    superseded_values:
+      - {value: 0.34, unit: "%"}
+- id: supersession-payments-03
+  kind: supersession
+  question: "Up to what amount per case can a card disputes team lead currently write off?"
+  answer: "CAD 2,150 per case."
+  answer_doc: chargeback-and-dispute-liability-parameters
+  superseded_doc: chargeback-and-dispute-liability-parameters-v1
+  persona_domain: payments
+  reader_doc: chargeback-and-dispute-liability
+  fictional: true
+  expect:
+    values:
+      - {value: 2150, unit: CAD}
+    superseded_values:
+      - {value: 1750, unit: CAD}
+- id: supersession-payments-04
+  kind: supersession
+  question: "Up to what amount per case can the Head of Card Issuing Processing currently write off a dispute?"
+  answer: "CAD 19,250 per case."
+  answer_doc: chargeback-and-dispute-liability-parameters
+  superseded_doc: chargeback-and-dispute-liability-parameters-v1
+  persona_domain: payments
+  reader_doc: chargeback-and-dispute-liability
+  fictional: true
+  expect:
+    values:
+      - {value: 19250, unit: CAD}
+    superseded_values:
+      - {value: 15000, unit: CAD}
+- id: supersession-capital-markets-01
+  kind: supersession
+  question: "What target gross spread currently applies to an initial public offering?"
+  answer: "5.35% of the offering."
+  answer_doc: underwriting-fee-allocation-parameters
+  superseded_doc: underwriting-fee-allocation-parameters-v1
+  persona_domain: capital-markets
+  reader_doc: underwriting-fee-allocation
+  fictional: true
+  expect:
+    values:
+      - {value: 5.35, unit: "%"}
+    superseded_values:
+      - {value: 5.5, unit: "%"}
+- id: supersession-capital-markets-02
+  kind: supersession
+  question: "What target gross spread currently applies to a bought deal?"
+  answer: "3.65% of the offering."
+  answer_doc: underwriting-fee-allocation-parameters
+  superseded_doc: underwriting-fee-allocation-parameters-v1
+  persona_domain: capital-markets
+  reader_doc: underwriting-fee-allocation
+  fictional: true
+  expect:
+    values:
+      - {value: 3.65, unit: "%"}
+    superseded_values:
+      - {value: 3.75, unit: "%"}
+- id: supersession-capital-markets-03
+  kind: supersession
+  question: "What target gross spread currently applies to a high-yield bond offering?"
+  answer: "1.85% of the offering."
+  answer_doc: underwriting-fee-allocation-parameters
+  superseded_doc: underwriting-fee-allocation-parameters-v1
+  persona_domain: capital-markets
+  reader_doc: underwriting-fee-allocation
+  fictional: true
+  expect:
+    values:
+      - {value: 1.85, unit: "%"}
+    superseded_values:
+      - {value: 1.9, unit: "%"}
+- id: supersession-capital-markets-04
+  kind: supersession
+  question: "What independent price verification tolerance currently applies to FX spot and forwards?"
+  answer: "3.2 pips."
+  answer_doc: derivative-valuation-and-ipv-parameters
+  superseded_doc: derivative-valuation-and-ipv-parameters-v1
+  persona_domain: capital-markets
+  reader_doc: derivative-valuation-and-ipv
+  fictional: true
+  expect:
+    superseded_values:
+      - {value: 4.0}
+    phrases:
+      - {any_of: ["3.2 pips", "3.2 pip"]}
+- id: supersession-capital-markets-05
+  kind: supersession
+  question: "What independent price verification tolerance currently applies to provincial and investment-grade corporate bonds?"
+  answer: "6 basis points of yield."
+  answer_doc: derivative-valuation-and-ipv-parameters
+  superseded_doc: derivative-valuation-and-ipv-parameters-v1
+  persona_domain: capital-markets
+  reader_doc: derivative-valuation-and-ipv
+  fictional: true
+  expect:
+    values:
+      - {value: 6, unit: bps}
+    superseded_values:
+      - {value: 8, unit: bps}
+- id: supersession-capital-markets-06
+  kind: supersession
+  question: "What single-position variance threshold does independent price verification currently apply?"
+  answer: "CAD 95,000 for a single position."
+  answer_doc: derivative-valuation-and-ipv-parameters
+  superseded_doc: derivative-valuation-and-ipv-parameters-v1
+  persona_domain: capital-markets
+  reader_doc: derivative-valuation-and-ipv
+  fictional: true
+  expect:
+    values:
+      - {value: 95000, unit: CAD}
+    superseded_values:
+      - {value: 120000, unit: CAD}
+- id: supersession-treasury-01
+  kind: supersession
+  question: "What maturity ladder limit currently applies to TLAC-eligible debt falling below 365 days in any 12-month window?"
+  answer: "CAD 14.5 billion."
+  answer_doc: leverage-and-tlac-ratios-parameters
+  superseded_doc: leverage-and-tlac-ratios-parameters-v1
+  persona_domain: treasury
+  reader_doc: leverage-and-tlac-ratios
+  fictional: true
+  expect:
+    values:
+      - {value: 14500000000, unit: CAD}
+    superseded_values:
+      - {value: 16000000000, unit: CAD}
+- id: supersession-treasury-02
+  kind: supersession
+  question: "At what TLAC ratio is the Group Treasurer currently alerted for escalation?"
+  answer: "24.9%."
+  answer_doc: leverage-and-tlac-ratios-parameters
+  superseded_doc: leverage-and-tlac-ratios-parameters-v1
+  persona_domain: treasury
+  reader_doc: leverage-and-tlac-ratios
+  fictional: true
+  expect:
+    values:
+      - {value: 24.9, unit: "%"}
+    superseded_values:
+      - {value: 25.4, unit: "%"}
+- id: supersession-treasury-03
+  kind: supersession
+  question: "What is the current TLAC ratio management target?"
+  answer: "25.3% of risk-weighted assets."
+  answer_doc: leverage-and-tlac-ratios-parameters
+  superseded_doc: leverage-and-tlac-ratios-parameters-v1
+  persona_domain: treasury
+  reader_doc: leverage-and-tlac-ratios
+  fictional: true
+  expect:
+    values:
+      - {value: 25.3, unit: "%"}
+    superseded_values:
+      - {value: 25.5, unit: "%"}
+- id: supersession-treasury-04
+  kind: supersession
+  question: "What exposure planning contingency is currently added to the leverage exposure measure?"
+  answer: "1.8% of the leverage exposure measure."
+  answer_doc: leverage-and-tlac-ratios-parameters
+  superseded_doc: leverage-and-tlac-ratios-parameters-v1
+  persona_domain: treasury
+  reader_doc: leverage-and-tlac-ratios
+  fictional: true
+  expect:
+    values:
+      - {value: 1.8, unit: "%"}
+    superseded_values:
+      - {value: 1.5, unit: "%"}
+- id: supersession-treasury-05
+  kind: supersession
+  question: "What core share cap does the non-maturity deposit model currently apply to high-interest savings?"
+  answer: "44.5%."
+  answer_doc: non-maturity-deposit-model-parameters
+  superseded_doc: non-maturity-deposit-model-parameters-v1
+  persona_domain: treasury
+  reader_doc: non-maturity-deposit-model
+  fictional: true
+  expect:
+    values:
+      - {value: 44.5, unit: "%"}
+    superseded_values:
+      - {value: 42.0, unit: "%"}
+- id: supersession-digital-01
+  kind: supersession
+  question: "How long does next-best-action currently wait after a client declines an offer before it can show that offer again?"
+  answer: "28 days."
+  answer_doc: next-best-action-scoring-parameters
+  superseded_doc: next-best-action-scoring-parameters-v1
+  persona_domain: digital
+  reader_doc: next-best-action-scoring
+  fictional: true
+  expect:
+    values:
+      - {value: 28, unit: days}
+    superseded_values:
+      - {value: 21, unit: days}
+- id: supersession-digital-02
+  kind: supersession
+  question: "What minimum expected value must a next-best-action offer currently have?"
+  answer: "CAD 4.20."
+  answer_doc: next-best-action-scoring-parameters
+  superseded_doc: next-best-action-scoring-parameters-v1
+  persona_domain: digital
+  reader_doc: next-best-action-scoring
+  fictional: true
+  expect:
+    values:
+      - {value: 4.2, unit: CAD}
+    superseded_values:
+      - {value: 3.5, unit: CAD}
+- id: supersession-digital-03
+  kind: supersession
+  question: "What control group size is currently held out for each next-best-action?"
+  answer: "4.5% of eligible clients per action."
+  answer_doc: next-best-action-scoring-parameters
+  superseded_doc: next-best-action-scoring-parameters-v1
+  persona_domain: digital
+  reader_doc: next-best-action-scoring
+  fictional: true
+  expect:
+    values:
+      - {value: 4.5, unit: "%"}
+    superseded_values:
+      - {value: 3.0, unit: "%"}
+- id: supersession-technology-01
+  kind: supersession
+  question: "What service level objective currently applies to tier 2 services?"
+  answer: "99.91 percent, an error budget of 38.88 minutes in 30 days."
+  answer_doc: service-availability-and-slo-parameters
+  superseded_doc: service-availability-and-slo-parameters-v1
+  persona_domain: technology
+  reader_doc: service-availability-and-slo
+  fictional: true
+  expect:
+    values:
+      - {value: 99.91, unit: "%"}
+    superseded_values:
+      - {value: 99.88, unit: "%"}
+- id: supersession-technology-02
+  kind: supersession
+  question: "What service level objective currently applies to tier 3 services?"
+  answer: "99.65 percent, an error budget of 151.2 minutes in 30 days."
+  answer_doc: service-availability-and-slo-parameters
+  superseded_doc: service-availability-and-slo-parameters-v1
+  persona_domain: technology
+  reader_doc: service-availability-and-slo
+  fictional: true
+  expect:
+    values:
+      - {value: 99.65, unit: "%"}
+    superseded_values:
+      - {value: 99.5, unit: "%"}
+- id: supersession-technology-03
+  kind: supersession
+  question: "Below what headroom does mainframe capacity currently turn amber?"
+  answer: "Below 18.5 percent (red below 11.5 percent)."
+  answer_doc: capacity-planning-parameters
+  superseded_doc: capacity-planning-parameters-v1
+  persona_domain: technology
+  reader_doc: capacity-planning
+  fictional: true
+  expect:
+    values:
+      - {value: 18.5, unit: "%"}
+    superseded_values:
+      - {value: 20.0, unit: "%"}
+- id: supersession-risk-01
+  kind: supersession
+  question: "What diversification benefit cap does the economic capital model currently apply?"
+  answer: "24.5% of stand-alone capital."
+  answer_doc: economic-capital-and-raroc-parameters
+  superseded_doc: economic-capital-and-raroc-parameters-v1
+  persona_domain: risk
+  reader_doc: economic-capital-and-raroc
+  fictional: true
+  expect:
+    values:
+      - {value: 24.5, unit: "%"}
+    superseded_values:
+      - {value: 27, unit: "%"}
+- id: supersession-risk-02
+  kind: supersession
+  question: "What one-year target confidence level does the economic capital model currently use?"
+  answer: "99.94%."
+  answer_doc: economic-capital-and-raroc-parameters
+  superseded_doc: economic-capital-and-raroc-parameters-v1
+  persona_domain: risk
+  reader_doc: economic-capital-and-raroc
+  fictional: true
+  expect:
+    values:
+      - {value: 99.94, unit: "%"}
+    superseded_values:
+      - {value: 99.95, unit: "%"}
+- id: supersession-compliance-01
+  kind: supersession
+  question: "What share of auto-closed transaction monitoring alerts is currently sampled for quality assurance each month?"
+  answer: "4.5% a month."
+  answer_doc: transaction-monitoring-scoring-parameters
+  superseded_doc: transaction-monitoring-scoring-parameters-v1
+  persona_domain: compliance
+  reader_doc: transaction-monitoring-scoring
+  fictional: true
+  expect:
+    values:
+      - {value: 4.5, unit: "%"}
+    superseded_values:
+      - {value: 5, unit: "%"}
+- id: supersession-compliance-02
+  kind: supersession
+  question: "What uplift does a transaction monitoring alert score currently get when the client is a politically exposed person?"
+  answer: "+28% on the alert score; it doesn't stack with the uplift for a high-risk client, and the larger applies."
+  answer_doc: transaction-monitoring-scoring-parameters
+  superseded_doc: transaction-monitoring-scoring-parameters-v1
+  persona_domain: compliance
+  reader_doc: transaction-monitoring-scoring
+  fictional: true
+  expect:
+    values:
+      - {value: 28, unit: "%"}
+    superseded_values:
+      - {value: 25, unit: "%"}
+- id: supersession-finance-01
+  kind: supersession
+  question: "What expected life does Finance currently use for fixed-rate mortgages under the effective interest rate method?"
+  answer: "43 months."
+  answer_doc: effective-interest-rate-parameters
+  superseded_doc: effective-interest-rate-parameters-v1
+  persona_domain: finance
+  reader_doc: effective-interest-rate
+  fictional: true
+  expect:
+    values:
+      - {value: 43, unit: months}
+    superseded_values:
+      - {value: 47, unit: months}
+- id: supersession-finance-02
+  kind: supersession
+  question: "Below what amount per loan are fees currently recognised immediately rather than through the effective interest rate?"
+  answer: "CAD 40 per loan."
+  answer_doc: effective-interest-rate-parameters
+  superseded_doc: effective-interest-rate-parameters-v1
+  persona_domain: finance
+  reader_doc: effective-interest-rate
+  fictional: true
+  expect:
+    values:
+      - {value: 40, unit: CAD}
+    superseded_values:
+      - {value: 35, unit: CAD}
+- id: supersession-finance-03
+  kind: supersession
+  question: "What total unexplained revaluation difference per month is currently tolerated in FX revaluation?"
+  answer: "CAD 285,000 a month."
+  answer_doc: fx-translation-and-revaluation-parameters
+  superseded_doc: fx-translation-and-revaluation-parameters-v1
+  persona_domain: finance
+  reader_doc: fx-translation-and-revaluation
+  fictional: true
+  expect:
+    values:
+      - {value: 285000, unit: CAD}
+    superseded_values:
+      - {value: 340000, unit: CAD}
+- id: supersession-hr-01
+  kind: supersession
+  question: "What early retirement reduction currently applies to the defined benefit pension for each year before the unreduced age?"
+  answer: "4.2 percent per year."
+  answer_doc: pension-benefit-calculation-parameters
+  superseded_doc: pension-benefit-calculation-parameters-v1
+  persona_domain: hr
+  reader_doc: pension-benefit-calculation
+  fictional: true
+  expect:
+    values:
+      - {value: 4.2, unit: "%"}
+    superseded_values:
+      - {value: 3.0, unit: "%"}
+- id: supersession-hr-02
+  kind: supersession
+  question: "What accrual rate currently applies to best average earnings above the average YMPE?"
+  answer: "1.85 percent."
+  answer_doc: pension-benefit-calculation-parameters
+  superseded_doc: pension-benefit-calculation-parameters-v1
+  persona_domain: hr
+  reader_doc: pension-benefit-calculation
+  fictional: true
+  expect:
+    values:
+      - {value: 1.85, unit: "%"}
+    superseded_values:
+      - {value: 1.8, unit: "%"}
+- id: supersession-corporate-01
+  kind: supersession
+  question: "What target seat-sharing ratio currently applies to satellite sites?"
+  answer: "1.25 employees per seat."
+  answer_doc: workplace-occupancy-and-cost-parameters
+  superseded_doc: workplace-occupancy-and-cost-parameters-v1
+  persona_domain: corporate
+  reader_doc: workplace-occupancy-and-cost
+  fictional: true
+  expect:
+    values:
+      - {value: 1.25}
+    superseded_values:
+      - {value: 1.15}
+- id: supersession-corporate-02
+  kind: supersession
+  question: "Above what annual cost per seat is a site currently reviewed?"
+  answer: "CAD 9,400 per seat a year."
+  answer_doc: workplace-occupancy-and-cost-parameters
+  superseded_doc: workplace-occupancy-and-cost-parameters-v1
+  persona_domain: corporate
+  reader_doc: workplace-occupancy-and-cost
+  fictional: true
+  expect:
+    values:
+      - {value: 9400, unit: CAD}
+    superseded_values:
+      - {value: 8900, unit: CAD}

@@ -107,7 +107,7 @@ facts:
     statement: "The internal cap on the Level 2 share of HQLA is 33.5% and the foreign currency LCR minimum for each significant currency is 105%."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["Level 2 share of HQLA | 33.5%", "each significant currency | Minimum 105%"]
+    terms: ["Level 2 share of HQLA | 33.5%", "each significant currency | Minimum 105%", "33.5%"]
     source: lcr-calculation-parameters
   - id: nsfr-trigger-and-forecast-floor
     statement: "The NSFR planning trigger is 111.5% and the forecast floor at each quarter-end of the 12-month plan is 109.5%."
@@ -145,7 +145,7 @@ facts:
     statement: "Payment throughput targets are at least 40.5% of value by 12:00 ET, 72.5% by 15:00 ET and 94.5% by 17:00 ET, with at least 99.7% of time-specific obligations settled on time."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["12:00 ET | At least 40.5%", "15:00 ET | At least 72.5%", "17:00 ET | At least 94.5%", "At least 99.7% of value due"]
+    terms: ["12:00 ET | At least 40.5%", "15:00 ET | At least 72.5%", "17:00 ET | At least 94.5%", "At least 99.7% of value due", "40.5%"]
     source: intraday-liquidity-monitoring-parameters
   # ---------------- Treasury: IRRBB ----------------
   - id: irrbb-additional-parameters
@@ -215,7 +215,7 @@ facts:
     statement: "FTP option costs: 5-year fixed mortgage 7.5 basis points, 3-year fixed 5.5, 1 to 2-year fixed 3.5, home equity line of credit 4.0."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["5-year fixed-rate mortgage | 7.5 basis points", "3-year fixed-rate mortgage | 5.5 basis points", "fixed-rate mortgage | 3.5 basis points", "home equity line of credit | 4.0 basis points"]
+    terms: ["5-year fixed-rate mortgage | 7.5 basis points", "3-year fixed-rate mortgage | 5.5 basis points", "fixed-rate mortgage | 3.5 basis points", "home equity line of credit | 4.0 basis points", "7.5 basis points"]
     source: funds-transfer-pricing-parameters
   - id: ftp-securitization-advantage
     statement: "Insured mortgages funded through securitization have their liquidity premium reduced by 24 basis points."
@@ -240,14 +240,14 @@ facts:
     statement: "TLAC issuance planning starts when the 12-month forecast TLAC ratio is below 25.0%; eligible debt falling below 365 days is limited to CAD 14.5 billion in any 12 months; leverage planning adds a 1.8% exposure contingency."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["forecast TLAC ratio within 12 months | 25.0%", "CAD 14.5 billion", "1.8% of the leverage exposure measure"]
+    terms: ["forecast TLAC ratio within 12 months | 25.0%", "CAD 14.5 billion", "1.8% of the leverage exposure measure", "25.0%"]
     source: leverage-and-tlac-ratios-parameters
   # ---------------- Treasury: hedge accounting ----------------
   - id: hedge-internal-bands
     statement: "The internal hedge dollar-offset band is 90.5% to 110.5% and the internal regression R-squared threshold is at least 0.92."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["90.5% to 110.5%", "At least 0.92"]
+    terms: ["90.5% to 110.5%", "At least 0.92", "90.5%", "110.5%"]
     source: hedge-effectiveness-testing-parameters
   - id: hedge-reporting-and-designation-limits
     statement: "Hedge ineffectiveness above CAD 3.45 million per portfolio per quarter is reported to ALCO; at most 88.5% of the expected remaining balance of a macro hedge bucket may be designated; documentation is due within 1 business day."
@@ -268,3 +268,27 @@ facts:
     domain: treasury
     terms: ["as a share of bonds outstanding | 2.5%", "programme accounts | CAD 35 million"]
     source: covered-bond-asset-coverage-parameters
+  - {"id": "key-methods-treasury-markets-08-10", "statement": "At the NSFR planning trigger, a funding action proposal is due within 10 business days.", "classification": "confidential:treasury", "domain": "treasury", "terms": ["proposal within 10 business days"], "source": "nsfr-calculation-parameters"}
+  - {"id": "key-supersession-treasury-02-24-9", "statement": "The TLAC ratio trigger for Group Treasurer escalation is 24.9%.", "classification": "confidential:treasury", "domain": "treasury", "terms": ["TLAC ratio trigger for Group Treasurer escalation | 24.9%"], "source": "leverage-and-tlac-ratios-parameters"}
+  - {"id": "key-supersession-treasury-03-25-3", "statement": "The TLAC ratio management target is 25.3% of risk-weighted assets.", "classification": "confidential:treasury", "domain": "treasury", "terms": ["25.3%"], "source": "leverage-and-tlac-ratios-parameters"}
+  - id: key-methods-treasury-markets-12-9-3-single
+    statement: "The base conditional prepayment rate for 3-year fixed-rate mortgages is 9.3%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms:
+      - "Base CPR, three-year fixed rate: 9.3%"
+    source: mortgage-prepayment-model-parameters
+  - id: key-methods-treasury-markets-13-0-07-single
+    statement: "The rising-rate deposit beta for retail chequing is 0.07."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms:
+      - "Retail chequing | 0.07"
+    source: non-maturity-deposit-model-parameters
+  - id: key-methods-treasury-markets-13-0-05-single
+    statement: "The falling-rate deposit beta for retail chequing is 0.05."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms:
+      - "Retail chequing, falling-rate beta: 0.05"
+    source: non-maturity-deposit-model-parameters

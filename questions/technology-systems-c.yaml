@@ -1,71 +1,134 @@
 - id: technology-systems-c-01
+  kind: lookup
   question: What is the recovery time objective for the Crestline trading platform?
   answer: 47 minutes.
   answer_doc: crestline-recovery-plan
   persona_domain: technology
   reader_doc: crestline-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 47, unit: minutes}
 - id: technology-systems-c-02
-  question: How long did recovery take in the last Flux failover test, and was it inside the objective?
-  answer: 38 minutes, inside the 44-minute objective.
+  kind: lookup
+  question: "How long did recovery take in the last Flux failover test, and was it inside the objective?"
+  answer: "38 minutes, inside the 44-minute objective."
   answer_doc: flux-fx-recovery-plan
   persona_domain: technology
   reader_doc: flux-fx-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 38, unit: minutes}
+      - {value: 44, unit: minutes}
 - id: technology-systems-c-03
+  kind: lookup
   question: What is the recovery point objective for the Spinnaker equities order management system?
   answer: 14 seconds.
   answer_doc: equities-oms-recovery-plan
   persona_domain: technology
   reader_doc: equities-oms-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 14}
 - id: technology-systems-c-04
-  question: Did the last Clearpoint recovery test meet its objective?
-  answer: No. Recovery took 71 minutes against an objective of 67 minutes.
+  kind: lookup
+  question: "How long did the last Clearpoint recovery test take, and what is Clearpoint's recovery time objective?"
+  answer: "71 minutes, against an objective of 67 minutes, so the test missed it."
   answer_doc: clearpoint-recovery-plan
   persona_domain: technology
   reader_doc: clearpoint-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 71, unit: minutes}
+      - {value: 67, unit: minutes}
 - id: technology-systems-c-05
+  kind: lookup
   question: What recovery time objective applies to the Ticker market data platform?
   answer: 37 minutes.
   answer_doc: market-data-hub-recovery-plan
   persona_domain: technology
   reader_doc: market-data-hub-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 37, unit: minutes}
 - id: technology-systems-c-06
+  kind: lookup
   question: How long did the last Keystone recovery test take, and how does that compare with the objective?
   answer: 209 minutes, which is over the 197-minute objective.
   answer_doc: keystone-alm-recovery-plan
   persona_domain: technology
   reader_doc: keystone-alm-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 209, unit: minutes}
+      - {value: 197, unit: minutes}
 - id: technology-systems-c-07
+  kind: lookup
   question: What is the recovery point objective for Sounding Line, the treasury management system?
   answer: 21 seconds.
   answer_doc: treasury-ops-recovery-plan
   persona_domain: technology
   reader_doc: treasury-ops-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 21}
 - id: technology-systems-c-08
+  kind: lookup
   question: What is the recovery time objective for Plimsoll, the regulatory capital calculation engine?
   answer: 373 minutes.
   answer_doc: capital-calc-recovery-plan
   persona_domain: technology
   reader_doc: capital-calc-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 373, unit: minutes}
 - id: technology-systems-c-09
+  kind: lookup
   question: What is the recovery time objective for Margin Call?
   answer: 189 minutes.
   answer_doc: collateral-mgmt-recovery-plan
   persona_domain: technology
   reader_doc: collateral-mgmt-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 189, unit: minutes}
 - id: technology-systems-c-10
+  kind: lookup
   question: How long did recovery take in the last Crow's Nest test, which tested the loss of the dedicated provider connection?
   answer: 177 minutes, inside the 181-minute objective.
   answer_doc: collab-recovery-plan
   persona_domain: technology
   reader_doc: collab-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 177, unit: minutes}
 - id: technology-systems-c-11
+  kind: lookup
   question: What is the recovery time objective for Bureau Gateway?
   answer: 157 minutes.
   answer_doc: bureau-gateway-recovery-plan
   persona_domain: technology
   reader_doc: bureau-gateway-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 157, unit: minutes}
 - id: technology-systems-c-12
+  kind: lookup
   question: Which resilience tier is Lifeboat, the business continuity planning tool, in?
   answer: Tier 3.
   answer_doc: bcm-tool-system-overview
   persona_domain: internal
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["tier 3", "tier three"]}

@@ -50,7 +50,7 @@ facts:
     statement: "The CET1 management operating target is 12.85% and the management action trigger is 12.45%; the management buffer is 1.4 percentage points."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["12.85% of risk-weighted assets", "CET1 management action trigger | 12.45%", "1.4 percentage points of CET1"]
+    terms: ["12.85% of risk-weighted assets", "CET1 management action trigger | 12.45%", "1.4 percentage points of CET1", "12.45%"]
     source: capital-management-policy-limits-schedule
   - id: capital-other-targets
     statement: "Management targets: Tier 1 ratio 14.3%, total capital ratio 16.05% and leverage ratio 4.15%."
@@ -137,7 +137,7 @@ facts:
     statement: "Recovery CET1 amber is 11.95% and red is 11.65%."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["CET1 ratio of 11.95%", "CET1 ratio of 11.65%"]
+    terms: ["CET1 ratio of 11.95%", "CET1 ratio of 11.65%", "11.95%"]
     source: recovery-plan-limits-schedule
   - id: recovery-liquidity-indicators
     statement: "Recovery LCR amber is 109% and red is 102%; red wholesale outflow is CAD 47 billion over 10 business days."
@@ -216,7 +216,7 @@ facts:
     statement: "Retail net write-off rate red triggers: credit cards 4.35%, lines of credit 1.15%, personal loans 1.80%, auto loans 0.95%."
     classification: "confidential:risk"
     domain: risk
-    terms: ["Credit cards | 3.85% | 4.35%", "Personal lines of credit | 0.95% | 1.15%", "Personal loans | 1.55% | 1.80%"]
+    terms: ["Credit cards | 3.85% | 4.35%", "Personal lines of credit | 0.95% | 1.15%", "Personal loans | 1.55% | 1.80%", "4.35%"]
     source: retail-credit-policy-limits-schedule
   - id: retail-delinquency-programme-limits
     statement: "Credit card early delinquency red trigger is 2.9% of balances; hardship programme accounts limited to 1.8% of unsecured accounts; new-to-credit at most 11% of card approvals."
@@ -228,7 +228,7 @@ facts:
     statement: "Retail strategy changes: Head of Retail Credit Risk Strategy up to CAD 18 million annual loss impact and 1.5 percentage points approval-rate shift; Chief Retail Credit Officer up to CAD 45 million and 3.0 percentage points."
     classification: "confidential:risk"
     domain: risk
-    terms: ["up to CAD 18 million and approval-rate shift up to 1.5 percentage points", "up to CAD 45 million and 3.0 percentage points"]
+    terms: ["up to CAD 18 million and approval-rate shift up to 1.5 percentage points", "up to CAD 45 million and 3.0 percentage points", "CAD 18 million", "CAD 45 million", "3.0 percentage points"]
     source: retail-credit-policy-limits-schedule
   - id: mortgage-underwriting-overlays
     statement: "Mortgage overlays: GDS maximum 38%, TDS maximum 43%, internal stress overlay contract rate plus 2.4 percentage points, minimum bureau score 628 for uninsured mortgages, loan-to-income maximum 4.5x."
@@ -291,7 +291,7 @@ facts:
     statement: "Model tiers: Tier 1 impact above CAD 90 million, Tier 2 between CAD 15 million and CAD 90 million; Tier 1 validated every 12 months, Tier 2 every 24, Tier 3 every 36; 90 day grace after validation expires."
     classification: "confidential:risk"
     domain: risk
-    terms: ["above CAD 90 million a year", "between CAD 15 million and CAD 90 million", "up to 90 days after its validation expires"]
+    terms: ["above CAD 90 million a year", "between CAD 15 million and CAD 90 million", "up to 90 days after its validation expires", "CAD 90 million"]
     source: model-risk-policy-limits-schedule
   - id: model-performance-thresholds
     statement: "Model PSI amber 0.12 and red 0.22; PD model Gini amber below 0.62 and red below 0.55."
@@ -428,7 +428,7 @@ facts:
     statement: "In January 2026 ALCO approved the term liquidity premium curve: 1-year 38 basis points, 3-year 71 basis points, 5-year 94 basis points."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["1-year at 38 basis points", "3-year at 71 basis points", "5-year at 94 basis points"]
+    terms: ["1-year at 38 basis points", "3-year at 71 basis points", "5-year at 94 basis points", "71 basis points", "94 basis points"]
     source: alco-minutes-2026-01
   - id: alco-2026-01-funding-plan
     statement: "In January 2026 ALCO approved the FY2026 term wholesale funding plan of CAD 62.0 billion and a Collateral Optimization budget of CAD 7.3 million."
@@ -446,7 +446,7 @@ facts:
     statement: "In May 2026 ALCO raised the 5-year term liquidity premium from 94 to 101 basis points."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["from 94 to 101 basis points"]
+    terms: ["from 94 to 101 basis points", "101 basis points"]
     source: alco-minutes-2026-05
   - id: alco-2026-09-decisions
     statement: "In September 2026 ALCO approved a CAD 5.5 billion senior unsecured transaction and a temporary DV01 excess to CAD 44.1 million until 13 October."
@@ -465,7 +465,7 @@ facts:
     statement: "IRRBB Model Replacement has a budget of CAD 12.4 million, CAD 8.1 million spent to September 30, forecast at budget; the parallel run is within 0.4 percentage points of Tier 1 capital on economic value."
     classification: "confidential:treasury"
     domain: treasury
-    terms: ["CAD 12.4 million", "CAD 8.1 million", "0.4 percentage points of Tier 1 capital"]
+    terms: ["CAD 12.4 million", "CAD 8.1 million", "0.4 percentage points of Tier 1 capital", "0.4 percentage points"]
     source: irrbb-model-replacement-status-report
   - id: collateral-optimization-budget-benefits
     statement: "Collateral Optimization has a budget of CAD 7.3 million, CAD 2.9 million spent, forecast CAD 7.0 million, CAD 11 million a year of funding savings and a target of CAD 2.9 billion of risk-weighted asset relief."
@@ -473,3 +473,11 @@ facts:
     domain: treasury
     terms: ["CAD 2.9 million", "CAD 7.0 million", "CAD 11 million a year", "CAD 2.9 billion"]
     source: collateral-optimization-status-report
+  - {"id": "key-synonym-treasury-52-0-3", "statement": "A CET1 move of more than 0.3 percentage points in a month, other than from a pre-approved distribution, needs a written explanation to the Group Treasurer.", "classification": "confidential:treasury", "domain": "treasury", "terms": ["0.3 percentage points"], "source": "capital-management-policy-limits-schedule"}
+  - id: key-treasury-and-risk-policy-09-11-65-single
+    statement: "The recovery plan CET1 indicator turns red at a ratio of 11.65%."
+    classification: "confidential:treasury"
+    domain: treasury
+    terms:
+      - "ratio of 11.65%"
+    source: recovery-plan-limits-schedule

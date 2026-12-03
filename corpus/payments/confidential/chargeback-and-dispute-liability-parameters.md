@@ -13,6 +13,7 @@ systems: [cardinal, switchyard]
 policies: [fraud-mgmt-policy]
 refers_to: [chargeback-and-dispute-liability, fraud-mgmt-policy-limits-schedule]
 related: [chargeback-and-dispute-liability, fraud-mgmt-policy-limits-schedule, sop-card-dispute-chargeback, credit-card-pricing-and-parameters]
+supersedes: [chargeback-and-dispute-liability-parameters-v1]
 ---
 
 # Card Dispute and Chargeback Liability: Parameter Schedule
