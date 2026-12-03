@@ -5,7 +5,7 @@
 
 - id: synonym-technology-01
   kind: synonym
-  question: "What recovery time objective has been set for the system where home-loan requests are taken in and credit-approved?"
+  question: "How long may the system where home-loan requests are taken in and credit-approved stay down in a major outage before it must be running again?"
   answer: "127 minutes."
   answer_doc: bayline-recovery-plan
   persona_domain: technology
@@ -17,7 +17,7 @@
       - {value: 127, unit: minutes}
 - id: synonym-technology-02
   kind: synonym
-  question: "What recovery point objective has been set for the platform that bills house-loan instalments and handles term rollovers?"
+  question: "At most, how much recent work may the platform that bills house-loan instalments and handles term rollovers lose in a major outage?"
   answer: "29 seconds."
   answer_doc: mooring-servicing-recovery-plan
   persona_domain: technology
@@ -29,7 +29,7 @@
       - {value: 29}
 - id: synonym-technology-03
   kind: synonym
-  question: "What recovery time objective has been set for the engine that decides consumer borrowing requests automatically?"
+  question: "How long may the engine that decides consumer borrowing requests automatically stay down in a major outage before it must be running again?"
   answer: "83 minutes."
   answer_doc: pilot-recovery-plan
   persona_domain: technology
@@ -41,7 +41,7 @@
       - {value: 83, unit: minutes}
 - id: synonym-technology-04
   kind: synonym
-  question: "What recovery time objective has been set for the workflow used to chase overdue consumer balances?"
+  question: "How long may the workflow used to chase overdue consumer balances stay down in a major outage before it must be running again?"
   answer: "233 minutes."
   answer_doc: salvage-recovery-plan
   persona_domain: technology
@@ -53,7 +53,7 @@
       - {value: 233, unit: minutes}
 - id: synonym-technology-05
   kind: synonym
-  question: "What recovery point objective has been set for the customer-profile screen that front-line employees consult?"
+  question: "At most, how much recent work may the customer-profile screen that front-line employees consult lose in a major outage?"
   answer: "22 minutes."
   answer_doc: lighthouse-recovery-plan
   persona_domain: technology
@@ -65,7 +65,7 @@
       - {value: 22, unit: minutes}
 - id: synonym-technology-06
   kind: synonym
-  question: "What recovery point objective has been set for the system staff use to serve walk-in customers at the counter?"
+  question: "At most, how much recent work may the system staff use to serve walk-in customers at the counter lose in a major outage?"
   answer: "47 seconds."
   answer_doc: teller-one-recovery-plan
   persona_domain: technology
@@ -77,7 +77,7 @@
       - {value: 47}
 - id: synonym-technology-14
   kind: synonym
-  question: "What recovery point objective has been set for the investment dealer's bookkeeping and settlement system?"
+  question: "At most, how much recent work may the investment dealer's bookkeeping and settlement system lose in a major outage?"
   answer: "71 seconds."
   answer_doc: ballast-recovery-plan
   persona_domain: technology
@@ -89,7 +89,7 @@
       - {value: 71}
 - id: synonym-technology-16
   kind: synonym
-  question: "What recovery time objective has been set for the system the fund-management arm uses to place and pre-check trades?"
+  question: "How long may the system the fund-management arm uses to place and pre-check trades stay down in a major outage before it must be running again?"
   answer: "251 minutes."
   answer_doc: galleon-recovery-plan
   persona_domain: technology
@@ -101,7 +101,7 @@
       - {value: 251, unit: minutes}
 - id: synonym-technology-17
   kind: synonym
-  question: "What recovery time objective has been set for the system that keeps the register of who owns units in the bank's funds?"
+  question: "How long may the system that keeps the register of who owns units in the bank's funds stay down in a major outage before it must be running again?"
   answer: "293 minutes."
   answer_doc: fund-admin-recovery-plan
   persona_domain: technology
@@ -113,7 +113,7 @@
       - {value: 293, unit: minutes}
 - id: synonym-technology-20
   kind: synonym
-  question: "What recovery time objective has been set for the system where policyholders' losses are assessed and paid?"
+  question: "How long may the system where policyholders' losses are assessed and paid stay down in a major outage before it must be running again?"
   answer: "331 minutes."
   answer_doc: claimsdesk-recovery-plan
   persona_domain: technology
@@ -125,7 +125,7 @@
       - {value: 331, unit: minutes}
 - id: synonym-technology-21
   kind: synonym
-  question: "What recovery time objective has been set for the bank's link to the national instant-payment rail?"
+  question: "How long may the bank's link to the national instant-payment rail stay down in a major outage before it must be running again?"
   answer: "31 minutes."
   answer_doc: rtr-gateway-recovery-plan
   persona_domain: technology
@@ -137,7 +137,7 @@
       - {value: 31, unit: minutes}
 - id: synonym-technology-25
   kind: synonym
-  question: "What recovery point objective has been set for the system that approves or declines debit and credit card purchases in real time?"
+  question: "At most, how much recent work may the system that approves or declines debit and credit card purchases in real time lose in a major outage?"
   answer: "8 seconds."
   answer_doc: switchyard-recovery-plan
   persona_domain: technology
@@ -149,7 +149,7 @@
       - {any_of: ["8 seconds", "eight seconds", "8-second", "eight-second"]}
 - id: synonym-technology-26
   kind: synonym
-  question: "What recovery time objective has been set for the platform that processes card sales for the bank's business customers' shops?"
+  question: "How long may the platform that processes card sales for the bank's business customers' shops stay down in a major outage before it must be running again?"
   answer: "100 minutes."
   answer_doc: acquirer-host-recovery-plan
   persona_domain: technology
@@ -161,7 +161,7 @@
       - {value: 100, unit: minutes}
 - id: synonym-technology-36
   kind: synonym
-  question: "What recovery time objective has been set for the system that pays employees' wages?"
+  question: "How long may the system that pays employees' wages stay down in a major outage before it must be running again?"
   answer: "191 minutes."
   answer_doc: payroll-recovery-plan
   persona_domain: technology
@@ -365,7 +365,7 @@
       - {value: 207000000, unit: CAD}
 - id: synonym-treasury-52
   kind: synonym
-  question: "How big a one-month swing in common-equity tier-one, as computed by the bank's in-house prudential solvency engine, must be justified on paper?"
+  question: "How big a one-month swing in common-equity tier-one, as computed by the bank's in-house prudential solvency engine, must be justified on paper? Give it in percentage points."
   answer: "More than 0.3 percentage points of CET1."
   answer_doc: capital-management-policy-limits-schedule
   persona_domain: treasury
