@@ -316,7 +316,7 @@ facts:
     statement: "Lookout detection alerts were delayed by up to 9 hours 20 minutes in July 2026."
     classification: "confidential:technology"
     domain: "technology"
-    terms: ["9 hours 20 minutes"]
+    terms: ["9 hours 20 minutes", "9 hours"]
     source: technology-incident-review-09
   - id: ir-10-dns
     statement: "The August 2026 DNS change cut connectivity at 212 branches for 92 minutes."
@@ -337,3 +337,10 @@ facts:
     terms: ["5 hours 5 minutes"]
     source: technology-incident-review-12
   - {"id": "key-synonym-technology-52-1100", "statement": "About 1,100 service desk tickets were logged manually during the Deckhand outage.", "classification": "confidential:technology", "domain": "technology", "terms": ["About 1,100 tickets"], "source": "technology-incident-review-12"}
+  - id: key-technology-a-03-41-single
+    statement: "No single cloud region may host more than 41 percent of tier 1 workloads, measured by count of tier 1 systems."
+    classification: "confidential:technology"
+    domain: technology
+    terms:
+      - "41 percent of tier"
+    source: tech-risk-committee-minutes-2026-05

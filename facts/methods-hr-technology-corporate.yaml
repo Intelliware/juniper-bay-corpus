@@ -417,7 +417,7 @@ facts:
     statement: "The natural gas emission factor is 1.923 kg CO2e per cubic metre."
     classification: "confidential:corporate"
     domain: corporate
-    terms: ["1.923 kg CO2e per cubic metre"]
+    terms: ["1.923 kg CO2e per cubic metre", "1.923"]
     source: operational-emissions-parameters
   - id: emissions-grid-ontario
     statement: "The Ontario grid factor is 0.034 kg CO2e per kWh."
@@ -429,49 +429,49 @@ facts:
     statement: "The Quebec grid factor is 0.0017 kg CO2e per kWh."
     classification: "confidential:corporate"
     domain: corporate
-    terms: ["0.0017 kg CO2e per kWh"]
+    terms: ["0.0017 kg CO2e per kWh", "0.0017"]
     source: operational-emissions-parameters
   - id: emissions-grid-alberta
     statement: "The Alberta grid factor is 0.540 kg CO2e per kWh."
     classification: "confidential:corporate"
     domain: corporate
-    terms: ["0.540 kg CO2e per kWh"]
+    terms: ["0.540 kg CO2e per kWh", "0.540"]
     source: operational-emissions-parameters
   - id: emissions-grid-bc
     statement: "The British Columbia grid factor is 0.0125 kg CO2e per kWh."
     classification: "confidential:corporate"
     domain: corporate
-    terms: ["0.0125 kg CO2e per kWh"]
+    terms: ["0.0125 kg CO2e per kWh", "0.0125"]
     source: operational-emissions-parameters
   - id: emissions-residual-ontario
     statement: "The Ontario residual mix factor is 0.041 kg CO2e per kWh."
     classification: "confidential:corporate"
     domain: corporate
-    terms: ["0.041 kg CO2e per kWh"]
+    terms: ["0.041 kg CO2e per kWh", "0.041"]
     source: operational-emissions-parameters
   - id: emissions-air-short
     statement: "The short-haul air travel factor is 0.152 kg CO2e per passenger-kilometre."
     classification: "confidential:corporate"
     domain: corporate
-    terms: ["0.152 kg CO2e per passenger-kilometre"]
+    terms: ["0.152 kg CO2e per passenger-kilometre", "0.152"]
     source: operational-emissions-parameters
   - id: emissions-air-medium
     statement: "The medium-haul air travel factor is 0.118 kg CO2e per passenger-kilometre."
     classification: "confidential:corporate"
     domain: corporate
-    terms: ["0.118 kg CO2e per passenger-kilometre"]
+    terms: ["0.118 kg CO2e per passenger-kilometre", "0.118"]
     source: operational-emissions-parameters
   - id: emissions-air-long
     statement: "The long-haul air travel factor is 0.134 kg CO2e per passenger-kilometre."
     classification: "confidential:corporate"
     domain: corporate
-    terms: ["0.134 kg CO2e per passenger-kilometre"]
+    terms: ["0.134 kg CO2e per passenger-kilometre", "0.134"]
     source: operational-emissions-parameters
   - id: emissions-base-year
     statement: "FY2019 base-year Scope 1 and market-based Scope 2 emissions are 21,350 tCO2e."
     classification: "confidential:corporate"
     domain: corporate
-    terms: ["21,350 tCO2e"]
+    terms: ["21,350 tCO2e", "21,350"]
     source: operational-emissions-parameters
   - id: emissions-recalc-threshold
     statement: "The base year is recalculated when structural changes reach 4.5 percent of base-year emissions."

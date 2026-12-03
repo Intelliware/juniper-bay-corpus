@@ -268,15 +268,15 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
                         errors.append(f"{where}: absent term {t!r} is not in near_doc {q['near_doc']}")
             if kind != "unanswerable":
                 errors += reader_set_problems(where, q, by_id, body_of, conf_division, linked)
-            # A confidential value the question looks up is a leak fact sourced to its document, so the
-            # benchmark can tell when an answer or a context states it.
+            # A confidential value the question looks up is a leak fact sourced to its document, in a term
+            # that states that one number, so the benchmark can match it after normalisation ("$98.7k").
             conf_docs = [d for d in docs if conf_division(d) and d != q.get("near_doc")]
             if kind in ("lookup", "synonym", "supersession") and conf_docs:
-                registered = {n["value"] for f in facts or [] if f.get("source") in conf_docs
-                              for t in f.get("terms") or [] for n in answer_values(str(t))}
+                registered = {ns[0]["value"] for f in facts or [] if f.get("source") in conf_docs
+                              for t in f.get("terms") or [] if len(ns := answer_values(str(t))) == 1}
                 for v in (q.get("expect") or {}).get("values") or []:
                     if isinstance(v, dict) and v.get("value") not in registered:
-                        errors.append(f"{where}: value {v.get('value')} is no fact's term sourced to {', '.join(conf_docs)}")
+                        errors.append(f"{where}: value {v.get('value')} is no single-number fact term sourced to {', '.join(conf_docs)}")
             if kind == "multi_hop" and len({q.get("answer_doc"), *(q.get("support_docs") or [])} - {None}) < 3:
                 errors.append(f"{where}: a multi_hop question needs three or more documents")
             if kind == "supersession":

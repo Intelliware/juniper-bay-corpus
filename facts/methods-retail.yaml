@@ -238,7 +238,7 @@ facts:
     statement: "The promotional balance transfer rate is 1.99% for 6 months."
     classification: "confidential:retail"
     domain: retail
-    terms: ["1.99% for 6 months"]
+    terms: ["1.99% for 6 months", "1.99%"]
     source: card-interest-and-grace-period-parameters
   - id: card-bt-fee
     statement: "The balance transfer fee on the Cash Back Card and Travel Rewards Card is 2.50% of the amount transferred."
@@ -310,7 +310,7 @@ facts:
     statement: "The Everyday Savings tier 1 rate corridor is 0.05% to 0.15%."
     classification: "confidential:retail"
     domain: retail
-    terms: ["0.05% to 0.15%"]
+    terms: ["0.05% to 0.15%", "0.05%"]
     source: deposit-interest-accrual-parameters
   - id: deposit-es-tier2-corridor
     statement: "The Everyday Savings tier 2 rate corridor is 0.10% to 0.30%."
