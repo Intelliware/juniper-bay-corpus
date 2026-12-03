@@ -259,10 +259,11 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
                 near_values = {n["value"] for n in answer_values(near)}
                 for t in (q.get("expect") or {}).get("absent_terms") or []:
                     # A quantity term carries the unit the scorer needs ("CAD 96 million"), which the
-                    # near document may state only in a table header; its number is enough there.
+                    # near document may state only in a table header, and a compact variant ("76/100")
+                    # its numbers in other words; the near document stating its numbers is enough.
                     term_values = answer_values(str(t))
                     stated = term_regex(str(t)).search(near) or (
-                        len(term_values) == 1 and term_values[0]["value"] in near_values)
+                        bool(term_values) and all(v["value"] in near_values for v in term_values))
                     if near and not stated:
                         errors.append(f"{where}: absent term {t!r} is not in near_doc {q['near_doc']}")
             if kind != "unanswerable":

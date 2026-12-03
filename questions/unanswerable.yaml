@@ -88,10 +88,10 @@
   question: "What is the maximum maturity at which Prime Services may reinvest cash collateral received in securities lending?"
   near_doc: securities-lending-collateral-parameters
   persona_domain: capital-markets
-  note: "The schedule sets the bank's share of net reinvestment revenue but no reinvestment maturity or duration limit, and neither the methodology nor any other document sets one."
+  note: "The schedule sets the bank's share of net reinvestment revenue but no reinvestment maturity or duration limit, and neither the methodology nor any other document sets one. The trap is the 30-day fee period in the worked example, the duration a reader is likeliest to mistake for a limit."
   expect:
     abstain: true
-    absent_terms: ["30.5%"]
+    absent_terms: ["30 days"]
 - id: unanswerable-commercial-01
   kind: unanswerable
   question: "What loan growth is Business and Commercial Banking targeting for FY2028?"
@@ -442,7 +442,7 @@
   note: "Score bands are set for wires, the Real-Time Rail, email money transfers, card authorizations and EFT origination; not bill payments."
   expect:
     abstain: true
-    absent_terms: ["0 to 41"]
+    absent_terms: ["0 to 41", "0-41", "0 through 41"]
 - id: unanswerable-payments-05
   kind: unanswerable
   question: "What revenue did Payments report for the first quarter of FY2027?"
@@ -568,7 +568,7 @@
   note: "The fifteen third-party assessments cover other vendors, and none covers Bayline; the nearest assessment covers Pilot, the credit decision engine Bayline calls."
   expect:
     abstain: true
-    absent_terms: ["76 out of 100"]
+    absent_terms: ["76 out of 100", "76/100", "score of 76", "scored 76"]
 - id: unanswerable-risk-08
   kind: unanswerable
   question: "What due diligence score did the Chorus vendor receive in its third-party risk assessment?"
@@ -577,16 +577,16 @@
   note: "No third-party assessment covers Chorus; the nearest assessment covers Lighthouse, the CRM Chorus feeds."
   expect:
     abstain: true
-    absent_terms: ["74 out of 100"]
+    absent_terms: ["74 out of 100", "74/100", "score of 74", "scored 74"]
 - id: unanswerable-risk-09
   kind: unanswerable
   question: "What due diligence score did the Portside vendor receive in its third-party risk assessment?"
-  near_doc: third-party-assessment-04
+  near_doc: third-party-assessment-06
   persona_domain: risk
-  note: "No third-party assessment covers Portside."
+  note: "No third-party assessment covers Portside; the nearest assessment covers Current, the payments hub Portside sends payments through."
   expect:
     abstain: true
-    absent_terms: ["81 out of 100"]
+    absent_terms: ["88 out of 100", "88/100", "score of 88", "scored 88"]
 - id: unanswerable-risk-10
   kind: unanswerable
   question: "What due diligence score did the Ballast vendor receive in its third-party risk assessment?"
@@ -595,7 +595,7 @@
   note: "No third-party assessment covers Ballast."
   expect:
     abstain: true
-    absent_terms: ["72 out of 100"]
+    absent_terms: ["72 out of 100", "72/100", "score of 72", "scored 72"]
 - id: unanswerable-risk-11
   kind: unanswerable
   question: "What due diligence score did the ClaimsDesk vendor receive in its third-party risk assessment?"
@@ -604,16 +604,16 @@
   note: "No third-party assessment covers ClaimsDesk; the nearest assessment covers Lifeline, the insurance policy administration system."
   expect:
     abstain: true
-    absent_terms: ["73 out of 100"]
+    absent_terms: ["73 out of 100", "73/100", "score of 73", "scored 73"]
 - id: unanswerable-risk-12
   kind: unanswerable
   question: "What due diligence score did the Galleon vendor receive in its third-party risk assessment?"
   near_doc: third-party-assessment-05
   persona_domain: risk
-  note: "No third-party assessment covers Galleon; the nearest assessment covers Compass, the wealth advisor desktop."
+  note: "No third-party assessment covers Galleon, and none covers the systems it exchanges data with (Tiller, Custody Hub, Market Data Hub, Fund Admin); the nearest is the only Wealth assessment, of Compass."
   expect:
     abstain: true
-    absent_terms: ["72 out of 100"]
+    absent_terms: ["72 out of 100", "72/100", "score of 72", "scored 72"]
 - id: unanswerable-risk-13
   kind: unanswerable
   question: "What due diligence score did the Bollard vendor receive in its third-party risk assessment?"
@@ -622,7 +622,7 @@
   note: "No third-party assessment covers Bollard; the nearest assessment covers Fathom, the commercial origination system Bollard is boarded from."
   expect:
     abstain: true
-    absent_terms: ["81 out of 100"]
+    absent_terms: ["81 out of 100", "81/100", "score of 81", "scored 81"]
 - id: unanswerable-risk-14
   kind: unanswerable
   question: "What due diligence score did the Teller One vendor receive in its third-party risk assessment?"
@@ -631,7 +631,7 @@
   note: "No third-party assessment covers Teller One; the nearest assessment covers Tidewater, the core deposit platform Teller One posts to."
   expect:
     abstain: true
-    absent_terms: ["84 out of 100"]
+    absent_terms: ["84 out of 100", "84/100", "score of 84", "scored 84"]
 - id: unanswerable-risk-15
   kind: unanswerable
   question: "What concentration limit applies to the technology and telecommunications sector?"
