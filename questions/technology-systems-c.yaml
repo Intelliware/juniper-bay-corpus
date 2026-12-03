@@ -11,8 +11,8 @@
       - {value: 47, unit: minutes}
 - id: technology-systems-c-02
   kind: lookup
-  question: How long did recovery take in the last Flux failover test, and was it inside the objective?
-  answer: 38 minutes, inside the 44-minute objective.
+  question: "How long did recovery take in the last Flux failover test, and was it inside the objective?"
+  answer: "38 minutes, inside the 44-minute objective."
   answer_doc: flux-fx-recovery-plan
   persona_domain: technology
   reader_doc: flux-fx-system-overview
@@ -20,6 +20,7 @@
   expect:
     values:
       - {value: 38, unit: minutes}
+      - {value: 44, unit: minutes}
 - id: technology-systems-c-03
   kind: lookup
   question: What is the recovery point objective for the Spinnaker equities order management system?

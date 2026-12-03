@@ -343,7 +343,7 @@
 - id: supersession-capital-markets-06
   kind: supersession
   question: "What single-position variance threshold does independent price verification currently apply?"
-  answer: "CAD 95,000 for a single position (it was CAD 120,000)."
+  answer: "CAD 95,000 for a single position."
   answer_doc: derivative-valuation-and-ipv-parameters
   superseded_doc: derivative-valuation-and-ipv-parameters-v1
   persona_domain: capital-markets
@@ -427,7 +427,7 @@
 - id: supersession-digital-01
   kind: supersession
   question: "How long does next-best-action currently wait after a client declines an offer before it can show that offer again?"
-  answer: "28 days (it was 21 days)."
+  answer: "28 days."
   answer_doc: next-best-action-scoring-parameters
   superseded_doc: next-best-action-scoring-parameters-v1
   persona_domain: digital
@@ -553,7 +553,7 @@
 - id: supersession-compliance-02
   kind: supersession
   question: "What uplift does a transaction monitoring alert score currently get when the client is a politically exposed person?"
-  answer: "+28% on the alert score (it was +25%); it doesn't stack with the uplift for a high-risk client, and the larger applies."
+  answer: "+28% on the alert score; it doesn't stack with the uplift for a high-risk client, and the larger applies."
   answer_doc: transaction-monitoring-scoring-parameters
   superseded_doc: transaction-monitoring-scoring-parameters-v1
   persona_domain: compliance

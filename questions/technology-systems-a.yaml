@@ -31,6 +31,7 @@
   expect:
     values:
       - {value: 121, unit: minutes}
+      - {value: 113, unit: minutes}
 - id: technology-systems-a-04
   kind: lookup
   question: "What is the recovery time objective for the Cardinal credit card platform?"

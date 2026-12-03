@@ -66,6 +66,8 @@
   expect:
     values:
       - {value: 34.04, unit: CAD}
+    phrases:
+      - {any_of: ["3,700 points", "3700 points", "3,700 Rewards points", "3,700 reward points", "3,700 travel rewards points"]}
     tolerance: 0.001
 - id: calculation-retail-06
   kind: calculation
@@ -586,7 +588,7 @@
     tolerance: 0.001
 - id: calculation-commercial-05
   kind: calculation
-  question: "A grain farm's net farm income over the last five years was CAD 410,000, 285,000, 520,000, 365,000 and 198,000. It has non-farm income of CAD 40,000, depreciation of CAD 120,000, interest on term debt of CAD 85,000, income taxes paid of CAD 38,000 and the minimum family living withdrawal. Annual principal and interest is CAD 340,000, crop revenue CAD 1.6 million and input costs CAD 900,000. What are the term debt coverage and the stressed coverage, and does the farm meet both minimums?"
+  question: "A grain farm's net farm income over the last five years was CAD 410,000, 285,000, 520,000, 365,000 and 198,000. It has non-farm income of CAD 40,000, depreciation of CAD 120,000, interest on term debt of CAD 85,000, income taxes paid of CAD 38,000 and the minimum family living withdrawal. Annual principal and interest is CAD 340,000, crop revenue CAD 1.6 million and input costs CAD 900,000. What are the term debt coverage and the stressed coverage, and what minimum does each have to meet?"
   answer: "Coverage of 1.438x, above the 1.34x minimum, but stressed coverage of only 0.366x, below the 1.06x minimum."
   answer_doc: agriculture-lending-capacity-parameters
   support_docs: [agriculture-lending-capacity]
@@ -597,6 +599,8 @@
     values:
       - {value: 1.438}
       - {value: 0.366}
+      - {value: 1.34}
+      - {value: 1.06}
     tolerance: 0.015
 - id: calculation-corporate-01
   kind: calculation
@@ -626,7 +630,7 @@
     tolerance: 0.001
 - id: calculation-digital-01
   kind: calculation
-  question: "An offer has a calibrated acceptance probability of 0.052 and an expected value if accepted of CAD 95. By how much does its expected value exceed the minimum an offer needs, and by how much would its acceptance probability have to rise for it to qualify for push notifications?"
+  question: "An offer has a calibrated acceptance probability of 0.052 and an expected value if accepted of CAD 95. By how much does its expected value exceed the minimum an offer needs, and by how much would its acceptance probability have to rise, as a decimal probability (such as 0.010), for it to qualify for push notifications?"
   answer: "Its expected value of CAD 4.94 is CAD 0.74 above the CAD 4.20 minimum, and its probability would have to rise by 0.006 to the push minimum of 0.058."
   answer_doc: next-best-action-scoring-parameters
   support_docs: [next-best-action-scoring]

@@ -20,6 +20,7 @@
   expect:
     values:
       - {value: 68, unit: minutes}
+      - {value: 57, unit: minutes}
 - id: digital-a-03
   kind: lookup
   question: "What is the recovery point objective for the Causeway API gateway?"
