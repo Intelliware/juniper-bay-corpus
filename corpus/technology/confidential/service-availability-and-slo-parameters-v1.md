@@ -17,7 +17,7 @@ superseded_by: service-availability-and-slo-parameters
 
 # Service Availability, SLOs and Error Budgets: Parameter Schedule (superseded)
 
-**Superseded.** This version applied from 2025-12-01 until 2026-06-01, when version 2.1 replaced it. The schedule changed again on 2026-11-01; the current *Service Availability, SLOs and Error Budgets: Parameter Schedule*, version 2.2, holds the values in force now. Use the current schedule for any calculation, quote or decision made now. This version is kept for the record: it explains the values behind decisions made while it applied, for example when a file is reviewed or a past calculation is checked.
+**Superseded.** This version applied from 2025-12-01 until 2026-06-01, when version 2.1 replaced it. The current *Service Availability, SLOs and Error Budgets: Parameter Schedule* holds the values in force now; use it for any calculation, quote or decision made now. This version is kept for the record: it explains the values behind decisions made while it applied, for example when a file is reviewed or a past calculation is checked.
 
 ## Purpose
 

@@ -38,7 +38,8 @@
 - id: underwriting-fee-allocation-parameters
   until: 2026-03-09
   drop: ["The IPO target moved the most, in line with larger deal sizes."]
-  rewrite:  # splits were 20 / 20 / 60 for equity and 15 / 30 / 55 for debt
+  rewrite:  # splits were 20 / 20 / 60 for equity and 15 / 30 / 55 for debt; the sentence before "They", dropped, named them
+    - {from: "They are approved by the Head of Investment Banking.", to: "The component splits are approved by the Head of Investment Banking."}
     - from: "| Management fee | 17.5% | 12.5% |"
       to: "| Management fee | 20.0% | 15.0% |"
       facts:

@@ -59,6 +59,10 @@ EVENT_TYPES = {"minutes", "quarterly-review", "incident-review", "audit-report",
                "business-plan", "strategy", "public-disclosure", "third-party-assessment"}
 PAST = {"holds": "held", "gives": "gave", "lists": "listed", "sets out": "set out", "sets": "set"}
 NOW_CLAIM = re.compile(r"\bThis schedule (holds|gives|lists|sets out|sets) (?:the )?(?:current )?", re.I)
+# A digit, or a number word the benchmark reads as a quantity ("one year"): a label with one would give a
+# leak term two numbers, which the benchmark can't match after normalisation.
+HAS_NUMBER = re.compile(r"\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\s+"
+                        r"(?:years?|months?|weeks?|days?|hours?|minutes?|percent|points?|basis)\b", re.I)
 SENTENCE = re.compile(r"(?<=\.)\s+(?=[A-Z*])")
 
 
@@ -381,11 +385,11 @@ def main() -> int:
                 f"calculation, quote or decision made from {replaced}. {record}"
             )
         else:
+            # Name only the version that replaced this one: later changes are not this version's to date.
             banner = (
                 f"**Superseded.** This version applied from {v1_effective} until {replaced}, when version "
-                f"{older(fm['version'], len(later) - 1)} replaced it. The schedule changed again on "
-                f"{', '.join(later[1:])}; the current *{entry['title']}*, version {fm['version']}, holds the values in "
-                f"force now. Use the current schedule for any calculation, quote or decision made now. {record}"
+                f"{older(fm['version'], len(later) - 1)} replaced it. The current *{entry['title']}* holds the "
+                f"values in force now; use it for any calculation, quote or decision made now. {record}"
             )
         body = re.sub(r"^(# .+\n)", lambda h: h.group(1) + "\n" + banner + "\n", body, count=1, flags=re.M)
         old_fm = {
@@ -423,10 +427,10 @@ def main() -> int:
         for param, old, current in reverted:
             terms = []
             # the parameter's name without its own numbers ("Retail exchange markup, CAD 5,000 to 24,999.99")
-            label = ", ".join(p for p in re.sub(r"\s*\([^)]*\)", "", param).split(", ") if not re.search(r"\d", p))
+            label = ", ".join(p for p in re.sub(r"\s*\([^)]*\)", "", param).split(", ") if not HAS_NUMBER.search(p))
             for clause in leak_clauses(old, current):
                 rows = [f"{lab} | {clause}" for lab in dict.fromkeys([param, param.rsplit(", ", 1)[0]])]
-                fallback = [r for r in rows if r in body and not re.search(r"\d", r.split(" | ")[0])]
+                fallback = [r for r in rows if r in body and not HAS_NUMBER.search(r.split(" | ")[0])]
                 fallback.append(f"{label}: {clause}")
                 if usable(clause):
                     terms.append(clause)

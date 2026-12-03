@@ -44,7 +44,7 @@ This schedule held the calibrated values behind *Underwriting Fee and Syndicate 
 | Underwriting fee | 20.0% | 30.0% |
 | Selling concession | 60.0% | 55.0% |
 
-They are approved by the Head of Investment Banking.
+The component splits are approved by the Head of Investment Banking.
 
 ## Internal revenue sharing with Corporate Banking
 
