@@ -17,30 +17,30 @@
       - {value: 187300000, unit: CAD}
 - id: multi-hop-capital-markets-03
   kind: multi_hop
-  question: "Which of Capital Markets' three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
-  answer: "Trade Lifecycle Automation, forecast CAD 5.4 million over its approved budget of CAD 52.7 million."
+  question: "Which of Capital Markets' three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much do the three programmes' combined forecasts at completion exceed their combined approved budgets?"
+  answer: "Trade Lifecycle Automation is furthest over; together the three are forecast CAD 11.7 million over their combined approved budgets."
   answer_doc: trade-lifecycle-automation-status-report
   support_docs: [electronic-fx-expansion-status-report, frtb-implementation-status-report]
   persona_domain: capital-markets
-  working: "Electronic FX Expansion: 39.6 - 38.2 = 1.4; FRTB Implementation: 101.3 - 96.4 = 4.9; Trade Lifecycle Automation: 58.1 - 52.7 = 5.4."
+  working: "Electronic FX Expansion: 39.6 - 38.2 = 1.4; FRTB Implementation: 101.3 - 96.4 = 4.9; Trade Lifecycle Automation: 58.1 - 52.7 = 5.4. Net of the three = CAD 11.7 million; the furthest over is Trade Lifecycle Automation."
   fictional: true
   expect:
     values:
-      - {value: 5400000, unit: CAD}
+      - {value: 11700000, unit: CAD}
     phrases:
       - {any_of: ["Trade Lifecycle Automation"]}
 - id: multi-hop-commercial-03
   kind: multi_hop
-  question: "Which of Business and Commercial Banking's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
-  answer: "Commercial Lending Digitization, forecast CAD 3.7 million over its approved budget of CAD 62.4 million."
+  question: "Which of Business and Commercial Banking's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much do the three programmes' combined forecasts at completion exceed their combined approved budgets?"
+  answer: "Commercial Lending Digitization is furthest over; together the three are forecast CAD 4.2 million over their combined approved budgets."
   answer_doc: commercial-lending-digitization-status-report
   support_docs: [cash-management-portal-replatform-status-report, trade-finance-automation-status-report]
   persona_domain: commercial
-  working: "Cash Management Portal Replatform: 49.4 - 48.9 = 0.5; Commercial Lending Digitization: 66.1 - 62.4 = 3.7; Trade Finance Automation: 24.1 - 24.1 = 0."
+  working: "Cash Management Portal Replatform: 49.4 - 48.9 = 0.5; Commercial Lending Digitization: 66.1 - 62.4 = 3.7; Trade Finance Automation: 24.1 - 24.1 = 0. Net of the three = CAD 4.2 million; the furthest over is Commercial Lending Digitization."
   fictional: true
   expect:
     values:
-      - {value: 3700000, unit: CAD}
+      - {value: 4200000, unit: CAD}
     phrases:
       - {any_of: ["Commercial Lending Digitization"]}
 - id: multi-hop-compliance-01
@@ -69,44 +69,44 @@
       - {value: 155650000, unit: CAD}
 - id: multi-hop-digital-03
   kind: multi_hop
-  question: "Which of Digital Banking's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
-  answer: "Mobile App Platform Rebuild, forecast CAD 3.6 million over its approved budget of CAD 84.5 million."
+  question: "Which of Digital Banking's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much do the three programmes' combined forecasts at completion exceed their combined approved budgets?"
+  answer: "Mobile App Platform Rebuild is furthest over; together the three are forecast CAD 5.1 million over their combined approved budgets."
   answer_doc: mobile-app-platform-rebuild-status-report
   support_docs: [digital-identity-and-passkeys-status-report, open-banking-launch-status-report]
   persona_domain: digital
-  working: "Digital Identity and Passkeys: 32.45 - 32.45 = 0; Mobile App Platform Rebuild: 88.1 - 84.5 = 3.6; Open Banking Launch: 40.2 - 38.7 = 1.5."
+  working: "Digital Identity and Passkeys: 32.45 - 32.45 = 0; Mobile App Platform Rebuild: 88.1 - 84.5 = 3.6; Open Banking Launch: 40.2 - 38.7 = 1.5. Net of the three = CAD 5.1 million; the furthest over is Mobile App Platform Rebuild."
   fictional: true
   expect:
     values:
-      - {value: 3600000, unit: CAD}
+      - {value: 5100000, unit: CAD}
     phrases:
       - {any_of: ["Mobile App Platform Rebuild"]}
 - id: multi-hop-insurance-03
   kind: multi_hop
-  question: "Which of Insurance's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
-  answer: "IFRS 17 Sustainment and Automation, forecast CAD 0.5 million over its approved budget of CAD 14.8 million."
+  question: "Which of Insurance's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much do the three programmes' combined forecasts at completion exceed their combined approved budgets?"
+  answer: "IFRS 17 Sustainment and Automation is furthest over; together the three are forecast CAD 0.6 million over their combined approved budgets."
   answer_doc: ifrs-17-sustainment-and-automation-status-report
   support_docs: [creditor-insurance-fair-treatment-review-status-report, digital-claims-intake-status-report]
   persona_domain: insurance
-  working: "Creditor Insurance Fair Treatment Review: 6.6 - 6.9 = -0.3; Digital Claims Intake: 11.6 - 11.2 = 0.4; IFRS 17 Sustainment and Automation: 15.3 - 14.8 = 0.5."
+  working: "Creditor Insurance Fair Treatment Review: 6.6 - 6.9 = -0.3; Digital Claims Intake: 11.6 - 11.2 = 0.4; IFRS 17 Sustainment and Automation: 15.3 - 14.8 = 0.5. Net of the three = CAD 0.6 million; the furthest over is IFRS 17 Sustainment and Automation."
   fictional: true
   expect:
     values:
-      - {value: 500000, unit: CAD}
+      - {value: 600000, unit: CAD}
     phrases:
       - {any_of: ["IFRS 17 Sustainment and Automation"]}
 - id: multi-hop-retail-03
   kind: multi_hop
-  question: "Which of Personal Banking's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
-  answer: "Mortgage Origination Modernization, forecast CAD 4.8 million over its approved budget of CAD 86.4 million."
+  question: "Which of Personal Banking's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much do the three programmes' combined forecasts at completion exceed their combined approved budgets?"
+  answer: "Mortgage Origination Modernization is furthest over; together the three are forecast CAD 4.5 million over their combined approved budgets."
   answer_doc: mortgage-origination-modernization-status-report
   support_docs: [branch-of-the-future-status-report, collections-digital-self-serve-status-report]
   persona_domain: retail
-  working: "Branch of the Future: 146.9 - 148.5 = -1.6; Collections Digital Self-Serve: 23.9 - 22.6 = 1.3; Mortgage Origination Modernization: 91.2 - 86.4 = 4.8."
+  working: "Branch of the Future: 146.9 - 148.5 = -1.6; Collections Digital Self-Serve: 23.9 - 22.6 = 1.3; Mortgage Origination Modernization: 91.2 - 86.4 = 4.8. Net of the three = CAD 4.5 million; the furthest over is Mortgage Origination Modernization."
   fictional: true
   expect:
     values:
-      - {value: 4800000, unit: CAD}
+      - {value: 4500000, unit: CAD}
     phrases:
       - {any_of: ["Mortgage Origination Modernization"]}
 - id: multi-hop-technology-01
@@ -123,16 +123,16 @@
       - {value: 753500000, unit: CAD}
 - id: multi-hop-wealth-03
   kind: multi_hop
-  question: "Which of Wealth Management's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much?"
-  answer: "Advisor Desktop Consolidation, forecast CAD 3.4 million over its approved budget of CAD 38.6 million."
+  question: "Which of Wealth Management's three transformation programmes is forecast furthest over its approved budget in Canadian dollars, and by how much do the three programmes' combined forecasts at completion exceed their combined approved budgets?"
+  answer: "Advisor Desktop Consolidation is furthest over; together the three are forecast CAD 3.2 million over their combined approved budgets."
   answer_doc: advisor-desktop-consolidation-status-report
   support_docs: [client-focused-reforms-sustainment-status-report, direct-investing-mobile-rebuild-status-report]
   persona_domain: wealth
-  working: "Advisor Desktop Consolidation: 42 - 38.6 = 3.4; Client Focused Reforms Sustainment: 9.6 - 9.8 = -0.2; Direct Investing Mobile Rebuild: 26.9 - 26.9 = 0."
+  working: "Advisor Desktop Consolidation: 42 - 38.6 = 3.4; Client Focused Reforms Sustainment: 9.6 - 9.8 = -0.2; Direct Investing Mobile Rebuild: 26.9 - 26.9 = 0. Net of the three = CAD 3.2 million; the furthest over is Advisor Desktop Consolidation."
   fictional: true
   expect:
     values:
-      - {value: 3400000, unit: CAD}
+      - {value: 3200000, unit: CAD}
     phrases:
       - {any_of: ["Advisor Desktop Consolidation"]}
 - id: multi-hop-retail-11
