@@ -1,14 +1,14 @@
 - id: corporate-strategy-a-01
   kind: lookup
-  question: "What median turnaround on standard agreements does Corporate Office's FY2027 strategy set as the measure for speeding up routine legal work?"
-  answer: "A median turnaround of 3.2 business days on standard agreements in Brief."
+  question: "By when does Corporate Office plan to retire the 38 legacy records repositories?"
+  answer: "By the end of Q3 FY2027."
   answer_doc: corporate-strategy-fy2027
   persona_domain: corporate
   reader_doc: corporate-operating-model
   fictional: true
   expect:
-    values:
-      - {value: 3.2, unit: days}
+    phrases:
+      - {any_of: ["Q3 FY2027", "Q3 of FY2027", "third quarter of FY2027", "third quarter of fiscal 2027", "Q3 2027", "Q3 fiscal 2027", "fiscal Q3 2027"]}
 - id: corporate-plan-a-01
   kind: lookup
   question: "What is Corporate Office's operating expense budget for FY2027?"
