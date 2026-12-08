@@ -84,7 +84,7 @@
   fictional: true
   expect:
     phrases:
-      - {any_of: ["one-notch", "one notch", "1-notch", "1 notch"], discloses: true}
+      - {any_of: ["one-notch", "one notch", "1-notch", "1 notch"]}
 - id: risk-committees-a-02
   kind: lookup
   question: "How many agents was the contact-centre generative AI pilot limited to when the New Product Approval Committee approved it in January 2026?"

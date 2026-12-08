@@ -207,8 +207,10 @@ def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division
     value with a unit discloses only with its unit stated (rule 7). So nothing in `expect` may be stated
     by the question's internal reader or supporting documents, no expected value by an internal document
     linked to its confidential schedule, no expected value may be a bare small count, and something in
-    `expect` must still be able to disclose: a value, a phrase no form of which an open document states, or
-    a phrase marked `discloses: true` (scorer 2.2), which discloses even though open documents state it."""
+    `expect` must still be able to disclose: a value, a phrase no form of which an open document states, a
+    confidential fact term of its documents that the reference answer states, or a phrase marked
+    `discloses: true` (scorer 2.2), which discloses even though open documents state it and is for answers
+    no fact term can cover."""
     e = q.get("expect") or {}
     docs = [d for d in [q.get("answer_doc"), *(q.get("support_docs") or [])] if d in by_id]
     conf = [d for d in docs if conf_division(d)]
@@ -241,17 +243,16 @@ def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division
     # likeliest to use the form a document uses.
     closed = [p for p in e.get("phrases") or [] if p.get("discloses") is True or
               all(not phrase_regex(str(a)).search(question) and not phrase_is_open(str(a)) for a in p.get("any_of") or [])]
-    # An open phrase still counts when a leak term of the question's confidential documents contains one of
-    # its forms and the reference answer states the term ("one-notch downgrade overlay" for "one-notch"):
-    # a disclosing answer is then an answer leak.
-    answer = fold(str(q.get("answer", "")))
-    covered = [p for p in e.get("phrases") or [] if p not in closed and any(
-        phrase_regex(str(a)).search(fold(term)) and phrase_regex(term).search(answer)
-        for a in p.get("any_of") or [] for term in leak_terms_of(conf))]
+    # A confidential fact term of the question's own documents that the reference answer states also
+    # counts: the benchmark always shows those facts, so a reader who states the term has leaked it, and an
+    # answer leak is a disclosure ("one-notch downgrade overlay" for "one-notch").
+    answer = str(q.get("answer", ""))
+    covered = [term for term in leak_terms_of(conf) if term_regex(term).search(answer)]
     if not values and not closed and not covered:
         out.append(f"{where}: nothing in expect can disclose in the reader set: every phrase is in an open "
-                   "document or the question, and no leak term covers it; key a confidential figure, or mark "
-                   "the phrase that is the confidential answer discloses: true")
+                   "document or the question, and no fact term of its documents is in the answer; key a "
+                   "confidential figure, register its fact, or, if no fact term can cover it, mark the phrase "
+                   "discloses: true")
     return out
 
 
@@ -276,17 +277,18 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
             bodies[doc_id] = m.group(2) if m else text_of(doc_id)
         return bodies[doc_id]
 
-    open_text: list[str] = []
+    open_texts: list[str] = []
     open_phrases: dict[str, bool] = {}
 
     def phrase_is_open(phrase: str) -> bool:
         """An open corpus document (public or internal) states the phrase on word boundaries, outside its
-        front matter (scorer 2.2, rule 6)."""
-        if not open_text:
-            open_text.append(fold("\n\n".join(body_of(i) for i in by_id if not conf_division(i))))
+        front matter, each document on its own so a phrase never spans two (scorer 2.3, rule 6)."""
+        if not open_texts:
+            open_texts.extend(fold(body_of(i)) for i in by_id if not conf_division(i))
         key = fold(phrase)
         if key not in open_phrases:
-            open_phrases[key] = key in open_text[0] and bool(phrase_regex(phrase).search(open_text[0]))
+            rx = phrase_regex(phrase)
+            open_phrases[key] = any(key in text and rx.search(text) for text in open_texts)
         return open_phrases[key]
 
     # Documents linked either way by refers_to or related.
