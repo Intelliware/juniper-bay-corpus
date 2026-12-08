@@ -55,8 +55,8 @@
   fictional: true
   expect:
     values:
-      - {value: 38, unit: days}
-      - {value: 47, unit: days}
+      - {value: 38, unit: calendar days}
+      - {value: 47, unit: calendar days}
 - id: hr-a-06
   kind: lookup
   question: "What is the approved budget of the Skills-Based Workforce Planning programme and how much had been spent by September 2026?"
@@ -112,8 +112,8 @@
   fictional: true
   expect:
     values:
-      - {value: 1, unit: days}
-      - {value: 2, unit: days}
+      - {value: 1, unit: business days}
+      - {value: 2, unit: business days}
 - id: hr-a-11
   kind: lookup
   question: "How often does the Human Resources Committee of the Board meet and what is its quorum?"

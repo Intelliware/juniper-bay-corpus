@@ -19,7 +19,7 @@
   fictional: true
   expect:
     values:
-      - {value: 38, unit: days}
+      - {value: 38, unit: calendar days}
 - id: sops-hr-tech-corp-03
   kind: lookup
   question: "In which situations must an external investigator be used for a workplace harassment case?"
@@ -97,7 +97,7 @@
   fictional: false
   expect:
     values:
-      - {value: 5, unit: days}
+      - {value: 5, unit: calendar days}
 - id: sops-hr-tech-corp-10
   kind: lookup
   question: "What happens to a privileged entitlement that a certifier has not reviewed by the end of the quarterly recertification campaign?"
@@ -118,5 +118,5 @@
   fictional: true
   expect:
     values:
-      - {value: 3, unit: days}
-      - {value: 5, unit: days}
+      - {value: 3, unit: business days}
+      - {value: 5, unit: business days}

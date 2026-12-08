@@ -97,7 +97,7 @@
   fictional: true
   expect:
     values:
-      - {value: 5, unit: days}
+      - {value: 5, unit: business days}
     phrases:
       - {any_of: ["Trade Checker"]}
 - id: sops-cwi-10

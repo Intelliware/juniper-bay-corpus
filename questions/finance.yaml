@@ -77,8 +77,8 @@
   fictional: true
   expect:
     values:
-      - {value: 4.5, unit: days}
-      - {value: 8.4, unit: days}
+      - {value: 4.5, unit: business days}
+      - {value: 8.4, unit: business days}
 - id: finance-08
   kind: lookup
   question: "What is the total approved budget for Finance Data Modernization and how much had been spent by September 2026?"

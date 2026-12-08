@@ -111,7 +111,7 @@
   fictional: true
   expect:
     values:
-      - {value: 16, unit: days}
+      - {value: 16, unit: calendar days}
     phrases:
       - {any_of: ["District Manager"]}
 - id: methods-retail-10

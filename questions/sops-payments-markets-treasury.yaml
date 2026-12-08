@@ -32,7 +32,7 @@
   fictional: true
   expect:
     values:
-      - {value: 26, unit: days}
+      - {value: 26, unit: calendar days}
       - {value: 14}
 - id: sops-pmt-04
   kind: lookup
@@ -103,7 +103,7 @@
   fictional: false
   expect:
     values:
-      - {value: 2, unit: days}
+      - {value: 2, unit: business days}
     phrases:
       - {any_of: ["observation shift"]}
       - {any_of: ["fallback"]}

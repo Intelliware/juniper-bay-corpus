@@ -206,7 +206,7 @@
   fictional: true
   expect:
     values:
-      - {value: 10, unit: days}
+      - {value: 10, unit: business days}
 - id: synonym-compliance-52
   kind: synonym
   question: "How often does the bank's in-house register of customer identification and beneficial-ownership checks re-examine foreign politically exposed clients?"
@@ -266,7 +266,7 @@
   fictional: true
   expect:
     values:
-      - {value: 20, unit: days}
+      - {value: 20, unit: business days}
 - id: synonym-corporate-52
   kind: synonym
   question: "For how many market sessions were trader phone calls absent on one desk, in the audit of the bank's hosted tool that archives and monitors licensed employees' conversations?"
@@ -278,7 +278,7 @@
   fictional: true
   expect:
     values:
-      - {value: 9, unit: days}
+      - {value: 9, unit: business days}
 - id: synonym-finance-51
   kind: synonym
   question: "Above what single-item amount will the bank's staff out-of-pocket reimbursement software block a submission that lacks proof of purchase?"

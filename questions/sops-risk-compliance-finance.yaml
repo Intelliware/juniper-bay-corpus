@@ -8,7 +8,7 @@
   fictional: true
   expect:
     values:
-      - {value: 27, unit: days}
+      - {value: 27, unit: calendar days}
 - id: sops-rcf-02
   kind: lookup
   question: "How quickly must a suspicious transaction report on a priority case be submitted once the decision to file has been made?"
@@ -86,7 +86,7 @@
   expect:
     values:
       - {value: 10000, unit: CAD}
-      - {value: 15, unit: days}
+      - {value: 15, unit: calendar days}
     phrases:
       - {any_of: ["24 consecutive hours", "24 hours", "24-hour"]}
 - id: sops-rcf-09

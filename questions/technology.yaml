@@ -75,7 +75,7 @@
   fictional: true
   expect:
     values:
-      - {value: 6, unit: days}
+      - {value: 6, unit: business days}
 - id: technology-a-08
   kind: lookup
   question: "What is the approved budget for the Zero Trust Security programme across phases 1 and 2?"

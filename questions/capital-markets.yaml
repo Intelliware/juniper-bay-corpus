@@ -54,7 +54,7 @@
   expect:
     values:
       - {value: 12, unit: "%"}
-      - {value: 2, unit: days}
+      - {value: 2, unit: business days}
 - id: capital-markets-a-06
   kind: lookup
   question: "What is the approved budget and the forecast at completion of the FRTB Implementation programme?"

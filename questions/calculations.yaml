@@ -94,7 +94,7 @@
     values:
       - {value: 750, unit: CAD}
       - {value: 450, unit: CAD}
-      - {value: 2, unit: days}
+      - {value: 2, unit: business days}
     tolerance: 0.001
 - id: calculation-retail-08
   kind: calculation

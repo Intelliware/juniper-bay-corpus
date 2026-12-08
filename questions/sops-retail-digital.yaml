@@ -106,7 +106,7 @@
   fictional: true
   expect:
     values:
-      - {value: 1, unit: days}
+      - {value: 1, unit: business days}
     phrases:
       - {any_of: ["Retail Credit Underwriter"]}
 - id: sops-retail-digital-11

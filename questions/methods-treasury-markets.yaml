@@ -104,7 +104,7 @@
   expect:
     values:
       - {value: 111.5, unit: "%"}
-      - {value: 10, unit: days}
+      - {value: 10, unit: business days}
 - id: methods-treasury-markets-09
   kind: lookup
   question: "What is the minimum survival horizon for the idiosyncratic liquidity stress scenario?"
