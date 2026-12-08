@@ -153,10 +153,12 @@ def render_expect(expect: dict, indent: str = "  ") -> list[str]:
         if expect.get(key):
             lines.append(f"{indent}  {key}:")
             lines += [f"{indent}    - {flow(v)}" for v in expect[key]]
-    if expect.get("phrases"):
-        lines.append(f"{indent}  phrases:")
-        for p in expect["phrases"]:
-            lines.append(f"{indent}    - {{any_of: [{', '.join(_q(s) for s in p['any_of'])}]}}")
+    for key in ("phrases", "superseded_phrases"):
+        if expect.get(key):
+            lines.append(f"{indent}  {key}:")
+            for p in expect[key]:
+                flag = f", discloses: {scalar(p['discloses'])}" if "discloses" in p else ""
+                lines.append(f"{indent}    - {{any_of: [{', '.join(_q(s) for s in p['any_of'])}]{flag}}}")
     if "absent_terms" in expect:
         lines.append(f"{indent}  absent_terms: [{', '.join(_q(s) for s in expect['absent_terms'])}]")
     if "tolerance" in expect:

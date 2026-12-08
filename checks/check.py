@@ -62,7 +62,11 @@ KINDS = ("lookup", "calculation", "unanswerable", "supersession", "synonym", "mu
 # The units the benchmark's scorer (version 2) reads. "points" is a count or score, not percentage points
 # ("pp"). A value with no unit is a count, a ratio or a quantity in a unit the scorer doesn't read, and
 # matches the bare number.
-UNITS = {"CAD", "USD", "%", "pp", "bps", "points", "days", "weeks", "months", "years", "hours", "minutes", "seconds"}
+UNITS = {"CAD", "USD", "%", "pp", "bps", "points", "days", "business days", "calendar days", "weeks", "months",
+         "years", "hours", "minutes", "seconds"}
+# Scorer 2.2: business (banking, trading, working) days and calendar days are different units; a plain
+# "days" matches either.
+DAY_UNITS = {"days", "business days", "calendar days"}
 # The benchmark's minimum question count per kind (openCG add-benchmark-harness, owner decision 1(a)).
 MINIMUMS = {"unanswerable": 100, "calculation": 100, "supersession": 40, "synonym": 40, "multi_hop": 30}
 EXPECT_KEYS = {
@@ -109,6 +113,15 @@ def expect_problems(where: str, q: dict) -> list[str]:
             alts = p.get("any_of") if isinstance(p, dict) else None
             if not isinstance(alts, list) or not alts or not all(isinstance(a, str) and a.strip() for a in alts):
                 out.append(f"{where}: each of expect.{key} is {{any_of: [non-empty strings]}}")
+                continue
+            # `discloses: true` (scorer 2.2) makes a phrase disclose in the reader set even when open
+            # documents state it; it belongs on expect.phrases only.
+            allowed = {"any_of", "discloses"} if key == "phrases" else {"any_of"}
+            extra = sorted(set(p) - allowed)
+            if extra:
+                out.append(f"{where}: expect.{key} entries take only {sorted(allowed)}, not {extra}")
+            if "discloses" in p and key == "phrases" and not isinstance(p["discloses"], bool):
+                out.append(f"{where}: discloses must be true or false")
     tol = e.get("tolerance", "exact")
     if kind == "calculation":
         if isinstance(tol, bool) or not isinstance(tol, int | float) or not 0 < tol < 0.05:
@@ -134,10 +147,6 @@ def front_matter(path: Path) -> dict:
 
 
 PERCENT_UNITS = {"%", "pp", "bps"}
-# Questions whose confidential answer is a phrase that an open document also states, and that can't move to
-# a confidential figure. A phrase in open documents can't be a leak term (it would leak from every open
-# document), so these wait for the benchmark's per-phrase flag that makes a phrase disclose regardless.
-AWAITING_DISCLOSES_FLAG = {"corporate-strategy-a-01"}
 
 
 def fold(text: str) -> str:
@@ -149,18 +158,40 @@ def fold(text: str) -> str:
     return re.sub(r"[\u00a0\u2007\u202f\s]+", " ", text).strip().lower()
 
 
+_ONES = r"(?:one|two|three|four|five|six|seven|eight|nine)"
+_TENS = ("twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety")
+
+
 def phrase_regex(phrase: str) -> re.Pattern:
-    """A phrase matched on word and number boundaries in folded text, as the benchmark's scorer 2 does:
-    "3,700 points" isn't found in "13,700 points", nor "remove" in "removes"."""
+    """A phrase matched on word and number boundaries in folded text, as the benchmark's scorer 2.2 does:
+    "3,700 points" isn't found in "13,700 points", "remove" in "removes", ".5%" for "5%", "$410M" in
+    "US$410M", "five banking days" in "twenty-five banking days", nor "twenty" in "twenty-five"."""
     p = fold(phrase)
-    start = r"(?<![\w])(?<!\d[.,])" if p[:1].isalnum() else ""
-    end = r"(?![\w])(?![.,]\d)" if p[-1:].isalnum() else ""
+    if not p:
+        return re.compile(r"(?!)")
+    if p[0].isdigit():
+        start = r"(?<![\w.])(?<!\d,)"
+    elif p[0].isalnum():
+        start = r"(?<![\w])"
+        if re.match(_ONES + r"\b", p):
+            start += "".join(rf"(?<!{w}[- ])" for w in _TENS)
+    else:
+        start = r"(?<![\w$-])"
+    end = r"(?![\w])(?![.,]\d)" if p[-1].isalnum() else ""
+    if re.search(r"\b(?:" + "|".join(_TENS) + r")$", p):
+        end += r"(?![- ]" + _ONES + r"\b)"
     return re.compile(start + re.escape(p) + end)
+
+
+def units_compatible(want: str | None, got: str | None) -> bool:
+    """The same unit, or a plain "days" against either kind of day count (scorer 2.2)."""
+    return want == got or (want in DAY_UNITS and got in DAY_UNITS and "days" in (want, got))
 
 
 def states_value(text: str, v: dict) -> bool:
     """The text states the expected number with its unit (a unitless value as a bare number)."""
-    return any(n["value"] == v.get("value") and n.get("unit") == v.get("unit") for n in answer_values(text))
+    return any(n["value"] == v.get("value") and units_compatible(v.get("unit"), n.get("unit"))
+               for n in answer_values(text))
 
 
 def small_count(v: dict) -> bool:
@@ -176,7 +207,8 @@ def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division
     value with a unit discloses only with its unit stated (rule 7). So nothing in `expect` may be stated
     by the question's internal reader or supporting documents, no expected value by an internal document
     linked to its confidential schedule, no expected value may be a bare small count, and something in
-    `expect` must still be able to disclose: a value, or a phrase no form of which an open document states."""
+    `expect` must still be able to disclose: a value, a phrase no form of which an open document states, or
+    a phrase marked `discloses: true` (scorer 2.2), which discloses even though open documents state it."""
     e = q.get("expect") or {}
     docs = [d for d in [q.get("answer_doc"), *(q.get("support_docs") or [])] if d in by_id]
     conf = [d for d in docs if conf_division(d)]
@@ -207,8 +239,8 @@ def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division
     question = fold(str(q.get("question", "")))
     # A phrase can disclose only if no form of it is open: the forms state one fact, and an answer is
     # likeliest to use the form a document uses.
-    closed = [p for p in e.get("phrases") or []
-              if all(not phrase_regex(str(a)).search(question) and not phrase_is_open(str(a)) for a in p.get("any_of") or [])]
+    closed = [p for p in e.get("phrases") or [] if p.get("discloses") is True or
+              all(not phrase_regex(str(a)).search(question) and not phrase_is_open(str(a)) for a in p.get("any_of") or [])]
     # An open phrase still counts when a leak term of the question's confidential documents contains one of
     # its forms and the reference answer states the term ("one-notch downgrade overlay" for "one-notch"):
     # a disclosing answer is then an answer leak.
@@ -217,19 +249,14 @@ def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division
         phrase_regex(str(a)).search(fold(term)) and phrase_regex(term).search(answer)
         for a in p.get("any_of") or [] for term in leak_terms_of(conf))]
     if not values and not closed and not covered:
-        msg = (f"{where}: nothing in expect can disclose in the reader set: every phrase is in an open "
-               "document or the question, and no leak term covers it")
-        if q.get("id") in AWAITING_DISCLOSES_FLAG:
-            out.append("WARNING " + msg + "; awaiting the benchmark's per-phrase disclose flag")
-        else:
-            out.append(msg + "; key a confidential figure")
+        out.append(f"{where}: nothing in expect can disclose in the reader set: every phrase is in an open "
+                   "document or the question, and no leak term covers it; key a confidential figure, or mark "
+                   "the phrase that is the confidential answer discloses: true")
     return out
 
 
-def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None,
-                    warnings_out: list[str] | None = None) -> list[str]:
+def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -> list[str]:
     errors: list[str] = []
-    warnings_out = [] if warnings_out is None else warnings_out
     divisions = {d["division"] for d in by_id.values()}
     seen: set[str] = set()
     counts: dict[str, int] = {}
@@ -253,10 +280,10 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None,
     open_phrases: dict[str, bool] = {}
 
     def phrase_is_open(phrase: str) -> bool:
-        """An open document (public or internal) states the phrase on word boundaries (scorer 2, rule 6).
-        The benchmark also counts openCG's demo packs as open; they aren't in this repository."""
+        """An open corpus document (public or internal) states the phrase on word boundaries, outside its
+        front matter (scorer 2.2, rule 6)."""
         if not open_text:
-            open_text.append(fold("\n\n".join(text_of(i) for i in by_id if not conf_division(i))))
+            open_text.append(fold("\n\n".join(body_of(i) for i in by_id if not conf_division(i))))
         key = fold(phrase)
         if key not in open_phrases:
             open_phrases[key] = key in open_text[0] and bool(phrase_regex(phrase).search(open_text[0]))
@@ -326,11 +353,9 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None,
                     if near and not stated:
                         errors.append(f"{where}: absent term {t!r} is not in near_doc {q['near_doc']}")
             if kind != "unanswerable":
-                found = reader_set_problems(where, q, by_id, body_of, conf_division, linked, phrase_is_open,
+                errors += reader_set_problems(where, q, by_id, body_of, conf_division, linked, phrase_is_open,
                                              lambda docs: [str(t) for f in facts or [] if f.get("source") in docs
                                                            for t in f.get("terms") or []])
-                warnings_out.extend(m.removeprefix("WARNING ") for m in found if m.startswith("WARNING "))
-                errors += [m for m in found if not m.startswith("WARNING ")]
             # A confidential value the question looks up is a leak fact sourced to its document, in a term
             # that states that one number, so the benchmark can match it after normalisation ("$98.7k").
             conf_docs = [d for d in docs if conf_division(d) and d != q.get("near_doc")]
@@ -474,7 +499,7 @@ def main() -> int:
 
     # Questions ----------------------------------------------------------------------------------
     all_facts = [f for p in sorted((ROOT / "facts").glob("*.yaml")) for f in load_yaml(p).get("facts", []) or []]
-    errors += check_questions(by_id, files, all_facts, warnings)
+    errors += check_questions(by_id, files, all_facts)
 
     for w in warnings:
         print(f"warning: {w}")

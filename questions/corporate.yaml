@@ -8,7 +8,7 @@
   fictional: true
   expect:
     phrases:
-      - {any_of: ["Q3 FY2027", "Q3 of FY2027", "third quarter of FY2027", "third quarter of fiscal 2027", "Q3 2027", "Q3 fiscal 2027", "fiscal Q3 2027"]}
+      - {any_of: ["Q3 FY2027", "Q3 of FY2027", "third quarter of FY2027", "third quarter of fiscal 2027", "Q3 2027", "Q3 fiscal 2027", "fiscal Q3 2027"], discloses: true}
 - id: corporate-plan-a-01
   kind: lookup
   question: "What is Corporate Office's operating expense budget for FY2027?"
