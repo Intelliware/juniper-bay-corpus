@@ -59,10 +59,13 @@ EVENT_TYPES = {"minutes", "quarterly-review", "incident-review", "audit-report",
                "business-plan", "strategy", "public-disclosure", "third-party-assessment"}
 PAST = {"holds": "held", "gives": "gave", "lists": "listed", "sets out": "set out", "sets": "set"}
 NOW_CLAIM = re.compile(r"\bThis schedule (holds|gives|lists|sets out|sets) (?:the )?(?:current )?", re.I)
-# A digit, or a number word the benchmark reads as a quantity ("one year"): a label with one would give a
-# leak term two numbers, which the benchmark can't match after normalisation.
-HAS_NUMBER = re.compile(r"\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve)\s+"
-                        r"(?:years?|months?|weeks?|days?|hours?|minutes?|percent|points?|basis)\b", re.I)
+# A digit, or a number word the benchmark's scorer 2 reads as a quantity (any of two to ninety-nine, or
+# "one" before a unit, spaced or hyphenated: "one year", "three-year"): a label with one would give a leak
+# term two numbers, which the benchmark can't match after normalisation.
+HAS_NUMBER = re.compile(r"\d|\b(?:two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|"
+                        r"fifteen|sixteen|seventeen|eighteen|nineteen|twenty|thirty|forty|fifty|sixty|seventy|"
+                        r"eighty|ninety)\b|\bone[\s-]+(?:years?|months?|weeks?|days?|hours?|minutes?|seconds?|"
+                        r"percent|points?|basis)\b", re.I)
 SENTENCE = re.compile(r"(?<=\.)\s+(?=[A-Z*])")
 
 

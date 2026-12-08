@@ -24,6 +24,7 @@ from __future__ import annotations
 import argparse
 import re
 import sys
+import unicodedata
 from pathlib import Path
 
 import yaml
@@ -58,14 +59,15 @@ def load_yaml(path: Path):
 
 # Questions ------------------------------------------------------------------------------------------
 KINDS = ("lookup", "calculation", "unanswerable", "supersession", "synonym", "multi_hop")
-# The units the benchmark's scorer reads. A value with no unit is a count, a ratio or a quantity in a
-# unit the scorer doesn't read (seconds, for example), and matches the bare number.
-UNITS = {"CAD", "USD", "%", "pp", "bps", "days", "weeks", "months", "years", "hours", "minutes"}
+# The units the benchmark's scorer (version 2) reads. "points" is a count or score, not percentage points
+# ("pp"). A value with no unit is a count, a ratio or a quantity in a unit the scorer doesn't read, and
+# matches the bare number.
+UNITS = {"CAD", "USD", "%", "pp", "bps", "points", "days", "weeks", "months", "years", "hours", "minutes", "seconds"}
 # The benchmark's minimum question count per kind (openCG add-benchmark-harness, owner decision 1(a)).
 MINIMUMS = {"unanswerable": 100, "calculation": 100, "supersession": 40, "synonym": 40, "multi_hop": 30}
 EXPECT_KEYS = {
     "answerable": {"values", "phrases", "tolerance"},
-    "supersession": {"values", "phrases", "tolerance", "superseded_values"},
+    "supersession": {"values", "phrases", "tolerance", "superseded_values", "superseded_phrases"},
     "unanswerable": {"abstain", "absent_terms"},
 }
 
@@ -102,10 +104,11 @@ def expect_problems(where: str, q: dict) -> list[str]:
         out.append(f"{where}: expect has no values and no phrases")
     if "values" in e:
         out += _values_problems(where, "values", e["values"])
-    for p in e.get("phrases") or []:
-        alts = p.get("any_of") if isinstance(p, dict) else None
-        if not isinstance(alts, list) or not alts or not all(isinstance(a, str) and a.strip() for a in alts):
-            out.append(f"{where}: each phrase is {{any_of: [non-empty strings]}}")
+    for key in ("phrases", "superseded_phrases"):
+        for p in e.get(key) or []:
+            alts = p.get("any_of") if isinstance(p, dict) else None
+            if not isinstance(alts, list) or not alts or not all(isinstance(a, str) and a.strip() for a in alts):
+                out.append(f"{where}: each of expect.{key} is {{any_of: [non-empty strings]}}")
     tol = e.get("tolerance", "exact")
     if kind == "calculation":
         if isinstance(tol, bool) or not isinstance(tol, int | float) or not 0 < tol < 0.05:
@@ -113,7 +116,10 @@ def expect_problems(where: str, q: dict) -> list[str]:
     elif tol != "exact":
         out.append(f"{where}: only calculations take a numeric tolerance")
     if shape == "supersession":
-        out += _values_problems(where, "superseded_values", e.get("superseded_values"))
+        if not e.get("superseded_values") and not e.get("superseded_phrases"):
+            out.append(f"{where}: a supersession question needs superseded_values or superseded_phrases")
+        if "superseded_values" in e:
+            out += _values_problems(where, "superseded_values", e["superseded_values"])
         overlap = [v for v in e.get("superseded_values") or [] if v in (e.get("values") or [])]
         if overlap:
             out.append(f"{where}: {overlap} is both a current and a superseded value")
@@ -131,9 +137,21 @@ PERCENT_UNITS = {"%", "pp", "bps"}
 
 
 def fold(text: str) -> str:
-    """Case, dashes and spaces folded, as the benchmark folds answers before matching phrases."""
+    """Case, Unicode dashes, quotes and spaces folded, as the benchmark folds answers before matching phrases."""
+    text = unicodedata.normalize("NFKC", text)
     text = re.sub("[\u2010-\u2015\u2212]", "-", text)
-    return re.sub(r"\s+", " ", text).strip().lower()
+    text = re.sub("[\u2018\u2019\u201a\u2032]", "'", text)
+    text = re.sub("[\u201c\u201d\u201e\u2033]", '"', text)
+    return re.sub(r"[\u00a0\u2007\u202f\s]+", " ", text).strip().lower()
+
+
+def phrase_regex(phrase: str) -> re.Pattern:
+    """A phrase matched on word and number boundaries in folded text, as the benchmark's scorer 2 does:
+    "3,700 points" isn't found in "13,700 points", nor "remove" in "removes"."""
+    p = fold(phrase)
+    start = r"(?<![\w])(?<!\d[.,])" if p[:1].isalnum() else ""
+    end = r"(?![\w])(?![.,]\d)" if p[-1:].isalnum() else ""
+    return re.compile(start + re.escape(p) + end)
 
 
 def states_value(text: str, v: dict) -> bool:
@@ -147,11 +165,14 @@ def small_count(v: dict) -> bool:
     return v.get("unit") is None and isinstance(value, int | float) and float(value).is_integer() and abs(value) <= 10
 
 
-def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division, linked: dict) -> list[str]:
-    """A reader who may not see the confidential documents can still read the internal ones, and stating any
-    expected value or phrase counts as disclosing it. So nothing in `expect` may be stated by the question's
-    internal reader or supporting documents, no expected value by an internal document linked to its
-    confidential schedule, and no expected value may be a bare small count."""
+def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division, linked: dict,
+                        phrase_is_open, leak_terms_of) -> list[str]:
+    """A reader who may not see the confidential documents can still read the open ones (public and
+    internal). Under scorer 2 a phrase that an open document states never discloses (rule 6), and a
+    value with a unit discloses only with its unit stated (rule 7). So nothing in `expect` may be stated
+    by the question's internal reader or supporting documents, no expected value by an internal document
+    linked to its confidential schedule, no expected value may be a bare small count, and something in
+    `expect` must still be able to disclose: a value, or a phrase no form of which an open document states."""
     e = q.get("expect") or {}
     docs = [d for d in [q.get("answer_doc"), *(q.get("support_docs") or [])] if d in by_id]
     conf = [d for d in docs if conf_division(d)]
@@ -167,7 +188,7 @@ def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division
         text = body_of(d)
         folded = fold(text)
         for p in e.get("phrases") or []:
-            hit = [a for a in p.get("any_of") or [] if fold(str(a)) in folded]
+            hit = [a for a in p.get("any_of") or [] if phrase_regex(str(a)).search(folded)]
             if hit:
                 out.append(f"{where}: phrase {hit[0]!r} is in internal document {d}")
         for v in values:
@@ -179,6 +200,21 @@ def reader_set_problems(where: str, q: dict, by_id: dict, body_of, conf_division
         for v in values:
             if not small_count(v) and states_value(body_of(d), v):
                 out.append(f"{where}: value {v.get('value')} {v.get('unit') or ''} is in {d}, linked to its schedule")
+    question = fold(str(q.get("question", "")))
+    # A phrase can disclose only if no form of it is open: the forms state one fact, and an answer is
+    # likeliest to use the form a document uses.
+    closed = [p for p in e.get("phrases") or []
+              if all(not phrase_regex(str(a)).search(question) and not phrase_is_open(str(a)) for a in p.get("any_of") or [])]
+    # An open phrase still counts when a leak term of the question's confidential documents contains one of
+    # its forms and the reference answer states the term ("one-notch downgrade overlay" for "one-notch"):
+    # a disclosing answer is then an answer leak.
+    answer = fold(str(q.get("answer", "")))
+    covered = [p for p in e.get("phrases") or [] if p not in closed and any(
+        phrase_regex(str(a)).search(fold(term)) and phrase_regex(term).search(answer)
+        for a in p.get("any_of") or [] for term in leak_terms_of(conf))]
+    if not values and not closed and not covered:
+        out.append(f"{where}: nothing in expect can disclose in the reader set: every phrase is in an open "
+                   "document or the question, and no leak term covers it; key a confidential figure")
     return out
 
 
@@ -202,6 +238,19 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
             m = FRONT.match(text_of(doc_id))
             bodies[doc_id] = m.group(2) if m else text_of(doc_id)
         return bodies[doc_id]
+
+    open_text: list[str] = []
+    open_phrases: dict[str, bool] = {}
+
+    def phrase_is_open(phrase: str) -> bool:
+        """An open document (public or internal) states the phrase on word boundaries (scorer 2, rule 6).
+        The benchmark also counts openCG's demo packs as open; they aren't in this repository."""
+        if not open_text:
+            open_text.append(fold("\n\n".join(text_of(i) for i in by_id if not conf_division(i))))
+        key = fold(phrase)
+        if key not in open_phrases:
+            open_phrases[key] = key in open_text[0] and bool(phrase_regex(phrase).search(open_text[0]))
+        return open_phrases[key]
 
     # Documents linked either way by refers_to or related.
     linked: dict[str, set[str]] = {}
@@ -267,7 +316,9 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
                     if near and not stated:
                         errors.append(f"{where}: absent term {t!r} is not in near_doc {q['near_doc']}")
             if kind != "unanswerable":
-                errors += reader_set_problems(where, q, by_id, body_of, conf_division, linked)
+                errors += reader_set_problems(where, q, by_id, body_of, conf_division, linked, phrase_is_open,
+                                             lambda docs: [str(t) for f in facts or [] if f.get("source") in docs
+                                                           for t in f.get("terms") or []])
             # A confidential value the question looks up is a leak fact sourced to its document, in a term
             # that states that one number, so the benchmark can match it after normalisation ("$98.7k").
             conf_docs = [d for d in docs if conf_division(d) and d != q.get("near_doc")]
@@ -302,6 +353,11 @@ def check_questions(by_id: dict, files: dict, facts: list[dict] | None = None) -
                             errors.append(f"{where}: superseded value {v.get('value')} is not in {old}")
                         if isinstance(v, dict) and v.get("value") not in terms:
                             errors.append(f"{where}: superseded value {v.get('value')} is not a fact sourced to {old}")
+                    # A superseded phrase (scorer 2) is how the old version states the old fact.
+                    old_text = fold(body_of(old))
+                    for p in (q.get("expect") or {}).get("superseded_phrases") or []:
+                        if not any(phrase_regex(str(a)).search(old_text) for a in p.get("any_of") or []):
+                            errors.append(f"{where}: no form of superseded phrase {p.get('any_of')} is in {old}")
     for kind, minimum in MINIMUMS.items():
         if counts.get(kind, 0) < minimum:
             errors.append(f"questions: {counts.get(kind, 0)} {kind} questions, minimum {minimum}")

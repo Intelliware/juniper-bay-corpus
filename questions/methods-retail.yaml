@@ -134,10 +134,9 @@
   reader_doc: collections-roll-rate-and-treatment
   fictional: true
   expect:
-    values:
-      - {value: 3, unit: days}
     phrases:
       - {any_of: ["segment 3"]}
+      - {any_of: ["3 days past due", "three days past due", "day 3 past due", "3rd day past due"]}
 - id: methods-retail-12
   kind: lookup
   question: "At what share of monthly new uninsured mortgage volume above 4.5 times income does the loan-to-income early warning apply?"

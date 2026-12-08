@@ -276,7 +276,7 @@ facts:
     classification: "confidential:treasury"
     domain: treasury
     terms:
-      - "Base CPR, three-year fixed rate: 9.3%"
+      - "Base CPR, shortest fixed term: 9.3%"
     source: mortgage-prepayment-model-parameters
   - id: key-methods-treasury-markets-13-0-07-single
     statement: "The rising-rate deposit beta for retail chequing is 0.07."

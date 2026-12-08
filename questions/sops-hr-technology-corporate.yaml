@@ -69,15 +69,14 @@
       - {value: 540, unit: days}
 - id: sops-hr-tech-corp-07
   kind: lookup
-  question: "Who must approve a ransom payment in a cyber incident?"
-  answer: "The President and Chief Executive Officer and the Chair of the Risk Committee of the Board, after Legal completes sanctions screening."
+  question: "During a Severity 1 cyber incident, within how many minutes of declaration must the Chief Information Security Officer brief the Executive Committee?"
+  answer: "Within 96 minutes of declaration, and then at each decision point."
   answer_doc: sop-cyber-incident-response
   persona_domain: technology
   fictional: true
   expect:
-    phrases:
-      - {any_of: ["Chief Executive Officer", "President and CEO"]}
-      - {any_of: ["Chair of the Risk Committee"]}
+    values:
+      - {value: 96, unit: minutes}
 - id: sops-hr-tech-corp-08
   kind: lookup
   question: "Who can approve a first due-date extension for a medium or low-rated audit issue, and who is needed for a high-rated issue?"

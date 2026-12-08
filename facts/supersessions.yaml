@@ -967,14 +967,14 @@ facts:
   classification: confidential:treasury
   domain: treasury
   terms:
-  - 'Retail chequing, one-year tranche weight: 18%'
+  - 'Retail chequing: 18%'
   source: non-maturity-deposit-model-parameters-v1
 - id: non-maturity-deposit-model-parameters-v1-retail-chequing-five-year-tranche-weight
   statement: From 2025-10-01 until 2026-04-01, the retail chequing, five-year tranche weight was 35% (now 40%).
   classification: confidential:treasury
   domain: treasury
   terms:
-  - 'Retail chequing, five-year tranche weight: 35%'
+  - 'Retail chequing: 35%'
   source: non-maturity-deposit-model-parameters-v1
 - id: next-best-action-scoring-parameters-v1-overall-marketing-contact-cap
   statement: From 2025-12-15 until 2026-06-15, the overall marketing contact cap was 5 marketing contacts per client in a

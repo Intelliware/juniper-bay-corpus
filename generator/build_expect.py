@@ -5,9 +5,10 @@
 
 For every question with no `expect` block, it:
 - sets `kind: lookup` when the question has no kind;
-- generates `expect.values` from every number in the answer, with its unit, as the benchmark's
-  scorer reads units (CAD, USD, %, pp, bps, days, weeks, months, years, hours, minutes,
-  or none for a count or a unit the scorer doesn't read, such as seconds);
+- generates `expect.values` from every number in the answer, digits or words ("three"; "one" only
+  before a unit), with its unit, as the benchmark's scorer (version 2) reads units (CAD, USD, %, pp,
+  bps, points, days, weeks, months, years, hours, minutes, seconds, or none for a count or a unit the
+  scorer doesn't read);
 - gives calculations a relative tolerance of 0.001.
 
 The proposal is a starting point, not the answer key. Review every question by hand afterwards:
@@ -32,20 +33,31 @@ ROOT = Path(__file__).resolve().parent.parent
 CALC_TOLERANCE = 0.001
 
 SCALES = {"thousand": 1e3, "k": 1e3, "million": 1e6, "mn": 1e6, "m": 1e6, "billion": 1e9, "bn": 1e9}
-# (pattern after the number, unit) in the order the scorer tries them.
+# (pattern after the number, unit) in the order the benchmark's scorer (version 2) tries them.
 UNITS = [
-    (r"percentage\s+points?|pp\b|points?\b", "pp"),
+    (r"percentage\s+points?|pp\b", "pp"),
     (r"basis\s+points?|bps\b|bp\b", "bps"),
+    (r"points?\b|pts?\b", "points"),  # a count or score, never percentage points
     (r"%|per\s*cent\b|percent\b", "%"),
-    (r"(?:business\s+|calendar\s+)?days?\b", "days"),
+    (r"seconds?\b|secs?\b|s\b", "seconds"),
+    (r"(?:business|calendar|banking|trading|working)[\s-]+days?\b|days?\b", "days"),
     (r"weeks?\b", "weeks"),
     (r"months?\b", "months"),
     (r"years?\b", "years"),
     (r"hours?\b", "hours"),
-    (r"minutes?\b|-minute\b", "minutes"),
+    (r"minutes?\b", "minutes"),
     (r"CAD\b", "CAD"),
     (r"USD\b", "USD"),
 ]
+ONES = {"one": 1, "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8, "nine": 9}
+TEENS = {"ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14, "fifteen": 15, "sixteen": 16,
+         "seventeen": 17, "eighteen": 18, "nineteen": 19}
+TENS = {"twenty": 20, "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80, "ninety": 90}
+WORDS = {**ONES, **TEENS, **TENS}
+# Number words count anywhere, two to ninety-nine with compounds ("twenty-four"); "one" only before a
+# unit or scale word, since in prose it is almost always a pronoun ("one of the").
+WORD_NUM = (r"\b(?:(?:" + "|".join(TENS) + r")(?:[-\s](?:" + "|".join(ONES) + r"))?"
+            r"|" + "|".join(TEENS) + r"|" + "|".join(ONES) + r")\b")
 MONTHS = (
     "january|february|march|april|may|june|july|august|september|october|november|december|"
     "jan|feb|mar|apr|jun|jul|aug|sep|sept|oct|nov|dec"
@@ -63,10 +75,16 @@ NOISE = [
 ]
 NUMBER = re.compile(
     r"(?P<pre>CAD|C\$|US\$|USD|\$)?\s?"
-    r"(?P<num>\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?)"
+    r"(?P<num>\d{1,3}(?:,\d{3})+(?:\.\d+)?|\d+(?:\.\d+)?|" + WORD_NUM + r")"
     r"(?:\s?(?P<scale>thousand|million|billion|mn|bn|k|m)\b)?",
     re.I,
 )
+
+
+def word_value(raw: str) -> int | None:
+    """The value of a number word or compound ("seven", "twenty-four"); None for digits."""
+    parts = re.split(r"[-\s]+", raw.lower())
+    return sum(WORDS[p] for p in parts) if all(p in WORDS for p in parts) else None
 
 
 def answer_values(text: str) -> list[dict]:
@@ -75,21 +93,29 @@ def answer_values(text: str) -> list[dict]:
         text = rx.sub(" ", text)
     out: list[dict] = []
     for m in NUMBER.finditer(text):
-        raw = m.group("num").replace(",", "")
-        scale = SCALES.get((m.group("scale") or "").lower(), 1.0)
+        words = word_value(m.group("num"))
+        raw = str(words) if words is not None else m.group("num").replace(",", "")
+        scale_word = (m.group("scale") or "").lower()
+        scale = SCALES.get(scale_word, 1.0)
         value = float(raw) * scale
         pre = (m.group("pre") or "").upper()
         unit = None
         rest = text[m.end():].lstrip()
+        if rest.startswith("-") and rest[1:2].isalpha():  # "2-day", "two-business-day"
+            rest = rest[1:]
         for pattern, name in UNITS:
             if re.match(pattern, rest, re.I):
                 unit = name
                 break
+        if words == 1 and not (unit or scale_word):
+            continue  # "one" is a pronoun unless a unit or scale word follows
+        if unit == "seconds" and re.fullmatch(r"(19|20)\d0", raw) and text[m.end():m.end() + 1].lower() == "s":
+            unit = None  # "the 1990s" is a decade
         if pre in ("CAD", "C$", "$"):
             unit = "CAD"
         elif pre in ("USD", "US$"):
             unit = "USD"
-        if unit is None and not scale and "." not in raw and 1900 <= value <= 2100:
+        if unit is None and not scale_word and "." not in raw and "," not in m.group("num") and 1900 <= value <= 2100:
             continue  # a year
         if value == int(value) and not ("." in raw and scale == 1.0):
             value = int(value)
