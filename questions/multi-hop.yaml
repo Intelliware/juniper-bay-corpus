@@ -202,7 +202,7 @@
 - id: multi-hop-wealth-12
   kind: multi_hop
   question: "Direct Investing's FY2026 trade-error losses: by what percentage must annual losses fall to meet the post-launch target set for the Direct Investing Mobile Rebuild, and by what percentage did the FY2026 total exceed four quarters of the quarterly trade-error tolerance? Give both to one decimal place."
-  answer: "FY2026 losses of CAD 4.2 million must fall by 64.3% to reach the CAD 1.5 million target, and they were 16.7% above four quarters of the CAD 0.9 million tolerance."
+  answer: "FY2026 losses must fall by 64.3% to reach the post-launch target, and they were 16.7% above a full year of the quarterly tolerance."
   answer_doc: wealth-quarterly-review-fy2026-q4
   support_docs: [direct-investing-mobile-rebuild-status-report, wealth-quarterly-review-fy2026-q2]
   persona_domain: wealth
@@ -399,7 +399,7 @@
 - id: multi-hop-finance-12
   kind: multi_hop
   question: "If Juniper Bay pays the newly approved quarterly common dividend in all four quarters of FY2027, what is the lowest diluted EPS, to the cent, that keeps the dividend payout ratio (as the bank defines it) within Finance's current planning payout ceiling?"
-  answer: "Four dividends of CAD 1.06 are CAD 4.24 a share; with payout defined as dividends per share over diluted EPS and a 73.5% ceiling, diluted EPS must be at least CAD 5.77."
+  answer: "Diluted EPS must be at least CAD 5.77: a year of the new quarterly dividend is CAD 4.24 a share, and the payout ceiling is 73.5%."
   answer_doc: dividend-capacity-parameters
   support_docs: [fy2026-q4-earnings-release, financial-kpi-definitions]
   persona_domain: finance
