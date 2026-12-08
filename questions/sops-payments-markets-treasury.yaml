@@ -102,8 +102,9 @@
   persona_domain: internal
   fictional: false
   expect:
+    values:
+      - {value: 2, unit: days}
     phrases:
-      - {any_of: ["two-business-day", "two business day", "2-business-day", "2 business day", "two-day lookback", "2-day lookback"]}
       - {any_of: ["observation shift"]}
       - {any_of: ["fallback"]}
 - id: sops-pmt-10

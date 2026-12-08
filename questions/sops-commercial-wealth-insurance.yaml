@@ -96,8 +96,9 @@
   persona_domain: internal
   fictional: true
   expect:
+    values:
+      - {value: 5, unit: days}
     phrases:
-      - {any_of: ["five banking days", "5 banking days"]}
       - {any_of: ["Trade Checker"]}
 - id: sops-cwi-10
   kind: lookup

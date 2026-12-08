@@ -26,7 +26,7 @@
   fictional: true
   expect:
     values:
-      - {value: 29}
+      - {value: 29, unit: seconds}
 - id: synonym-technology-03
   kind: synonym
   question: "How long may the engine that decides consumer borrowing requests automatically stay down in a major outage before it must be running again?"
@@ -74,7 +74,7 @@
   fictional: true
   expect:
     values:
-      - {value: 47}
+      - {value: 47, unit: seconds}
 - id: synonym-technology-14
   kind: synonym
   question: "At most, how much recent work may the investment dealer's bookkeeping and settlement system lose in a major outage?"
@@ -86,7 +86,7 @@
   fictional: true
   expect:
     values:
-      - {value: 71}
+      - {value: 71, unit: seconds}
 - id: synonym-technology-16
   kind: synonym
   question: "How long may the system the fund-management arm uses to place and pre-check trades stay down in a major outage before it must be running again?"
@@ -145,8 +145,8 @@
   system: Switchyard
   fictional: true
   expect:
-    phrases:
-      - {any_of: ["8 seconds", "eight seconds", "8-second", "eight-second"]}
+    values:
+      - {value: 8, unit: seconds}
 - id: synonym-technology-26
   kind: synonym
   question: "How long may the platform that processes card sales for the bank's business customers' shops stay down in a major outage before it must be running again?"

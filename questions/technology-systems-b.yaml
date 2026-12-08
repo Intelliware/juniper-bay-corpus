@@ -18,8 +18,8 @@
   reader_doc: lynx-gateway-runbook
   fictional: true
   expect:
-    phrases:
-      - {any_of: ["10 seconds", "ten seconds", "10-second", "ten-second"]}
+    values:
+      - {value: 10, unit: seconds}
 - id: technology-systems-b-03
   kind: lookup
   question: "Did Beacon, the fraud detection platform, meet its recovery time objective in its last recovery test, and how long did recovery take?"
@@ -98,7 +98,7 @@
   fictional: true
   expect:
     values:
-      - {value: 24}
+      - {value: 24, unit: seconds}
 - id: technology-systems-b-10
   kind: lookup
   question: "What recovery time objective applies to Breakwater, the sanctions screening engine?"

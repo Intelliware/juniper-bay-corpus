@@ -108,7 +108,7 @@
   expect:
     phrases:
       - {any_of: ["Helm"]}
-      - {any_of: ["remove", "revoke"]}
+      - {any_of: ["remove", "removes", "removed", "removal", "revoke", "revokes", "revoked", "revocation"]}
 - id: sops-hr-tech-corp-11
   kind: lookup
   question: "How soon must custodians acknowledge a litigation hold notice, and when is it escalated to their manager?"

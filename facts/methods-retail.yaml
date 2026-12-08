@@ -538,7 +538,7 @@ facts:
     statement: "The service level target for the cards queue is 80% of calls answered in 30 seconds."
     classification: "confidential:retail"
     domain: retail
-    terms: ["80% of calls answered in 30 seconds"]
+    terms: ["80% of calls answered in 30 seconds", "calls answered in 30 seconds"]
     source: contact-centre-staffing-parameters
   - id: cc-sl-fraud
     statement: "The service level target for the lost and stolen cards and fraud queue is 90% of calls answered in 20 seconds."

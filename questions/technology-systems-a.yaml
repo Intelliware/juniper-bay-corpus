@@ -19,7 +19,7 @@
   fictional: true
   expect:
     values:
-      - {value: 37}
+      - {value: 37, unit: seconds}
 - id: technology-systems-a-03
   kind: lookup
   question: "Did Keelson meet its recovery time objective in its last recovery test, and how long did recovery take?"
@@ -64,7 +64,7 @@
   fictional: true
   expect:
     values:
-      - {value: 73}
+      - {value: 73, unit: seconds}
 - id: technology-systems-a-07
   kind: lookup
   question: "How long did Quay take to recover in its last recovery test?"
@@ -86,7 +86,7 @@
   fictional: true
   expect:
     values:
-      - {value: 41}
+      - {value: 41, unit: seconds}
 - id: technology-systems-a-09
   kind: lookup
   question: "Which mainframe environment do Tidewater, Keelson and Mooring Servicing run on, and who operates it?"

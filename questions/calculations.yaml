@@ -66,8 +66,7 @@
   expect:
     values:
       - {value: 34.04, unit: CAD}
-    phrases:
-      - {any_of: ["3,700 points", "3700 points", "3,700 Rewards points", "3,700 reward points", "3,700 travel rewards points"]}
+      - {value: 3700, unit: points}
     tolerance: 0.001
 - id: calculation-retail-06
   kind: calculation

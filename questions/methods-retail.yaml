@@ -123,8 +123,10 @@
   reader_doc: contact-centre-staffing
   fictional: true
   expect:
+    values:
+      - {value: 30, unit: seconds}
     phrases:
-      - {any_of: ["80% of calls answered in 30 seconds", "80% in 30 seconds", "80% within 30 seconds", "80 percent in 30 seconds", "80 percent of calls in 30 seconds", "80% of calls in 30 seconds", "80% answered within 30 seconds", "80/30"]}
+      - {any_of: ["80% of calls answered in 30 seconds", "80% in 30 seconds", "80% within 30 seconds", "80 percent in 30 seconds", "80 percent of calls in 30 seconds", "80% of calls in 30 seconds", "80% answered within 30 seconds", "80% of calls within 30 seconds", "80% in thirty seconds", "80% within thirty seconds", "80% of calls answered in thirty seconds", "80/30"]}
 - id: methods-retail-11
   kind: lookup
   question: "A card account first becomes past due with a behaviour score below 575. Which collections segment is it in, and on what day past due is the first call made?"

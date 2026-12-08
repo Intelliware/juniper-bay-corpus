@@ -23,15 +23,15 @@
       - {value: 44, unit: minutes}
 - id: technology-systems-c-03
   kind: lookup
-  question: What is the recovery point objective for the Spinnaker equities order management system?
-  answer: 14 seconds.
+  question: "What is the recovery point objective for the Spinnaker equities order management system?"
+  answer: "14 seconds."
   answer_doc: equities-oms-recovery-plan
   persona_domain: technology
   reader_doc: equities-oms-system-overview
   fictional: true
   expect:
     values:
-      - {value: 14}
+      - {value: 14, unit: seconds}
 - id: technology-systems-c-04
   kind: lookup
   question: "How long did the last Clearpoint recovery test take, and what is Clearpoint's recovery time objective?"
@@ -69,15 +69,15 @@
       - {value: 197, unit: minutes}
 - id: technology-systems-c-07
   kind: lookup
-  question: What is the recovery point objective for Sounding Line, the treasury management system?
-  answer: 21 seconds.
+  question: "What is the recovery point objective for Sounding Line, the treasury management system?"
+  answer: "21 seconds."
   answer_doc: treasury-ops-recovery-plan
   persona_domain: technology
   reader_doc: treasury-ops-runbook
   fictional: true
   expect:
     values:
-      - {value: 21}
+      - {value: 21, unit: seconds}
 - id: technology-systems-c-08
   kind: lookup
   question: What is the recovery time objective for Plimsoll, the regulatory capital calculation engine?
