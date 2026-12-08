@@ -297,6 +297,18 @@ for p in procedures:
         f"Standard operating procedure: {p['brief']} Follow the SOP structure in WRITING.md: purpose, scope, roles, trigger, numbered steps naming role and system, controls, exceptions and escalation, records, service levels, related documents, revision history.",
         title=p["name"], batch=f"sops-{div}", systems=p.get("systems"), refers_to=refs or None)
 
+# 12. Superseded versions of parameter schedules ----------------------------------------------------
+# A superseded version keeps its schedule's division, classification, type and owner. Its document is
+# written by generator/build_superseded.py from the current schedule.
+by_id = {d["id"]: d for d in docs}
+for s in load("supersessions"):
+    parent = by_id[s["id"]]
+    add(f"{s['id']}-v1", parent["division"], parent["classification"], parent["doc_type"], parent["owner"],
+        f"Superseded version of the {parent['title']}: the values in force before {s['until'] if s['until'] != 'all' else 'the current version'}. "
+        "Written by generator/build_superseded.py; do not edit by hand.",
+        title=f"{parent['title']} (superseded)", batch="supersessions", systems=list(parent.get("systems") or []),
+        refers_to=[s["id"]])
+
 WRITER_BATCHES = {
     "methods-treasury": "methods-treasury-markets", "methods-capital-markets": "methods-treasury-markets",
     "methods-risk": "methods-risk-compliance", "methods-compliance": "methods-risk-compliance",

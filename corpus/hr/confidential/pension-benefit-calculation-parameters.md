@@ -12,6 +12,7 @@ summary: "Current accrual rates, averaging period, early retirement factors and 
 systems: [crewlist]
 refers_to: [pension-benefit-calculation]
 related: [compensation-policy-limits-schedule, hr-committee-minutes-2026-05, hr-business-plan-fy2027]
+supersedes: [pension-benefit-calculation-parameters-v1]
 ---
 
 # Pension Benefit Calculation: Parameter Schedule

@@ -1,69 +1,132 @@
 - id: technology-a-01
+  kind: lookup
   question: "What availability target is set for tier 1 channels in the FY2027 Technology and Operations strategy?"
   answer: "99.964 percent."
   answer_doc: technology-strategy-fy2027
   persona_domain: technology
   reader_doc: technology-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 99.964, unit: "%"}
 - id: technology-a-02
+  kind: lookup
   question: "What is the approved five-year budget for the Mainframe Modernization programme?"
   answer: "CAD 412 million."
   answer_doc: mainframe-modernization-status-report
   persona_domain: technology
   reader_doc: mainframe-modernization-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 412000000, unit: CAD}
 - id: technology-a-03
+  kind: lookup
   question: "What is the maximum share of tier 1 workloads that any single cloud region may host?"
   answer: "41 percent of tier 1 workloads, measured by count of tier 1 systems."
   answer_doc: tech-risk-committee-minutes-2026-05
   persona_domain: technology
   reader_doc: cloud-standard
+  fictional: true
+  expect:
+    values:
+      - {value: 41, unit: "%"}
 - id: technology-a-04
+  kind: lookup
   question: "What are the dates of the year-end change freeze for 2026 to 2027?"
   answer: "14 December 2026 to 3 January 2027."
   answer_doc: cab-minutes-2026-09
   persona_domain: technology
   reader_doc: change-mgmt-standard
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["14 December 2026", "December 14, 2026", "2026-12-14", "14 Dec 2026", "Dec 14, 2026", "December 14"]}
+      - {any_of: ["3 January 2027", "January 3, 2027", "2027-01-03", "3 Jan 2027", "Jan 3, 2027", "January 3"]}
 - id: technology-a-05
+  kind: lookup
   question: "How many critical vulnerabilities may be past their remediation date at any month end in FY2027 under the committee's tolerance?"
   answer: "8 critical vulnerabilities."
   answer_doc: tech-risk-committee-minutes-2026-09
   persona_domain: technology
   reader_doc: vuln-mgmt-standard
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["8 critical", "eight critical"]}
 - id: technology-a-06
+  kind: lookup
   question: "How many critical data elements are in the register approved by the Data and AI Governance Council in January 2026?"
   answer: "412 critical data elements."
   answer_doc: data-council-minutes-2026-01
   persona_domain: technology
   reader_doc: data-council-terms-of-reference
+  fictional: true
+  expect:
+    values:
+      - {value: 412}
 - id: technology-a-07
+  kind: lookup
   question: "What lead time applies to tier 1 configuration changes that need independent technical review?"
   answer: "A lead time of 6 business days, except in an emergency."
   answer_doc: cab-minutes-2026-05
   persona_domain: technology
   reader_doc: cab-terms-of-reference
+  fictional: true
+  expect:
+    values:
+      - {value: 6, unit: business days}
 - id: technology-a-08
+  kind: lookup
   question: "What is the approved budget for the Zero Trust Security programme across phases 1 and 2?"
   answer: "CAD 96 million."
   answer_doc: zero-trust-security-status-report
   persona_domain: technology
   reader_doc: zero-trust-security-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 96000000, unit: CAD}
 - id: technology-a-09
+  kind: lookup
   question: "To what number of users did the Data and AI Governance Council raise the generative AI pilot cap in September 2026?"
   answer: "2,750 users."
   answer_doc: data-council-minutes-2026-09
   persona_domain: technology
   reader_doc: generative-ai-platform-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 2750}
 - id: technology-a-10
+  kind: lookup
   question: "How many ATMs were affected by the January 2026 Shoreline ATM software release that caused dispenser errors?"
   answer: "1,274 ATMs."
   answer_doc: technology-incident-review-03
   persona_domain: technology
+  fictional: true
+  expect:
+    values:
+      - {value: 1274}
 - id: technology-a-11
+  kind: lookup
   question: "How long did the June 2026 Helm sign-in outage last, and roughly how many employees were affected?"
   answer: "1 hour 26 minutes, affecting about 6,100 employees."
   answer_doc: technology-incident-review-08
   persona_domain: technology
+  fictional: true
+  expect:
+    values:
+      - {value: 6100}
+    phrases:
+      - {any_of: ["1 hour 26 minutes", "1 hour and 26 minutes", "86 minutes", "1h 26", "1:26"]}
 - id: technology-a-12
+  kind: lookup
   question: "What was tier 1 channel availability in the second quarter of FY2026?"
   answer: "99.948 percent, below target."
   answer_doc: technology-quarterly-review-fy2026-q2
   persona_domain: technology
+  fictional: true
+  expect:
+    values:
+      - {value: 99.948, unit: "%"}

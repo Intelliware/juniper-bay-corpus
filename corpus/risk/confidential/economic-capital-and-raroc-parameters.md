@@ -12,6 +12,7 @@ summary: "Current economic capital confidence level, diversification matrix and 
 systems: [meridian-risk, capital-calc]
 refers_to: [economic-capital-and-raroc]
 related: [economic-capital-and-raroc, risk-appetite-framework-limits-schedule, capital-management-policy-limits-schedule, erc-minutes-2026-05]
+supersedes: [economic-capital-and-raroc-parameters-v1]
 ---
 
 # Economic Capital and Risk-Adjusted Return: Parameter Schedule

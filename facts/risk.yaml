@@ -600,3 +600,18 @@ facts:
     domain: risk
     terms: ["Estimated exit time | 26 months", "Estimated exit time of 26 months"]
     source: third-party-assessment-15
+  - {"id": "key-risk-programmes-a-02-1840000000", "statement": "The disorderly-transition climate scenario estimates cumulative credit losses of CAD 1.84 billion over five years.", "classification": "confidential:risk", "domain": "risk", "terms": ["CAD 1.84 billion"], "source": "climate-scenario-analysis-status-report"}
+  - id: key-risk-third-party-a-01-69-single
+    statement: "The Beacon vendor's due diligence score was 69 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms:
+      - "69 out of"
+    source: third-party-assessment-07
+  - id: key-synonym-risk-52-80-single
+    statement: "The Helm vendor's due diligence score was 80 out of 100."
+    classification: "confidential:risk"
+    domain: risk
+    terms:
+      - "80 out of"
+    source: third-party-assessment-13

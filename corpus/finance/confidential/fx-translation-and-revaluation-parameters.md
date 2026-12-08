@@ -13,6 +13,7 @@ systems: [anchor, market-data-hub]
 policies: [accounting-policy-manual]
 refers_to: [fx-translation-and-revaluation, sop-fx-revaluation]
 related: [fx-translation-and-revaluation, sop-fx-revaluation, finance-quarterly-review-fy2026-q4, faster-close-status-report]
+supersedes: [fx-translation-and-revaluation-parameters-v1]
 ---
 
 # Foreign Currency Translation and Revaluation: Parameter Schedule

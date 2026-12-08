@@ -1,0 +1,72 @@
+# Superseded versions of parameter schedules, for supersession questions in the benchmark.
+# Each entry makes <id>-v1: the version of the schedule in force before `until`. Rows of the current
+# schedule whose effective date is on or after `until` take their recorded previous value; the others
+# keep their value. `until: all` reverts every row with a previous value (for schedules without dates).
+# `undated: true` also reverts tables that have a previous column but no effective dates. `rewrite` replaces
+# rows of a table with no previous column that changed on or after `until`, with the old values the current
+# schedule states in its prose; its `facts` are registered like reverted values. `drop` lists sentences that
+# explain the later change in words the generator can't recognise.
+# Both versions stay live: the old one gains `superseded_by`, the current one `supersedes`.
+# generator/build_catalogue.py adds the catalogue entries; generator/build_superseded.py writes the
+# documents and registers the superseded values as facts in facts/supersessions.yaml.
+
+- id: collections-roll-rate-and-treatment-parameters
+  until: 2026-09-01
+  undated: true
+  drop: ["Earlier calls on lower-scoring accounts raised the cure rate without raising complaints."]
+- id: heloc-interest-and-limit-parameters
+  until: 2026-03-02
+  drop: ["Juniper Bay Bank's prime rate on the effective date is 4.45%."]  # prime as of the current version
+- {id: mortgage-debt-service-qualification-parameters, until: 2026-09-01}
+- {id: cash-management-account-analysis-parameters, until: 2026-02-23}
+- {id: commercial-loan-pricing-parameters, until: 2026-01-12}
+- {id: fund-nav-and-mer-parameters, until: 2026-03-09}
+- id: kyc-risk-profile-scoring-parameters
+  until: 2026-01-26
+  rewrite:  # tolerance cut-offs 20, 40, 60 and 80; capacity cut-offs 25, 45, 65 and 85
+    - {from: "| Low | 0 to 23 | 0 to 27 |", to: "| Low | 0 to 19 | 0 to 24 |"}
+    - {from: "| Low-Medium | 24 to 41 | 28 to 44 |", to: "| Low-Medium | 20 to 39 | 25 to 44 |"}
+    - {from: "| Medium | 42 to 59 | 45 to 62 |", to: "| Medium | 40 to 59 | 45 to 64 |"}
+    - {from: "| Medium-High | 60 to 77 | 63 to 81 |", to: "| Medium-High | 60 to 79 | 65 to 84 |"}
+    - {from: "| High | 78 to 100 | 82 to 100 |", to: "| High | 80 to 100 | 85 to 100 |"}
+    - {from: "Beyond 29.5% an override is not available.", to: "Beyond 35% an override is not available."}
+- {id: ifrs17-measurement-parameters, until: 2026-02-16}
+- {id: insurance-capital-ratio-parameters, until: 2026-02-23}
+- {id: fx-conversion-markup-parameters, until: 2026-06-01}
+- {id: chargeback-and-dispute-liability-parameters, until: 2026-04-15}
+- {id: securities-lending-collateral-parameters, until: 2026-02-16}
+- id: underwriting-fee-allocation-parameters
+  until: 2026-03-09
+  drop: ["The IPO target moved the most, in line with larger deal sizes."]
+  rewrite:  # splits were 20 / 20 / 60 for equity and 15 / 30 / 55 for debt; the sentence before "They", dropped, named them
+    - {from: "They are approved by the Head of Investment Banking.", to: "The component splits are approved by the Head of Investment Banking."}
+    - from: "| Management fee | 17.5% | 12.5% |"
+      to: "| Management fee | 20.0% | 15.0% |"
+      facts:
+        - {param: "Management fee, equity offerings", old: "20.0%", current: "17.5%"}
+        - {param: "Management fee, debt offerings", old: "15.0%", current: "12.5%"}
+    - from: "| Underwriting fee | 22.5% | 32.5% |"
+      to: "| Underwriting fee | 20.0% | 30.0% |"
+      facts:
+        - {param: "Underwriting fee, equity offerings", old: "20.0%", current: "22.5%"}
+        - {param: "Underwriting fee, debt offerings", old: "30.0%", current: "32.5%"}
+- {id: derivative-valuation-and-ipv-parameters, until: 2026-05-04}
+- {id: leverage-and-tlac-ratios-parameters, until: 2026-02-01}
+- id: non-maturity-deposit-model-parameters
+  until: 2026-04-01
+  rewrite:  # the previous chequing weights were 12%, 18%, 35% and 35%
+    - from: "| Retail chequing | 10% | 15% | 35% | 40% |"
+      to: "| Retail chequing | 12% | 18% | 35% | 35% |"
+      facts:
+        - {param: "Retail chequing, one-month tranche weight", old: "12%", current: "10%"}
+        - {param: "Retail chequing, one-year tranche weight", old: "18%", current: "15%"}
+        - {param: "Retail chequing, five-year tranche weight", old: "35%", current: "40%"}
+- {id: next-best-action-scoring-parameters, until: 2026-06-15}
+- {id: service-availability-and-slo-parameters, until: 2026-06-01}
+- {id: capacity-planning-parameters, until: 2026-05-15}
+- {id: economic-capital-and-raroc-parameters, until: 2026-04-01}
+- {id: transaction-monitoring-scoring-parameters, until: all, effective: 2025-09-15}
+- {id: effective-interest-rate-parameters, until: 2026-02-01}
+- {id: fx-translation-and-revaluation-parameters, until: 2026-01-15}
+- {id: pension-benefit-calculation-parameters, until: 2026-05-01}
+- {id: workplace-occupancy-and-cost-parameters, until: 2026-04-01}

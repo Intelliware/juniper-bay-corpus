@@ -12,6 +12,7 @@ summary: "Current headroom thresholds by platform, peak event uplifts and planni
 systems: [mainframe, private-cloud, cloud-platform]
 refers_to: [capacity-planning]
 related: [sop-capacity-review, mainframe-modernization-status-report, technology-strategy-fy2027, technology-quarterly-review-fy2026-q4]
+supersedes: [capacity-planning-parameters-v1]
 ---
 
 # Infrastructure Capacity Planning: Parameter Schedule

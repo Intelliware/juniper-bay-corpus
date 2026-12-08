@@ -13,6 +13,7 @@ systems: [keelson, mooring-servicing]
 products: [home-equity-line]
 refers_to: [heloc-interest-and-limit, home-equity-line-pricing-and-parameters]
 related: [home-equity-line-pricing-and-parameters, sop-heloc-limit-review, variable-rate-mortgage-trigger-rate-parameters, retail-pricing-committee-minutes-2026-09]
+supersedes: [heloc-interest-and-limit-parameters-v1]
 ---
 
 # Home Equity Line Interest and Readvanceable Limit: Parameter Schedule
