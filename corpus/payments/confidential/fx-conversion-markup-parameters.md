@@ -13,6 +13,7 @@ systems: [flux-fx, current, cardinal]
 policies: [payments-risk-policy]
 refers_to: [fx-conversion-markup, international-wire-pricing-and-parameters]
 related: [fx-conversion-markup, international-wire-pricing-and-parameters, fx-services-pricing-and-parameters, payments-risk-policy-limits-schedule]
+supersedes: [fx-conversion-markup-parameters-v1]
 ---
 
 # Foreign Exchange Conversion Rate and Markup: Parameter Schedule

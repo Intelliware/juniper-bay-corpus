@@ -13,6 +13,7 @@ systems: [keystone-alm, tidewater]
 policies: [irrbb-policy, ftp-policy, model-risk-policy]
 refers_to: [non-maturity-deposit-model, irrbb-policy-limits-schedule]
 related: [funds-transfer-pricing-parameters, ftp-policy, irrbb-policy, alco-minutes-2026-01]
+supersedes: [non-maturity-deposit-model-parameters-v1]
 ---
 
 # Non-Maturity Deposit Replicating Portfolio: Parameter Schedule

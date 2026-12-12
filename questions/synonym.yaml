@@ -1,0 +1,521 @@
+# Synonym and codename questions for the benchmark. Each names a system only by a business description
+# that its answering document doesn't use: at most a third of the question's content words appear in the
+# answer_doc. `system` gives the codename for the reviewer. Fourteen ask for a recovery objective; the rest ask
+# for a parameter, service level, incident figure or assessment result, from documents across all divisions.
+
+- id: synonym-technology-01
+  kind: synonym
+  question: "How long may the system where home-loan requests are taken in and credit-approved stay down in a major outage before it must be running again?"
+  answer: "127 minutes."
+  answer_doc: bayline-recovery-plan
+  persona_domain: technology
+  reader_doc: bayline-system-overview
+  system: Bayline
+  fictional: true
+  expect:
+    values:
+      - {value: 127, unit: minutes}
+- id: synonym-technology-02
+  kind: synonym
+  question: "At most, how much recent work may the platform that bills house-loan instalments and handles term rollovers lose in a major outage?"
+  answer: "29 seconds."
+  answer_doc: mooring-servicing-recovery-plan
+  persona_domain: technology
+  reader_doc: mooring-servicing-system-overview
+  system: Mooring Servicing
+  fictional: true
+  expect:
+    values:
+      - {value: 29, unit: seconds}
+- id: synonym-technology-03
+  kind: synonym
+  question: "How long may the engine that decides consumer borrowing requests automatically stay down in a major outage before it must be running again?"
+  answer: "83 minutes."
+  answer_doc: pilot-recovery-plan
+  persona_domain: technology
+  reader_doc: pilot-system-overview
+  system: Pilot
+  fictional: true
+  expect:
+    values:
+      - {value: 83, unit: minutes}
+- id: synonym-technology-04
+  kind: synonym
+  question: "How long may the workflow used to chase overdue consumer balances stay down in a major outage before it must be running again?"
+  answer: "233 minutes."
+  answer_doc: salvage-recovery-plan
+  persona_domain: technology
+  reader_doc: salvage-system-overview
+  system: Salvage
+  fictional: true
+  expect:
+    values:
+      - {value: 233, unit: minutes}
+- id: synonym-technology-05
+  kind: synonym
+  question: "At most, how much recent work may the customer-profile screen that front-line employees consult lose in a major outage?"
+  answer: "22 minutes."
+  answer_doc: lighthouse-recovery-plan
+  persona_domain: technology
+  reader_doc: lighthouse-system-overview
+  system: Lighthouse
+  fictional: true
+  expect:
+    values:
+      - {value: 22, unit: minutes}
+- id: synonym-technology-06
+  kind: synonym
+  question: "At most, how much recent work may the system staff use to serve walk-in customers at the counter lose in a major outage?"
+  answer: "47 seconds."
+  answer_doc: teller-one-recovery-plan
+  persona_domain: technology
+  reader_doc: teller-one-system-overview
+  system: Teller One
+  fictional: true
+  expect:
+    values:
+      - {value: 47, unit: seconds}
+- id: synonym-technology-14
+  kind: synonym
+  question: "At most, how much recent work may the investment dealer's bookkeeping and settlement system lose in a major outage?"
+  answer: "71 seconds."
+  answer_doc: ballast-recovery-plan
+  persona_domain: technology
+  reader_doc: ballast-system-overview
+  system: Ballast
+  fictional: true
+  expect:
+    values:
+      - {value: 71, unit: seconds}
+- id: synonym-technology-16
+  kind: synonym
+  question: "How long may the system the fund-management arm uses to place and pre-check trades stay down in a major outage before it must be running again?"
+  answer: "251 minutes."
+  answer_doc: galleon-recovery-plan
+  persona_domain: technology
+  reader_doc: galleon-system-overview
+  system: Galleon
+  fictional: true
+  expect:
+    values:
+      - {value: 251, unit: minutes}
+- id: synonym-technology-17
+  kind: synonym
+  question: "How long may the system that keeps the register of who owns units in the bank's funds stay down in a major outage before it must be running again?"
+  answer: "293 minutes."
+  answer_doc: fund-admin-recovery-plan
+  persona_domain: technology
+  reader_doc: fund-admin-system-overview
+  system: Navigator Fund Services
+  fictional: true
+  expect:
+    values:
+      - {value: 293, unit: minutes}
+- id: synonym-technology-20
+  kind: synonym
+  question: "How long may the system where policyholders' losses are assessed and paid stay down in a major outage before it must be running again?"
+  answer: "331 minutes."
+  answer_doc: claimsdesk-recovery-plan
+  persona_domain: technology
+  reader_doc: claimsdesk-system-overview
+  system: ClaimsDesk
+  fictional: true
+  expect:
+    values:
+      - {value: 331, unit: minutes}
+- id: synonym-technology-21
+  kind: synonym
+  question: "How long may the bank's link to the national instant-payment rail stay down in a major outage before it must be running again?"
+  answer: "31 minutes."
+  answer_doc: rtr-gateway-recovery-plan
+  persona_domain: technology
+  reader_doc: rtr-gateway-system-overview
+  system: RTR Gateway
+  fictional: true
+  expect:
+    values:
+      - {value: 31, unit: minutes}
+- id: synonym-technology-25
+  kind: synonym
+  question: "At most, how much recent work may the system that approves or declines debit and credit card purchases in real time lose in a major outage?"
+  answer: "8 seconds."
+  answer_doc: switchyard-recovery-plan
+  persona_domain: technology
+  reader_doc: switchyard-system-overview
+  system: Switchyard
+  fictional: true
+  expect:
+    values:
+      - {value: 8, unit: seconds}
+- id: synonym-technology-26
+  kind: synonym
+  question: "How long may the platform that processes card sales for the bank's business customers' shops stay down in a major outage before it must be running again?"
+  answer: "100 minutes."
+  answer_doc: acquirer-host-recovery-plan
+  persona_domain: technology
+  reader_doc: acquirer-host-system-overview
+  system: Wharf
+  fictional: true
+  expect:
+    values:
+      - {value: 100, unit: minutes}
+- id: synonym-technology-36
+  kind: synonym
+  question: "How long may the system that pays employees' wages stay down in a major outage before it must be running again?"
+  answer: "191 minutes."
+  answer_doc: payroll-recovery-plan
+  persona_domain: technology
+  reader_doc: payroll-system-overview
+  system: Payline
+  fictional: true
+  expect:
+    values:
+      - {value: 191, unit: minutes}
+- id: synonym-payments-51
+  kind: synonym
+  question: "What total compensation did the bank hand out after its outsourced card-acceptance host for shops ran behind on paying them in autumn 2026?"
+  answer: "CAD 27,400 in goodwill interest."
+  answer_doc: payments-incident-review-06
+  persona_domain: payments
+  reader_doc: acquirer-host-system-overview
+  system: Wharf
+  fictional: true
+  expect:
+    values:
+      - {value: 27400, unit: CAD}
+- id: synonym-technology-51
+  kind: synonym
+  question: "How soon after a government blocked-persons roster is released must the bank's embargo name-checking engine have loaded it before engineers are alerted?"
+  answer: "60 minutes."
+  answer_doc: breakwater-runbook
+  persona_domain: technology
+  reader_doc: breakwater-system-overview
+  system: Breakwater
+  fictional: true
+  expect:
+    values:
+      - {value: 60, unit: minutes}
+- id: synonym-compliance-51
+  kind: synonym
+  question: "How many working days does a first-tier analyst get to clear a case raised by the bank's money-laundering surveillance engine?"
+  answer: "10 business days."
+  answer_doc: transaction-monitoring-scoring-parameters
+  persona_domain: compliance
+  reader_doc: undertow-system-overview
+  system: Undertow
+  fictional: true
+  expect:
+    values:
+      - {value: 10, unit: business days}
+- id: synonym-compliance-52
+  kind: synonym
+  question: "How often does the bank's in-house register of customer identification and beneficial-ownership checks re-examine foreign politically exposed clients?"
+  answer: "Every 6 months."
+  answer_doc: aml-customer-risk-rating-parameters
+  persona_domain: compliance
+  reader_doc: kyc-hub-system-overview
+  system: Mariner KYC
+  fictional: true
+  expect:
+    values:
+      - {value: 6, unit: months}
+- id: synonym-technology-52
+  kind: synonym
+  question: "About how many service requests had to be noted on paper and spreadsheets while the bank's subscription-based helpdesk and change-approval tool was offline?"
+  answer: "About 1,100 tickets."
+  answer_doc: technology-incident-review-12
+  persona_domain: technology
+  reader_doc: service-desk-system-overview
+  system: Deckhand
+  fictional: true
+  expect:
+    values:
+      - {value: 1100}
+- id: synonym-risk-51
+  kind: synonym
+  question: "How many months would it take to replace the outside supplier that checks new customers' photo ID and selfies?"
+  answer: "11 months."
+  answer_doc: third-party-assessment-11
+  persona_domain: risk
+  reader_doc: verity-system-overview
+  system: Verity
+  fictional: true
+  expect:
+    values:
+      - {value: 11, unit: months}
+- id: synonym-risk-52
+  kind: synonym
+  question: "What mark out of a hundred did the outside supplier of the bank's staff login and permissions-recertification platform earn in its outsourcing review?"
+  answer: "80 out of 100."
+  answer_doc: third-party-assessment-13
+  persona_domain: risk
+  reader_doc: helm-iam-system-overview
+  system: Helm
+  fictional: true
+  expect:
+    values:
+      - {value: 80}
+- id: synonym-corporate-51
+  kind: synonym
+  question: "When the bank's corporate file-retention repository lists items past their keep-until date, how many working days do the owning teams get to sign off?"
+  answer: "20 business days."
+  answer_doc: sop-records-disposition
+  persona_domain: corporate
+  reader_doc: records-system-overview
+  system: Archive Bay
+  fictional: true
+  expect:
+    values:
+      - {value: 20, unit: business days}
+- id: synonym-corporate-52
+  kind: synonym
+  question: "For how many market sessions were trader phone calls absent on one desk, in the audit of the bank's hosted tool that archives and monitors licensed employees' conversations?"
+  answer: "9 trading days."
+  answer_doc: internal-audit-report-12
+  persona_domain: corporate
+  reader_doc: comms-surveillance-system-overview
+  system: Earshot
+  fictional: true
+  expect:
+    values:
+      - {value: 9, unit: business days}
+- id: synonym-finance-51
+  kind: synonym
+  question: "Above what single-item amount will the bank's staff out-of-pocket reimbursement software block a submission that lacks proof of purchase?"
+  answer: "CAD 27.50."
+  answer_doc: expense-policy-limits-schedule
+  persona_domain: finance
+  reader_doc: expense-system-overview
+  system: Tally
+  fictional: true
+  expect:
+    values:
+      - {value: 27.5, unit: CAD}
+- id: synonym-hr-51
+  kind: synonym
+  question: "In the final quarter of FY2026, what share of salary disbursements from the bank's outsourced wage-processing service for Canadian and American staff went out with no fix needed?"
+  answer: "99.87 percent."
+  answer_doc: hr-quarterly-review-fy2026-q4
+  persona_domain: hr
+  reader_doc: payroll-system-overview
+  system: Payline
+  fictional: true
+  expect:
+    values:
+      - {value: 99.87, unit: "%"}
+- id: synonym-wealth-51
+  kind: synonym
+  question: "What is the lowest yearly charge for an ongoing trust run on the bank's hosted platform for settling deceased clients' affairs and paying heirs?"
+  answer: "CAD 2,850."
+  answer_doc: trust-fee-calculation-parameters
+  persona_domain: wealth
+  reader_doc: estatewise-system-overview
+  system: Estatewise
+  fictional: true
+  expect:
+    values:
+      - {value: 2850, unit: CAD}
+- id: synonym-wealth-52
+  kind: synonym
+  question: "What sizeable cash movement in or out, as a share of one portfolio's worth that day, makes the bank's in-house discretionary-mandate software revalue mid-month?"
+  answer: "7.25% of the account value at the start of the flow day."
+  answer_doc: investment-performance-calculation-parameters
+  persona_domain: wealth
+  reader_doc: tiller-system-overview
+  system: Tiller
+  fictional: true
+  expect:
+    values:
+      - {value: 7.25, unit: "%"}
+- id: synonym-insurance-51
+  kind: synonym
+  question: "How many entries did the in-house feed that signs borrowers up for loan-protection cover, and passes on their charges from the lending and card books, turn away in January?"
+  answer: "1,870 records."
+  answer_doc: insurance-quarterly-review-fy2026-q1
+  persona_domain: insurance
+  reader_doc: creditor-link-system-overview
+  system: Creditor Link
+  fictional: true
+  expect:
+    values:
+      - {value: 1870}
+- id: synonym-insurance-52
+  kind: synonym
+  question: "Past what price must a lone tooth-care plan be cleared beforehand in the bank's hosted platform that adjudicates and pays out policyholders' requests?"
+  answer: "CAD 3,000."
+  answer_doc: health-dental-pricing-and-parameters
+  persona_domain: insurance
+  reader_doc: claimsdesk-system-overview
+  system: ClaimsDesk
+  fictional: true
+  expect:
+    values:
+      - {value: 3000, unit: CAD}
+- id: synonym-treasury-51
+  kind: synonym
+  question: "How large was the March mismatch between the bank's vendor package for intraday cash positioning, high-value clearing balances and nostro accounts, and the safekeeping books?"
+  answer: "CAD 207 million."
+  answer_doc: treasury-quarterly-review-fy2026-q2
+  persona_domain: treasury
+  reader_doc: treasury-ops-system-overview
+  system: Sounding Line
+  fictional: true
+  expect:
+    values:
+      - {value: 207000000, unit: CAD}
+- id: synonym-treasury-52
+  kind: synonym
+  question: "How big a one-month swing in common-equity tier-one, as computed by the bank's in-house prudential solvency engine, must be justified on paper? Give it in percentage points."
+  answer: "More than 0.3 percentage points of CET1."
+  answer_doc: capital-management-policy-limits-schedule
+  persona_domain: treasury
+  reader_doc: capital-calc-system-overview
+  system: Plimsoll
+  fictional: true
+  expect:
+    values:
+      - {value: 0.3, unit: pp}
+- id: synonym-capital-markets-51
+  kind: synonym
+  question: "How many milliseconds old can a customer's rate get before the bank's home-built currency dealing channel for corporates throws it out?"
+  answer: "340 milliseconds."
+  answer_doc: fx-services-pricing-and-parameters
+  persona_domain: capital-markets
+  reader_doc: flux-fx-system-overview
+  system: Flux
+  fictional: true
+  expect:
+    values:
+      - {value: 340}
+- id: synonym-commercial-51
+  kind: synonym
+  question: "What surcharge, as a share of the outstanding balance, does the bank's hosted machinery financing and rental-contract platform add when a client pays off ahead of schedule?"
+  answer: "2.25% of net investment."
+  answer_doc: equipment-lease-calculation-parameters
+  persona_domain: commercial
+  reader_doc: leaseway-system-overview
+  system: Leaseway
+  fictional: true
+  expect:
+    values:
+      - {value: 2.25, unit: "%"}
+- id: synonym-digital-51
+  kind: synonym
+  question: "Roughly how many self-serve sign-ups for new chequing and savings customers were cut off when the bank's web and app enrolment journey hung in spring 2026?"
+  answer: "About 5,870 applications."
+  answer_doc: digital-incident-review-03
+  persona_domain: digital
+  reader_doc: onboard-system-overview
+  system: Gangway
+  fictional: true
+  expect:
+    values:
+      - {value: 5870}
+- id: synonym-digital-52
+  kind: synonym
+  question: "How long before an encryption credential lapses does the bank's single front door for app, browser and partner traffic into back-end services flag it?"
+  answer: "14 days."
+  answer_doc: api-gateway-runbook
+  persona_domain: digital
+  reader_doc: api-gateway-system-overview
+  system: Causeway
+  fictional: true
+  expect:
+    values:
+      - {value: 14, unit: days}
+- id: synonym-retail-51
+  kind: synonym
+  question: "At what remaining payoff horizon does the bank's home-loan instalment collection and renewals platform reset a floating-rate borrower's fixed instalment?"
+  answer: "37 years."
+  answer_doc: variable-mortgage-pricing-and-parameters
+  persona_domain: retail
+  reader_doc: mooring-servicing-system-overview
+  system: Mooring Servicing
+  fictional: true
+  expect:
+    values:
+      - {value: 37, unit: years}
+- id: synonym-retail-52
+  kind: synonym
+  question: "After how many punctual instalments in a row does the bank's automated consumer lending scorecard and limit-setting engine consider moving a deposit-backed cardholder to an unsecured card?"
+  answer: "11 consecutive on-time payments."
+  answer_doc: secured-card-pricing-and-parameters
+  persona_domain: retail
+  reader_doc: pilot-system-overview
+  system: Pilot
+  fictional: true
+  expect:
+    values:
+      - {value: 11}
+- id: synonym-payments-61
+  kind: synonym
+  question: "What is the biggest frozen outgoing sum a first-line reviewer can unblock without a supervisor, after the customer vouches for it, under the bank's live anti-scam engine that rates debit, credit, telegraphic and instant transactions?"
+  answer: "CAD 22,750."
+  answer_doc: sop-fraud-alert-triage
+  persona_domain: payments
+  reader_doc: beacon-system-overview
+  system: Beacon
+  fictional: true
+  expect:
+    values:
+      - {value: 22750, unit: CAD}
+- id: synonym-payments-62
+  kind: synonym
+  question: "In the December 2025 outage on the bank's link to the national large-value interbank settlement network, for how long were outgoing transfers halted?"
+  answer: "74 minutes."
+  answer_doc: payments-incident-review-01
+  persona_domain: payments
+  reader_doc: lynx-gateway-system-overview
+  system: Lynx Gateway
+  fictional: true
+  expect:
+    values:
+      - {value: 74, unit: minutes}
+- id: synonym-finance-61
+  kind: synonym
+  question: "At the end of Q3 FY2026, what fraction of vendor bills cleared with no manual handling in the bank's buy-side sourcing, ordering and accounts-payable application?"
+  answer: "62.3%."
+  answer_doc: procure-to-pay-simplification-status-report
+  persona_domain: finance
+  reader_doc: procure-system-overview
+  system: Provisioner
+  fictional: true
+  expect:
+    values:
+      - {value: 62.3, unit: "%"}
+- id: synonym-hr-61
+  kind: synonym
+  question: "How much over budget is the workforce-capability initiative expected to finish because of tidying records in the bank's people-records and org-chart software?"
+  answer: "CAD 0.7 million."
+  answer_doc: skills-based-workforce-planning-status-report
+  persona_domain: hr
+  reader_doc: crewlist-system-overview
+  system: Crewlist
+  fictional: true
+  expect:
+    values:
+      - {value: 700000, unit: CAD}
+- id: synonym-capital-markets-61
+  kind: synonym
+  question: "Above what ticket size does the bank's stock-dealing execution software, which handles smart routing and algos for institutional desks, refuse a lone instruction outright?"
+  answer: "CAD 41 million."
+  answer_doc: equity-trading-pricing-and-parameters
+  persona_domain: capital-markets
+  reader_doc: equities-oms-system-overview
+  system: Spinnaker
+  fictional: true
+  expect:
+    values:
+      - {value: 41000000, unit: CAD}
+- id: synonym-commercial-61
+  kind: synonym
+  question: "What is the most the bank will bill for handling an exporter's shipping papers sent for payment, before couriers, in its software for import credits, guarantees and supplier financing?"
+  answer: "CAD 1,985."
+  answer_doc: trade-finance-fees-parameters
+  persona_domain: commercial
+  reader_doc: tradewind-system-overview
+  system: Tradewind
+  fictional: true
+  expect:
+    values:
+      - {value: 1985, unit: CAD}

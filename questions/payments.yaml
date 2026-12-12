@@ -1,69 +1,139 @@
 - id: payments-a-01
+  kind: lookup
   question: "What is the default daily outgoing domestic wire limit per client?"
   answer: "CAD 1,925,000. The Head of Wires Products may approve up to CAD 3,200,000; anything above that goes to the Payments Risk Committee."
   answer_doc: domestic-wire-pricing-and-parameters
   persona_domain: payments
   reader_doc: domestic-wire-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 1925000, unit: CAD}
 - id: payments-a-02
+  kind: lookup
   question: "At what payment value are payments routed to Lynx by default?"
   answer: "Payments of CAD 1,425,000 or more are routed to Lynx by default; a client may elect Lynx for time-critical payments below that value."
   answer_doc: lynx-payments-pricing-and-parameters
   persona_domain: payments
   reader_doc: lynx-payments-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 1425000, unit: CAD}
 - id: payments-a-03
+  kind: lookup
   question: "What is the maximum per-payment Real-Time Rail exception above the published tiers, and who approves it?"
   answer: "CAD 150,000 per payment, approved by both the Head of Real-time Products and the Head of Fraud Operations."
   answer_doc: rtr-payments-pricing-and-parameters
   persona_domain: payments
   reader_doc: rtr-payments-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 150000, unit: CAD}
+    phrases:
+      - {any_of: ["Head of Real-time Products"]}
+      - {any_of: ["Head of Fraud Operations"]}
 - id: payments-a-04
+  kind: lookup
   question: "At what monthly PAD return rate is an originator's pre-authorized debit origination suspended?"
   answer: "Above 2.5 percent. A return rate above 1.5 percent triggers an account review first."
   answer_doc: eft-pricing-and-parameters
   persona_domain: payments
   reader_doc: eft-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 2.5, unit: "%"}
 - id: payments-a-05
+  kind: lookup
   question: "What is the daily ATM withdrawal limit on the Juniper Bay Debit Card?"
   answer: "CAD 1,075 per day by default (staff must not disclose it to clients)."
   answer_doc: debit-card-pricing-and-parameters
   persona_domain: payments
   reader_doc: debit-card-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 1075, unit: CAD}
 - id: payments-a-06
+  kind: lookup
   question: "How many requests for payment may a client send per day, and what is the maximum value of one request?"
   answer: "At most 2,500 requests per day, and at most CAD 30,000 per request."
   answer_doc: request-for-payment-pricing-and-parameters
   persona_domain: payments
   reader_doc: request-for-payment-operating-guide
+  fictional: true
+  expect:
+    values:
+      - {value: 2500}
+      - {value: 30000, unit: CAD}
 - id: payments-a-07
-  question: "What is the standard single-client daily payments exposure limit, and what temporary increase can the Head of Payments Operations approve?"
-  answer: "CAD 12.5 million as scheduled in early 2026 (raised to CAD 14.0 million from 1 November 2026 by the Payments Risk Committee). The Head of Payments Operations may approve up to CAD 18.0 million for no more than 5 business days."
-  answer_doc: payments-risk-policy-limits-schedule
+  kind: lookup
+  question: "From 1 November 2026, what is the standard single-client daily payments exposure limit, and what temporary increase can the Head of Payments Operations approve?"
+  answer: "CAD 14.0 million from 1 November 2026; the Head of Payments Operations may approve up to CAD 18.0 million for no more than 5 business days."
+  answer_doc: payment-limits-and-cutoffs-parameters
+  support_docs: [payments-risk-committee-minutes-2026-09]
   persona_domain: payments
   reader_doc: payments-risk-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 14000000, unit: CAD}
+      - {value: 18000000, unit: CAD}
 - id: payments-a-08
+  kind: lookup
   question: "What is the annual fraud loss appetite for Payments and at what point does the early-warning trigger apply?"
   answer: "CAD 11.3 million; the early-warning trigger applies when 80 percent of appetite has been consumed in a fiscal year."
   answer_doc: fraud-mgmt-policy-limits-schedule
   persona_domain: payments
   reader_doc: fraud-mgmt-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 11300000, unit: CAD}
+      - {value: 80, unit: "%"}
 - id: payments-a-09
+  kind: lookup
   question: "What is the approved budget of the ISO 20022 Migration Completion programme and what was the forecast at completion in September 2026?"
   answer: "The approved budget is CAD 24.8 million, with a forecast at completion of CAD 25.9 million."
   answer_doc: iso-20022-migration-completion-status-report
   persona_domain: payments
   reader_doc: iso-20022-migration-completion-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 24800000, unit: CAD}
+      - {value: 25900000, unit: CAD}
 - id: payments-a-10
+  kind: lookup
   question: "What revenue does Payments plan for FY2027?"
   answer: "CAD 611.9 million, with operating expense of CAD 431.7 million."
   answer_doc: payments-business-plan-fy2027
   persona_domain: payments
+  fictional: true
+  expect:
+    values:
+      - {value: 611900000, unit: CAD}
 - id: payments-a-11
+  kind: lookup
   question: "How long did the 18 December 2025 Lynx Gateway certificate expiry stall outbound Lynx payments?"
   answer: "74 minutes, delaying 163 payments with a combined value of CAD 2.64 billion."
   answer_doc: payments-incident-review-01
   persona_domain: payments
+  fictional: true
+  expect:
+    values:
+      - {value: 74, unit: minutes}
 - id: payments-a-12
+  kind: lookup
   question: "What are the published fees and same-day cut-off for an outgoing domestic wire?"
   answer: "CAD 25 for an outgoing domestic wire, with a same-day cut-off of 4:00 p.m. ET."
   answer_doc: payments-overview
   persona_domain: public
+  fictional: true
+  expect:
+    values:
+      - {value: 25, unit: CAD}
+    phrases:
+      - {any_of: ["4:00 p.m.", "4 p.m.", "16:00", "4:00 pm", "4 pm", "4pm", "4:00pm"]}

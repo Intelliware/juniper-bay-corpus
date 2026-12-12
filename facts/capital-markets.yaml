@@ -773,3 +773,4 @@ facts:
     domain: capital-markets
     terms: ["CAD 205 million"]
     source: cm-risk-committee-minutes-2026-09
+  - {"id": "key-capital-markets-a-05-2", "statement": "A trading desk head may approve a temporary excess of up to 12 percent of a desk limit for up to 2 business days.", "classification": "confidential:capital-markets", "domain": "capital-markets", "terms": ["of a limit for up to 2 business days"], "source": "trading-limits-policy-limits-schedule"}

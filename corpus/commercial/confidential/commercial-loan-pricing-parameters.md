@@ -13,6 +13,7 @@ systems: [fathom, riskrate, keystone-alm]
 policies: [wholesale-credit-policy, ftp-policy]
 refers_to: [commercial-loan-pricing]
 related: [commercial-term-loan-pricing-and-parameters, commercial-credit-forum-minutes-2026-01, sop-commercial-loan-pricing-exceptions]
+supersedes: [commercial-loan-pricing-parameters-v1]
 ---
 
 # Commercial Loan Risk-Based Pricing: Parameter Schedule

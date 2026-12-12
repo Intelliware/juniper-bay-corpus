@@ -13,6 +13,7 @@ systems: [capital-calc]
 policies: [capital-management-policy]
 refers_to: [leverage-and-tlac-ratios, capital-management-policy-limits-schedule]
 related: [capital-ratio-calculation-parameters, capital-management-policy, treasury-wholesale-funding-and-debt-investor-relations-procedure, alco-minutes-2026-09, risk-appetite-framework-limits-schedule]
+supersedes: [leverage-and-tlac-ratios-parameters-v1]
 ---
 
 # Leverage and TLAC Ratio Calculation: Parameter Schedule

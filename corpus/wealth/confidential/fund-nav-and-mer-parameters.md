@@ -13,6 +13,7 @@ systems: [fund-admin, galleon]
 products: [jb-mutual-funds]
 refers_to: [fund-nav-and-mer, jb-mutual-funds-pricing-and-parameters]
 related: [jb-mutual-funds-operating-guide, wealth-investment-committee-minutes-2026-05, sop-fund-nav-oversight]
+supersedes: [fund-nav-and-mer-parameters-v1]
 ---
 
 # Fund Net Asset Value and Management Expense Ratio: Parameter Schedule

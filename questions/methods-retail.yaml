@@ -1,92 +1,164 @@
 - id: methods-retail-01
   kind: calculation
-  question: "A client takes a CAD 400,000 five-year Fixed-Rate Mortgage through a branch mortgage specialist, amortized over 25 years with monthly payments. The specialist gives the maximum discretionary discount off the current five-year special rate. What is the monthly payment?"
-  answer: "CAD 2,156.44 a month, at a contract rate of 4.24% (the 4.54% special rate less the 0.30 point branch specialist maximum)."
+  question: "A client takes a CAD 515,000 three-year Fixed-Rate Mortgage through a mobile mortgage specialist, amortized over 25 years with monthly payments. The specialist gives the maximum discretionary discount for that channel off the current three-year special rate. What is the monthly payment?"
+  answer: "CAD 2,801.92 a month (the three-year special rate less the mobile mortgage specialist maximum discount)."
   answer_doc: mortgage-payment-calculation-parameters
   support_docs: [mortgage-payment-calculation]
   persona_domain: retail
-  working: "Contract rate j2 = 4.54% - 0.30% = 4.24%. Monthly rate r = (1 + 0.0424/2)^(1/6) - 1 = 0.35025206%. n = 25 x 12 = 300. Payment = 400000 x 0.0035025206 / (1 - 1.0035025206^-300) = 2,156.44."
+  working: "Contract rate j2 = 4.59% (three-year special) - 0.26% (mobile specialist maximum) = 4.33%. Monthly rate r = (1 + 0.0433/2)^(1/6) - 1 = 0.3576207%. n = 25 x 12 = 300. Payment = 515000 x 0.003576207 / (1 - 1.003576207^-300) = 2,801.92."
+  fictional: true
+  expect:
+    values:
+      - {value: 2801.92, unit: CAD}
+    tolerance: 0.001
 - id: methods-retail-02
   kind: calculation
-  question: "A client's five-year Fixed-Rate Mortgage was funded for CAD 360,000 at a contract rate of 5.39% when the posted five-year rate was 6.89%. The client pays out a balance of CAD 300,000 with 30 months left, none of the annual privilege having been used. Using the current rate grid, what is the prepayment charge?"
-  answer: "CAD 5,227.50, the interest rate differential, which is higher than three months' interest of CAD 3,314.85."
+  question: "A client's five-year Fixed-Rate Mortgage was funded for CAD 480,000 at a contract rate of 4.79% when the posted five-year rate was 6.49%. The client pays out a balance of CAD 410,000 with 41 months left, none of the annual privilege having been used. Using the current rate grid, what is the prepayment charge?"
+  answer: "CAD 4,619.33, the interest rate differential, which is higher than three months' interest."
   answer_doc: mortgage-prepayment-charge-parameters
   support_docs: [mortgage-prepayment-charge, mortgage-payment-calculation-parameters]
   persona_domain: retail
-  working: "Unused privilege = 15% x 360,000 = 54,000, so B = 300,000 - 54,000 = 246,000. Original discount = 6.89% - 5.39% = 1.50. Remaining 30 months rounds down to the 2-year term, current 2-year posted rate 6.04%, so comparison rate = 6.04% - 1.50% = 4.54%. IRD = 246,000 x (5.39% - 4.54%) x 2.5 = 5,227.50. 3MI = 246,000 x 5.39% x 3/12 = 3,314.85. Charge = max = 5,227.50."
+  working: "Unused privilege = 15% x 480,000 = 72,000, so B = 410,000 - 72,000 = 338,000. Original discount = 6.49% - 4.79% = 1.70. Remaining 41 months rounds down to the 3-year term; current 3-year posted rate 6.09%, so comparison rate = 6.09% - 1.70% = 4.39%. IRD = 338,000 x (4.79% - 4.39%) x 41/12 = 4,619.33. 3MI = 338,000 x 4.79% x 3/12 = 4,047.55. Charge = max = 4,619.33."
+  fictional: true
+  expect:
+    values:
+      - {value: 4619.33, unit: CAD}
+    tolerance: 0.001
 - id: methods-retail-03
   kind: calculation
-  question: "A standard-segment Variable-Rate Mortgage client has a balance of CAD 462,626.34 and a fixed monthly payment of CAD 2,625.40. At what contract rate, and at what prime rate, does the payment equal the interest, so that the trigger rate is reached?"
-  answer: "A trigger rate of 6.81%, which is reached when prime is 7.31%, because the standard segment is priced at prime minus 0.50 percentage points."
+  question: "A Variable-Rate Mortgage client in the refinance and switch-in segment has a balance of CAD 538,214.60 and a fixed monthly payment of CAD 2,912.75. At what prime rate does the payment equal the interest, so that the trigger rate is reached?"
+  answer: "When prime reaches 6.84% (a trigger rate of 6.49% plus the refinance and switch-in spread of prime minus 0.35 points)."
   answer_doc: variable-rate-mortgage-trigger-rate-parameters
   support_docs: [variable-rate-mortgage-trigger-rate]
   persona_domain: retail
-  working: "TR = PMT x 12 / B = 2,625.40 x 12 / 462,626.34 = 0.06810 = 6.81%. Standard spread is prime minus 0.50, so prime = 6.81% + 0.50% = 7.31%."
+  working: "TR = PMT x 12 / B = 2,912.75 x 12 / 538,214.60 = 6.4942%, shown as 6.49%. The refinance and switch-in segment is priced at prime minus 0.35, so prime = 6.49% + 0.35% = 6.84% (6.8442% unrounded)."
+  fictional: true
+  expect:
+    values:
+      - {value: 6.84, unit: "%"}
+    tolerance: 0.001
 - id: methods-retail-04
   kind: calculation
-  question: "An applicant earns CAD 165,000 a year and applies for a CAD 520,000 mortgage at the 4.54% five-year special rate over 25 years. Property tax is CAD 410 a month, condominium fees CAD 360 a month and the standard heating allowance applies. The applicant has a credit card balance of CAD 10,400 and a car loan payment of CAD 475 a month. What are the GDS and TDS at the regulatory qualifying rate, and are both inside Pilot's auto-approval limits?"
-  answer: "GDS 30.75% and TDS 36.66%. Both are below Pilot's auto-approval limits of 35.5% and 41.0%."
+  question: "An applicant earns CAD 148,000 a year and applies for a CAD 485,000 mortgage at a contract rate of 4.37% over 25 years. Property tax is CAD 385 a month, condominium fees CAD 420 a month and the standard heating allowance applies. The applicant has a credit card balance of CAD 7,800 and a car loan payment of CAD 410 a month. What are the GDS and TDS at the regulatory qualifying rate?"
+  answer: "GDS 32.01% and TDS 37.39%, both inside Pilot's auto-approval limits."
   answer_doc: mortgage-debt-service-qualification-parameters
   support_docs: [mortgage-debt-service-qualification]
   persona_domain: retail
-  working: "Q = max(4.54% + 2.00%, 5.25%) = 6.54%. Payment at 6.54% over 300 months = 3,495.70. Heating allowance 142; half of condo fees 180. H = 3,495.70 + 410 + 142 + 180 = 4,227.70. Monthly income = 13,750. GDS = 4,227.70 / 13,750 = 30.75%. Card payment 3.25% x 10,400 = 338.00; other debt = 338 + 475 = 813. TDS = (4,227.70 + 813) / 13,750 = 36.66%."
+  working: "Q = max(4.37% + 2.00%, 5.25%) = 6.37%. Payment at 6.37% (semi-annual compounding) over 300 months = 3,210.52. Heating allowance 142; half of condo fees 210. H = 3,210.52 + 385 + 142 + 210 = 3,947.52. Monthly income = 148,000 / 12 = 12,333.33. GDS = 3,947.52 / 12,333.33 = 32.01%. Card payment 3.25% x 7,800 = 253.50; other debt = 253.50 + 410 = 663.50. TDS = (3,947.52 + 663.50) / 12,333.33 = 37.39%."
+  fictional: true
+  expect:
+    values:
+      - {value: 32.01, unit: "%"}
+      - {value: 37.39, unit: "%"}
+    tolerance: 0.001
 - id: methods-retail-05
   kind: calculation
-  question: "A Cash Back Card statement shows a balance of CAD 400, which includes interest of CAD 7.00 for the month and no fees. What is the minimum payment due, for a cardholder who is not in Quebec and has nothing past due?"
-  answer: "CAD 13.50, because the formula amount of CAD 12.00 is below the minimum payment floor."
+  question: "A Cash Back Card statement shows a balance of CAD 360, which includes interest of CAD 6.10 for the month and no fees. The cardholder is not in Quebec, is within the credit limit and has CAD 9.40 past due from the previous statement. What is the minimum payment due?"
+  answer: "CAD 22.90: the minimum payment floor plus the CAD 9.40 past due, because the formula amount is below the floor."
   answer_doc: card-minimum-payment-and-allocation-parameters
   support_docs: [card-minimum-payment-and-allocation]
   persona_domain: retail
-  working: "M0 = interest + fees + 1.25% x balance = 7.00 + 0 + 5.00 = 12.00. Floor = 13.50. M1 = max(12.00, 13.50) = 13.50. Balance with interest is above the floor, so the full-balance rule does not apply."
+  working: "M0 = interest + fees + 1.25% x balance = 6.10 + 0 + 4.50 = 10.60. Floor = 13.50, so M1 = max(10.60, 13.50) = 13.50; the balance with interest is above the floor, so the full-balance rule does not apply. Past due is added in full: MinDue = 13.50 + 9.40 = 22.90."
+  fictional: true
+  expect:
+    values:
+      - {value: 22.9, unit: CAD}
+    tolerance: 0.001
 - id: methods-retail-06
   kind: calculation
-  question: "An Everyday Savings client holds CAD 24,000 for a 30-day month at the current tier rates. How much interest is earned for the month?"
-  answer: "CAD 4.40, a blended rate of about 0.2229%."
+  question: "An Everyday Savings client holds CAD 41,750 for a 31-day month at the current tier rates. How much interest is earned for the month?"
+  answer: "CAD 9.82."
   answer_doc: deposit-interest-accrual-parameters
   support_docs: [deposit-interest-accrual, everyday-savings-pricing-and-parameters]
   persona_domain: retail
-  working: "Tiers: first 3,500 at 0.10%, next 14,500 (to 18,000) at 0.20%, remaining 6,000 at 0.35%. Annual interest = 3,500 x 0.001 + 14,500 x 0.002 + 6,000 x 0.0035 = 3.50 + 29.00 + 21.00 = 53.50. For 30 days = 53.50 x 30 / 365 = 4.397, rounded to 4.40."
+  working: "Tiers: first 3,500 at 0.10%, next 14,500 (to 18,000) at 0.20%, remaining 23,750 at 0.35%. Annual interest = 3.50 + 29.00 + 83.125 = 115.625. Daily = 115.625 / 365 = 0.316781. For 31 days = 115.625 x 31 / 365 = 9.8202, posted as 9.82."
+  fictional: true
+  expect:
+    values:
+      - {value: 9.82, unit: CAD}
+    tolerance: 0.001
 - id: methods-retail-07
   kind: calculation
-  question: "The general banking queue expects 380 calls in a half-hour interval with an average handle time of 405 seconds. Using the current service level target, occupancy cap and shrinkage allowance, how many agents should be scheduled for the interval?"
-  answer: "145 agents: 99 on the phones, set by the occupancy cap, divided by one minus the shrinkage allowance."
+  question: "The mortgages and lending queue expects 96 calls in a half-hour interval with an average handle time of 610 seconds. Using the queue's current service level target, the occupancy cap and the shrinkage allowance, how many agents should be scheduled for the interval?"
+  answer: "56 agents: 38 on the phones, set by the occupancy cap, divided by one minus the shrinkage allowance."
   answer_doc: contact-centre-staffing-parameters
   support_docs: [contact-centre-staffing]
   persona_domain: retail
-  working: "A = 380 x 405 / 1800 = 85.5 Erlangs. Target 80% in 45 seconds: Erlang C needs 92 agents (service level 97.7%). Occupancy cap 86.5%: 85.5 / 0.865 = 98.84, so 99 agents (occupancy 86.4%). N = max(92, 99) = 99. Scheduled = 99 / (1 - 0.315) = 144.5, rounded up to 145."
+  working: "A = 96 x 610 / 1800 = 32.53 Erlangs. Target 75% in 60 seconds: Erlang C needs 37 agents (service level 77.7%; 36 give 68.0%). Occupancy cap 86.5%: 32.53 / 0.865 = 37.61, so 38 agents (occupancy 85.6%). N = max(37, 38) = 38. Scheduled = 38 / (1 - 0.315) = 55.47, rounded up to 56."
+  fictional: true
+  expect:
+    values:
+      - {value: 56}
+    tolerance: 0.001
 - id: methods-retail-08
+  kind: lookup
   question: "What is the maximum discretionary discount off the posted rate that a mortgage can carry when it is taken through the broker channel?"
   answer: "0.14 percentage points."
   answer_doc: mortgage-payment-calculation-parameters
   persona_domain: retail
   reader_doc: mortgage-payment-calculation
+  fictional: true
+  expect:
+    values:
+      - {value: 0.14, unit: pp}
 - id: methods-retail-09
+  kind: lookup
   question: "Who may waive a mortgage prepayment charge of CAD 5,000, and how long is a prepayment quote valid?"
   answer: "A District Manager, whose authority is up to CAD 6,400; a Branch Manager's limit is CAD 1,725. A quote is valid for 16 calendar days."
   answer_doc: mortgage-prepayment-charge-parameters
   persona_domain: retail
   reader_doc: mortgage-prepayment-charge
+  fictional: true
+  expect:
+    values:
+      - {value: 16, unit: calendar days}
+    phrases:
+      - {any_of: ["District Manager"]}
 - id: methods-retail-10
+  kind: lookup
   question: "What service level target applies to the cards queue in the contact centre?"
   answer: "80% of calls answered in 30 seconds."
   answer_doc: contact-centre-staffing-parameters
   persona_domain: retail
   reader_doc: contact-centre-staffing
+  fictional: true
+  expect:
+    values:
+      - {value: 30, unit: seconds}
+    phrases:
+      - {any_of: ["80% of calls answered in 30 seconds", "80% in 30 seconds", "80% within 30 seconds", "80 percent in 30 seconds", "80 percent of calls in 30 seconds", "80% of calls in 30 seconds", "80% answered within 30 seconds", "80% of calls within 30 seconds", "80% in thirty seconds", "80% within thirty seconds", "80% of calls answered in thirty seconds", "80/30"]}
 - id: methods-retail-11
+  kind: lookup
   question: "A card account first becomes past due with a behaviour score below 575. Which collections segment is it in, and on what day past due is the first call made?"
   answer: "Segment 3, high risk; the first call is at 3 days past due."
   answer_doc: collections-roll-rate-and-treatment-parameters
   persona_domain: retail
   reader_doc: collections-roll-rate-and-treatment
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["segment 3"]}
+      - {any_of: ["3 days past due", "three days past due", "day 3 past due", "3rd day past due"]}
 - id: methods-retail-12
+  kind: lookup
   question: "At what share of monthly new uninsured mortgage volume above 4.5 times income does the loan-to-income early warning apply?"
   answer: "8.2% of monthly new uninsured volume."
   answer_doc: mortgage-debt-service-qualification-parameters
   persona_domain: retail
   reader_doc: mortgage-debt-service-qualification
+  fictional: true
+  expect:
+    values:
+      - {value: 8.2, unit: "%"}
 - id: methods-retail-13
+  kind: lookup
   question: "What application score approves a credit card applicant, and what is the highest limit band cap for a score of 710 or more?"
   answer: "An application score of 624 or above approves, subject to the bureau and debt service tests; the cap for 710 and above is CAD 18,250."
   answer_doc: retail-application-scorecard-parameters
   persona_domain: retail
   reader_doc: retail-application-scorecard
+  fictional: true
+  expect:
+    values:
+      - {value: 624}
+      - {value: 18250, unit: CAD}

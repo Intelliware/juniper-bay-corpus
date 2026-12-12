@@ -12,6 +12,7 @@ summary: "Current behaviour score segments, first-contact days, hardship rate re
 systems: [salvage, keelson, cardinal]
 refers_to: [collections-roll-rate-and-treatment]
 related: [sop-collections-early-stage, sop-charge-off-and-agency-placement, collections-digital-self-serve-status-report, retail-credit-policy-limits-schedule]
+supersedes: [collections-roll-rate-and-treatment-parameters-v1]
 ---
 
 # Collections Roll Rates and Treatment Strategy: Parameter Schedule

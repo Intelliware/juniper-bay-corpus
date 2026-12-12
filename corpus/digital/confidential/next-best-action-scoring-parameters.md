@@ -13,6 +13,7 @@ systems: [wavelength, estuary]
 policies: [model-risk-policy, fair-treatment]
 refers_to: [next-best-action-scoring, fair-treatment]
 related: [next-best-action-scoring, digital-strategy-fy2027, model-risk-policy-limits-schedule, digital-business-plan-fy2027]
+supersedes: [next-best-action-scoring-parameters-v1]
 ---
 
 # Next-Best-Action Scoring: Parameter Schedule

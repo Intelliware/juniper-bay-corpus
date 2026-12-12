@@ -12,6 +12,7 @@ summary: "Current target seat-sharing ratios, utilization thresholds, cost-per-s
 systems: [facilities]
 refers_to: [workplace-occupancy-and-cost]
 related: [workplace-consolidation-status-report, workplace-consolidation-charter, corporate-business-plan-fy2027]
+supersedes: [workplace-occupancy-and-cost-parameters-v1]
 ---
 
 # Workplace Occupancy and Cost per Seat: Parameter Schedule

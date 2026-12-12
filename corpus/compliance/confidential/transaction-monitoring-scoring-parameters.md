@@ -12,6 +12,7 @@ summary: "Current scenario base scores, severity bands, uplifts, alert priority 
 systems: [undertow, tributary]
 refers_to: [transaction-monitoring-scoring]
 related: [transaction-monitoring-scoring, aml-atf-policy-limits-schedule, aml-committee-minutes-2026-05, sop-tm-threshold-tuning]
+supersedes: [transaction-monitoring-scoring-parameters-v1]
 ---
 
 # Transaction Monitoring Scenarios and Alert Scoring: Parameter Schedule

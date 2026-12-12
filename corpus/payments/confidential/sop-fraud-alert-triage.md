@@ -45,7 +45,7 @@ Beacon queue access, Chorus softphone, Signal Flag templates and the client's tr
 
 ## Procedure
 
-1. **Pick up the alert.** Work the real-time hold queue first, then the wire and e-transfer queue, then the rest. A held Real-Time Rail alert must be first touched within 9 minutes and decided within 16 minutes of the hold. A wire or e-transfer hold must be decided within 105 minutes of the hold.
+1. **Pick up the alert.** Work the real-time hold queue first, then the wire and e-transfer queue, then the rest. A held Real-Time Rail alert must be first touched within 9 minutes and decided within 22 minutes of the hold. A held e-transfer must be decided within 45 minutes of the hold, and a held wire within 60 minutes of entering the queue in business hours. The decision times are set in the *Payment Fraud Scoring and Decisioning: Parameter Schedule*; the first-touch time is this procedure's.
 2. **Read the signals.** Review score drivers, beneficiary age, device and login history, the client's 90-day pattern and any prior alerts on the beneficiary.
 3. **Contact the client.** Call a trusted number through Chorus. Make three attempts at least 11 minutes apart. Send a Signal Flag message asking the client to call the bank after the first attempt; never include a link or ask for credentials.
 4. **Decide.** If the client confirms the payment, release it and note the confirmation. If the client denies it, or is not reached within 91 minutes of the first attempt, decline the payment and leave a protective block on the profile. For an unresolved alert on a payment that cannot be recalled, the decision is to decline.
@@ -79,4 +79,4 @@ Response times in step 1, hold-to-decision time, false positive ratio, recovery 
 | Version | Date | Change | Approved by |
 |---|---|---|---|
 | 2.2 | 2026-02-23 | Added Real-Time Rail response times | Head of Fraud Operations |
-| 2.3 | 2026-08-03 | Revised release authority | Head of Fraud Operations |
+| 2.3 | 2026-08-03 | Revised release authority; decision times aligned with the parameter schedule of 2026-07-01 | Head of Fraud Operations |

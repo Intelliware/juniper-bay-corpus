@@ -1,56 +1,113 @@
 - id: sops-rcf-01
+  kind: lookup
   question: "Within how many calendar days of opening a case must the Chief Anti-Money Laundering Officer or delegate decide whether to file a suspicious transaction report?"
   answer: "27 calendar days."
   answer_doc: sop-unusual-activity-investigation
   persona_domain: compliance
   reader_doc: compliance-financial-intelligence-unit-procedure
+  fictional: true
+  expect:
+    values:
+      - {value: 27, unit: calendar days}
 - id: sops-rcf-02
+  kind: lookup
   question: "How quickly must a suspicious transaction report on a priority case be submitted once the decision to file has been made?"
   answer: "Within 36 hours."
   answer_doc: sop-unusual-activity-investigation
   persona_domain: compliance
   reader_doc: compliance-financial-intelligence-unit-procedure
+  fictional: true
+  expect:
+    values:
+      - {value: 36, unit: hours}
 - id: sops-rcf-03
+  kind: lookup
   question: "What happens when the Financial Intelligence Unit files a third suspicious transaction report on the same client in a rolling window, and how long is the window?"
   answer: "The Chief Anti-Money Laundering Officer reviews whether to restrict or exit the relationship; the window is any rolling 19 months."
   answer_doc: sop-unusual-activity-investigation
   persona_domain: compliance
+  fictional: true
+  expect:
+    values:
+      - {value: 19, unit: months}
+    phrases:
+      - {any_of: ["restrict or exit", "restricting or exiting", "exit the relationship", "exiting the relationship", "restrict the relationship", "end the relationship"]}
 - id: sops-rcf-04
+  kind: lookup
   question: "At what client risk score does Mariner KYC rate a client high risk and trigger enhanced due diligence under the client risk rating procedure?"
   answer: "A score of 68 or above."
   answer_doc: aml-atf-policy-limits-schedule
   persona_domain: compliance
   reader_doc: sop-client-risk-rating-and-edd
+  fictional: true
+  expect:
+    values:
+      - {value: 68}
 - id: sops-rcf-05
-  question: "How long can the Head of Anti-Money Laundering and Anti-Terrorist Financing defer a periodic KYC review, and who must approve a longer deferral?"
-  answer: "Up to 75 days; beyond that the AML/ATF Oversight Committee."
+  kind: lookup
+  question: "How long can the Head of Anti-Money Laundering and Anti-Terrorist Financing defer a periodic KYC review?"
+  answer: "Up to 75 days."
   answer_doc: aml-atf-policy-limits-schedule
   persona_domain: compliance
   reader_doc: sop-client-risk-rating-and-edd
+  fictional: true
+  expect:
+    values:
+      - {value: 75, unit: days}
 - id: sops-rcf-06
-  question: "What share of transactions that did not alert is sampled each month for below-the-line testing, and who decides a threshold change that raises a scenario threshold?"
-  answer: "2.3 percent is sampled; raising any threshold needs the AML/ATF Oversight Committee."
+  kind: lookup
+  question: "What share of transactions that did not alert is sampled each month for below-the-line testing?"
+  answer: "2.3 percent is sampled."
   answer_doc: aml-atf-policy-limits-schedule
   persona_domain: compliance
   reader_doc: sop-tm-threshold-tuning
+  fictional: true
+  expect:
+    values:
+      - {value: 2.3, unit: "%"}
 - id: sops-rcf-07
+  kind: lookup
   question: "Within how many days of the expense date must an employee submit an expense claim in Tally without extra approval?"
   answer: "63 days."
   answer_doc: expense-policy-limits-schedule
   persona_domain: finance
   reader_doc: sop-expense-claims
+  fictional: true
+  expect:
+    values:
+      - {value: 63, unit: days}
 - id: sops-rcf-08
+  kind: lookup
   question: "What is the reporting threshold and the aggregation window for a large cash transaction, and within how many calendar days must the report be filed?"
   answer: "CAD 10,000 in one transaction or in total within 24 consecutive hours by or for the same person; filed within 15 calendar days."
   answer_doc: sop-lctr-and-eftr-reporting
   persona_domain: internal
+  fictional: false
+  expect:
+    values:
+      - {value: 10000, unit: CAD}
+      - {value: 15, unit: calendar days}
+    phrases:
+      - {any_of: ["24 consecutive hours", "24 hours", "24-hour"]}
 - id: sops-rcf-09
+  kind: lookup
   question: "Within how many days of receiving a complaint must the bank send a final written response?"
   answer: "56 days."
   answer_doc: sop-complaint-handling
   persona_domain: internal
+  fictional: false
+  expect:
+    values:
+      - {value: 56, unit: days}
 - id: sops-rcf-10
+  kind: lookup
   question: "How many days does the bank have to respond to a client's request for access to personal information, and by how much can the Chief Privacy Officer extend it?"
   answer: "30 days, extendable by up to a further 30 days."
   answer_doc: sop-access-to-personal-information
   persona_domain: internal
+  fictional: false
+  expect:
+    values:
+      - {value: 30, unit: days}
+    phrases:
+      - {any_of: ["further 30", "another 30", "additional 30", "extra 30", "by 30 days", "by up to 30 days", "60 days in total", "total of 60 days"]}

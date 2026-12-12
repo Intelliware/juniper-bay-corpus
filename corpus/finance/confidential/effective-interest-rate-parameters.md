@@ -13,6 +13,7 @@ systems: [anchor, keelson, mooring-servicing]
 policies: [accounting-policy-manual]
 refers_to: [effective-interest-rate, accounting-policy-manual]
 related: [effective-interest-rate, accounting-policy-manual, fixed-mortgage-pricing-and-parameters, personal-loan-pricing-and-parameters]
+supersedes: [effective-interest-rate-parameters-v1]
 ---
 
 # Effective Interest Rate Method for Loan Fees and Costs: Parameter Schedule

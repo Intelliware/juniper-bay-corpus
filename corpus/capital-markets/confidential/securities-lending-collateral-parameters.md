@@ -12,6 +12,7 @@ summary: "Current margin percentages, collateral haircuts, transfer thresholds a
 systems: [collateral-mgmt, custody-hub]
 refers_to: [securities-lending-collateral, prime-brokerage-pricing-and-parameters]
 related: [prime-brokerage-operating-guide, trading-limits-policy-limits-schedule, collateral-optimization-charter, capital-markets-prime-services-and-securities-lending-procedure]
+supersedes: [securities-lending-collateral-parameters-v1]
 ---
 
 # Securities Lending Fees and Collateral Haircuts: Parameter Schedule

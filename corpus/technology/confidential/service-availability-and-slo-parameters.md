@@ -12,6 +12,7 @@ summary: "Current SLO targets and error budgets by resilience tier, the degraded
 systems: [service-desk, lookout]
 refers_to: [service-availability-and-slo]
 related: [technology-strategy-fy2027, technology-quarterly-review-fy2026-q4, incident-mgmt-standard, technology-it-service-management-procedure]
+supersedes: [service-availability-and-slo-parameters-v1]
 ---
 
 # Service Availability, SLOs and Error Budgets: Parameter Schedule

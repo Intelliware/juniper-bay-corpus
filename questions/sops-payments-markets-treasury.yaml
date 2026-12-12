@@ -1,62 +1,132 @@
 - id: sops-pmt-01
+  kind: lookup
   question: "How quickly must a held Real-Time Rail payment be decided by Fraud Operations, and how soon must it first be touched?"
-  answer: "A held Real-Time Rail fraud alert must be first touched within 9 minutes and decided within 16 minutes of the hold."
+  answer: "A held Real-Time Rail fraud alert must be first touched within 9 minutes and decided within 22 minutes of the hold."
   answer_doc: sop-fraud-alert-triage
   persona_domain: payments
   reader_doc: sop-real-time-rail-operations
+  fictional: true
+  expect:
+    values:
+      - {value: 9, unit: minutes}
+      - {value: 22, unit: minutes}
 - id: sops-pmt-02
+  kind: lookup
   question: "At what LCR does Treasury declare Stage 2 of the contingency funding plan, and how soon must the crisis group be convened?"
   answer: "Stage 2 is declared when the LCR falls to or below 113% (or two Stage 1 indicators occur together); the Group Treasurer convenes the liquidity crisis group within 80 minutes of the declaration."
   answer_doc: sop-contingency-funding-activation
   persona_domain: treasury
   reader_doc: sop-daily-lcr-production
+  fictional: true
+  expect:
+    values:
+      - {value: 113, unit: "%"}
+      - {value: 80, unit: minutes}
 - id: sops-pmt-03
+  kind: lookup
   question: "How long does a wall-crossing approval last before it must be renewed, and how many external persons can one deal cross before the Chief Compliance Officer must approve?"
   answer: "An approval lapses after 26 calendar days unless renewed. A deal may cross up to 14 external persons before the Chief Compliance Officer must approve further wall-crossings."
   answer_doc: sop-wall-crossing-and-restricted-list
   persona_domain: capital-markets
   reader_doc: sop-research-publication
+  fictional: true
+  expect:
+    values:
+      - {value: 26, unit: calendar days}
+      - {value: 14}
 - id: sops-pmt-04
+  kind: lookup
   question: "Within what time must a Level 1 sanctions reviewer open and disposition a payment alert?"
   answer: "Within 23 minutes of alert creation to open it, and within 53 minutes of alert creation to complete the disposition."
   answer_doc: sop-sanctions-alert-disposition
   persona_domain: payments
   reader_doc: sop-international-wire-processing
+  fictional: true
+  expect:
+    values:
+      - {value: 23, unit: minutes}
+      - {value: 53, unit: minutes}
 - id: sops-pmt-05
+  kind: lookup
   question: "When is a Juniper Bay account restricted as a suspected money mule?"
   answer: "When it shows 4 or more mule indicators, or receives six or more credits from first-time payers totalling CAD 9,350 within 72 hours, or forwards at least 85 percent of inbound value within 24 hours."
   answer_doc: sop-mule-account-investigation
   persona_domain: payments
   reader_doc: sop-scam-reimbursement
+  fictional: true
+  expect:
+    values:
+      - {value: 9350, unit: CAD}
+      - {value: 72, unit: hours}
+      - {value: 85, unit: "%"}
+    phrases:
+      - {any_of: ["4 or more mule indicators", "four or more mule indicators", "4+ mule indicators", "at least 4 mule indicators", "at least four mule indicators"]}
 - id: sops-pmt-06
+  kind: lookup
   question: "What evidence is needed to clear a sanctions payment alert as a false positive, and how soon must a confirmed block be reported?"
   answer: "At least three distinguishing identifiers must differ from the list entry. A block report goes to the Chief Anti-Money Laundering Officer's office within 3 hours of the block decision."
   answer_doc: sop-sanctions-alert-disposition
   persona_domain: payments
   reader_doc: sop-international-wire-processing
+  fictional: true
+  expect:
+    values:
+      - {value: 3, unit: hours}
+    phrases:
+      - {any_of: ["three distinguishing", "3 distinguishing", "three identifiers", "3 identifiers"]}
 - id: sops-pmt-07
+  kind: lookup
   question: "How long does a personal account holder have to declare an unauthorized pre-authorized debit and claim reimbursement?"
   answer: "90 days from the debit date under the payment association rules; the window for a business account is 10 business days from the debit date."
   answer_doc: sop-pad-disputes
   persona_domain: internal
+  fictional: false
+  expect:
+    values:
+      - {value: 90, unit: days}
 - id: sops-pmt-08
+  kind: lookup
   question: "On which day must matched trades be affirmed to meet next-day settlement?"
   answer: "On the trade date itself: the confirmation analyst affirms all matched trades in Clearpoint on the trade date, before the market's affirmation deadline."
   answer_doc: sop-trade-capture-and-confirmation
   persona_domain: internal
+  fictional: false
+  expect:
+    phrases:
+      - {any_of: ["trade date", "T+0", "same day"]}
 - id: sops-pmt-09
+  kind: lookup
   question: "What lookback convention does the Middle Office apply when compounding CORRA for loans and swaps, and what happens if the administrator's rate is not published?"
   answer: "A two-business-day lookback with observation shift; if the rate is not published, the contract's fallback applies (the previous available rate or the fallback clause), with the reason recorded and the desk head told."
   answer_doc: sop-corra-rate-reset
   persona_domain: internal
+  fictional: false
+  expect:
+    values:
+      - {value: 2, unit: business days}
+    phrases:
+      - {any_of: ["observation shift"]}
+      - {any_of: ["fallback"]}
 - id: sops-pmt-10
+  kind: lookup
   question: "What is the difference between an active and a passive trading limit breach, and who approves a temporary increase?"
   answer: "An active breach arises from a new trade or desk decision; a passive breach is caused by market movement, a methodology change or data. Temporary increases need written approval from the Head of Market Risk, or the Group Head, Capital Markets above the delegated amount in the policy's limits schedule."
   answer_doc: sop-limit-breach-escalation
   persona_domain: internal
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["market movement", "market moves", "market move"]}
+      - {any_of: ["Head of Market Risk"]}
 - id: sops-pmt-11
+  kind: lookup
   question: "How much collateral does Treasury Operations add at Stage 2 of the contingency funding plan, and within what time?"
   answer: "It raises pre-positioned central bank collateral by CAD 6.5 billion within 24 hours."
   answer_doc: sop-contingency-funding-activation
   persona_domain: treasury
   reader_doc: sop-intraday-liquidity-management
+  fictional: true
+  expect:
+    values:
+      - {value: 6500000000, unit: CAD}
+      - {value: 24, unit: hours}

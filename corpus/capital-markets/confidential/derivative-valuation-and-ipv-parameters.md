@@ -13,6 +13,7 @@ systems: [crestline, market-data-hub]
 policies: [market-risk-policy]
 refers_to: [derivative-valuation-and-ipv]
 related: [market-risk-policy-limits-schedule, trading-limits-policy-limits-schedule, cm-risk-committee-terms-of-reference, rates-derivatives-pricing-and-parameters]
+supersedes: [derivative-valuation-and-ipv-parameters-v1]
 ---
 
 # Derivative Valuation and Independent Price Verification: Parameter Schedule

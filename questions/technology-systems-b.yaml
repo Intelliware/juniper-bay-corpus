@@ -1,65 +1,123 @@
 - id: technology-systems-b-01
+  kind: lookup
   question: "What is the recovery time objective for Current, the payments hub?"
   answer: "75 minutes."
   answer_doc: current-recovery-plan
   persona_domain: technology
   reader_doc: current-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 75, unit: minutes}
 - id: technology-systems-b-02
+  kind: lookup
   question: "What recovery point objective has been set for Lynx Gateway?"
   answer: "10 seconds."
   answer_doc: lynx-gateway-recovery-plan
   persona_domain: technology
   reader_doc: lynx-gateway-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 10, unit: seconds}
 - id: technology-systems-b-03
+  kind: lookup
   question: "Did Beacon, the fraud detection platform, meet its recovery time objective in its last recovery test, and how long did recovery take?"
   answer: "No. Recovery took 72 minutes against a Beacon RTO of 65 minutes."
   answer_doc: beacon-recovery-plan
   persona_domain: technology
   reader_doc: beacon-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 72, unit: minutes}
+      - {value: 65, unit: minutes}
 - id: technology-systems-b-04
+  kind: lookup
   question: "What recovery time objective applies to Mooring, the client identity platform?"
   answer: "45 minutes."
   answer_doc: mooring-idp-recovery-plan
   persona_domain: technology
   reader_doc: mooring-idp-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 45, unit: minutes}
 - id: technology-systems-b-05
+  kind: lookup
   question: "What is the recovery point objective for the Tributary data platform?"
   answer: "3 hours 20 minutes."
   answer_doc: tributary-recovery-plan
   persona_domain: technology
   reader_doc: tributary-runbook
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["3 hours 20 minutes", "3 hours and 20 minutes", "200 minutes", "3h 20", "3:20"]}
 - id: technology-systems-b-06
+  kind: lookup
   question: "What recovery time objective is set for the Bedrock mainframe environment?"
   answer: "64 minutes."
   answer_doc: mainframe-recovery-plan
   persona_domain: technology
   reader_doc: mainframe-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 64, unit: minutes}
 - id: technology-systems-b-07
-  question: "Did Anchor, the general ledger, meet its recovery time objective in its last recovery test?"
-  answer: "No. Recovery took 120 minutes against an Anchor RTO of 115 minutes."
+  kind: lookup
+  question: "How long did Anchor, the general ledger, take to recover in its last recovery test, and what is its recovery time objective?"
+  answer: "120 minutes, against an RTO of 115 minutes, so the test missed it."
   answer_doc: anchor-recovery-plan
   persona_domain: technology
   reader_doc: anchor-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 120, unit: minutes}
+      - {value: 115, unit: minutes}
 - id: technology-systems-b-08
+  kind: lookup
   question: "What is the recovery time objective for Drydock, the private cloud?"
   answer: "35 minutes."
   answer_doc: private-cloud-recovery-plan
   persona_domain: technology
   reader_doc: private-cloud-runbook
+  fictional: true
+  expect:
+    values:
+      - {value: 35, unit: minutes}
 - id: technology-systems-b-09
+  kind: lookup
   question: "What recovery point objective has been set for Slipway, the enterprise service bus?"
   answer: "24 seconds."
   answer_doc: esb-recovery-plan
   persona_domain: technology
   reader_doc: esb-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 24, unit: seconds}
 - id: technology-systems-b-10
+  kind: lookup
   question: "What recovery time objective applies to Breakwater, the sanctions screening engine?"
   answer: "81 minutes."
   answer_doc: breakwater-recovery-plan
   persona_domain: technology
   reader_doc: breakwater-system-overview
+  fictional: true
+  expect:
+    values:
+      - {value: 81, unit: minutes}
 - id: technology-systems-b-11
+  kind: lookup
   question: "Who is the business owner of Mariner KYC, and what does the system hold?"
   answer: "The Chief Anti-Money Laundering Officer is the business owner. Mariner KYC holds client due diligence records: identification, beneficial ownership, risk ratings and periodic review dates."
   answer_doc: kyc-hub-system-overview
   persona_domain: internal
+  fictional: true
+  expect:
+    phrases:
+      - {any_of: ["Chief Anti-Money Laundering Officer", "CAMLO"]}
+      - {any_of: ["beneficial ownership", "due diligence"]}

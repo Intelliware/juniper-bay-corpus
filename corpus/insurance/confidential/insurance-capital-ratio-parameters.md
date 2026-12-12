@@ -13,6 +13,7 @@ systems: [actuarial-engine]
 policies: [capital-management-policy]
 refers_to: [insurance-capital-ratio]
 related: [insurance-strategy-fy2027, insurance-business-plan-fy2027, insurance-risk-committee-minutes-2026-09]
+supersedes: [insurance-capital-ratio-parameters-v1]
 ---
 
 # Insurance Subsidiary Capital Ratio: Parameter Schedule

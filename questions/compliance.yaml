@@ -1,63 +1,123 @@
 - id: compliance-strategy-a-01
+  kind: lookup
   question: "What alert-to-case conversion rate is Compliance targeting on Undertow for FY2027, and what was the FY2026 rate?"
   answer: "8.6 percent, up from 5.9 percent in FY2026."
   answer_doc: compliance-strategy-fy2027
   persona_domain: compliance
   reader_doc: compliance-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 8.6, unit: "%"}
+      - {value: 5.9, unit: "%"}
 - id: compliance-business-plan-a-01
+  kind: lookup
   question: "What operating expense budget and headcount has Compliance requested for FY2027?"
   answer: "CAD 412.1 million and 2,318 full-time equivalents."
   answer_doc: compliance-business-plan-fy2027
   persona_domain: compliance
   reader_doc: compliance-operating-model
+  fictional: true
+  expect:
+    values:
+      - {value: 412100000, unit: CAD}
+      - {value: 2318}
 - id: compliance-aml-limits-a-01
+  kind: lookup
   question: "At what combined cash deposit amount does the structuring scenario in Undertow raise an alert, and what was it before June 2026?"
   answer: "CAD 8,570 or more combined over 4 consecutive business days; it was CAD 9,300 before 1 June 2026."
   answer_doc: aml-atf-policy-limits-schedule
   persona_domain: compliance
   reader_doc: aml-atf-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 8570, unit: CAD}
+      - {value: 9300, unit: CAD}
 - id: compliance-aml-limits-a-02
+  kind: lookup
   question: "Up to what expected annual activity can a subsidiary AML Lead approve retaining a high-risk client without referral to the Chief Anti-Money Laundering Officer?"
   answer: "CAD 1,640,000."
   answer_doc: aml-atf-policy-limits-schedule
   persona_domain: compliance
   reader_doc: aml-atf-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 1640000, unit: CAD}
 - id: compliance-aml-limits-a-03
+  kind: lookup
   question: "How long may the Head of Anti-Money Laundering and Anti-Terrorist Financing defer a periodic KYC review under the delegated authorities?"
   answer: "Up to 75 days."
   answer_doc: aml-atf-policy-limits-schedule
   persona_domain: compliance
   reader_doc: aml-atf-policy
+  fictional: true
+  expect:
+    values:
+      - {value: 75, unit: days}
 - id: compliance-aml-programme-a-01
+  kind: lookup
   question: "What is the approved programme envelope for AML Transformation, and how much had been spent by 30 September 2026?"
   answer: "An envelope of CAD 46.3 million, with CAD 27.8 million spent by 30 September 2026."
   answer_doc: aml-transformation-status-report
   persona_domain: compliance
   reader_doc: aml-transformation-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 46300000, unit: CAD}
+      - {value: 27800000, unit: CAD}
 - id: compliance-law25-programme-a-01
+  kind: lookup
   question: "What is the budget for the Privacy Law 25 Readiness programme and how much was spent by the end of September 2026?"
   answer: "A budget of CAD 12.8 million, of which CAD 10.6 million was spent."
   answer_doc: privacy-law-25-readiness-status-report
   persona_domain: compliance
   reader_doc: privacy-law-25-readiness-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 12800000, unit: CAD}
+      - {value: 10600000, unit: CAD}
 - id: compliance-rcm-programme-a-01
+  kind: lookup
   question: "What is the approved budget of the Regulatory Change Management Tooling programme?"
   answer: "CAD 7.4 million."
   answer_doc: regulatory-change-management-tooling-status-report
   persona_domain: compliance
   reader_doc: regulatory-change-management-tooling-charter
+  fictional: true
+  expect:
+    values:
+      - {value: 7400000, unit: CAD}
 - id: compliance-aml-minutes-a-01
+  kind: lookup
   question: "What deferral window did the AML/ATF Oversight Committee approve in September 2026 for clients on legacy files in the migration cohort?"
   answer: "Deferrals of up to 120 days, until 31 January 2027."
   answer_doc: aml-committee-minutes-2026-09
   persona_domain: compliance
+  fictional: true
+  expect:
+    values:
+      - {value: 120, unit: days}
 - id: compliance-quarterly-a-01
+  kind: lookup
   question: "How many suspicious transaction reports did Compliance file in FY2026 Q3?"
   answer: "1,402."
   answer_doc: compliance-quarterly-review-fy2026-q3
   persona_domain: compliance
+  fictional: true
+  expect:
+    values:
+      - {value: 1402}
 - id: compliance-quarterly-a-02
+  kind: lookup
   question: "How many overdue medium-risk periodic KYC reviews were outstanding at the end of FY2026 Q4?"
   answer: "31,200."
   answer_doc: compliance-quarterly-review-fy2026-q4
   persona_domain: compliance
+  fictional: true
+  expect:
+    values:
+      - {value: 31200}

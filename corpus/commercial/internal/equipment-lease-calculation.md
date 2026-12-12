@@ -82,7 +82,7 @@ Illustrative values, not current parameters. A CAD 465,000 truck, 60 months, a r
 4. Check: the present value of 60 payments is 413,801, and 413,801 + 51,199 equals the cost of 465,000; iteration returns an implicit rate of 6.20% a year.
 5. The ratio of the present value of payments to cost is 89.0%.
 6. After 24 payments, 36 payments remain and the next is due now. Net investment = 7,997.16 × (1 + (1 − 1.00516667^−35) ÷ 0.00516667) + 69,750 ÷ 1.00516667^36 = CAD 321,387.
-7. With an assumed early buyout premium of 2.25%, the buyout is 321,387 × 1.0225 = CAD 328,618.
+7. With an assumed early buyout premium of 2.0%, the buyout is 321,387 × 1.02 = CAD 327,815.
 
 ## Parameters
 

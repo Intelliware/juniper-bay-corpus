@@ -4,19 +4,19 @@ facts:
     statement: "Band 4 (analyst or associate) base salary range is CAD 52,300 to CAD 68,900."
     classification: "confidential:hr"
     domain: hr
-    terms: ["CAD 52,300 to CAD 68,900"]
+    terms: ["CAD 52,300 to CAD 68,900", "CAD 52,300", "CAD 68,900"]
     source: compensation-policy-limits-schedule
   - id: comp-band6-range
     statement: "Band 6 (manager) base salary range is CAD 98,700 to CAD 131,400."
     classification: "confidential:hr"
     domain: hr
-    terms: ["CAD 98,700 to CAD 131,400"]
+    terms: ["CAD 98,700 to CAD 131,400", "CAD 98,700", "CAD 131,400"]
     source: compensation-policy-limits-schedule
   - id: comp-band8-range
     statement: "Band 8 (director) base salary range is CAD 156,200 to CAD 214,500."
     classification: "confidential:hr"
     domain: hr
-    terms: ["CAD 156,200 to CAD 214,500"]
+    terms: ["CAD 156,200 to CAD 214,500", "CAD 156,200", "CAD 214,500"]
     source: compensation-policy-limits-schedule
   - id: comp-fy26-incentive-pool
     statement: "The FY2026 enterprise short-term incentive pool is CAD 1.31 billion."
@@ -360,3 +360,5 @@ facts:
     domain: hr
     terms: ["CAD 2.41 million"]
     source: inclusive-hiring-status-report
+  - {"id": "key-hr-a-03-78", "statement": "The severance guideline maximum for non-union employees is 78 weeks (raised from 65 weeks in May 2026).", "classification": "confidential:hr", "domain": "hr", "terms": ["78 weeks"], "source": "hr-committee-minutes-2026-05"}
+  - {"id": "key-synonym-hr-61-700000", "statement": "The Skills-Based Workforce Planning programme's forecast overrun of CAD 0.7 million comes from extra data cleansing in Crewlist.", "classification": "confidential:hr", "domain": "hr", "terms": ["overrun of CAD 0.7 million"], "source": "skills-based-workforce-planning-status-report"}
